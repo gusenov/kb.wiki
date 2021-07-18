@@ -1,0 +1,56 @@
+- [IBM Developer](https://developer.ibm.com/)
+- [Oracle Developers Portal](https://developer.oracle.com/)
+
+# Cloud
+
+- [Amazon Developer Services](https://developer.amazon.com/)
+- [Cloudflare Developers](https://developers.cloudflare.com/)
+
+# Search
+
+- Google
+  - [Google Developers](https://developers.google.com/)
+    - [Blogger](https://developers.google.com/blogger/)
+    - [Google Drive](https://developers.google.com/drive/)
+  - [Analytics Academy](https://analytics.google.com/analytics/academy/)
+- Yandex
+  - [Технологии Яндекса](https://yandex.ru/dev/)
+  - [Академия Яндекса](https://academy.yandex.ru/)
+
+# Social
+
+- [Facebook for Developers](https://developers.facebook.com/)
+- [Разработчикам](https://vk.com/dev/)
+- [Instagram Developer Documentation](https://www.instagram.com/developer/)
+- [Twitter Developer Platform | Use Cases, Tutorials, & Documentation](https://developer.twitter.com/en)
+- [Badoo Tech](https://tech.badoo.com/ru/)
+- [Telegram APIs](https://core.telegram.org/)
+- [Developers | LinkedIn](https://www.linkedin.com/developers/)
+
+# Code
+
+- [GitHub Documentation](https://docs.github.com/en)
+- [Atlassian Developer](https://developer.atlassian.com/)
+
+# OS
+
+- Microsoft
+  - [Microsoft Developer](https://developer.microsoft.com/en-us/)
+  - [Microsoft Learn | Microsoft Docs](https://docs.microsoft.com/en-us/learn/)
+- [Apple Developer](https://developer.apple.com/)
+
+# Browsers
+
+- [MDN Web Docs](https://developer.mozilla.org/en-US/)
+- [Chrome Developers](https://developer.chrome.com/)
+- [Dev.Opera](https://dev.opera.com/)
+
+# Network
+
+- [Cisco DevNet: APIs, SDKs, Sandbox, and Community for Cisco Developers](https://developer.cisco.com/)
+
+# Money
+
+- [webmoney.ru / Разработчикам / Интерфейсы](https://www.webmoney.ru/rus/developers/api.shtml)
+- [QIWI Портал документации](https://developer.qiwi.com/)
+- [Homebank Developer](https://developer.homebank.kz/)
