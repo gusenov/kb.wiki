@@ -7,6 +7,14 @@
 
 - [API Design for C++](https://apibook.com/blog/)
 
+# Math
+
+- [Engineering Notes](http://danceswithcode.net/engineeringnotes/)
+  - [Rotating Points in Two-Dimensions](http://danceswithcode.net/engineeringnotes/rotations_in_2d/rotations_in_2d.html)
+  - [Rotations in Three-Dimensions: Euler Angles and Rotation Matrices](http://danceswithcode.net/engineeringnotes/rotations_in_3d/rotations_in_3d_part1.html)
+  - [Rotation Quaternions, and How to Use Them](http://danceswithcode.net/engineeringnotes/quaternions/quaternions.html)
+  - [Interpolation](http://danceswithcode.net/engineeringnotes/interpolation/interpolation.html)
+
 # Physics
 
 - **Learning Game Physics with Bullet Physics and OpenGL** by *Chris Dickinson*
