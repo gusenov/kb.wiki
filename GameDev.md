@@ -26,6 +26,10 @@
 - [Game Engine Architecture](https://www.gameenginebook.com/)
 - [Cat Mother](http://catmother.sourceforge.net/)
 
+# Optimization
+
+- [Data-Oriented Design](https://www.dataorienteddesign.com/site.php)
+
 ## Unity
 
 - [Unity Game Development Succinctly](https://www.syncfusion.com/ebooks/unity_game_development_succinctly)
