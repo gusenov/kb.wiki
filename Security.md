@@ -1,0 +1,1 @@
+- ["Reverse Engineering for Beginners" free book](https://beginners.re/)
