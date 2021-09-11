@@ -50,3 +50,4 @@
   - [Games](https://www.routledge.com/search?sb=SCAR4040)
   - [Game Development & Production](https://www.routledge.com/search?sb=CGD14)
   - [Gaming](https://www.routledge.com/search?sb=SCAR6025)
+- [Game Development Books & eBooks | Apress](https://www.apress.com/gp/game-development)
