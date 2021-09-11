@@ -34,10 +34,19 @@
 
 - [Data-Oriented Design](https://www.dataorienteddesign.com/site.php)
 
-## Unity
+# Unity
 
 - [Unity Game Development Succinctly](https://www.syncfusion.com/ebooks/unity_game_development_succinctly)
 
 # Коллекции
 
 - https://vk.com/process_of_creating_a_video_game
+
+# Press
+
+- Routledge and CRC Press
+  - [Game Development](https://www.routledge.com/search?sb=SCAR6017)
+  - [Gaming & Animation](https://www.routledge.com/search?sb=SCAR60)
+  - [Games](https://www.routledge.com/search?sb=SCAR4040)
+  - [Game Development & Production](https://www.routledge.com/search?sb=CGD14)
+  - [Gaming](https://www.routledge.com/search?sb=SCAR6025)
