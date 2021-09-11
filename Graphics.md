@@ -1,0 +1,3 @@
+- [videoinfographica — блог о видео, дизайне, графике и маркетинге](https://videoinfographica.com/)
+- [Modeling and recognition of 2D/3D images](https://api-2d3d-cad.com/)
+- [Learn Computer Graphics From Scratch!](https://www.scratchapixel.com/)
