@@ -1,0 +1,3 @@
+- [HEP Software Foundation Training Material](https://github.com/hsf-training)
+   - [Introduction to Machine Learning](https://hsf-training.github.io/hsf-training-ml-webpage/)
+   - [Machine Learning on GPU](https://hsf-training.github.io/hsf-training-ml-gpu-webpage/)
