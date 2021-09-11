@@ -1,0 +1,8 @@
+- [Apress](https://www.apress.com)
+   - [Quick Syntax Reference](https://www.apress.com/gp/search?dnc=true&query=Quick+Syntax+Reference)
+   - [Recipes](https://www.apress.com/gp/search?query=Recipes)
+   - [by Example](https://www.apress.com/gp/search?query=by+Example)
+   - [Cookbook](https://www.apress.com/gp/search?query=Cookbook)
+   - [Patterns](https://www.apress.com/gp/search?query=Patterns)
+- [O'Reilly Media - Technology and Business Training](https://www.oreilly.com/)
+   - [One-Liners](https://www.oreilly.com/search/?query=One-Liners&field=all)
