@@ -1,0 +1,6 @@
+# CI/CD
+
+- [HEP Software Foundation Training Material](https://github.com/hsf-training)
+   - [Introduction – Continuous Integration / Continuous Development (CI/CD)](https://hsf-training.github.io/hsf-training-cicd-basics-webpage/)
+   - [Introduction – Continuous Integration / Continuous Development (CI/CD) - Github Edition](https://hsf-training.github.io/hsf-training-cicd-github/)
+   - [Introduction – Continuous Integration / Continuous Development (CI/CD)](https://hsf-training.github.io/hsf-training-cicd/)

@@ -8,3 +8,4 @@
 - [Графика](Graphics.md)
 - [Издательские дома](Press.md)
 - [Машинное обучение](ML.md)
+- [DevOps](DevOps.md)
