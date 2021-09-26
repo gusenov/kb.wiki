@@ -7,3 +7,4 @@
 - [O'Reilly Media - Technology and Business Training](https://www.oreilly.com/)
    - [One-Liners](https://www.oreilly.com/search/?query=One-Liners&field=all)
 - [No Starch Press](https://nostarch.com/)
+- [Pragmatic Bookshelf](https://pragprog.com/)
