@@ -1,3 +1,9 @@
+# Game Loop
+
+- Test-Driving the Game Loop
+   - [pt. 1](https://8thlight.com/blog/eric-smith/2014/08/18/test-driving-the-game-loop-part-1.html)
+   - [pt. 2](https://8thlight.com/blog/eric-smith/2014/10/14/test-driving-the-game-loop-part-2-copy.html)
+
 # Animation
 
 - [Pixar in a Box](https://www.khanacademy.org/computing/pixar)
