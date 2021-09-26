@@ -5,6 +5,7 @@
 - How to Become a Pure Mathematician
     - [PDF](How%20to%20Become%20a%20Pure%20Mathematician%20by%20Terry%20Tao.pdf)
     - [Blogger](http://hbpms.blogspot.com/)
+- [Textbooks in Mathematics](http://webuser.unicas.it/pagliarone/mathtexbooks2.htm)
 
 # Community
 
