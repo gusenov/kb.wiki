@@ -44,7 +44,9 @@
 - [Game Engine Architecture](https://www.gameenginebook.com/)
 - [Cat Mother](http://catmother.sourceforge.net/)
 
-# Optimization
+# Games
+
+- [Simple web game in C++14 using SDL2 / Model View Controller / Meta State Machine / Dependency Injection / Range-V3 / Emscripten](https://github.com/modern-cpp-examples/match3)
 
 # Multiplayer
 
