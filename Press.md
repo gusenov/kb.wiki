@@ -6,3 +6,4 @@
    - [Patterns](https://www.apress.com/gp/search?query=Patterns)
 - [O'Reilly Media - Technology and Business Training](https://www.oreilly.com/)
    - [One-Liners](https://www.oreilly.com/search/?query=One-Liners&field=all)
+- [No Starch Press](https://nostarch.com/)
