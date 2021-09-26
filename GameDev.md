@@ -7,6 +7,10 @@
 # Animation
 
 - [Pixar in a Box](https://www.khanacademy.org/computing/pixar)
+- Pixar animation software
+   - [part 1](http://www.olivier-ladeuix.com/blog/2013/04/28/pixar-animation-software/)
+   - [part II](http://www.olivier-ladeuix.com/blog/2014/04/28/pixar-animation-software-part-ii/)
+   - [part III](http://www.olivier-ladeuix.com/blog/2019/05/01/pixar-animation-software-part-iii/)
 - [Hands-On C++ Game Animation Programming](https://www.packtpub.com/product/hands-on-c-game-animation-programming/9781800208087)
 
 # C++
