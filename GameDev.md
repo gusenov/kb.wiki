@@ -32,6 +32,14 @@
 
 # Optimization
 
+# Data-Oriented Design
+
+- [A curated list of data oriented design resources](https://github.com/dbartolini/data-oriented-design)
+- [Mike Acton "Data-Oriented Design and C++"](https://youtu.be/rX0ItVEVjHc)
+- [Data-oriented design – Games from Within](https://gamesfromwithin.com/category/data-oriented-design)
+- [OOP Is Dead, Long Live Data-Oriented Design](https://youtu.be/g1TsP60z2OQ)
+- [Data-Oriented Demo: SOA, composition](https://youtu.be/ZHqFrNyLlpA)
+   - [Q&A after Data-Oriented Demo](https://youtu.be/HjyyREM0egw)
 - [Data-Oriented Design](https://www.dataorienteddesign.com/site.php)
 
 # Unity
