@@ -42,6 +42,20 @@
 
 - https://vk.com/process_of_creating_a_video_game
 
+# Community
+
+- Хабр
+   - [Разработка игр](https://habr.com/ru/hub/gamedev/)
+   - [Дизайн игр](https://habr.com/ru/hub/game_design/)
+   - [Игры и игровые приставки](https://habr.com/ru/hub/games/)
+   - [Unreal Engine](https://habr.com/ru/hub/unreal_engine/)
+   - [Unity](https://habr.com/ru/hub/unity/)
+   - [Godot](https://habr.com/ru/hub/godot/)
+   - [Тестирование игр](https://habr.com/ru/hub/game_testing/)
+   - [Продвижение игр](https://habr.com/ru/hub/game_promotion/)
+   - [Киберспорт](https://habr.com/ru/hub/cybersport/)
+- [Пикабу / Лига Разработчиков Видеоигр](https://pikabu.ru/community/Gamedev)
+
 # Press
 
 - Routledge and CRC Press
