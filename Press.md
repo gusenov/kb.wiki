@@ -8,3 +8,5 @@
    - [One-Liners](https://www.oreilly.com/search/?query=One-Liners&field=all)
 - [No Starch Press](https://nostarch.com/)
 - [Pragmatic Bookshelf](https://pragprog.com/)
+- [SitePoint](https://www.sitepoint.com/)
+   - [Jump Start](https://www.sitepoint.com/premium/search?q=Jump%2520Start)
