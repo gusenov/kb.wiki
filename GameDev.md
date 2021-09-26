@@ -42,6 +42,15 @@
 
 # Optimization
 
+# Multiplayer
+
+- [Development and Deployment of Multiplayer Online Games: from social games to MMOFPS, with stock exchanges in between](http://ithare.com/contents-of-development-and-deployment-of-massively-multiplayer-games-from-social-games-to-mmofps-with-stock-exchanges-in-between/)
+   - [Leanpub](https://leanpub.com/u/nobugs)
+      - [Development and Deployment of Multiplayer Online Games, Part ARCH. Architecture (Vol. I-III)](https://leanpub.com/b/development-and-deployment-of-multiplayer-online-games-part-arch)
+   - [Amazon](https://www.amazon.com/No-Bugs-Hare/e/B075P2538P/)
+      - [Development and Deployment of Multiplayer Online Games, Vol. I: GDD, Authoritative Servers, Communications (Development and Deployment of Multiplayer Games)](https://www.amazon.com/gp/product/3903213063/ref=dbs_a_def_rwt_hsch_vapi_taft_p1_i0)
+      - [Development and Deployment of Multiplayer Online Games, Vol. II: DIY, (Re)Actors, Client Arch., Unity/UE4/ Lumberyard/Urho3D](https://www.amazon.com/gp/product/3903213160/ref=dbs_a_def_rwt_hsch_vapi_taft_p1_i1)
+
 # Data-Oriented Design
 
 - [A curated list of data oriented design resources](https://github.com/dbartolini/data-oriented-design)
