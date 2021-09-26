@@ -1,3 +1,7 @@
+# Patterns
+
+- [Game Programming Patterns](http://gameprogrammingpatterns.com/contents.html)
+
 # Game Loop
 
 - Test-Driving the Game Loop
