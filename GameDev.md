@@ -65,6 +65,10 @@
 
 - [Unity Game Development Succinctly](https://www.syncfusion.com/ebooks/unity_game_development_succinctly)
 
+# Roadmap
+
+- [A Study Path for Game Programmer](https://github.com/miloyip/game-programmer/)
+
 # Коллекции
 
 - https://vk.com/process_of_creating_a_video_game
