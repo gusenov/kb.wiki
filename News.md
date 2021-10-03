@@ -1,0 +1,2 @@
+- [ACM TechNews](https://technews.acm.org/)
+- [MediaMetrics: свежие котировки новостей](https://mediametrics.ru)
