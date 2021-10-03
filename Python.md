@@ -1,0 +1,2 @@
+- Stepik
+   - [Программирование на Python](https://stepik.org/67)
