@@ -1,3 +1,7 @@
+- [Packt](https://www.packtpub.com/)
+   - [By Example](https://www.packtpub.com/catalogsearch/result/?q=By%20Example)
+   - [Cookbook](https://www.packtpub.com/catalogsearch/result/?q=Cookbook)
+   - [Patterns](https://www.packtpub.com/catalogsearch/result/?q=Patterns)
 - [Apress](https://www.apress.com)
    - [Quick Syntax Reference](https://www.apress.com/gp/search?dnc=true&query=Quick+Syntax+Reference)
    - [Recipes](https://www.apress.com/gp/search?query=Recipes)
