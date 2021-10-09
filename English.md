@@ -1,6 +1,7 @@
 - [ABA English](https://www.abaenglish.com)
 - [Grammarly](https://www.grammarly.com)
 - [British Council](https://www.britishcouncil.org)
+   - [EnglishScore – take a free English test](https://www.britishcouncil.org/english/learn-online/englishscore)
 
 # YouTube
 
@@ -13,8 +14,5 @@
       - [Basic Elementary English](https://www.futurelearn.com/courses/basic-english-elementary)
       - [Develop your English Skills](https://www.futurelearn.com/courses/basic-english-pre-intermediate)
       - [English for Healthcare](https://www.futurelearn.com/courses/english-for-healthcare)
-   - Macquarie University
-      - [Improve Your IELTS Speaking Score - Online Course - FutureLearn](https://www.futurelearn.com/courses/improve-ielts-speaking)
-      - [Practise your PTE Academic Speaking Skills - Online Course - FutureLearn](https://www.futurelearn.com/courses/skills-for-the-pte-speaking-test)
 - ИНТУИТ
    - [Английский язык](https://intuit.ru/studies/courses/2339/639/info)
