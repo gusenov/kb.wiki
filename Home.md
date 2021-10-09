@@ -9,3 +9,4 @@
 - [Издательские дома](Press.md)
 - [Машинное обучение](ML.md)
 - [DevOps](DevOps.md)
+- [[Архитектура|Architecture]]
