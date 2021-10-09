@@ -100,6 +100,10 @@
 
 - [A Study Path for Game Programmer](https://github.com/miloyip/game-programmer/)
 
+# Courses
+
+- [XYZ School](https://www.school-xyz.com/courses#!free/all)
+
 # Коллекции
 
 - https://vk.com/process_of_creating_a_video_game
