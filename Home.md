@@ -5,7 +5,7 @@
 - [Техническая документация вендоров](Documentation.md)
 - [[C++|C++]]
 - [Кибербезопасность](Security.md)
-- [Графика](Graphics.md)
+- [[Графика|Graphics]]
 - [Издательские дома](Press.md)
 - [Машинное обучение](ML.md)
 - [DevOps](DevOps.md)
