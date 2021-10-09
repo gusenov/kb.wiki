@@ -1,12 +1,21 @@
 # Patterns
 
 - [Game Programming Patterns](http://gameprogrammingpatterns.com/contents.html)
+   - [Source repo for the book](https://github.com/munificent/game-programming-patterns)
 
 # Game Loop
 
+- [deWiTTERS Game Loop](https://web.archive.org/web/20161121232917/http://www.koonsolo.com:80/news/dewitters-gameloop/)
+- [Gaffer On Games / Fix Your Timestep!](http://gafferongames.com/game-physics/fix-your-timestep/)
+- [FH Vorarlberg / Game Engine Architecture: The Game Loop](https://web.archive.org/web/20210616051320/https://homepages.fhv.at/thjo/lecturenotes/sysarch/slides/gameengine_gameloop.pdf)
 - Test-Driving the Game Loop
    - [pt. 1](https://8thlight.com/blog/eric-smith/2014/08/18/test-driving-the-game-loop-part-1.html)
    - [pt. 2](https://8thlight.com/blog/eric-smith/2014/10/14/test-driving-the-game-loop-part-2-copy.html)
+- game loop, an example of event loop
+   - [Reactor Pattern & Event-Driven Programming](https://www.godfat.org/slide/2010-02-09-reactor-pattern-and.pdf)
+      - [SlideShare](https://www.slideshare.net/godfat/20100209-reactor-pattern-event-driven-programming)
+   - [Reactor Pattern & Event-Driven Programming 2](https://www.godfat.org/slide/2010-04-13-reactor-pattern-and-2.pdf)
+      - [SlideShare](https://www.slideshare.net/godfat/20100413-reactor-pattern-event-driven-programming)
 
 # Animation
 
@@ -41,8 +50,23 @@
 
 # Game Engine
 
+- [FH Vorarlberg / Game Engine Architecture](https://web.archive.org/web/20210317155705/https://homepages.fhv.at/thjo/lecturenotes/sysarch/game-engine-architecture.html)
 - [Game Engine Architecture](https://www.gameenginebook.com/)
-- [Cat Mother](http://catmother.sourceforge.net/)
+- IndieGameDev
+   - [Rendering](https://indiegamedev.net/2020/01/13/game-engine-development-for-the-hobby-developer-part-1-rendering/)
+   - [Engine Parts](https://indiegamedev.net/2020/01/15/game-engine-development-for-the-hobby-developer-part-2-engine-parts/)
+   - [Audio](https://indiegamedev.net/2020/01/23/game-engine-development-for-the-hobby-developer-part-3-audio/)
+   - [Utilities](https://indiegamedev.net/2020/02/22/game-engine-development-for-the-hobby-developer-part-4-utilities/)
+
+# Job System
+
+- Intel
+   - [Do-it-yourself Game Task Scheduling](https://software.intel.com/content/www/us/en/develop/articles/do-it-yourself-game-task-scheduling.html)
+   - [Getting the Most from your Middleware](https://software.intel.com/content/www/us/en/develop/articles/getting-the-most-from-your-middleware.html)
+   - [Games Task Scheduler](https://software.intel.com/content/www/us/en/develop/articles/games-task-scheduler.html)
+   - [GTS: A multi-processor scheduling framework for games engines](https://gametechdev.github.io/GTS-GamesTaskScheduler/documentation/html/index.html)
+- [Bitsquid / Task Management - A Practical Example](http://bitsquid.blogspot.com/2010/03/task-management-practical-example.html)
+- [Pastagames / Fiber based job system](http://danglingpointers.com/post/job-system/)
 
 # Games
 
@@ -62,7 +86,8 @@
 - [A curated list of data oriented design resources](https://github.com/dbartolini/data-oriented-design)
 - [Mike Acton "Data-Oriented Design and C++"](https://youtu.be/rX0ItVEVjHc)
 - [Data-oriented design – Games from Within](https://gamesfromwithin.com/category/data-oriented-design)
-- [OOP Is Dead, Long Live Data-Oriented Design](https://youtu.be/g1TsP60z2OQ)
+- [CppCon 2018 / Stoyan Nikolov “OOP Is Dead, Long Live Data-oriented Design”](https://youtu.be/yy8jQgmhbAU)
+   - [OOP Is Dead, Long Live Data-Oriented Design](https://youtu.be/g1TsP60z2OQ)
 - [Data-Oriented Demo: SOA, composition](https://youtu.be/ZHqFrNyLlpA)
    - [Q&A after Data-Oriented Demo](https://youtu.be/HjyyREM0egw)
 - [Data-Oriented Design](https://www.dataorienteddesign.com/site.php)
@@ -101,4 +126,4 @@
   - [Games](https://www.routledge.com/search?sb=SCAR4040)
   - [Game Development & Production](https://www.routledge.com/search?sb=CGD14)
   - [Gaming](https://www.routledge.com/search?sb=SCAR6025)
-- [Game Development Books & eBooks | Apress](https://www.apress.com/gp/game-development)
+- [Apress / Game Development](https://www.apress.com/gp/game-development)
