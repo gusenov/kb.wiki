@@ -1,5 +1,9 @@
 - [IBM Developer](https://developer.ibm.com/)
 - [Oracle Developers Portal](https://developer.oracle.com/)
+- Mail.Ru
+   - [YouTube / Технострим](https://www.youtube.com/channel/UCmqEpAsQMcsYaeef4qgECvQ)
+   - [Техносфера / Видеозаписи](https://sphere.mail.ru/materials/video/)
+   - [ТехноТест](https://test.tech-mail.ru/test/)
 
 # Cloud
 
@@ -25,7 +29,7 @@
 - [Twitter Developer Platform | Use Cases, Tutorials, & Documentation](https://developer.twitter.com/en)
 - [Badoo Tech](https://tech.badoo.com/ru/)
 - [Telegram APIs](https://core.telegram.org/)
-- [Developers | LinkedIn](https://www.linkedin.com/developers/)
+- [LinkedIn / Developers](https://www.linkedin.com/developers/)
 
 # Code
 
