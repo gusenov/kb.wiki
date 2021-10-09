@@ -7,6 +7,7 @@
 - [Кибербезопасность](Security.md)
 - [[Графика|Graphics]]
 - [Издательские дома](Press.md)
+- [[Книги|Books]]
 - [Машинное обучение](ML.md)
 - [DevOps](DevOps.md)
 - [[Архитектура|Architecture]]
