@@ -10,3 +10,4 @@
 - [Машинное обучение](ML.md)
 - [DevOps](DevOps.md)
 - [[Архитектура|Architecture]]
+- [[Задачи|Programming problems]]
