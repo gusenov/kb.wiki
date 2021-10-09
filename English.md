@@ -16,3 +16,7 @@
       - [English for Healthcare](https://www.futurelearn.com/courses/english-for-healthcare)
 - ИНТУИТ
    - [Английский язык](https://intuit.ru/studies/courses/2339/639/info)
+
+# Books
+
+- https://vk.com/english_language_books
