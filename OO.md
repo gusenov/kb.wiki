@@ -1,0 +1,1 @@
+- [Oo Is Anthropomorphic](https://wiki.c2.com/?OoIsAnthropomorphic)

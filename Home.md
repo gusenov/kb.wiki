@@ -12,3 +12,4 @@
 - [[Архитектура|Architecture]]
 - [[Задачи|Programming problems]]
 - [[Продуктивность|Productivity]]
+- [[Объектно-ориентированная парадигма|OO]]
