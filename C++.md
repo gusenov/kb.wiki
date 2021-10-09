@@ -11,3 +11,7 @@
 
 - [Хабр / C++](https://habr.com/ru/hub/cpp/)
 - [Пикабу / Лига программистов C/C++](https://pikabu.ru/community/cpp)
+
+# Collections
+
+- https://vk.com/c_plus_plus_programming_language
