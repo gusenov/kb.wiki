@@ -3,4 +3,5 @@
 - [Learn Computer Graphics From Scratch!](https://www.scratchapixel.com/)
 - [Pixar Graphics Technologies](https://graphics.pixar.com/)
    - [Library](https://graphics.pixar.com/library/)
- - [Anton's OpenGL 4 Tutorials book](https://github.com/capnramses/antons_opengl_tutorials_book)
+- [Anton's OpenGL 4 Tutorials book](https://github.com/capnramses/antons_opengl_tutorials_book)
+- [XYZ School / Intro Blender](https://www.school-xyz.com/intro-blender)
