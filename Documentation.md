@@ -7,7 +7,9 @@
 
 # Cloud
 
-- [Amazon Developer Services](https://developer.amazon.com/)
+- Amazon
+   - [Amazon Developer Services](https://developer.amazon.com/)
+   - [AWS Documentation](https://docs.aws.amazon.com/index.html)
 - [Cloudflare Developers](https://developers.cloudflare.com/)
 
 # Search
