@@ -1,19 +1,22 @@
-- Наука
+- Лестница наук
    - [[Математика|Math]]
-   - [[Физика|Physics]]
-   - [[Химия|Chemistry]]
-   - Биология
-- [Знания](Knowledge.md)
+      - [[Физика|Physics]]
+         - [[Химия|Chemistry]]
+            - Биология
+- Языки программирования
+   - [[C++|C++]]
+   - [[Rust|Rust]]
+   - [[Java|Java]]
+   - [[Python|Python]]
+- [[Знания|Knowledge]]
 - [[Разработка компьютерных игр|GameDev]]
-- [Техническая документация вендоров](Documentation.md)
-- [[C++|C++]]
-- [[Java|Java]]
-- [Кибербезопасность](Security.md)
+- [[Техническая документация вендоров|Documentation]]
+- [[Кибербезопасность|Security]]
 - [[Графика|Graphics]]
-- [Издательские дома](Press.md)
+- [[Издательские дома|Press]]
 - [[Книги|Books]]
-- [Машинное обучение](ML.md)
-- [DevOps](DevOps.md)
+- [[Машинное обучение|ML]]
+- [[DevOps|DevOps]]
 - [[Архитектура|Architecture]]
 - [[Задачи|Programming problems]]
 - [[Продуктивность|Productivity]]
