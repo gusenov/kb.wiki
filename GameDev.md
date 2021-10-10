@@ -44,7 +44,7 @@
 
 # Physics
 
-- **Learning Game Physics with Bullet Physics and OpenGL** by *Chris Dickinson*
+- [**Learning Game Physics with Bullet Physics and OpenGL** by *Chris Dickinson*](https://www.packtpub.com/product/learning-game-physics-with-bullet-physics-and-opengl/9781783281879)
   - [examples](https://resources.oreilly.com/examples/9781783281879)
 - **Learning Physics Modeling with PhysX** by *Krishna Kumar*
 
