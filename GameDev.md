@@ -104,6 +104,10 @@
 
 - [XYZ School](https://www.school-xyz.com/courses#!free/all)
 
+# Game Design
+
+- [DTF / Riot games выпустили бесплатный курс по игровому дизайну](https://dtf.ru/gamedev/72760-riot-games-vypustili-besplatnyy-kurs-dlya-geymdizaynerov)
+
 # Коллекции
 
 - https://vk.com/process_of_creating_a_video_game
