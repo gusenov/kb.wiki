@@ -1,6 +1,7 @@
 - [Школа программиста / Архив задач](https://acmp.ru/index.asp?main=tasks)
 - [Kattis Problem Archive](https://open.kattis.com/)
 - https://vk.com/programming_problems
+- [Proghub](https://proghub.ru/)
 
 # Collections
 
