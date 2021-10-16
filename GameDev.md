@@ -106,7 +106,9 @@
 
 # Game Design
 
-- [DTF / Riot games выпустили бесплатный курс по игровому дизайну](https://dtf.ru/gamedev/72760-riot-games-vypustili-besplatnyy-kurs-dlya-geymdizaynerov)
+- [DTF](https://dtf.ru)
+   - [Riot games выпустили бесплатный курс по игровому дизайну](https://dtf.ru/gamedev/72760-riot-games-vypustili-besplatnyy-kurs-dlya-geymdizaynerov)
+   - [Хидео Кодзима: «Я хочу создать игру, которая меняется в реальном времени»](https://dtf.ru/gameindustry/865243-hideo-kodzima-ya-hochu-sozdat-igru-kotoraya-menyaetsya-v-realnom-vremeni)
 
 # Коллекции
 
