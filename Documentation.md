@@ -4,6 +4,7 @@
    - [YouTube / Технострим](https://www.youtube.com/channel/UCmqEpAsQMcsYaeef4qgECvQ)
    - [Техносфера / Видеозаписи](https://sphere.mail.ru/materials/video/)
    - [ТехноТест](https://test.tech-mail.ru/test/)
+- [KDE Developer Platform](https://develop.kde.org)
 
 # Cloud
 
