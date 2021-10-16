@@ -96,6 +96,10 @@
 
 - [Unity Game Development Succinctly](https://www.syncfusion.com/ebooks/unity_game_development_succinctly)
 
+# Godot
+
+- [«Всё есть сцена»](https://twitter.com/TimSweeneyEpic/status/545695228922183681)
+
 # Roadmap
 
 - [A Study Path for Game Programmer](https://github.com/miloyip/game-programmer/)
