@@ -4,4 +4,8 @@
 - [Pixar Graphics Technologies](https://graphics.pixar.com/)
    - [Library](https://graphics.pixar.com/library/)
 - [Anton's OpenGL 4 Tutorials book](https://github.com/capnramses/antons_opengl_tutorials_book)
+
+# Blender
+
 - [XYZ School / Intro Blender](https://www.school-xyz.com/intro-blender)
+- [agmmnn/awesome-blender: A curated list of awesome Blender addons, tools, tutorials; and 3D resources for everyone.](https://github.com/agmmnn/awesome-blender)
