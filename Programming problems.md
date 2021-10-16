@@ -2,6 +2,10 @@
 - [Kattis Problem Archive](https://open.kattis.com/)
 - https://vk.com/programming_problems
 
+# Collections
+
+- [lnishan/awesome-competitive-programming: A curated list of awesome Competitive Programming, Algorithm and Data Structure resources](https://github.com/lnishan/awesome-competitive-programming)
+
 # GitHub
 
 - Mostafa Saad Ibrahim ex-(ACM ICPC Finalist)
