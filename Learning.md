@@ -6,6 +6,7 @@
 - [Saylor Academy](https://learn.saylor.org/)
 - [Udacity](https://www.udacity.com/)
 - [Pluralsight](https://www.pluralsight.com/browse)
+- [Udemy](https://www.udemy.com)
 - [GeekBrains](https://gb.ru/)
 - [Академия Яндекса](https://academy.yandex.ru/)
 - [LoftBlog](https://loftblog.ru/)
