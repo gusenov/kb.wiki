@@ -3,7 +3,7 @@
       - [[Физика|Physics]]
          - [[Химия|Chemistry]]
             - Биология
-- Языки программирования
+- [[Языки программирования|Programming languages]]
    - [[C++|C++]]
    - [[Rust|Rust]]
    - [[Java|Java]]
