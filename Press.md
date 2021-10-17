@@ -14,3 +14,9 @@
 - [Pragmatic Bookshelf](https://pragprog.com/)
 - [SitePoint](https://www.sitepoint.com/)
    - [Jump Start](https://www.sitepoint.com/premium/search?q=Jump%2520Start)
+
+# RU
+
+- [«Питер»](https://www.piter.com/)
+   - [Бестселлеры O'Reilly](https://www.piter.com/collection/bestsellery-oreilly)
+   - [Хабр](https://habr.com/ru/company/piter/blog/)
