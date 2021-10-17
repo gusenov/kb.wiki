@@ -26,3 +26,4 @@
 - [[Технологии|Tech]]
 - [[Уроки|Tutorials]]
 - [[Тесты|Certification]]
+- [[Системное администрирование|System administration]]
