@@ -26,5 +26,6 @@
 - [[Технологии|Tech]]
 - [[Уроки|Tutorials]]
 - [[Тесты|Certification]]
+- [[Визуализация данных|Data visualization|]]
 - [[Контейнеризация|Containerization]]
 - [[Системное администрирование|System administration]]
