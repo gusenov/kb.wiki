@@ -1,5 +1,13 @@
 - [Basic Mathematics and Physics to be a Great Amateur Theoretical Physicist](http://www.madscitech.org/theoretical/bmath.html)
 
+# High Energy Physics (HEP)
+
+- [HEP Software Foundation Training Material](https://github.com/hsf-training)
+   - [A series of lessons for helping high-energy physics analysts become more comfortable working with the shell, version control, and programming](https://hsf-training.github.io/analysis-essentials/)
+   - [uproot Tutorial](https://hsf-training.github.io/hsf-training-uproot-webpage/)
+   - [Python Libraries of Interest to Particle Physics](https://github.com/hsf-training/PyHEP-resources)
+   - [Example analysis of Higgs boson decays to two tau leptons](https://hsf-training.github.io/hsf-training-cms-analysis-webpage/)
+
 # Community
 
 - [Хабр / Физика](https://habr.com/ru/hub/physics/)
