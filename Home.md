@@ -29,3 +29,4 @@
 - [[Визуализация данных|Data visualization|]]
 - [[Контейнеризация|Containerization]]
 - [[Системное администрирование|System administration]]
+- [[Веб-разработка|Web]]
