@@ -13,3 +13,12 @@
 # Магазины
 
 - [Books.Ru](https://www.books.ru/)
+
+# Download
+
+- [Z-Library](https://z-lib.org/)
+   - Books
+      - [book4you.org](https://book4you.org/)
+      - [b-ok.asia](https://b-ok.asia/)
+- [lib.org.ua](https://lib.org.ua/)
+- [manualzz.com - owner guides and user manuals](https://manualzz.com/)
