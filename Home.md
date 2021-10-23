@@ -10,6 +10,7 @@
    - [[Python|Python]]
 - [[Знания|Knowledge]]
 - [[Разработка компьютерных игр|GameDev]]
+- [[Art|Art]]
 - [[Техническая документация вендоров|Documentation]]
 - [[Кибербезопасность|Security]]
 - [[Графика|Graphics]]

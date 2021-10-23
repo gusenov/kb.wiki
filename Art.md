@@ -1,0 +1,1 @@
+- [DTF / 15 типов композиции для художников](https://dtf.ru/gamedev/734651-15-tipov-kompozicii-dlya-hudozhnikov)
