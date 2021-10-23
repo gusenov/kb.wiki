@@ -31,3 +31,4 @@
 - [[Контейнеризация|Containerization]]
 - [[Системное администрирование|System administration]]
 - [[Веб-разработка|Web]]
+- [[Информатика|CompSci]]

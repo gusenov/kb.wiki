@@ -1,0 +1,16 @@
+# Эдсгер Вайб Дейкстра (Edsger Wybe Dijkstra)
+
+- Association for Computing Machinery
+   - [An Interview With Edsger W. Dijkstra](https://cacm.acm.org/magazines/2010/8/96632-an-interview-with-edsger-w-dijkstra/fulltext)
+   - [STRUCTURED PROGRAMMING](https://dl.acm.org/doi/pdf/10.5555/1243380)
+- [Хабр / Эдсгер Дейкстра: в поисках «кратчайшего пути» к осознанному программированию](https://habr.com/ru/post/303712/)
+- [Википедия / Структурное программирование](https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B5_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5)
+
+## [E.W.Dijkstra Archive](https://www.cs.utexas.edu/users/EWD/)
+
+| EWD number | Title |
+| - | - |
+| EWD498 | [How do we tell truths that might hurt?](https://www.cs.virginia.edu/~evans/cs655/readings/ewd498.html) |
+| EWD854, EWD1036 | [Dijkstra on analogies and anthropomorphism](http://lambda-the-ultimate.org/node/264) |
+| EWD936 | [On anthropomorphism in science](https://www.cs.utexas.edu/users/EWD/transcriptions/EWD09xx/EWD936.html) |
+| EWD1036 | [Почему нужно изгнать антропоморфную метафору из информатики](https://www.beroal.in.ua/article/dijkstra/ewd1036.html) |
