@@ -2,6 +2,7 @@
 
 # High Energy Physics (HEP)
 
+- [Software Carpentry / Lessons](https://software-carpentry.org/lessons/)
 - [The HSF training curriculum](https://hepsoftwarefoundation.org/training/curriculum)
 - [HEP Software Foundation Training Material](https://github.com/hsf-training)
    - [A series of lessons for helping high-energy physics analysts become more comfortable working with the shell, version control, and programming](https://hsf-training.github.io/analysis-essentials/)
