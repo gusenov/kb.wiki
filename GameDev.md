@@ -1,7 +1,18 @@
+# Games
+
+- [The Witness](http://the-witness.net/)
+   - [Development Blog](http://the-witness.net/news/page/19/)
+      - [Testing the Jai Compiler – The Witness](http://the-witness.net/news/2018/03/testing-the-jai-compiler/)
+   - YouTube
+      - [Noclip - Video Game Documentaries / The Witness Documentary](https://youtu.be/YdSdvIRkkDY)
+      - [Giant Bomb / We Play The Witness with Jonathan Blow](https://youtu.be/jhEDARvLf90)
+
 # Patterns
 
 - [Game Programming Patterns](http://gameprogrammingpatterns.com/contents.html)
    - [Source repo for the book](https://github.com/munificent/game-programming-patterns)
+- Entity–component–system (ECS)
+   - [About C++, skypjack/EnTT, gaming and everything in between](https://skypjack.github.io/)
 
 # Game Loop
 
@@ -28,6 +39,9 @@
 
 # C++
 
+- YouTube
+   - [CppCon 2020 / Become A Game Developer In 5 Minutes Or Less](https://youtu.be/H4N8xYue_3Q)
+   - [АйТиБорода / Интервью с Lead Core Developer World of Tanks Blitz](https://youtu.be/QQZmDWnV618)
 - [API Design for C++](https://apibook.com/blog/)
 - [Introduction to the fundamentals of computer systems programming](https://cs61.seas.harvard.edu/site/2019/)
    - [Some useful strategies for synchronization using a game called pong](https://cs61.seas.harvard.edu/site/2019/Pong/)
@@ -91,6 +105,7 @@
 - [Data-Oriented Demo: SOA, composition](https://youtu.be/ZHqFrNyLlpA)
    - [Q&A after Data-Oriented Demo](https://youtu.be/HjyyREM0egw)
 - [Data-Oriented Design](https://www.dataorienteddesign.com/site.php)
+- [Wikipedia / AoS and SoA](https://en.wikipedia.org/wiki/AoS_and_SoA)
 
 # Unity
 
@@ -113,6 +128,8 @@
 - [DTF](https://dtf.ru)
    - [Riot games выпустили бесплатный курс по игровому дизайну](https://dtf.ru/gamedev/72760-riot-games-vypustili-besplatnyy-kurs-dlya-geymdizaynerov)
    - [Хидео Кодзима: «Я хочу создать игру, которая меняется в реальном времени»](https://dtf.ru/gameindustry/865243-hideo-kodzima-ya-hochu-sozdat-igru-kotoraya-menyaetsya-v-realnom-vremeni)
+- YouTube
+   - [XYZ / Как делают инди-игры: The Friends of Ringo Ishikawa и Arrest of a stone Buddha. Интервью с Yeo](https://youtu.be/iUK82r0mtEU)
 
 # Коллекции
 
