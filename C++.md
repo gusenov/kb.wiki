@@ -1,11 +1,20 @@
+- [Standard C++](https://isocpp.org/std/the-standard)
+- General unofficial reference
+   - [cppreference.com](https://en.cppreference.com/w/Main_Page)
+      - [C++ Standard Library headers](https://en.cppreference.com/w/cpp/header)
+   - [cplusplus.com - The C++ Resources Network](http://cplusplus.com/)
 - [More C++ Idioms](https://en.wikibooks.org/wiki/More_C%2B%2B_Idioms)
 - [More Modern CMake](https://hsf-training.github.io/hsf-training-cmake-webpage/)
 - [Старые вопросы на экзамен по C++](http://neerc.ifmo.ru/wiki/index.php?title=Старые_вопросы_на_экзамен_по_C%2B%2B)
    - [PDF](%D0%A1%D1%82%D0%B0%D1%80%D1%8B%D0%B5+%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0+%D1%8D%D0%BA%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD+%D0%BF%D0%BE+C%2B%2B+%E2%80%94+%D0%92%D0%B8%D0%BA%D0%B8%D0%BA%D0%BE%D0%BD%D1%81%D0%BF%D0%B5%D0%BA%D1%82%D1%8B.pdf)
 - [nextptr.com](https://www.nextptr.com/)
+- [CppCon 2017 / “10 Things Junior C++ Devs Don't Get”](https://youtu.be/dSSIXKe6iXE)
 
 # Books
 
+- Stepanov
+   - [From Mathematics to Generic Programming](https://www.fm2gp.com/)
+   - [Elements of Programming](http://elementsofprogramming.com/)
 - ["С++17 STL. Стандартная библиотека шаблонов" (Я.Галовиц)](https://www.packtpub.com/product/c-17-stl-cookbook/9781787120495)
 
 # Courses
@@ -28,3 +37,22 @@
 # Collections
 
 - https://vk.com/c_plus_plus_programming_language
+
+# Memory
+
+- [YouTube / The Cherno / Track MEMORY ALLOCATIONS the Easy Way in C++](https://youtu.be/sLlGEUO_EGE)
+
+# Test
+
+- GoogleTest User’s Guide
+   - [GitHub Pages](http://google.github.io/googletest/)
+   - [Markdown](https://github.com/google/googletest/blob/master/docs/index.md)
+      - [gMock for Dummies](https://github.com/google/googletest/blob/master/docs/gmock_for_dummies.md)
+      - [gMock Cheat Sheet](https://github.com/google/googletest/blob/master/docs/gmock_cheat_sheet.md)
+- **Modern C++ Programming with Test-Driven Development** by *Jeff Langr*
+
+# LOLZ
+
+- [C++ is notoriously hard to parse. Most people who try to do this properly end up taking apart a compiler.](https://stackoverflow.com/a/1445024/12847278)
+- [```move``` follows a nice old C++ tradition. Just like ```move``` doesn't move, ```remove``` doesn't remove and ```delete``` does not delete its argument :)](https://stackoverflow.com/questions/42795683/using-an-object-after-stdmove-doesnt-result-in-a-compilation-error#comment72706352_42795683)
+- [Name of C/C++ stdlib naming convention? It's called "Whatever shit we happened to come up with this week".](https://stackoverflow.com/questions/1734277/name-of-c-c-stdlib-naming-convention#comment1614250_1734277)
