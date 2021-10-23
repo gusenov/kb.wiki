@@ -12,6 +12,7 @@
 
 - [Хабр / Математика](https://habr.com/ru/hub/maths/)
 - [Пикабу / Лига математиков](https://pikabu.ru/community/mathematicians)
+- [math.d3.ru](https://math.d3.ru/)
 
 # Книги
 
