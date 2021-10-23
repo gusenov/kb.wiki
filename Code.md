@@ -9,7 +9,21 @@
 - Wikipedia
    - [Leszynski naming convention](https://en.wikipedia.org/wiki/Leszynski_naming_convention)
 
+# C
+
+- [Rob Pike: Notes on Programming in C](http://doc.cat-v.org/bell_labs/pikestyle)
+
+# C++
+
+- [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html)
+- [LLVM Coding Standards](https://llvm.org/docs/CodingStandards.html)
+- [GCC Coding Conventions](https://gcc.gnu.org/codingconventions.html)
+
 # SQL
 
 - [Naming Queries](https://wiki.c2.com/?NamingQueries)
 - [GitLab / SQL Style Guide](https://about.gitlab.com/handbook/business-technology/data-team/platform/sql-style-guide/)
+
+# LOLZ
+
+- [Why, in C# is it standard convention to define properties with the getter before the setter? Because it is better to give than to receive.](https://stackoverflow.com/a/9991319/12847278)
