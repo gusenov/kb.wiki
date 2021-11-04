@@ -4,6 +4,7 @@
 
 # Naming convention
 
+- [Naming Schemes](https://namingschemes.com/Main_Page)
 - [Соглашения по оформлению кода команды RSDN](https://rsdn.org/article/mag/200401/codestyle.XML)
 - [Swift.org / API Design Guidelines](https://swift.org/documentation/api-design-guidelines/)
 - Wikipedia
