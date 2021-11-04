@@ -152,6 +152,11 @@
    - [Киберспорт](https://habr.com/ru/hub/cybersport/)
 - [Пикабу / Лига Разработчиков Видеоигр](https://pikabu.ru/community/Gamedev)
 
+# Conferences
+
+- [Game Developers Conference (GDC)](https://gdconf.com/)
+   - [YouTube](https://www.youtube.com/channel/UC0JB7TSe49lg56u6qH8y_MQ)
+
 # Press
 
 - Routledge and CRC Press
