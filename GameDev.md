@@ -6,6 +6,7 @@
    - YouTube
       - [Noclip - Video Game Documentaries / The Witness Documentary](https://youtu.be/YdSdvIRkkDY)
       - [Giant Bomb / We Play The Witness with Jonathan Blow](https://youtu.be/jhEDARvLf90)
+      - [GDC / The Art of The Witness](https://youtu.be/A_Gni_2ecd4)
 
 # Patterns
 
