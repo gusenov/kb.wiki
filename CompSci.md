@@ -1,3 +1,9 @@
+# Q&A
+
+- [Computer Science Stack Exchange](https://cs.stackexchange.com/)
+- [Theoretical Computer Science Stack Exchange](https://cstheory.stackexchange.com/)
+- [Computer Science Educators Stack Exchange](https://cseducators.stackexchange.com/)
+
 # Эдсгер Вайб Дейкстра (Edsger Wybe Dijkstra)
 
 - Association for Computing Machinery

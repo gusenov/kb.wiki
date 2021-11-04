@@ -24,6 +24,12 @@
 - [Naming Queries](https://wiki.c2.com/?NamingQueries)
 - [GitLab / SQL Style Guide](https://about.gitlab.com/handbook/business-technology/data-team/platform/sql-style-guide/)
 
+# Q&A
+
+- [Code Review Stack Exchange](https://codereview.stackexchange.com/)
+- [Vi and Vim Stack Exchange](https://vi.stackexchange.com/)
+- [Emacs Stack Exchange](https://emacs.stackexchange.com/)
+
 # LOLZ
 
 - [Why, in C# is it standard convention to define properties with the getter before the setter? Because it is better to give than to receive.](https://stackoverflow.com/a/9991319/12847278)

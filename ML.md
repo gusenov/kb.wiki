@@ -7,3 +7,9 @@
    - [Анализ данных в R](https://stepik.org/129)
 - [Курс по машинному обучению от Mail.Ru Group](https://vk.com/@cupmrg-kurs-po-mashinnomu-obucheniu-ot-mailru-group)
    - [Программа курса](cupmrg-kurs-po-mashinnomu-obucheniu-ot-mailru-group.md)
+
+#  Q&A
+
+- [Cross Validated](https://stats.stackexchange.com/)
+- [Data Science Stack Exchange](https://datascience.stackexchange.com/)
+- [Artificial Intelligence Stack Exchange](https://ai.stackexchange.com/)

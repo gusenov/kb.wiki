@@ -22,3 +22,7 @@
       - [b-ok.asia](https://b-ok.asia/)
 - [lib.org.ua](https://lib.org.ua/)
 - [manualzz.com - owner guides and user manuals](https://manualzz.com/)
+
+# Q&A
+
+- [Ebooks Stack Exchange](https://ebooks.stackexchange.com/)

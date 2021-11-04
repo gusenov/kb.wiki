@@ -20,6 +20,11 @@
 - ИНТУИТ
    - [Английский язык](https://intuit.ru/studies/courses/2339/639/info)
 
+# Q&A
+
+- [English Language Learners Stack Exchange](https://ell.stackexchange.com/)
+- [English Language & Usage Stack Exchange](https://english.stackexchange.com/)
+
 # Books
 
 - https://vk.com/english_language_books

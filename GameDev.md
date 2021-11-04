@@ -158,3 +158,12 @@
   - [Game Development & Production](https://www.routledge.com/search?sb=CGD14)
   - [Gaming](https://www.routledge.com/search?sb=SCAR6025)
 - [Apress / Game Development](https://www.apress.com/gp/game-development)
+
+# Q&A
+
+- [Game Development Stack Exchange](https://gamedev.stackexchange.com/)
+- [Arqade](https://gaming.stackexchange.com/)
+- [Board & Card Games Stack Exchange](https://boardgames.stackexchange.com/)
+- [Chess Stack Exchange](https://chess.stackexchange.com/)
+- [Poker Stack Exchange](https://poker.stackexchange.com/)
+- [Role-playing Games Stack Exchange](https://rpg.stackexchange.com/)

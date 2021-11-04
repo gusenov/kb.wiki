@@ -14,6 +14,15 @@
 - [Пикабу / Лига математиков](https://pikabu.ru/community/mathematicians)
 - [math.d3.ru](https://math.d3.ru/)
 
+# Q&A
+
+- [Mathematics Stack Exchange](https://math.stackexchange.com/)
+   - [Visually stunning math concepts which are easy to explain](https://math.stackexchange.com/questions/733754/visually-stunning-math-concepts-which-are-easy-to-explain)
+- [MathOverflow](https://mathoverflow.net/)
+- [Mathematica Stack Exchange](https://mathematica.stackexchange.com/)
+- [Mathematics Educators Stack Exchange](https://matheducators.stackexchange.com/)
+- [History of Science and Mathematics Stack Exchange](https://hsm.stackexchange.com/)
+
 # Книги
 
 ## Математический анализ

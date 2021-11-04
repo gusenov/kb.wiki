@@ -9,3 +9,9 @@
 
 - [XYZ School / Intro Blender](https://www.school-xyz.com/intro-blender)
 - [agmmnn/awesome-blender: A curated list of awesome Blender addons, tools, tutorials; and 3D resources for everyone.](https://github.com/agmmnn/awesome-blender)
+- [Blender Stack Exchange](https://blender.stackexchange.com/)
+
+# Q&A
+
+- [Computer Graphics Stack Exchange](https://computergraphics.stackexchange.com/)
+- [Graphic Design Stack Exchange](https://graphicdesign.stackexchange.com/)

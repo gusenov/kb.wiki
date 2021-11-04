@@ -9,3 +9,7 @@
 
 - https://vk.com/development_and_operations
 - https://vk.com/ci_cd
+
+# Q&A
+
+- [DevOps Stack Exchange](https://devops.stackexchange.com/)

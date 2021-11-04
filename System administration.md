@@ -2,3 +2,7 @@
    - [Microsoft Word (DOCX)](План лекций.docx)
 - [HEP Software Foundation Training Material](https://github.com/hsf-training)
   - [Introduction to SSH](https://hsf-training.github.io/hsf-training-ssh-webpage/)
+
+# Q&A
+
+- [Server Fault](https://serverfault.com/)

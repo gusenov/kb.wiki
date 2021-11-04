@@ -14,3 +14,7 @@
 
 - [Хабр / Физика](https://habr.com/ru/hub/physics/)
 - [Пикабу / Лига Физиков](https://pikabu.ru/community/physics)
+
+# Q&A
+
+- [Physics Stack Exchange](https://physics.stackexchange.com/)

@@ -3,6 +3,11 @@
 - https://vk.com/programming_problems
 - [Proghub](https://proghub.ru/)
 
+# Q&A
+
+- [Code Golf Stack Exchange](https://codegolf.stackexchange.com/)
+- [Puzzling Stack Exchange](https://puzzling.stackexchange.com/)
+
 # Collections
 
 - [lnishan/awesome-competitive-programming: A curated list of awesome Competitive Programming, Algorithm and Data Structure resources](https://github.com/lnishan/awesome-competitive-programming)

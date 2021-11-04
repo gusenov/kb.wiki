@@ -18,3 +18,22 @@
 # Games
 
 - [Gartic.io - Draw, Guess, WIN](https://gartic.io/)
+
+# Q&A
+
+- [Language Learning Stack Exchange](https://languagelearning.stackexchange.com/)
+- [Linguistics Stack Exchange](https://linguistics.stackexchange.com/)
+- [Latin Language Stack Exchange](https://latin.stackexchange.com/)
+- [Esperanto Language Stack Exchange](https://esperanto.stackexchange.com/)
+- [Constructed Languages Stack Exchange](https://conlang.stackexchange.com/)
+- [Русский язык](https://rus.stackexchange.com/)
+- [Russian Language Stack Exchange](https://russian.stackexchange.com/)
+- [Spanish Language Stack Exchange](https://spanish.stackexchange.com/)
+- [German Language Stack Exchange](https://german.stackexchange.com/)
+- [Japanese Language Stack Exchange](https://japanese.stackexchange.com/)
+- [French Language Stack Exchange](https://french.stackexchange.com/)
+- [Portuguese Language Stack Exchange](https://portuguese.stackexchange.com/)
+- [Ukrainian Language Stack Exchange](https://ukrainian.stackexchange.com/)
+- [Chinese Language Stack Exchange](https://chinese.stackexchange.com/)
+- [Italian Language Stack Exchange](https://italian.stackexchange.com/)
+- [Korean Language Stack Exchange](https://korean.stackexchange.com/)
