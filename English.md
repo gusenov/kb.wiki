@@ -28,3 +28,16 @@
 # Books
 
 - https://vk.com/english_language_books
+
+# Коллекции
+
+- https://vk.com/english_movies_with_subtitles
+- https://vk.com/english_cartoons_with_subtitles
+- https://vk.com/english_talking_books
+- https://vk.com/english_for_ielts
+- https://vk.com/the_toefl_test
+- https://vk.com/english_grammar_guide
+- https://vk.com/english_language_books
+- https://vk.com/basic_english_speaking
+- https://vk.com/eng_for_it
+- https://vk.com/business_english_online_free

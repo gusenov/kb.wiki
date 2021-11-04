@@ -3,3 +3,7 @@
 # Conferences
 
 - [JPoint](https://jpoint.ru/)
+
+# Коллекции
+
+- https://vk.com/java_programming_language

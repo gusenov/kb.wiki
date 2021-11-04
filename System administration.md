@@ -6,3 +6,7 @@
 # Q&A
 
 - [Server Fault](https://serverfault.com/)
+
+# Коллекции
+
+- https://vk.com/comp_sys

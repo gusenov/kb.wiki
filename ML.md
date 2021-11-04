@@ -13,3 +13,10 @@
 - [Cross Validated](https://stats.stackexchange.com/)
 - [Data Science Stack Exchange](https://datascience.stackexchange.com/)
 - [Artificial Intelligence Stack Exchange](https://ai.stackexchange.com/)
+
+# Коллекции
+
+- https://vk.com/machine_learning_and_data_mining
+- https://vk.com/neural_network_society
+- https://vk.com/analysis_of_data
+- https://vk.com/intelligent_agents
