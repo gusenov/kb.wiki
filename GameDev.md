@@ -71,6 +71,9 @@
    - [Engine Parts](https://indiegamedev.net/2020/01/15/game-engine-development-for-the-hobby-developer-part-2-engine-parts/)
    - [Audio](https://indiegamedev.net/2020/01/23/game-engine-development-for-the-hobby-developer-part-3-audio/)
    - [Utilities](https://indiegamedev.net/2020/02/22/game-engine-development-for-the-hobby-developer-part-4-utilities/)
+- Wikipedia
+   - [List of game engines](https://en.wikipedia.org/wiki/List_of_game_engines)
+   - [List of game engine recreations](https://en.wikipedia.org/wiki/List_of_game_engine_recreations)
 
 # Job System
 
