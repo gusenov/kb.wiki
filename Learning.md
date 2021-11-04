@@ -11,3 +11,4 @@
 - [Академия Яндекса](https://academy.yandex.ru/)
 - [LoftBlog](https://loftblog.ru/)
 - [Открытое образование](https://openedu.ru/)
+- [Нетология](https://netology.ru/)
