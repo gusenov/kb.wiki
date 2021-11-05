@@ -55,12 +55,14 @@
 - [Aurelia Succinctly](https://www.syncfusion.com/ebooks/aurelia_succinctly)
 
 - [Node.js Succinctly](https://www.syncfusion.com/ebooks/nodejs)
+- [Deno Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/deno-succinctly)
 - [Keystone.js Succinctly](https://www.syncfusion.com/ebooks/keystonejs_succinctly)
 
 - [Docker Succinctly](https://www.syncfusion.com/ebooks/docker_succinctly)
 - [Kubernetes Succinctly](https://www.syncfusion.com/ebooks/kubernetes-succinctly)
 - [Using .NET Core, Docker, and Kubernetes Succinctly](https://www.syncfusion.com/ebooks/using-netcore-docker-and-kubernetes-succinctly)
 - [Istio Succinctly](https://www.syncfusion.com/ebooks/istio-succinctly)
+- [Ansible Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/ansible-succinctly)
 
 - [Direct2D Succinctly](https://www.syncfusion.com/ebooks/direct2d)
 - [Direct3D Succinctly](https://www.syncfusion.com/ebooks/direct3d)
@@ -120,6 +122,7 @@
 - [Real-Time ASP.NET Core 3 Apps with SignalR Succinctly](https://www.syncfusion.com/ebooks/real_time_asp_net_core_3_apps_with_signalr_succinctly)
 - [Blazor Succinctly](https://www.syncfusion.com/ebooks/blazor-succinctly)
 - [Blazor WebAssembly Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/blazor-webassembly-succinctly)
+- [Custom Blazor Oqtane Modules Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/custom-blazor-oqtane-modules-succinctly)
 - [Razor Components Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/razor-components-succinctly)
 
 - [External Collaboration with Azure AD B2B Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/external-collaboration-with-azure-ad-b2b-succinctly)
@@ -134,6 +137,7 @@
 - [Azure Serverless Succinctly](https://www.syncfusion.com/ebooks/azure_serverless_succinctly)
 - [Application Insights Succinctly](https://www.syncfusion.com/ebooks/application_insights_succinctly)
 - [HDInsight Succinctly](https://www.syncfusion.com/ebooks/hdinsight)
+- [Azure Pipelines Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/azure-pipelines-succinctly)
 
 - [SQL Server Analysis Services Succinctly](https://www.syncfusion.com/ebooks/sqlserver)
 - [SQL Server for C# Developers Succinctly](https://www.syncfusion.com/ebooks/sql_server_for_c_sharp_developers_succinctly)
@@ -149,15 +153,19 @@
 - [Windows Phone 8 Development Succinctly](https://www.syncfusion.com/ebooks/windowsphone8)
 - [Android Programming Succinctly](https://www.syncfusion.com/ebooks/android)
 - [Flutter Succinctly](https://www.syncfusion.com/ebooks/flutter-succinctly)
+- [Flutter UI Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/flutter-ui-succinctly)
 - [Writing Native Mobile Apps in a Functional Language Succinctly](https://www.syncfusion.com/ebooks/writing_native_mobile_apps_in_a_functional_language_succinctly)
 - [Xamarin.Forms for macOS Succinctly](https://www.syncfusion.com/ebooks/xamarin_forms_for_mac_os_succinctly)
 - [Xamarin.Forms Succinctly](https://www.syncfusion.com/ebooks/xamarin-forms-succinctly)
+- [Xamarin Community Toolkit Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/xamarin-community-toolkit-succinctly)
+- [Real-World Xamarin.Forms Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/real-world-xamarin-forms-succinctly)
 
 - [Prism 4 Succinctly](https://www.syncfusion.com/ebooks/prism)
 - [WPF Succinctly](https://www.syncfusion.com/ebooks/wpf_succinctly)
 - [WPF Debugging and Performance Succinctly](https://www.syncfusion.com/ebooks/wpf_debugging_and_performance)
 - [UWP Succinctly](https://www.syncfusion.com/ebooks/uwp_succinctly)
 - [More UWP Succinctly](https://www.syncfusion.com/ebooks/more_uwp_succinctly)
+- [Uno Platform Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/uno-platform-succinctly)
 
 - [Git Succinctly](https://www.syncfusion.com/ebooks/git)
 - [GitHub Succinctly](https://www.syncfusion.com/ebooks/github_succinctly)
