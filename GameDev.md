@@ -70,6 +70,7 @@
 
 # Audio
 
+- **Getting Started with C++ Audio Programming for Game Development. A hands-on guide to audio programming in game development with the FMOD audio library and toolkit** by *David Gouveia*
 - **Game Audio Programming. Principles and Practices** edited by *Guy Somberg*
 - **Game Audio Programming 2. Principles and Practices** edited by *Guy Somberg*
 - **Game Audio Programming 3. Principles and Practices** edited by *Guy Somberg*
