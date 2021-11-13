@@ -1,6 +1,7 @@
 # Books
 
 - **grokking algorithms. An illustrated guide for programmers and other curious people** by *Aditya Y. Bhargava*
+- **Dive Into Algorithms. A Pythonic Adventure for the Intrepid Beginner** by *Bradford Tuckfield*
 
 # Коллекции
 
