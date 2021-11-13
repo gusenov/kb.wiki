@@ -55,6 +55,7 @@
 
 # Math
 
+- **Matrix Transforms for Computer Games and Animation** by *John Vince*
 - [Engineering Notes](http://danceswithcode.net/engineeringnotes/)
   - [Rotating Points in Two-Dimensions](http://danceswithcode.net/engineeringnotes/rotations_in_2d/rotations_in_2d.html)
   - [Rotations in Three-Dimensions: Euler Angles and Rotation Matrices](http://danceswithcode.net/engineeringnotes/rotations_in_3d/rotations_in_3d_part1.html)
