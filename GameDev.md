@@ -197,3 +197,7 @@
 - [Chess Stack Exchange](https://chess.stackexchange.com/)
 - [Poker Stack Exchange](https://poker.stackexchange.com/)
 - [Role-playing Games Stack Exchange](https://rpg.stackexchange.com/)
+
+# Careers
+
+- **Video Game Careers Demystified: Trifecta of Game Makers, Athletes, and Ecosystem in a Thriving Industry** by *Michael Chang*
