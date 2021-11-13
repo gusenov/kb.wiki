@@ -1,0 +1,2 @@
+- **Hands-On Software Architecture with Golang. Design and architect highly scalable and robust applications using Go** by *Jyotiswarup Raiturkar*
+- **NETWORK PROGRAMMING WITH GO. Code Secure and Reliable Network Services from Scratch** by *Adam Woodbeck*

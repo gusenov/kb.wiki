@@ -10,6 +10,7 @@
    - [[Rust|Rust]]
    - [[Java|Java]]
    - [[Python|Python]]
+   - [[Go|Golang]]
 - [[Знания|Knowledge]]
 - [[Разработка компьютерных игр|GameDev]]
 - [[Art|Art]]
