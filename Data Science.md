@@ -1,0 +1,1 @@
+- **Data Science at the Command Line: Obtain, Scrub, Explore, and Model Data with Unix Power Tools** by *Jeroen Janssens*

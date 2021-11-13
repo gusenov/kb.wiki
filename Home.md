@@ -42,3 +42,4 @@
 - [[Linux|Linux]]
 - [[Алгоритмы и структуры данных|Algorithms]]
 - [[Qt|Qt]]
+- [[Data Science|Data Science]]
