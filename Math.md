@@ -27,6 +27,8 @@
 
 # Книги
 
+- **Visualizing Mathematics with 3D Printing** by *HENRY SEGERMAN*
+
 ## Математический анализ
 
 - Зорич «Математический анализ»
