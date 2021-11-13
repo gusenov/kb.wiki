@@ -11,6 +11,7 @@
    - [[Java|Java]]
    - [[Python|Python]]
    - [[Go|Golang]]
+   - [[TypeScript|TypeScript]]
    - [[PHP|PHP]]
 - [[Знания|Knowledge]]
 - [[Разработка компьютерных игр|GameDev]]

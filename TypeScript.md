@@ -1,0 +1,1 @@
+- **TypeScript: Modern JavaScript Development. Leverage the features of TypeScript to boost your development skills and create captivating web applications. A course in three modules** by *Remo H. Jansen, Vilic Vane, Ivo Gabe de Wolff*
