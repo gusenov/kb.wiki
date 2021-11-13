@@ -117,6 +117,10 @@
 - [Data-Oriented Design](https://www.dataorienteddesign.com/site.php)
 - [Wikipedia / AoS and SoA](https://en.wikipedia.org/wiki/AoS_and_SoA)
 
+# Unreal Engine
+
+- **Beginning Unreal Engine 4 Blueprints Visual Scripting. Using C++: From Beginner to Pro** by *Satheesh Pv*
+
 # Unity
 
 - [Unity Game Development Succinctly](https://www.syncfusion.com/ebooks/unity_game_development_succinctly)
