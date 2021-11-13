@@ -1,0 +1,1 @@
+- **Android Software Internals Quick Reference. A Field Manual and Security Reference Guide to Java-based Android Components** by *James Stevenson*
