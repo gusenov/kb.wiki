@@ -49,6 +49,10 @@
       - [cs61-psets Git repository](https://github.com/cs61/cs61-f19-psets/tree/master/pset6)
    - [How to support network robustness by handling loss, delay, congestion, and unexpected inputs](https://cs61.seas.harvard.edu/site/2019/NetworkPong/)
 
+# JavaScript
+
+- **Making Games with JavaScript** by *Christopher Pitt*
+
 # Math
 
 - [Engineering Notes](http://danceswithcode.net/engineeringnotes/)
