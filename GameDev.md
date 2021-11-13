@@ -63,6 +63,12 @@
   - [examples](https://resources.oreilly.com/examples/9781783281879)
 - **Learning Physics Modeling with PhysX** by *Krishna Kumar*
 
+# Audio
+
+- **Game Audio Programming. Principles and Practices** edited by *Guy Somberg*
+- **Game Audio Programming 2. Principles and Practices** edited by *Guy Somberg*
+- **Game Audio Programming 3. Principles and Practices** edited by *Guy Somberg*
+
 # Game Engine
 
 - [FH Vorarlberg / Game Engine Architecture](https://web.archive.org/web/20210317155705/https://homepages.fhv.at/thjo/lecturenotes/sysarch/game-engine-architecture.html)
