@@ -28,6 +28,7 @@
 # Книги
 
 - **Visualizing Mathematics with 3D Printing** by *HENRY SEGERMAN*
+- **Visualizing quaternions** by *ANDREW J. HANSON*
 
 ## Математический анализ
 
