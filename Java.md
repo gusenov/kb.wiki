@@ -7,3 +7,7 @@
 # Коллекции
 
 - https://vk.com/java_programming_language
+
+# Spring
+
+- **Spring Quick Reference Guide. A Pocket Handbook for Spring Framework, Spring Boot, and More** by *Adam L. Davis*
