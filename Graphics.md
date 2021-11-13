@@ -4,6 +4,7 @@
 - [Pixar Graphics Technologies](https://graphics.pixar.com/)
    - [Library](https://graphics.pixar.com/library/)
 - [Anton's OpenGL 4 Tutorials book](https://github.com/capnramses/antons_opengl_tutorials_book)
+- **Beginning PBR Texturing. Learn Physically Based Rendering with Allegorithmic’s Substance Painter** by *Abhishek Kumar*
 
 # Blender
 
