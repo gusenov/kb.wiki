@@ -154,6 +154,7 @@
    - [Хидео Кодзима: «Я хочу создать игру, которая меняется в реальном времени»](https://dtf.ru/gameindustry/865243-hideo-kodzima-ya-hochu-sozdat-igru-kotoraya-menyaetsya-v-realnom-vremeni)
 - YouTube
    - [XYZ / Как делают инди-игры: The Friends of Ringo Ishikawa и Arrest of a stone Buddha. Интервью с Yeo](https://youtu.be/iUK82r0mtEU)
+- **Game Design Deep Dive. Platformers** by *Joshua Bycer*
 
 # Коллекции
 
