@@ -8,6 +8,7 @@
 
 # Blender
 
+- **The Blender Python API: Precision 3D Modeling and Add-on Development** by *Chris Conlan*
 - [XYZ School / Intro Blender](https://www.school-xyz.com/intro-blender)
 - [agmmnn/awesome-blender: A curated list of awesome Blender addons, tools, tutorials; and 3D resources for everyone.](https://github.com/agmmnn/awesome-blender)
 - [Blender Stack Exchange](https://blender.stackexchange.com/)
