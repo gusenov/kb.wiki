@@ -16,6 +16,7 @@
    - [From Mathematics to Generic Programming](https://www.fm2gp.com/)
    - [Elements of Programming](http://elementsofprogramming.com/)
 - ["С++17 STL. Стандартная библиотека шаблонов" (Я.Галовиц)](https://www.packtpub.com/product/c-17-stl-cookbook/9781787120495)
+- **C++17 Standard Library Quick Reference. A Pocket Guide to Data Structures, Algorithms, and Functions** by *Peter Van Weert, Marc Gregoire*
 
 # Courses
 
