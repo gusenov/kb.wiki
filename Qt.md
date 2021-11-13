@@ -1,0 +1,1 @@
+- **Getting Started with Qt 5. Introduction to programming Qt 5 for cross-platform application development** by *Benjamin Baka*
