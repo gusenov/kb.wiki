@@ -134,6 +134,10 @@
 
 - [«Всё есть сцена»](https://twitter.com/TimSweeneyEpic/status/545695228922183681)
 
+# Roblox
+
+- **Coding Roblox Games Made Easy. The ultimate guide to creating games with Roblox Studio and Lua programming** by *Zander Brumbaugh*
+
 # Roadmap
 
 - [A Study Path for Game Programmer](https://github.com/miloyip/game-programmer/)
