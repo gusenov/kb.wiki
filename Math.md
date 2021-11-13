@@ -1,5 +1,6 @@
 - [3Blue1Brown](https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw)
 - [BetterExplained – Math lessons that click](https://betterexplained.com/)
+- [Математические этюды](https://etudes.ru/)
 
 # Коллекции
 
