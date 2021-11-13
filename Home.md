@@ -3,6 +3,8 @@
       - [[Физика|Physics]]
          - [[Химия|Chemistry]]
             - [[Биология|BioTech]]
+- [[Операционные системы|OS]]
+   - [[Android|Android]]
 - [[Языки программирования|Programming languages]]
    - [[C++|C++]]
    - [[Rust|Rust]]
@@ -36,4 +38,3 @@
 - [[Интернет вещей|IoT]]
 - [[Linux|Linux]]
 - [[Алгоритмы и структуры данных|Algorithms]]
-- [[Android|Android]]
