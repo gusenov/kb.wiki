@@ -1,5 +1,9 @@
 - [Basic Mathematics and Physics to be a Great Amateur Theoretical Physicist](http://www.madscitech.org/theoretical/bmath.html)
 
+# Mathematical physics
+
+- **Geometric algebra for physicists** by *CHRIS DORAN and ANTHONY LASENBY*
+
 # High Energy Physics (HEP)
 
 - [Software Carpentry / Lessons](https://software-carpentry.org/lessons/)
