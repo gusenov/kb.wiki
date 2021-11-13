@@ -9,6 +9,7 @@
 # Blender
 
 - **The Blender Python API: Precision 3D Modeling and Add-on Development** by *Chris Conlan*
+- [**3D Game Design with Unreal Engine 4 and Blender** by *Justin Plowman*](https://www.packtpub.com/product/3d-game-design-with-unreal-engine-4-and-blender/9781785881466)
 - [XYZ School / Intro Blender](https://www.school-xyz.com/intro-blender)
 - [agmmnn/awesome-blender: A curated list of awesome Blender addons, tools, tutorials; and 3D resources for everyone.](https://github.com/agmmnn/awesome-blender)
 - [Blender Stack Exchange](https://blender.stackexchange.com/)
