@@ -1,3 +1,7 @@
+# Books
+
+- **Classic Computer Science Problems in Python** by *DAVID KOPEC*
+
 # Q&A
 
 - [Computer Science Stack Exchange](https://cs.stackexchange.com/)
