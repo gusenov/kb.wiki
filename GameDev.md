@@ -74,6 +74,7 @@
 - **Game Audio Programming. Principles and Practices** edited by *Guy Somberg*
 - **Game Audio Programming 2. Principles and Practices** edited by *Guy Somberg*
 - **Game Audio Programming 3. Principles and Practices** edited by *Guy Somberg*
+- **Linux Sound Programming** by *Jan Newmarch*
 
 # Game Engine
 
