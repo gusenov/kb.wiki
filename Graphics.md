@@ -5,6 +5,7 @@
    - [Library](https://graphics.pixar.com/library/)
 - [Anton's OpenGL 4 Tutorials book](https://github.com/capnramses/antons_opengl_tutorials_book)
 - **Beginning PBR Texturing. Learn Physically Based Rendering with Allegorithmic’s Substance Painter** by *Abhishek Kumar*
+- **Raspberry Pi GPU Audio Video Programming** by *Jan Newmarch*
 - [**Computer Graphics from Scratch. A Programmer's Introduction to 3D Rendering** by *Gabriel Gambetta*](https://gabrielgambetta.com/computer-graphics-from-scratch/index.html)
 
 # Blender
