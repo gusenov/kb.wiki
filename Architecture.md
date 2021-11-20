@@ -1,4 +1,5 @@
 - **The Art of Immutable Architecture. Theory and Practice of Data Management in Distributed Systems** by *Michael L. Perry*
+- **Flux Architecture. Learn to build powerful and scalable applications with Flux, the architecture that serves billions of Facebook users every day** by *Adam Boduch*
 
 # Courses
 
