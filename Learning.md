@@ -12,3 +12,4 @@
 - [LoftBlog](https://loftblog.ru/)
 - [Открытое образование](https://openedu.ru/)
 - [Нетология](https://netology.ru/)
+- [JetBrains Academy](https://www.jetbrains.com/academy/)
