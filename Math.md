@@ -1,5 +1,8 @@
 - [3Blue1Brown](https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw)
 - [BetterExplained – Math lessons that click](https://betterexplained.com/)
+- 1С
+   - [Математический конструктор](https://obr.1c.ru/mathkit/)
+   - [1С:Урок](https://urok.1c.ru/)
 - [Математические этюды](https://etudes.ru/)
 
 # Коллекции
