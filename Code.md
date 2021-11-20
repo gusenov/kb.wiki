@@ -1,6 +1,10 @@
 - [Bloomberg / Paul Ford: What Is Code?](https://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/)
 - [Do I need a State Machine?](https://boost-ext.github.io/sml/)
 - https://vk.com/computer_instructions
+- **Write Great Code** by *Randall Hyde*
+   - Volume 1. Understanding the Machine
+   - Volume 2. Thinking Low-Level, Writing High-Level
+   - Volume 3. Engineering Software
 
 # Naming convention
 
