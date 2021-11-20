@@ -1,3 +1,8 @@
+# Bug Bounty
+
+- **Bug Bounty Hunting Essentials. Quick-paced guide to help white-hat hackers get through bug bounty programs** by *Carlos A. Lozano, Shahmeer Amir*
+- **Bug Bounty Hunting for Web Security. Find and Exploit Vulnerabilities in Web sites and Applications** by *Sanjib Sinha*
+
 # Reverse Engineering
 
 - ["Reverse Engineering for Beginners" free book](https://beginners.re/)
