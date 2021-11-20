@@ -18,6 +18,12 @@
    - [Elements of Programming](http://elementsofprogramming.com/)
 - ["С++17 STL. Стандартная библиотека шаблонов" (Я.Галовиц)](https://www.packtpub.com/product/c-17-stl-cookbook/9781787120495)
 - **C++17 Standard Library Quick Reference. A Pocket Guide to Data Structures, Algorithms, and Functions** by *Peter Van Weert, Marc Gregoire*
+- **Clean C++20. Sustainable Software Development Patterns and Best Practices** by *Stephan Roth*
+- **Expert C++. Become a proficient programmer by learning coding best practices with C++17 and C++20's latest features** by *Vardan Grigoryan, Shunguang Wu*
+- **Software Architecture with C++. Design modern systems using effective architecture concepts, design patterns, and techniques with C++20** by *Adrian Ostrowski, Piotr Gaczkowski*
+- **Practical C++ Design from Programming to Architecture** by *Adam B. Singer*
+- **C++ Cookbook** by *D. Ryan Stephens, Christopher Diggins, Jonathan Turkanis, and Jeff Cogswell*
+- **C++ High Performance. Boost and optimize the performance of your C++17 code** by *Viktor Sehr*
 
 # Courses
 
