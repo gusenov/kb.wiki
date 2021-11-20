@@ -4,6 +4,7 @@
    - [Математический конструктор](https://obr.1c.ru/mathkit/)
    - [1С:Урок](https://urok.1c.ru/)
 - [Математические этюды](https://etudes.ru/)
+- [Cymath](https://www.cymath.com/)
 
 # Коллекции
 
