@@ -7,6 +7,7 @@
       - [InfoQ Brasil](https://youtu.be/BUrY6On1SxM)
 - [This is Grammar For Robots. What? Why? 🤖](https://youtu.be/rSPwOeX46UA)
 - [Comparison of parser generators - Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_parser_generators)
+- **Web Scraping with Python. Collecting Data from the Modern Web** by *Ryan Mitchell*
 
 # Collections
 
