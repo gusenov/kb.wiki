@@ -3,6 +3,7 @@
 - [RIP Tutorial](https://riptutorial.com)
 - [W3Schools](https://www.w3schools.com/)
 - [java2s.com](http://www.java2s.com/)
+- [Javatpoint](https://www.javatpoint.com/)
 
 # RU
 
