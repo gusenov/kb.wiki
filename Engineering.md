@@ -1,0 +1,3 @@
+- **HARDCORE PROGRAMMING FOR MECHANICAL ENGINEERS. Build Engineering Applications from Scratch** by *Ángel Sola Orbaiceta*
+- **Software Engineering for Absolute Beginners. Your Guide to Creating Software Products** by *Nico Loubser*
+- **Software Engineering. A practitioner’s approach** by *Roger S. Pressman*
