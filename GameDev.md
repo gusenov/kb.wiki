@@ -160,6 +160,12 @@
 - **Game Design Deep Dive. Platformers** by *Joshua Bycer*
 - **Game Balance** by *Ian Schreiber and Brenda Romero*
 
+# Podcasts
+
+- [Как Делают Игры](https://kdicast.com/)
+   - [YouTube](https://www.youtube.com/channel/UCEkOWo6CbP_Dbwoym-E3Drw)
+      - [Как финансируют игры](https://www.youtube.com/watch?v=CsEeDilgMOQ)
+
 # Коллекции
 
 - https://vk.com/process_of_creating_a_video_game
