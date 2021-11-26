@@ -36,6 +36,8 @@
    - [Advanced C++ Bits](https://hsf-training.github.io/hsf-training-advanced-cpp-bits-webpage/)
 - Stepik
    - [Программирование на языке C++](https://stepik.org/course/7/promo#toc)
+- [OTUS](https://otus.ru/)
+   - - [C++ Developer. Professional](https://otus.ru/lessons/cpp-professional/)
 
 # Community
 
