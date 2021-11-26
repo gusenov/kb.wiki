@@ -1,1 +1,5 @@
 - [Премиальные инструменты самовыражения будут ведущей бизнес-моделью… Этот рынок на десятки, если не сотни миллиардов долларов.](https://vc.ru/social/151392-mezhdu-facebook-i-telegram-vypuskniki-y-combinator-iz-rossii-sdelali-messendzher-openland-i-rasskazali-zachem-on-nuzhen)
+
+# Books
+
+- **Hatching Twitter: A True Story of Money, Power, Friendship, and Betrayal** by *Nick Bilton*
