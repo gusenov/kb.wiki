@@ -158,6 +158,7 @@
 - YouTube
    - [XYZ / Как делают инди-игры: The Friends of Ringo Ishikawa и Arrest of a stone Buddha. Интервью с Yeo](https://youtu.be/iUK82r0mtEU)
 - **Game Design Deep Dive. Platformers** by *Joshua Bycer*
+- **Game Balance** by *Ian Schreiber and Brenda Romero*
 
 # Коллекции
 
