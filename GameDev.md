@@ -113,6 +113,10 @@
       - [Development and Deployment of Multiplayer Online Games, Vol. II: DIY, (Re)Actors, Client Arch., Unity/UE4/ Lumberyard/Urho3D](https://www.amazon.com/gp/product/3903213160/ref=dbs_a_def_rwt_hsch_vapi_taft_p1_i1)
 - **Let’s Build a Multiplayer Phaser Game with TypeScript, Socket.IO, and Phaser** by *Oscar Lodriguez*
 
+# Security
+
+- **Game hacking. Developing Autonomous Bots for Online Games** by *Nick Cano*
+
 # Data-Oriented Design
 
 - [A curated list of data oriented design resources](https://github.com/dbartolini/data-oriented-design)
