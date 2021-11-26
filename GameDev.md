@@ -111,6 +111,7 @@
    - [Amazon](https://www.amazon.com/No-Bugs-Hare/e/B075P2538P/)
       - [Development and Deployment of Multiplayer Online Games, Vol. I: GDD, Authoritative Servers, Communications (Development and Deployment of Multiplayer Games)](https://www.amazon.com/gp/product/3903213063/ref=dbs_a_def_rwt_hsch_vapi_taft_p1_i0)
       - [Development and Deployment of Multiplayer Online Games, Vol. II: DIY, (Re)Actors, Client Arch., Unity/UE4/ Lumberyard/Urho3D](https://www.amazon.com/gp/product/3903213160/ref=dbs_a_def_rwt_hsch_vapi_taft_p1_i1)
+- **Let’s Build a Multiplayer Phaser Game with TypeScript, Socket.IO, and Phaser** by *Oscar Lodriguez*
 
 # Data-Oriented Design
 
