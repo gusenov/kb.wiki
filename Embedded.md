@@ -1,0 +1,2 @@
+- **Patterns in the Machine. A Software Engineering Guide to Embedded Development** by *John T. Taylor, Wayne T. Taylor*
+- **DIY Microcontroller Projects for Hobbyists. The ultimate project-based guide to building real-world embedded applications in C and C++ programming** by *Miguel Angel Garcia-Ruiz, Pedro Cesar Santana Mancilla*
