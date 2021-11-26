@@ -45,3 +45,4 @@
 - [[Qt|Qt]]
 - [[Data Science|Data Science]]
 - [[IDE|IDE]]
+- [[.NET|.NET]]
