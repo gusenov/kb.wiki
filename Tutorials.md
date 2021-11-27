@@ -5,6 +5,7 @@
 - [java2s.com](http://www.java2s.com/)
 - [javatpoint.com](https://www.javatpoint.com/)
 - [baeldung.com](https://www.baeldung.com/)
+- [jenkov.com](https://jenkov.com/)
 
 # RU
 
