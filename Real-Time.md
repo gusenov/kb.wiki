@@ -1,0 +1,1 @@
+- **The Complete Edition – Software Engineering for Real-Time Systems. A software engineering perspective toward designing real-time systems** by *Jim Cooling*
