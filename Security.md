@@ -1,3 +1,5 @@
+- **Black Hat Python. Python Programming for Hackers and Pentesters** by *Justin Seitz*
+
 # Bug Bounty
 
 - **Bug Bounty Hunting Essentials. Quick-paced guide to help white-hat hackers get through bug bounty programs** by *Carlos A. Lozano, Shahmeer Amir*
