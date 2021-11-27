@@ -10,13 +10,45 @@
    - [[Системы, работающие в реальном масштабе времени|Real-Time]]
    - [[Разработка приложений для встроенных систем|Embedded]]
 - [[Языки программирования|Programming languages]]
-   - [[C++|C++]]
    - [[Rust|Rust]]
-   - [[Java|Java]]
-   - [[Python|Python]]
+   - Swift
    - [[Go|Golang]]
-   - [[TypeScript|TypeScript]]
+   - C
+      - [[C++|C++]]
+   - [[Java|Java]]
+      - Groovy
+      - Scala
+      - Kotlin
+   - C#
+   - [[Python|Python]]
+   - JavaScript
+      - [[TypeScript|TypeScript]]
+   - R
+   - MATLAB
+      - Octave
+   - Objective-C
+   - Ruby
    - [[PHP|PHP]]
+   - SQL
+      - PL/SQL
+      - Transact-SQL
+   - Bourne shell
+   - Haskell
+   - Lisp
+      - Clojure
+   - OCaml
+      - F#
+   - Erlang
+   - Prolog
+   - D
+   - Perl
+   - Pascal
+      - Object Pascal
+         - [[Delphi|Delphi]]
+   - Basic
+      - Visual Basic
+         - Visual Basic .NET
+   - Assembly language
 - [[Парадигмы программирования|Programming paradigms]]
    - [[Объектно-ориентированная парадигма|OO]]
 - [[Знания|Knowledge]]
