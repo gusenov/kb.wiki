@@ -6,6 +6,7 @@
 - [javatpoint.com](https://www.javatpoint.com/)
 - [baeldung.com](https://www.baeldung.com/)
 - [jenkov.com](https://jenkov.com/)
+- [bogotobogo.com](https://www.bogotobogo.com/index.php)
 
 # RU
 
