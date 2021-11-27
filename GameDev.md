@@ -37,6 +37,7 @@
    - [part II](http://www.olivier-ladeuix.com/blog/2014/04/28/pixar-animation-software-part-ii/)
    - [part III](http://www.olivier-ladeuix.com/blog/2019/05/01/pixar-animation-software-part-iii/)
 - [Hands-On C++ Game Animation Programming](https://www.packtpub.com/product/hands-on-c-game-animation-programming/9781800208087)
+- **Game Anim. Video Game Animation Explained** by *Jonathan Cooper*
 
 # C++
 
