@@ -1,0 +1,2 @@
+- **Linux Containers and Virtualization. A Kernel Perspective** by *Shashank Mohan Jain*
+- vk.com/understanding_virtualization
