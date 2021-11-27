@@ -52,3 +52,6 @@
 - [[Инженерия|Engineering]]
 - [[Графы|Graph]]
 - [[Виртуализация и контейнеризация|Virtualization]]
+- Crawling
+- [[Scraping|Scraping]]
+- [[Parsing|Parsing|]]
