@@ -1,0 +1,3 @@
+- **The Practitioner’s Guide to Graph Data** by *Denise Koessler Gosnell and Matthias Broecheler*
+- [**Hands-On Graph Analytics with Neo4j** by *Estelle Scifo*](https://www.packtpub.com/product/hands-on-graph-analytics-with-neo4j/9781839212611)
+- **Графы в программировании: обработка, визуализация и применение** | *Касьянов Виктор Николаевич, Евстигнеев Владимир Анатольевич*
