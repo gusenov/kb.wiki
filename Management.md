@@ -1,0 +1,1 @@
+- **Real-World Kanban. Do Less, Accomplish More with Lean Thinking** by *Mattias Skarin*
