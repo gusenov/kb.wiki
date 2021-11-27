@@ -1,4 +1,5 @@
 - **Black Hat Python. Python Programming for Hackers and Pentesters** by *Justin Seitz*
+- **Antivirus Bypass Techniques. Learn practical techniques and tactics to combat, bypass, and evade antivirus software** by *Nir Yehoshua, Uriel Kosayev*
 
 # Bug Bounty
 
