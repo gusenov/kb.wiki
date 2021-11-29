@@ -13,6 +13,7 @@
 - [Открытое образование](https://openedu.ru/)
 - [Нетология](https://netology.ru/)
 - [JetBrains Academy](https://www.jetbrains.com/academy/)
+- [Grow with Google](https://grow.google)
 
 # Roadmaps
 
