@@ -20,6 +20,7 @@
     - [Blogger](https://developers.google.com/blogger/)
     - [Google Drive](https://developers.google.com/drive/)
   - [Analytics Academy](https://analytics.google.com/analytics/academy/)
+  - [Google Play Academy](https://playacademy.exceedlms.com)
 - Yandex
   - [Технологии Яндекса](https://yandex.ru/dev/)
   - [Академия Яндекса](https://academy.yandex.ru/)
