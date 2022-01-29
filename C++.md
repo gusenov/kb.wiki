@@ -10,6 +10,12 @@
 - [nextptr.com](https://www.nextptr.com/)
 - [CppCon 2017 / “10 Things Junior C++ Devs Don't Get”](https://youtu.be/dSSIXKe6iXE)
 - [Bjarne Stroustrup](https://www.stroustrup.com/)
+- [GCC online documentation](https://gcc.gnu.org/onlinedocs/)
+
+# C++ Standard Library
+
+- [Apache C++ Standard Library Documentation](https://stdcxx.apache.org/doc/)
+- [Standard C++ Library (1996)](https://www.math.hkbu.edu.hk/parallel/pgi/doc/pgC++_lib/stdlib.htm)
 
 # Books
 
