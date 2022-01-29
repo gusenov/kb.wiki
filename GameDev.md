@@ -174,6 +174,8 @@
 - [DTF](https://dtf.ru)
    - [Riot games выпустили бесплатный курс по игровому дизайну](https://dtf.ru/gamedev/72760-riot-games-vypustili-besplatnyy-kurs-dlya-geymdizaynerov)
    - [Хидео Кодзима: «Я хочу создать игру, которая меняется в реальном времени»](https://dtf.ru/gameindustry/865243-hideo-kodzima-ya-hochu-sozdat-igru-kotoraya-menyaetsya-v-realnom-vremeni)
+   - [Создание фейкового ИИ для прыжков на платформы — краткий гайд](https://dtf.ru/gamedev/1011558-sozdanie-feykovogo-ii-dlya-pryzhkov-na-platformy-kratkiy-gayd)
+      - [пост на Reddit](https://www.reddit.com/r/gamedev/comments/inls08/some_folks_asked_how_to_do_this_so_heres_a/)
 - YouTube
    - [XYZ / Как делают инди-игры: The Friends of Ringo Ishikawa и Arrest of a stone Buddha. Интервью с Yeo](https://youtu.be/iUK82r0mtEU)
 - **Game Design Deep Dive. Platformers** by *Joshua Bycer*
