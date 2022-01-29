@@ -26,3 +26,7 @@
 - [Information Security Stack Exchange](https://security.stackexchange.com/)
 - [Reverse Engineering Stack Exchange](https://reverseengineering.stackexchange.com/)
 - [Tor Stack Exchange](https://tor.stackexchange.com/)
+
+# [Bug Bounty](https://en.wikipedia.org/wiki/Bug_bounty_program)
+
+- [Microsoft Bounty Programs](https://www.microsoft.com/en-us/msrc/bounty?rtc=1)
