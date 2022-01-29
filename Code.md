@@ -6,6 +6,11 @@
    - Volume 2. Thinking Low-Level, Writing High-Level
    - Volume 3. Engineering Software
 
+# Search
+
+- [Tabnine](https://www.tabnine.com/code)
+- [ProgramCreek.com](https://www.programcreek.com/)
+
 # Naming convention
 
 - [Naming Schemes](https://namingschemes.com/Main_Page)
