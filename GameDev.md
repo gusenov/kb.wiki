@@ -196,6 +196,12 @@
    - [YouTube](https://www.youtube.com/channel/UC0JB7TSe49lg56u6qH8y_MQ)
 - [DevGAMM](https://devgamm.com/ru/)
 
+# Magazine
+
+- IEEE Spectrum
+   - [Gaming](https://spectrum.ieee.org/tag/gaming)
+   - [Video Games](https://spectrum.ieee.org/tag/video-games)
+
 # Press
 
 - Routledge and CRC Press
