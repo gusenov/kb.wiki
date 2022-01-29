@@ -211,6 +211,7 @@
 
 - [Game Developers Conference (GDC)](https://gdconf.com/)
    - [YouTube](https://www.youtube.com/channel/UC0JB7TSe49lg56u6qH8y_MQ)
+   - [GDC Vault](https://gdcvault.com/)
 - [DevGAMM](https://devgamm.com/ru/)
 
 # Magazine
