@@ -191,6 +191,7 @@
 
 # Community
 
+- [GameDev.ru](https://gamedev.ru/)
 - Хабр
    - [Разработка игр](https://habr.com/ru/hub/gamedev/)
    - [Дизайн игр](https://habr.com/ru/hub/game_design/)
