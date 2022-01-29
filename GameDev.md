@@ -192,6 +192,7 @@
 # Community
 
 - [GameDev.ru](https://gamedev.ru/)
+- [DTF](https://dtf.ru/)
 - Хабр
    - [Разработка игр](https://habr.com/ru/hub/gamedev/)
    - [Дизайн игр](https://habr.com/ru/hub/game_design/)
