@@ -78,6 +78,10 @@
       - [gMock Cheat Sheet](https://github.com/google/googletest/blob/master/docs/gmock_cheat_sheet.md)
 - **Modern C++ Programming with Test-Driven Development** by *Jeff Langr*
 
+# Tutorials
+
+- [learncpp.com](https://www.learncpp.com/)
+
 # LOLZ
 
 - [C++ is notoriously hard to parse. Most people who try to do this properly end up taking apart a compiler.](https://stackoverflow.com/a/1445024/12847278)
