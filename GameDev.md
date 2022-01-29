@@ -242,3 +242,7 @@
 # Careers
 
 - **Video Game Careers Demystified: Trifecta of Game Makers, Athletes, and Ecosystem in a Thriving Industry** by *Michael Chang*
+
+# Competition
+
+- [Indie Cup](https://indiecup.net/)
