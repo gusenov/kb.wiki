@@ -10,6 +10,7 @@
 - [nextptr.com](https://www.nextptr.com/)
 - [CppCon 2017 / “10 Things Junior C++ Devs Don't Get”](https://youtu.be/dSSIXKe6iXE)
 - [**CMake Cookbook** by *By Radovan Bast , Roberto Di Remigio*](https://www.packtpub.com/product/cmake-cookbook/9781788470711)
+- [Bjarne Stroustrup](https://www.stroustrup.com/)
 
 # Books
 
