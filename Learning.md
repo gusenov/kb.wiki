@@ -15,6 +15,11 @@
 - [JetBrains Academy](https://www.jetbrains.com/academy/)
 - [Grow with Google](https://grow.google)
 
+# University
+
+- Harvard University
+   - [Catalog of Courses](https://pll.harvard.edu/catalog)
+
 # Roadmaps
 
 - [roadmap.sh](https://roadmap.sh/)
