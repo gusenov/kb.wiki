@@ -16,6 +16,11 @@
 - [agmmnn/awesome-blender: A curated list of awesome Blender addons, tools, tutorials; and 3D resources for everyone.](https://github.com/agmmnn/awesome-blender)
 - [Blender Stack Exchange](https://blender.stackexchange.com/)
 
+# Cloud
+
+- Microsoft Docs
+   - [Azure Remote Rendering](https://docs.microsoft.com/en-us/azure/remote-rendering/)
+
 # Q&A
 
 - [Computer Graphics Stack Exchange](https://computergraphics.stackexchange.com/)
