@@ -13,7 +13,7 @@
    - [[Rust|Rust]]
    - Swift
    - [[Go|Golang]]
-   - C
+   - [[C|C]]
       - [[C++|C++]]
    - [[Java|Java]]
       - Groovy
