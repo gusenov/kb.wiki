@@ -106,6 +106,7 @@
 
 # Games
 
+- [Wikipedia / List of open-source video games](https://en.wikipedia.org/wiki/List_of_open-source_video_games)
 - [Simple web game in C++14 using SDL2 / Model View Controller / Meta State Machine / Dependency Injection / Range-V3 / Emscripten](https://github.com/modern-cpp-examples/match3)
 
 # Multiplayer
