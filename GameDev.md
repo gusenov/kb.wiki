@@ -239,6 +239,10 @@
 - [Poker Stack Exchange](https://poker.stackexchange.com/)
 - [Role-playing Games Stack Exchange](https://rpg.stackexchange.com/)
 
+# Marketing
+
+- [How to pitch your indie game to publishers, press, youtubers, or your](https://www.tinybuild.com/how-to-pitch-your-game)
+
 # Careers
 
 - **Video Game Careers Demystified: Trifecta of Game Makers, Athletes, and Ecosystem in a Thriving Industry** by *Michael Chang*
