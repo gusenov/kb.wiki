@@ -164,6 +164,8 @@
 # Courses
 
 - [XYZ School](https://www.school-xyz.com/courses#!free/all)
+- Harvard University
+   - [Game Development Courses](https://pll.harvard.edu/subject/game-development)
 
 # Game Design
 
