@@ -5,6 +5,7 @@
    - [Техносфера / Видеозаписи](https://sphere.mail.ru/materials/video/)
    - [ТехноТест](https://test.tech-mail.ru/test/)
 - [KDE Developer Platform](https://develop.kde.org)
+- [NVIDIA Developer](https://developer.nvidia.com/)
 
 # Cloud
 
