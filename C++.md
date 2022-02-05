@@ -11,6 +11,10 @@
 - [CppCon 2017 / “10 Things Junior C++ Devs Don't Get”](https://youtu.be/dSSIXKe6iXE)
 - [Bjarne Stroustrup](https://www.stroustrup.com/)
 - [GCC online documentation](https://gcc.gnu.org/onlinedocs/)
+- Microsoft
+   - [C++, C, and Assembler documentation](https://docs.microsoft.com/en-us/cpp/)
+      - [C++ language documentation](https://docs.microsoft.com/en-us/cpp/cpp/)
+         - [C++ Language Reference](https://docs.microsoft.com/en-us/cpp/cpp/cpp-language-reference)
 
 # C++ Standard Library
 
