@@ -9,6 +9,7 @@
    - [[Системное администрирование|System administration]]
    - [[Системы, работающие в реальном масштабе времени|Real-Time]]
    - [[Разработка приложений для встроенных систем|Embedded]]
+- [[Языки моделирования|Modeling languages]]
 - [[Языки программирования|Programming languages]]
    - [[Rust|Rust]]
    - Swift
