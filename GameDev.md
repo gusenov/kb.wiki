@@ -101,6 +101,7 @@
    - [Getting the Most from your Middleware](https://software.intel.com/content/www/us/en/develop/articles/getting-the-most-from-your-middleware.html)
    - [Games Task Scheduler](https://software.intel.com/content/www/us/en/develop/articles/games-task-scheduler.html)
    - [GTS: A multi-processor scheduling framework for games engines](https://gametechdev.github.io/GTS-GamesTaskScheduler/documentation/html/index.html)
+   - [Designing the Framework of a Parallel Game Engine](https://www.intel.com/content/dam/develop/external/us/en/documents/designing-a-parallel-game-engine-155986.pdf)
 - [Bitsquid / Task Management - A Practical Example](http://bitsquid.blogspot.com/2010/03/task-management-practical-example.html)
 - [Pastagames / Fiber based job system](http://danglingpointers.com/post/job-system/)
 
