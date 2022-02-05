@@ -1,1 +1,2 @@
 - **Real-World Kanban. Do Less, Accomplish More with Lean Thinking** by *Mattias Skarin*
+- [Atlassian / Agile Coach](https://www.atlassian.com/ru/agile)
