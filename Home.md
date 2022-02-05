@@ -22,7 +22,7 @@
       - Kotlin
    - C#
    - [[Python|Python]]
-   - JavaScript
+   - [[JavaScript|JavaScript]]
       - [[TypeScript|TypeScript]]
    - R
    - MATLAB

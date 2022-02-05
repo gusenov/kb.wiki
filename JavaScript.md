@@ -1,0 +1,8 @@
+- [MDN](https://developer.mozilla.org/en-US/)
+   - [Web Technologies](https://developer.mozilla.org/en-US/docs/Web)
+      - [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+         - [JavaScript reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference)
+            - [Statements and declarations](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements)
+               - [Spread syntax (...)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax)
+               - [async function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function)
+               - [try...catch](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/try...catch)
