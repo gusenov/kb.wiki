@@ -1,5 +1,6 @@
 - [GeeksforGeeks](https://www.geeksforgeeks.org/)
 - [tutorialspoint.com](https://www.tutorialspoint.com/index.htm)
+- [thisPointer](https://thispointer.com/)
 - [RIP Tutorial](https://riptutorial.com)
 - [W3Schools](https://www.w3schools.com/)
 - [java2s.com](http://www.java2s.com/)
