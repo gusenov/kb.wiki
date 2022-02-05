@@ -12,6 +12,16 @@
 - [ProgramCreek.com](https://www.programcreek.com/)
 - [HotExamples](https://hotexamples.com/)
 
+# Code generation
+
+- [Code Generation Isa Design Smell](https://wiki.c2.com/?CodeGenerationIsaDesignSmell)
+- Wikipedia
+   - [Comparison of code generation tools](https://en.wikipedia.org/wiki/Comparison_of_code_generation_tools)
+- Microsoft
+   - [Dynamic Programming](https://docs.microsoft.com/en-us/dotnet/framework/reflection-and-codedom/)
+      - Dynamic source code generation and compilation
+         - [Using the CodeDOM](https://docs.microsoft.com/en-us/dotnet/framework/reflection-and-codedom/using-the-codedom)
+
 # Naming convention
 
 - [Naming Schemes](https://namingschemes.com/Main_Page)
