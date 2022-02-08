@@ -6,6 +6,8 @@
    - [ТехноТест](https://test.tech-mail.ru/test/)
 - [KDE Developer Platform](https://develop.kde.org)
 - [NVIDIA Developer](https://developer.nvidia.com/)
+- Red Hat
+   - [Red Hat IT topics](https://www.redhat.com/en/topics)
 
 # Cloud
 
