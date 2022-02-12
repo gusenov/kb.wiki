@@ -1,0 +1,2 @@
+- [musicforprogramming.net](https://musicforprogramming.net/)
+- [coffitivity.com](https://coffitivity.com/)
