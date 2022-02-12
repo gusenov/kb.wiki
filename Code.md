@@ -5,6 +5,7 @@
    - Volume 1. Understanding the Machine
    - Volume 2. Thinking Low-Level, Writing High-Level
    - Volume 3. Engineering Software
+- [How to Get Your Change Into the Linux Kernel or Care And Operation Of Your Linus Torvalds](https://web.archive.org/web/20150117035701/https://kernel.org/doc/Documentation/SubmittingPatches)
 
 # Search
 
