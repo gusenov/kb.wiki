@@ -15,6 +15,9 @@
    - [C++, C, and Assembler documentation](https://docs.microsoft.com/en-us/cpp/)
       - [C++ language documentation](https://docs.microsoft.com/en-us/cpp/cpp/)
          - [C++ Language Reference](https://docs.microsoft.com/en-us/cpp/cpp/cpp-language-reference)
+- The Core C++ User Group
+   - [GitHub](https://github.com/CoreCppIL)
+      - [Presentations and Materials](https://corecppil.github.io/Meetups/)
 
 # C++ Standard Library
 
