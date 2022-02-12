@@ -3,6 +3,10 @@
 - [AWS Documentation](https://docs.aws.amazon.com)
 - [Getting Started with Amazon Web Services](https://aws.amazon.com/getting-started/)
    - [Hands-On Tutorials for Amazon Web Services (AWS)](https://aws.amazon.com/getting-started/hands-on/)
+- Packt
+   - [Packt's collection of AWS certification guides](https://www.packtpub.com/eu/tech/aws?released=Available&concept=IT%20Certification)
+   - Search
+      - [AWS Certified](https://www.packtpub.com/catalogsearch/result/?q=AWS%20Certified)
 
 # Google
 
