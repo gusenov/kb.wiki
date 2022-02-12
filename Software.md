@@ -2,3 +2,6 @@
 - Wikipedia
    - [Cross-platform software](https://en.wikipedia.org/wiki/Cross-platform_software)
 
+# License
+
+- [choosealicense.com](https://choosealicense.com/)
