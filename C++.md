@@ -79,6 +79,10 @@
 
 - [YouTube / The Cherno / Track MEMORY ALLOCATIONS the Easy Way in C++](https://youtu.be/sLlGEUO_EGE)
 
+# Reflection
+
+- [Behind the Mirror - Adding Reflection to C++](https://www.gamasutra.com/view/feature/6379/sponsored_feature_behind_the_.php)
+
 # Test
 
 - GoogleTest User’s Guide
