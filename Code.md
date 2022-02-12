@@ -35,6 +35,13 @@
 - [Naming Queries](https://wiki.c2.com/?NamingQueries)
 - [GitLab / SQL Style Guide](https://about.gitlab.com/handbook/business-technology/data-team/platform/sql-style-guide/)
 
+# .NET
+
+- [.NET fundamentals](https://docs.microsoft.com/en-us/dotnet/fundamentals/)
+   - Advanced topics
+      - Framework Design Guidelines
+         - [Naming Guidelines](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/naming-guidelines)
+
 # Q&A
 
 - [Code Review Stack Exchange](https://codereview.stackexchange.com/)
