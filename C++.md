@@ -21,7 +21,9 @@
 
 # C++ Standard Library
 
-- [Apache C++ Standard Library Documentation](https://stdcxx.apache.org/doc/)
+- [MSVC's implementation of the C++ Standard Library](https://github.com/microsoft/STL)
+- [Apache C++ Standard Library](http://stdcxx.apache.org/)
+   - [Documentation](https://stdcxx.apache.org/doc/)
 - [Standard C++ Library (1996)](https://www.math.hkbu.edu.hk/parallel/pgi/doc/pgC++_lib/stdlib.htm)
 
 # Books
