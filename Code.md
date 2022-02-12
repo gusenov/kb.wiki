@@ -22,6 +22,13 @@
    - [Leszynski naming convention](https://en.wikipedia.org/wiki/Leszynski_naming_convention)
    - [Metasyntactic variable](https://en.wikipedia.org/wiki/Metasyntactic_variable)
       - [Метапеременная](https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%82%D0%B0%D0%BF%D0%B5%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F)
+- [Try not to call your objects DTOs](https://richarddingwall.name/2010/04/17/try-not-to-call-your-objects-dtos/)
+   - DTOs have proven useful for things like 
+      - commands, 
+      - parameter objects, 
+      - events, 
+      - and as intermediary objects when mapping between different contexts (e.g. importing rows from an Excel worksheet).
+   - Naming a class SomeSortOfDto doesn’t tell me much about what the object is for — only that the object carries data, and has no behaviour.
 
 # C
 
