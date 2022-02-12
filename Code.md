@@ -26,6 +26,9 @@
 
 # C++
 
+- isocpp
+   - [isocpp.org/wiki/faq/coding-standards](https://isocpp.org/wiki/faq/coding-standards)
+   - [isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines](http://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines)
 - Google
    - [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html)
    - [Coding Standard](https://github.com/google/angle/blob/master/doc/CodingStandard.md) for the [ANGLE Project](https://github.com/google/angle)
