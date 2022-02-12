@@ -26,6 +26,14 @@
    - [Documentation](https://stdcxx.apache.org/doc/)
 - [Standard C++ Library (1996)](https://www.math.hkbu.edu.hk/parallel/pgi/doc/pgC++_lib/stdlib.htm)
 
+# Augment the C++ standard library
+
+- [Boost Library Documentation](https://www.boost.org/doc/libs/?view=categorized)
+- [POCO C++ Libraries Documentation](https://pocoproject.org/documentation.html)
+- [Abseil](https://abseil.io/)
+   - [C++ Developer Guide](https://abseil.io/docs/cpp/)
+   - [C++ Tips of the Week](https://abseil.io/tips/)
+
 # Books
 
 - Stepanov
