@@ -26,7 +26,9 @@
 
 # C++
 
-- [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html)
+- Google
+   - [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html)
+   - [Coding Standard](https://github.com/google/angle/blob/master/doc/CodingStandard.md) for the [ANGLE Project](https://github.com/google/angle)
 - [LLVM Coding Standards](https://llvm.org/docs/CodingStandards.html)
 - [GCC Coding Conventions](https://gcc.gnu.org/codingconventions.html)
 
