@@ -4,7 +4,6 @@
       - [C++ Standard Library headers](https://en.cppreference.com/w/cpp/header)
    - [cplusplus.com - The C++ Resources Network](http://cplusplus.com/)
 - [More C++ Idioms](https://en.wikibooks.org/wiki/More_C%2B%2B_Idioms)
-- [More Modern CMake](https://hsf-training.github.io/hsf-training-cmake-webpage/)
 - [Старые вопросы на экзамен по C++](http://neerc.ifmo.ru/wiki/index.php?title=Старые_вопросы_на_экзамен_по_C%2B%2B)
    - [PDF](%D0%A1%D1%82%D0%B0%D1%80%D1%8B%D0%B5+%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0+%D1%8D%D0%BA%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD+%D0%BF%D0%BE+C%2B%2B+%E2%80%94+%D0%92%D0%B8%D0%BA%D0%B8%D0%BA%D0%BE%D0%BD%D1%81%D0%BF%D0%B5%D0%BA%D1%82%D1%8B.pdf)
 - [nextptr.com](https://www.nextptr.com/)
@@ -85,6 +84,7 @@
 
 # Build
 
+- [More Modern CMake](https://hsf-training.github.io/hsf-training-cmake-webpage/)
 - [**CMake Cookbook** by *By Radovan Bast, Roberto Di Remigio*](https://www.packtpub.com/product/cmake-cookbook/9781788470711)
 - [Makefile Tutorial By Example](https://theicfire.github.io/makefiletutorial)
 
@@ -114,3 +114,4 @@
 - [C++ is notoriously hard to parse. Most people who try to do this properly end up taking apart a compiler.](https://stackoverflow.com/a/1445024/12847278)
 - [```move``` follows a nice old C++ tradition. Just like ```move``` doesn't move, ```remove``` doesn't remove and ```delete``` does not delete its argument :)](https://stackoverflow.com/questions/42795683/using-an-object-after-stdmove-doesnt-result-in-a-compilation-error#comment72706352_42795683)
 - [Name of C/C++ stdlib naming convention? It's called "Whatever shit we happened to come up with this week".](https://stackoverflow.com/questions/1734277/name-of-c-c-stdlib-naming-convention#comment1614250_1734277)
+- [What is ```std::decay``` and when it should be used? It's obviously used to decay radioactive ```std::atomic``` types into non-radioactive ones.](https://stackoverflow.com/a/25732651)
