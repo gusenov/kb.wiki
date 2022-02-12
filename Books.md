@@ -26,3 +26,10 @@
 # Q&A
 
 - [Ebooks Stack Exchange](https://ebooks.stackexchange.com/)
+
+# Audiobook
+
+- [Модель для сборки](https://mds.ru/)
+   - YouTube
+      - [МДС Архив](https://www.youtube.com/user/walter101111/videos)
+      - [Радио "Модель для сборки"](https://www.youtube.com/watch?v=ZFYMP93xQvs)
