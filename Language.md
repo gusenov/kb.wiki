@@ -1,3 +1,7 @@
+- Wikipedia
+   - [Thesaurus](https://en.wikipedia.org/wiki/Thesaurus)
+      - [Тезаурус](https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%B7%D0%B0%D1%83%D1%80%D1%83%D1%81)
+
 # Books
 
 - [Иностранный за 200 часов (Е. Д. Аверина)](https://www.litres.ru/e-d-averina/inostrannyy-za-200-chasov-18504226/)
