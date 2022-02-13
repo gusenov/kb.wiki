@@ -22,3 +22,10 @@
 # Q&A
 
 - [Physics Stack Exchange](https://physics.stackexchange.com/)
+
+# [Stephen Wolfram Writings](https://writings.stephenwolfram.com/)
+
+- [Finally We May Have a Path to the Fundamental Theory of Physics… and It’s Beautiful](https://writings.stephenwolfram.com/2020/04/finally-we-may-have-a-path-to-the-fundamental-theory-of-physics-and-its-beautiful/)
+   - [Хабр / Стивен Вольфрам: кажется, мы близки к пониманию фундаментальной теории физики, и она прекрасна/](https://habr.com/ru/post/518206/)
+- [Why Does the Universe Exist? Some Perspectives from Our Physics Project](https://writings.stephenwolfram.com/2021/04/why-does-the-universe-exist-some-perspectives-from-our-physics-project/)
+   - [Хабр / Вселенная Стивена Вольфрама](https://habr.com/ru/post/649483/)
