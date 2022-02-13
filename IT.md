@@ -1,3 +1,7 @@
+- ИНТУИТ
+   - Программы
+      - [Экономика и финансы информационных технологий](https://intuit.ru/studies/educational_groups/1268/info)
+
 # Community
 
 - [Хабр](https://habr.com/)
