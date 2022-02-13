@@ -1,3 +1,8 @@
+# Wikipedia
+
+- [List of unsolved problems in computer science](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_computer_science)
+- [List of unsolved problems in information theory](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_information_theory)
+
 # Books
 
 - **Classic Computer Science Problems in Python** by *DAVID KOPEC*
