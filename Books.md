@@ -2,6 +2,8 @@
 
 - [Букмейт](https://ru.bookmate.com/books)
 - [ЛитРес](https://www.litres.ru/)
+   - [Бесплатные книги](https://www.litres.ru/kollekcii-knig/besplatnie-knigi/)
+   - [ЛовиКод / Промокоды ЛитРес](https://lovikod.ru/knigi/promokody-litres)
 
 # Каталоги
 
