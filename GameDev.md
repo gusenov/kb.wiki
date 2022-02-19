@@ -248,6 +248,7 @@
 
 # Marketing
 
+- [App2Top.ru: сайт для разработчиков, издателей и маркетологов игр](https://app2top.ru/)
 - [How to pitch your indie game to publishers, press, youtubers, or your](https://www.tinybuild.com/how-to-pitch-your-game)
 
 # Careers
