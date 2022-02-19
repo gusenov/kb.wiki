@@ -259,3 +259,8 @@
 # Competition
 
 - [Indie Cup](https://indiecup.net/)
+
+# News
+
+- [**Игромания** / Новости об играх, фильмах и сериалах, современных технологиях и киберспорте](https://www.igromania.ru/news/)
+- [Новости компьютерных и консольных игр **iXBT.games**](https://ixbt.games/news/)
