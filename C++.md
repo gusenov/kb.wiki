@@ -78,6 +78,10 @@
          - [Performance](https://www.youtube.com/user/CppCon/search?query=Performance)
          - [Efficiency](https://www.youtube.com/user/CppCon/search?query=Efficiency)
 
+# Podcasts
+
+- [cpp.chat](https://cpp.chat/)
+
 # Collections
 
 - https://vk.com/c_plus_plus_programming_language
