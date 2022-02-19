@@ -27,6 +27,7 @@
 - Yandex
   - [Технологии Яндекса](https://yandex.ru/dev/)
   - [Академия Яндекса](https://academy.yandex.ru/)
+     - [VK](https://vk.com/yandex.academy)
 
 # Social
 
