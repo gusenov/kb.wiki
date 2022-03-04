@@ -113,6 +113,7 @@
 
 # Multiplayer
 
+- [GitHub / A Curated List of Game Network Programming Resources](https://github.com/MFatihMAR/Game-Networking-Resources)
 - [Development and Deployment of Multiplayer Online Games: from social games to MMOFPS, with stock exchanges in between](http://ithare.com/contents-of-development-and-deployment-of-massively-multiplayer-games-from-social-games-to-mmofps-with-stock-exchanges-in-between/)
    - [Leanpub](https://leanpub.com/u/nobugs)
       - [Development and Deployment of Multiplayer Online Games, Part ARCH. Architecture (Vol. I-III)](https://leanpub.com/b/development-and-deployment-of-multiplayer-online-games-part-arch)
