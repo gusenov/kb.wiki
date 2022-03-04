@@ -141,6 +141,10 @@
 # Unreal Engine
 
 - **Beginning Unreal Engine 4 Blueprints Visual Scripting. Using C++: From Beginner to Pro** by *Satheesh Pv*
+- [Tom Looman](https://www.tomlooman.com/)
+   - [YouTube](https://www.youtube.com/c/TomLooman1)
+      - [Unreal Engine / Developing a C++ Gameplay Framework with Tom Looman](https://www.youtube.com/watch?v=YKhcN8NkIYY)
+   - [GitHub](https://github.com/tomlooman)
 
 # Unity
 
