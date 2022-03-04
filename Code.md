@@ -29,6 +29,10 @@
       - events, 
       - and as intermediary objects when mapping between different contexts (e.g. importing rows from an Excel worksheet).
    - Naming a class SomeSortOfDto doesn’t tell me much about what the object is for — only that the object carries data, and has no behaviour.
+- Stack Overflow
+   - Map
+      - [How to name a HashMap in Java?](https://stackoverflow.com/questions/6659455/how-to-name-a-hashmap-in-java)
+      - [How should I name a java.util.Map?](https://stackoverflow.com/questions/2253453/how-should-i-name-a-java-util-map)
 
 # C
 
