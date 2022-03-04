@@ -201,6 +201,7 @@
 
 # Community
 
+- [GameDev.net](https://www.gamedev.net/)
 - [GameDev.ru](https://gamedev.ru/)
 - [DTF](https://dtf.ru/)
 - Хабр
