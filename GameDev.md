@@ -1,16 +1,3 @@
-# Games
-
-- [The Witness](http://the-witness.net/)
-   - [Development Blog](http://the-witness.net/news/page/19/)
-      - [Testing the Jai Compiler – The Witness](http://the-witness.net/news/2018/03/testing-the-jai-compiler/)
-   - YouTube
-      - [Noclip - Video Game Documentaries / The Witness Documentary](https://youtu.be/YdSdvIRkkDY)
-      - [Giant Bomb / We Play The Witness with Jonathan Blow](https://youtu.be/jhEDARvLf90)
-      - [GDC / The Art of The Witness](https://youtu.be/A_Gni_2ecd4)
-- Dwarf Fortress
-   - DTF
-      - [700.000 строк кода и 20 лет разработки Dwarf Fortress | Интервью Тарна Адамса](https://dtf.ru/gamedev/953228-700-000-strok-koda-i-20-let-razrabotki-dwarf-fortress-intervyu-tarna-adamsa)
-
 # Patterns
 
 - [Game Programming Patterns](http://gameprogrammingpatterns.com/contents.html)
