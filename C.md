@@ -1,1 +1,2 @@
+- [How Do I Declare A Function Pointer in C?](https://fuckingfunctionpointers.com/)
 - [C Programming Boot Camp](https://gribblelab.org/teaching/CBootCamp/)
