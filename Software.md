@@ -8,3 +8,12 @@
 # License
 
 - [choosealicense.com](https://choosealicense.com/)
+
+# Catalogs
+
+- [GNU packages](https://www.gnu.org/software/software.en.html)
+- Apache Projects List
+   - [apache.org](http://www.apache.org/index.html#projects-list)
+   - [projects.apache.org](https://projects.apache.org/projects.html)
+- [Apple Open Source](https://opensource.apple.com/)
+   - [Source Browser](https://opensource.apple.com/source/)
