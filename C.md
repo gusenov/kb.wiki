@@ -1,2 +1,3 @@
 - [How Do I Declare A Function Pointer in C?](https://fuckingfunctionpointers.com/)
+- [cdecl: C gibberish ↔ English](https://cdecl.org/)
 - [C Programming Boot Camp](https://gribblelab.org/teaching/CBootCamp/)
