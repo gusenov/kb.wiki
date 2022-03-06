@@ -1,1 +1,2 @@
+- [ATLASSIAN / Познакомьтесь с Git — обучающие материалы, процессы и команды](https://www.atlassian.com/ru/git)
 - [Блог HTML Academy / Как склеить коммиты и зачем это нужно](https://htmlacademy.ru/blog/boost/tools/how-to-squash-commits-and-why-it-is-needed)
