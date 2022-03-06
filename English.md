@@ -4,6 +4,11 @@
    - [EnglishScore – take a free English test](https://www.britishcouncil.org/english/learn-online/englishscore)
 - [English Language Learners Stack Exchange](https://ell.stackexchange.com/)
 
+# Dictionary
+
+- [Dictionary by Merriam-Webster: America's most-trusted online dictionary](https://www.merriam-webster.com/)
+   - [Word of the Day](https://www.merriam-webster.com/word-of-the-day)
+
 # YouTube
 
 - [BBC Learning English](https://www.youtube.com/user/bbclearningenglish)
