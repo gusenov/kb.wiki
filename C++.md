@@ -24,6 +24,7 @@
 - [Apache C++ Standard Library](http://stdcxx.apache.org/)
    - [Documentation](https://stdcxx.apache.org/doc/)
 - [Standard C++ Library (1996)](https://www.math.hkbu.edu.hk/parallel/pgi/doc/pgC++_lib/stdlib.htm)
+- [The Standard Library classes (such as ```std::string``` and ```std::vector```) are not usually regarded as being able to be derived from. They are little black boxes whose functionality is clearly specified in the C++ Standard and which should not be redefined.](https://learnmoderncpp.com/2021/10/21/a-use-case-for-perfect-forwarding/)
 
 # Augment the C++ standard library
 
