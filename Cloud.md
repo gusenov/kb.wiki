@@ -10,6 +10,8 @@
 
 # Google
 
+- [Google Cloud documentation](https://cloud.google.com/docs)
+- [The API Library has documentation, links, and a smart search experience.](https://console.cloud.google.com/apis/library)
 - [Google Cloud Skills Boost](https://www.cloudskillsboost.google/)
 
 # Oracle
