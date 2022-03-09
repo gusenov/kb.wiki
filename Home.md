@@ -62,6 +62,7 @@
 - [[Издательские дома|Press]]
 - [[Книги|Books]]
 - [[Машинное обучение|ML]]
+- [[Моделирование|Simulation]]
 - [[DevOps|DevOps]]
 - [[Архитектура|Architecture]]
 - [[Задачи|Programming problems]]

@@ -1,0 +1,4 @@
+- [HASH](https://hash.ai/)
+   - In December 2019, [Spolsky](https://en.wikipedia.org/wiki/Joel_Spolsky#Biography) revealed he was the Chairman of an open-source simulation startup called HASH.
+   - [Learn](https://hash.ai/docs/simulation)
+   - [GitHub](https://github.com/hashintel/hash)
