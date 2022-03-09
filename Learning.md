@@ -14,6 +14,7 @@
 - [Нетология](https://netology.ru/)
 - [JetBrains Academy](https://www.jetbrains.com/academy/)
 - [Grow with Google](https://grow.google)
+- [Онлайн-курсы Образовательного центра Сириус](https://edu.sirius.online/#/)
 
 # University
 
