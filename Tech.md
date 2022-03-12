@@ -27,3 +27,35 @@
    - 2022
       - [Insights](https://www.gartner.com/en/information-technology/insights/top-technology-trends)
 
+# Deloitte
+
+- Tech Trends
+   - 2014
+     - UK
+        - [PDF](https://dupress.deloitte.com/content/dam/dup-us-en/articles/2014-tech-trends-introduction/Tech-Trends-2014_FINAL-ELECTRONIC_single.2.24.pdf)
+   - 2015
+     - US
+        - [Software-defined everything](https://www2.deloitte.com/content/dam/Deloitte/us/Documents/financial-services/us-fsi-software-defined-everything.pdf)
+     - UK
+        - [PDF](https://www2.deloitte.com/content/dam/Deloitte/uk/Documents/technology/deloitte-uk-tech-trends-2015.pdf)
+   - 2016
+     - UK
+        - [PDF](https://www2.deloitte.com/content/dam/Deloitte/uk/Documents/technology/deloitte-uk-tech-trends-2016.pdf)
+   - 2017
+     - UK
+        - [PDF](https://www2.deloitte.com/content/dam/Deloitte/uk/Documents/technology/deloitte-uk-tech-trends-2017-report.pdf)
+   - 2018
+     - UK
+        - [PDF](https://www2.deloitte.com/content/dam/Deloitte/uk/Documents/technology/deloitte-uk-tech-trends-2018-report.pdf)
+   - 2019
+     - UK
+        - [PDF](https://www2.deloitte.com/content/dam/Deloitte/uk/Documents/technology/deloitte-uk-tech-trends-2019.pdf)
+   - 2020
+     - UK
+        - [PDF](https://www2.deloitte.com/content/dam/Deloitte/uk/Documents/technology/deloitte-uk-tech-trends-2020-overview-interactive-booklet.pdf)
+   - 2021
+      - [UK](https://www2.deloitte.com/uk/en/pages/technology/articles/tech-trends.html)
+         - [Deloitte’s 12th annual Tech Trends report](https://www2.deloitte.com/content/dam/Deloitte/uk/Documents/technology/deloitte-uk-tech-trends-2021.pdf)
+   - 2022
+      - [US](https://www2.deloitte.com/us/en/insights/focus/tech-trends.html)
+         - [Deloitte’s 13th annual Tech Trends report](https://www2.deloitte.com/content/dam/insights/articles/US164706_Tech-trends-2022/DI_Tech-trends-2022.pdf)
