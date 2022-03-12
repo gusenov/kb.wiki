@@ -258,3 +258,11 @@
 
 - [**Игромания** / Новости об играх, фильмах и сериалах, современных технологиях и киберспорте](https://www.igromania.ru/news/)
 - [Новости компьютерных и консольных игр **iXBT.games**](https://ixbt.games/news/)
+
+# Monetization
+
+- Wikipedia
+   - [Games as a service](https://en.wikipedia.org/wiki/Games_as_a_service)
+   - [Video game monetization](https://en.wikipedia.org/wiki/Video_game_monetization)
+   - [Category:Video games by monetization approach](https://en.wikipedia.org/wiki/Category:Video_games_by_monetization_approach)
+   - [Category:Virtual economies](https://en.wikipedia.org/wiki/Category:Virtual_economies)
