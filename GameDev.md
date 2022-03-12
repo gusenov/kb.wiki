@@ -135,6 +135,7 @@
 
 # Unity
 
+- [Unity Learn platform / Courses & tutorials in game design, VR, AR, & Real-time 3D](https://learn.unity.com)
 - [Unity Game Development Succinctly](https://www.syncfusion.com/ebooks/unity_game_development_succinctly)
 - **Unity Multiplayer Games. Build engaging, fully functional, multiplayer games with Unity engine** by *Alan R. Stagner*
 - **Game Development Patterns with Unity 2021. Explore practical game development using software design patterns and best practices in Unity and C#** by *David Baron*
