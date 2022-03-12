@@ -143,6 +143,12 @@
    - [Twitter (@ushadersbible)](https://twitter.com/ushadersbible)
 - [GitHub / Unity Technologies](https://github.com/Unity-Technologies)
    - [Unity DOTS (Data Oriented Tech Stack) Samples repository](https://github.com/Unity-Technologies/EntityComponentSystemSamples)
+- Reports
+   - [Unity Releases 2020 Gaming Benchmark Report, Revealing How the Pandemic Changed Player Behaviors](https://investors.unity.com/news/news-details/2021/Unity-Releases-2020-Gaming-Benchmark-Report-Revealing-How-the-Pandemic-Changed-Player-Behaviors/default.aspx)
+   - [The 2020 Mobile Game Monetization Report](https://create.unity.com/2020-mobile-game-monetization-report)
+   - [2021 Gaming Report](https://create.unity.com/2021-game-report)
+      - [Unity Blog / 2021 Gaming Report: Unity insights from 2020 and predicted trends for 2021](https://blog.unity.com/games/2021-gaming-report-unity-insights-from-2020-and-predicted-trends-for-2021)
+   - [The mobile gaming trends you need to know for 2022 and beyond](https://create.unity.com/mobile-gaming-trends-2022-e-book)
 
 # Godot
 
