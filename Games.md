@@ -11,3 +11,15 @@
 - Dwarf Fortress
    - DTF
       - [700.000 строк кода и 20 лет разработки Dwarf Fortress | Интервью Тарна Адамса](https://dtf.ru/gamedev/953228-700-000-strok-koda-i-20-let-razrabotki-dwarf-fortress-intervyu-tarna-adamsa)
+
+# Wikipedia
+
+- [Category:Video games](https://en.wikipedia.org/wiki/Category:Video_games)
+   - [Категория:Компьютерные игры](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%9A%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80%D0%BD%D1%8B%D0%B5_%D0%B8%D0%B3%D1%80%D1%8B)
+   - [Category:Video games by genre](https://en.wikipedia.org/wiki/Category:Video_games_by_genre)
+   - [Category:Video games by graphical style](https://en.wikipedia.org/wiki/Category:Video_games_by_graphical_style)
+   - [Категория:Компьютерные игры по алфавиту](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%9A%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80%D0%BD%D1%8B%D0%B5_%D0%B8%D0%B3%D1%80%D1%8B_%D0%BF%D0%BE_%D0%B0%D0%BB%D1%84%D0%B0%D0%B2%D0%B8%D1%82%D1%83)
+- [Category:Video games with textual graphics](https://en.wikipedia.org/wiki/Category:Video_games_with_textual_graphics)
+- [Category:Video games by development status](https://en.wikipedia.org/wiki/Category:Video_games_by_development_status)
+- [Category:Video games by country of developer](https://en.wikipedia.org/wiki/Category:Video_games_by_country_of_developer)
+- [Category:Video games developed in the United States](https://en.wikipedia.org/wiki/Category:Video_games_developed_in_the_United_States)
