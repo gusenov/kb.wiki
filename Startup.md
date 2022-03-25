@@ -4,6 +4,7 @@
 # Wikipedia
 
 - [Revenue model](https://en.wikipedia.org/wiki/Revenue_model)
+- [As a service](https://en.wikipedia.org/wiki/As_a_service)
 
 # Books
 
