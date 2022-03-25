@@ -216,6 +216,8 @@
 - YouTube
    - [XYZ / Как делают инди-игры: The Friends of Ringo Ishikawa и Arrest of a stone Buddha. Интервью с Yeo](https://youtu.be/iUK82r0mtEU)
 - **Game Balance** by *Ian Schreiber and Brenda Romero*
+- Wikipedia
+   - [Category:Video game terminology](https://en.wikipedia.org/wiki/Category:Video_game_terminology)
 
 ## Platformers
 
