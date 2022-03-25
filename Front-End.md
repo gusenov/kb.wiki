@@ -1,0 +1,2 @@
+- **Modern Front-end Architecture. Optimize Your Front-end Development with Components, Storybook, and Mise en Place Philosophy** by *Ryan Lanciaux*
+- [**Modern Front-End Development for Rails. Hotwire, Stimulus, Turbo, and React**](https://pragprog.com/titles/nrclient/modern-front-end-development-for-rails/) by *Noel Rappin* - 396 pages
