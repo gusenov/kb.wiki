@@ -15,6 +15,7 @@
 - [**flex & bison** by *John Levine*](https://www.oreilly.com/library/view/flex-bison/9780596805418/)
 - [**Language Implementation Patterns: Create Your Own Domain-Specific and General Programming Languages** by *Terence Parr*](https://pragprog.com/titles/tpdsl/language-implementation-patterns/)
 - **LLVM Techniques, Tips, and Best Practices Clang and Middle-End Libraries. Design powerful and reliable compilers using the latest libraries and tools from LLVM** by *Min-Yih Hsu*
+- [**The Definitive ANTLR 4 Reference**](https://pragprog.com/titles/tpantlr2/the-definitive-antlr-4-reference/) by *Terence Parr* - 328 pages
 
 # Community
 
