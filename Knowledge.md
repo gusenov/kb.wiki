@@ -14,6 +14,10 @@
 
 - [Ontologies with Python](https://www.apress.com/gp/book/9781484265512)
 
+# GitHub
+
+- [zadam/trilium: Build your personal knowledge base with Trilium Notes](https://github.com/zadam/trilium)
+
 # Коллекции
 
 - https://vk.com/knowledge_engineering
