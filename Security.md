@@ -1,3 +1,4 @@
+- [**PGP & GPG: Email for the Practical Paranoid**](https://books.google.kz/books?id=wTx_xj12ZzsC) by *Michael Lucas* - 216 pages
 - **Black Hat Python. Python Programming for Hackers and Pentesters** by *Justin Seitz*
 - **Antivirus Bypass Techniques. Learn practical techniques and tactics to combat, bypass, and evade antivirus software** by *Nir Yehoshua, Uriel Kosayev*
 
