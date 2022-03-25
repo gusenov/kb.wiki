@@ -1,7 +1,7 @@
-- [[Object-oriented|OO]]
-- [[Metaprogramming|Metaprogramming]]
-
-# Functional
-
-- **Becoming Functional** by *Joshua Backfield*
-- **Functional Thinking** by *Neal Ford*
+- Императивная
+    - [[Объектно-ориентированная парадигма|OO]]
+- [[Декларативная|Declarative]]
+    - [[Функциональная|Functional]]
+- [[Метапрограммирование|Metaprogramming]]
+    - Языково-ориентированная
+        - [[Предметно-ориентированная|DSL]]
