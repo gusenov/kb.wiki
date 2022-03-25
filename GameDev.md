@@ -31,7 +31,9 @@
 - **Game Anim. Video Game Animation Explained** by *Jonathan Cooper*
 - [#анимация — подборка статей на DTF](https://dtf.ru/tag/%D0%B0%D0%BD%D0%B8%D0%BC%D0%B0%D1%86%D0%B8%D1%8F)
 
-# C++
+# Languages
+
+## C++
 
 - YouTube
    - [CppCon 2020 / Become A Game Developer In 5 Minutes Or Less](https://youtu.be/H4N8xYue_3Q)
@@ -43,9 +45,15 @@
    - [How to support network robustness by handling loss, delay, congestion, and unexpected inputs](https://cs61.seas.harvard.edu/site/2019/NetworkPong/)
 - [github.com/Caerind/AwesomeCppGameDev](https://github.com/Caerind/AwesomeCppGameDev)
 
-# JavaScript
+## JavaScript
 
 - **Making Games with JavaScript** by *Christopher Pitt*
+
+## GDL
+
+- Wikipedia
+   - [Game Description Language](https://en.wikipedia.org/wiki/Game_Description_Language)
+- [ggp.stanford.edu/ggp/notes/gdl.html](http://ggp.stanford.edu/ggp/notes/gdl.html)
 
 # Math
 
