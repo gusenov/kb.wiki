@@ -7,6 +7,8 @@
 - **Beginning PBR Texturing. Learn Physically Based Rendering with Allegorithmic’s Substance Painter** by *Abhishek Kumar*
 - **Raspberry Pi GPU Audio Video Programming** by *Jan Newmarch*
 - [**Computer Graphics from Scratch. A Programmer's Introduction to 3D Rendering** by *Gabriel Gambetta*](https://gabrielgambetta.com/computer-graphics-from-scratch/index.html)
+- [Declarative 3D for the Web Architecture Community Group](https://www.w3.org/community/declarative3d/)
+   - [Why use Declarative 3D](https://www.w3.org/community/declarative3d/wiki/Why_use_Declarative_3D)
 
 # Wikipedia
 
