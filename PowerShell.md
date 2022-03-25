@@ -1,0 +1,1 @@
+- [**PowerShell Fast Track. Hacks for Non-Coders**](https://link.springer.com/book/10.1007/978-1-4842-7759-1#about) by *Vikas Sukhija* (2022) - 136 pages

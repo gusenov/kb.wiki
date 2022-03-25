@@ -34,6 +34,7 @@
       - PL/SQL
       - Transact-SQL
    - Bourne shell
+   - [[PowerShell|PowerShell]]
    - [[Haskell|Haskell]]
    - Lisp
       - Clojure
