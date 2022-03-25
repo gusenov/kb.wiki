@@ -8,6 +8,10 @@
 - **Raspberry Pi GPU Audio Video Programming** by *Jan Newmarch*
 - [**Computer Graphics from Scratch. A Programmer's Introduction to 3D Rendering** by *Gabriel Gambetta*](https://gabrielgambetta.com/computer-graphics-from-scratch/index.html)
 
+# Wikipedia
+
+- [Scene description language](https://en.wikipedia.org/wiki/Scene_description_language)
+
 # Blender
 
 - **The Blender Python API: Precision 3D Modeling and Add-on Development** by *Chris Conlan*
