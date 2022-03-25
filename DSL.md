@@ -1,0 +1,38 @@
+- [MPS: The Domain-Specific Language Creator by JetBrains](https://www.jetbrains.com/mps/)
+- [Eclipse Modeling Project](https://www.eclipse.org/modeling/)
+
+# Wikipedia
+
+- [Category:Language workbench](https://en.wikipedia.org/wiki/Category:Language_workbench)
+
+# Books
+
+- [**Practical Scala DSLs. Real-World Applications Using Domain Specific Languages**](https://link.springer.com/book/10.1007/978-1-4842-3036-7#about) by *Pierluigi Riti* - 226 pages
+- [**DSLs in Action**](https://www.manning.com/books/dsls-in-action) by *Debasish Ghosh* - 376 pages
+- [**Programming DSLs in Kotlin. Design Expressive and Robust Special Purpose Code**](https://pragprog.com/titles/vsdsl/programming-dsls-in-kotlin/) by *Venkat Subramaniam* - 74 pages
+- [**Software Language Engineering: Creating Domain-specific Languages Using Metamodels**](https://books.google.kz/books/about/Software_Language_Engineering.html?id=q6RgmAEACAAJ) by *Anneke G. Kleppe* - 207 pages
+- [**Domain Specific Languages**](https://martinfowler.com/books/dsl.html) by *Martin Fowler, with Rebecca Parsons* - 640 pages
+- [**DSL Engineering**](http://dslbook.org/) by *Markus Voelter* - 558 pages
+- [**Domain-Specific Languages in Practice (with JetBrains MPS)**](https://link.springer.com/book/10.1007/978-3-030-73758-0#about) by *Antonio Bucchiarone, Antonio Cicchetti, Federico Ciccozzi, Alfonso Pierantonio* - 336 pages
+- [**DSLs in Boo. Domain Specific Languages in .NET**](https://www.manning.com/books/dsls-in-boo) by *Oren Eini writing as Ayende Rahien* - 352 pages
+- [**The Definitive ANTLR Reference. Building Domain-Specific Languages**](https://pragprog.com/titles/tpantlr/the-definitive-antlr-reference/) by *by Terence Parr* - 384 pages
+- [**Groovy for Domain-Specific Languages. Extend and enhance your Java applications with Domain-Specific Languages in Groovy**](https://www.packtpub.com/product/groovy-for-domain-specific-languages/9781847196903) by *Fergal Dearle* - 312 pages
+- [**ECLIPSE MODELING PROJECT. A Domain-Specific Language Toolkit**](https://www.pearson.com/us/higher-education/program/Gronback-Eclipse-Modeling-Project-A-Domain-Specific-Language-DSL-Toolkit/PGM99966.html) by *Richard C. Gronback* - 736 pages
+- [**Domain-Specific Languages in R. Advanced Statistical Programming**](https://link.springer.com/book/10.1007/978-1-4842-3588-1#about) by *Thomas Mailund* - 257 pages
+- [**Domain-Specific Development with Visual Studio DSL Tools**](https://www.pearson.com/store/p/domain-specific-development-with-visual-studio-dsl-tools/P100001349078/9780321398208) by *Steve Cook, Gareth Jones, Stuart Kent, Alan Cameron Wills*
+
+# Microsoft
+
+- [Microsoft Docs](https://docs.microsoft.com)
+   - [Visual Studio product family documentation](https://docs.microsoft.com/en-us/visualstudio/)
+      - [Visual Studio documentation](https://docs.microsoft.com/en-us/visualstudio/windows/)
+         - [Visual Studio IDE documentation](https://docs.microsoft.com/en-us/visualstudio/ide/)
+            - [Modeling Architecture](https://docs.microsoft.com/en-us/visualstudio/modeling/)
+               - [Analyze and model your architecture](https://docs.microsoft.com/en-us/visualstudio/modeling/analyze-and-model-your-architecture)
+               - Code maps and dependency diagrams
+                  - [Visualize code](https://docs.microsoft.com/en-us/visualstudio/modeling/visualize-code)
+               - [Modeling SDK for Visual Studio - Domain-Specific Languages](https://docs.microsoft.com/en-us/visualstudio/modeling/modeling-sdk-for-visual-studio-domain-specific-languages)
+                  - Work with Domain-Specific Language Solutions
+                     - [About Domain-Specific Languages](https://docs.microsoft.com/en-us/visualstudio/modeling/about-domain-specific-languages)
+                     - [Overview of Domain-Specific Language Tools](https://docs.microsoft.com/en-us/visualstudio/modeling/overview-of-domain-specific-language-tools)
+               - [Code Generation and T4 Text Templates](https://docs.microsoft.com/en-us/visualstudio/modeling/code-generation-and-t4-text-templates)
