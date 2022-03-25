@@ -51,6 +51,28 @@
 - [LLVM Coding Standards](https://llvm.org/docs/CodingStandards.html)
 - [GCC Coding Conventions](https://gcc.gnu.org/codingconventions.html)
 
+# Qt
+
+- [Qt Wiki](https://wiki.qt.io/Main)
+   - [Category:Develop](https://wiki.qt.io/Category:Develop)
+      - [Category:Developing Qt](https://wiki.qt.io/Category:Developing_Qt)         
+         - [Category:Developing Qt::Process](https://wiki.qt.io/Category:Developing_Qt::Process)
+            - [Category:Developing Qt::Guidelines](https://wiki.qt.io/Category:Developing_Qt::Guidelines)
+   - [Qt Coding Style](https://wiki.qt.io/Qt_Coding_Style)
+   - [Coding Conventions](https://wiki.qt.io/Coding_Conventions)
+   - [Qt Contribution Guidelines](https://wiki.qt.io/Qt_Contribution_Guidelines)
+   - [UI Text Conventions](https://wiki.qt.io/UI_Text_Conventions)
+   - [API Design Principles](https://wiki.qt.io/API_Design_Principles)
+- [QML Coding Conventions](https://doc.qt.io/qt-6/qml-codingconventions.html)
+- [Qt Creator Coding Rules](https://doc-snapshots.qt.io/qtcreator-extending/coding-style.html)
+
+# KDE
+
+- [KDE Community Wiki](https://community.kde.org/Main_Page)
+   - [Policies](https://community.kde.org/Policies)
+      - [Library Code Policy](https://community.kde.org/Policies/Library_Code_Policy)
+      - [Frameworks Coding Style](https://community.kde.org/Policies/Frameworks_Coding_Style)
+
 # SQL
 
 - [Naming Queries](https://wiki.c2.com/?NamingQueries)
