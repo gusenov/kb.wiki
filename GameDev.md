@@ -134,7 +134,9 @@
 - [Data-Oriented Design](https://www.dataorienteddesign.com/site.php)
 - [Wikipedia / AoS and SoA](https://en.wikipedia.org/wiki/AoS_and_SoA)
 
-# Unreal Engine
+# Game engine
+
+## Unreal Engine
 
 - **Beginning Unreal Engine 4 Blueprints Visual Scripting. Using C++: From Beginner to Pro** by *Satheesh Pv*
 - [Tom Looman](https://www.tomlooman.com/)
@@ -142,7 +144,7 @@
       - [Unreal Engine / Developing a C++ Gameplay Framework with Tom Looman](https://www.youtube.com/watch?v=YKhcN8NkIYY)
    - [GitHub](https://github.com/tomlooman)
 
-# Unity
+## Unity
 
 - [Unity Learn platform / Courses & tutorials in game design, VR, AR, & Real-time 3D](https://learn.unity.com)
 - [Unity Game Development Succinctly](https://www.syncfusion.com/ebooks/unity_game_development_succinctly)
@@ -159,17 +161,40 @@
       - [Unity Blog / 2021 Gaming Report: Unity insights from 2020 and predicted trends for 2021](https://blog.unity.com/games/2021-gaming-report-unity-insights-from-2020-and-predicted-trends-for-2021)
    - [The mobile gaming trends you need to know for 2022 and beyond](https://create.unity.com/mobile-gaming-trends-2022-e-book)
 
-# Godot
+## Godot
 
 - [«Всё есть сцена»](https://twitter.com/TimSweeneyEpic/status/545695228922183681)
 
-# Roblox
+## Roblox
 
 - **Coding Roblox Games Made Easy. The ultimate guide to creating games with Roblox Studio and Lua programming** by *Zander Brumbaugh*
 
-# Amazon Lumberyard
+## Amazon Lumberyard
 
 - [Lumberyard C++ API Reference](https://docs.aws.amazon.com/lumberyard/latest/apireference/)
+
+## Autodesk
+
+- [Autodesk](https://www.autodesk.com/)
+   - [Industry Solutions](https://www.autodesk.com/industry)
+      - [Video Game Design & Development](https://www.autodesk.com/industry/media-entertainment/game-design-and-development)
+   - [github.com/AutodeskGame](https://github.com/AutodeskGame)
+   - [The Autodesk Gamedev portal](http://gamedev.autodesk.com/)
+   - [Products](https://www.autodesk.com/products)
+      - [Gameware](https://web.archive.org/web/20131004232407/http://gameware.autodesk.com/)
+         - [Scaleform](https://www.autodesk.com/products/scaleform)
+            - [Features](https://www.autodesk.com/products/scaleform/features/all)
+            - [Help](https://help.autodesk.com/view/SCLFRM/ENU/)
+         - Beast
+            - [Help](https://help.autodesk.com/view/BEAST/2015/ENU/)
+         - HumanIK
+            - [Autodesk Knowledge Network / Maya 2020 / HumanIK](https://knowledge.autodesk.com/support/maya/learn-explore/caas/CloudHelp/cloudhelp/2020/ENU/Maya-CharacterAnimation/files/GUID-EDBDA3DB-4715-40EF-9ADF-412F78BFF98E-htm.html)
+         - Navigation
+            - [Help](https://help.autodesk.com/view/GWNAV/2016/ENU/)
+         - FBX
+            - [Help](https://help.autodesk.com/view/FBX/2020/ENU/)
+      - [Stingray](https://www.autodesk.com/products/stingray)
+         - [Help](https://help.autodesk.com/view/Stingray/ENU/)
 
 # Roadmap
 
