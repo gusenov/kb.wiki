@@ -34,7 +34,7 @@
       - PL/SQL
       - Transact-SQL
    - Bourne shell
-   - Haskell
+   - [[Haskell|Haskell]]
    - Lisp
       - Clojure
    - OCaml
