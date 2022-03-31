@@ -1,0 +1,1 @@
+- [**WebAssembly for Cloud. A Basic Guide for Wasm-Based Cloud Apps**](https://www.oreilly.com/library/view/webassembly-for-cloud/9781484274965/) by *Shashank Mohan Jain* - 180 pages
