@@ -17,3 +17,7 @@
 # Django
 
 - **Decoupled Django: Understand and Build Decoupled Django Architectures for JavaScript Front-ends** by *Valentino Gagliardi*
+
+# Test
+
+- [**Python Unit Test Automation. Automate, Organize, and Execute Unit Tests in Python**](https://link.springer.com/book/10.1007/978-1-4842-7854-3#about) by *Ashwin Pajankar* - 209 pages
