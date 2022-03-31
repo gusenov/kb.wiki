@@ -77,6 +77,7 @@
 - **Game Audio Programming 2. Principles and Practices** edited by *Guy Somberg*
 - **Game Audio Programming 3. Principles and Practices** edited by *Guy Somberg*
 - **Linux Sound Programming** by *Jan Newmarch*
+- [**Game Audio Implementation. A Practical Guide Using the Unreal Engine**](http://www.gameaudioimplementation.com/) by *Richard Stevens and Dave Raybould* - 486 pages
 
 # Game Engine
 
