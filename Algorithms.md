@@ -4,6 +4,7 @@
 
 - **grokking algorithms. An illustrated guide for programmers and other curious people** by *Aditya Y. Bhargava*
 - **Dive Into Algorithms. A Pythonic Adventure for the Intrepid Beginner** by *Bradford Tuckfield*
+- [**Nature-Inspired Optimization Algorithms with Java. A Look at Optimization Techniques**](https://link.springer.com/book/10.1007/978-1-4842-7401-9#about) by *Shashank Jain* - 175 pages
 
 # Courses
 
