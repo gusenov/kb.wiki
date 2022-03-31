@@ -6,3 +6,7 @@
                - [Spread syntax (...)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax)
                - [async function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function)
                - [try...catch](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/try...catch)
+
+# Test
+
+- [**Testing JavaScript Applications**](https://www.manning.com/books/testing-javascript-applications) by *Lucas da Costa* - 512 pages
