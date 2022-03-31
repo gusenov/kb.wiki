@@ -42,6 +42,7 @@
 
 - **Visualizing Mathematics with 3D Printing** by *HENRY SEGERMAN*
 - **Visualizing quaternions** by *ANDREW J. HANSON*
+- [**Mathematical Optimization and Economic Analysis**](https://link.springer.com/book/10.1007/978-0-387-89552-9) by *Mikulás Luptácik* - 294 pages
 
 ## Математический анализ
 
