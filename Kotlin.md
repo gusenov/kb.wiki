@@ -1,0 +1,1 @@
+- [**Simplifying Application Development with Kotlin Multiplatform Mobile. Write robust native applications for iOS and Android efficiently**](https://www.packtpub.com/product/simplifying-application-development-with-kotlin-multiplatform-mobile/9781801812580) by *Róbert Nagy* - 184 pages
