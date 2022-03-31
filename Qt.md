@@ -3,6 +3,15 @@
    - [Build Apps](https://felgo.com/doc/apps/)
       - [Model and View Separation](https://felgo.com/doc/apps-howto-model-view-separation/)
 
+# QML
+
+- KDAB
+   - QML Engine Internals
+      - [Part 1: QML File Loading](https://www.kdab.com/qml-engine-internals-part-1-qml-file-loading/)
+      - [Part 2: Bindings](https://www.kdab.com/qml-engine-internals-part-2-bindings/)
+      - [Part 3: Binding Types](https://www.kdab.com/qml-engine-internals-part-3-binding-types/)
+      - [Part 4: Custom Parsers](https://www.kdab.com/qml-engine-internals-part-4-custom-parsers/)
+
 # News
 
 - [Qt Blog](https://www.qt.io/blog)
