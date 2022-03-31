@@ -19,7 +19,7 @@
    - [[Java|Java]]
       - Groovy
       - Scala
-      - Kotlin
+      - [[Kotlin|Kotlin]]
    - [[C#|C Sharp]]
    - [[Python|Python]]
    - [[JavaScript|JavaScript]]
