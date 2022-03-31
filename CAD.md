@@ -1,0 +1,1 @@
+- [**PROGRAMMING WITH OPENSCAD. A Beginner’s Guide to Coding 3D-Printable Objects**](https://nostarch.com/programmingopenscad) by *Justin Gohde and Marius Kintel* - 206 pages
