@@ -1,3 +1,5 @@
+- [**Language Server Protocol and Implementation. Supporting Language-Smart Editing and Programming Tools**](https://link.springer.com/book/10.1007/978-1-4842-7792-8#about) by *Nadeeshaan Gunasinghe, Nipuna Marcus* - 239 pages
+
 # Visual Studio Code
 
 - **Developing Multi-Platform Apps with Visual Studio Code** by *Ovais Mehboob Ahmed Khan , Khusro Habib*
