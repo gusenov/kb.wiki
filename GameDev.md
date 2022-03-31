@@ -118,6 +118,8 @@
       - [Development and Deployment of Multiplayer Online Games, Vol. I: GDD, Authoritative Servers, Communications (Development and Deployment of Multiplayer Games)](https://www.amazon.com/gp/product/3903213063/ref=dbs_a_def_rwt_hsch_vapi_taft_p1_i0)
       - [Development and Deployment of Multiplayer Online Games, Vol. II: DIY, (Re)Actors, Client Arch., Unity/UE4/ Lumberyard/Urho3D](https://www.amazon.com/gp/product/3903213160/ref=dbs_a_def_rwt_hsch_vapi_taft_p1_i1)
 - **Let’s Build a Multiplayer Phaser Game with TypeScript, Socket.IO, and Phaser** by *Oscar Lodriguez*
+- [**Unity Multiplayer Games. Build engaging, fully functional, multiplayer games with Unity engine**](https://www.packtpub.com/product/unity-multiplayer-games/9781849692328) by *Alan R. Stagner* - 242 pages
+- [**Building Multiplayer Games in Unity. Using Mirror Networking**](https://link.springer.com/book/10.1007/978-1-4842-7474-3#about) by *Dylan Engelbrecht* - 235 pages
 
 # Security
 
@@ -149,7 +151,6 @@
 
 - [Unity Learn platform / Courses & tutorials in game design, VR, AR, & Real-time 3D](https://learn.unity.com)
 - [Unity Game Development Succinctly](https://www.syncfusion.com/ebooks/unity_game_development_succinctly)
-- **Unity Multiplayer Games. Build engaging, fully functional, multiplayer games with Unity engine** by *Alan R. Stagner*
 - **Game Development Patterns with Unity 2021. Explore practical game development using software design patterns and best practices in Unity and C#** by *David Baron*
 - The Unity Shaders Bible
    - [Twitter (@ushadersbible)](https://twitter.com/ushadersbible)
