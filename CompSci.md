@@ -1,3 +1,6 @@
+- [ACM Digital Library](https://dl.acm.org/)
+   - [Computing Classification System](https://dl.acm.org/ccs)
+
 # Wikipedia
 
 - [List of unsolved problems in computer science](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_computer_science)
