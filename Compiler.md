@@ -18,6 +18,15 @@
 - [**The Definitive ANTLR 4 Reference**](https://pragprog.com/titles/tpantlr2/the-definitive-antlr-4-reference/) by *Terence Parr* - 328 pages
 - [**Build Your Own Programming Language. A programmer's guide to designing compilers, interpreters, and DSLs for solving modern computing problems**](https://www.packtpub.com/product/build-your-own-programming-language/9781800204805) by *Clinton L. Jeffery* - 494 pages
 
+# Courses
+
+- [Udacity / Intro to Computer Science](https://classroom.udacity.com/courses/cs101)
+  - [Lesson 1. How Get Started](https://classroom.udacity.com/courses/cs101/lessons/48299949/concepts/last-viewed)
+    - [10. Grammar](https://classroom.udacity.com/courses/cs101/lessons/48299949/concepts/487192400923)
+    - [11. Backus Naur Form](https://classroom.udacity.com/courses/cs101/lessons/48299949/concepts/487134810923)
+    - [12. Backus Naur Quiz ](https://classroom.udacity.com/courses/cs101/lessons/48299949/concepts/483118380923)
+    - [13. Python Expressions](https://classroom.udacity.com/courses/cs101/lessons/48299949/concepts/487043110923)
+
 # Community
 
 - [Хабр / Компиляторы](https://habr.com/ru/hub/compilers/)
