@@ -3,6 +3,7 @@
 
 # Wikipedia
 
+- [Domain-specific modeling](https://en.wikipedia.org/wiki/Domain-specific_modeling)
 - [Category:Language workbench](https://en.wikipedia.org/wiki/Category:Language_workbench)
 
 # Books
