@@ -260,6 +260,7 @@
    - [YouTube](https://www.youtube.com/channel/UC0JB7TSe49lg56u6qH8y_MQ)
    - [GDC Vault](https://gdcvault.com/)
 - [DevGAMM](https://devgamm.com/ru/)
+- [Google for Games Developer Summit](https://gamedevsummit.withgoogle.com/)
 
 # Magazine
 
