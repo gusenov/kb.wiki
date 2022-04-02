@@ -1,3 +1,4 @@
+- [martinfowler.com/bliki/DomainSpecificLanguage.html](https://www.martinfowler.com/bliki/DomainSpecificLanguage.html)
 - [MPS: The Domain-Specific Language Creator by JetBrains](https://www.jetbrains.com/mps/)
 - [Eclipse Modeling Project](https://www.eclipse.org/modeling/)
 
