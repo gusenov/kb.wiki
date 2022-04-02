@@ -1,0 +1,1 @@
+- [**React: Up & Running. Building Web Applications**](https://www.oreilly.com/library/view/react-up/9781492051459/) by *Stoyan Stefanov* - 222 pages
