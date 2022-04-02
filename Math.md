@@ -6,6 +6,11 @@
 - [Математические этюды](https://etudes.ru/)
 - [Cymath](https://www.cymath.com/)
 
+# Linear algebra
+
+- Wikipedia
+   - [Template:Linear algebra](https://en.wikipedia.org/wiki/Template:Linear_algebra)
+
 # Wikipedia
 
 - [List of unsolved problems in mathematics](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics)
