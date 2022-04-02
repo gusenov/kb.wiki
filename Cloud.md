@@ -7,6 +7,7 @@
    - [Packt's collection of AWS certification guides](https://www.packtpub.com/eu/tech/aws?released=Available&concept=IT%20Certification)
    - Search
       - [AWS Certified](https://www.packtpub.com/catalogsearch/result/?q=AWS%20Certified)
+- [**Serverless Architectures on AWS**](https://www.manning.com/books/serverless-architectures-on-aws-second-edition) by *PETER SBARSKI, YAN CUI, AJAY NAIR* - 256 pages
 
 # Google
 
