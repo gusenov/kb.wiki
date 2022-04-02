@@ -137,6 +137,13 @@
 - [Data-Oriented Design](https://www.dataorienteddesign.com/site.php)
 - [Wikipedia / AoS and SoA](https://en.wikipedia.org/wiki/AoS_and_SoA)
 
+# OS
+
+## Android
+
+- [Android Developers](https://developer.android.com/)
+   - [Build games for Android](https://developer.android.com/games/)
+
 # Game engine
 
 ## Unreal Engine
