@@ -1,0 +1,1 @@
+- [**Wireshark Fundamentals. A Network Engineer’s Handbook to Analyzing Network Traffic**](https://link.springer.com/book/10.1007/978-1-4842-8002-7) by *Vinit Jain* - 257 pages
