@@ -2,6 +2,7 @@
 - [Felgo Documentation](https://felgo.com/doc/)
    - [Build Apps](https://felgo.com/doc/apps/)
       - [Model and View Separation](https://felgo.com/doc/apps-howto-model-view-separation/)
+- [GammaRay is a tool to poke around in a Qt-application and also to manipulate the application to some extent](https://github.com/KDAB/GammaRay)
 
 # QML
 
