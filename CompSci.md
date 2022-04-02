@@ -1,3 +1,4 @@
+- [Информатика-21. Научно-образовательный проект](https://informatika-21.ru/)
 - [ACM Digital Library](https://dl.acm.org/)
    - [Computing Classification System](https://dl.acm.org/ccs)
 
