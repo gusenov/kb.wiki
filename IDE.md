@@ -1,3 +1,6 @@
+#  Visual Studio
+
+- [Visual C++ project model](https://pvs-studio.com/en/blog/posts/0173/)
 
 # Visual Studio Code
 
