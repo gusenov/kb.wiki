@@ -1,0 +1,1 @@
+- [**Cloud-Native Microservices with Apache Pulsar. Build Distributed Messaging Microservices**](https://link.springer.com/book/10.1007/978-1-4842-7839-0#about) by *Rahul Sharma, Mohammad Atyab* - 205 pages
