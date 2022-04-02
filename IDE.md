@@ -1,7 +1,10 @@
-- [**Language Server Protocol and Implementation. Supporting Language-Smart Editing and Programming Tools**](https://link.springer.com/book/10.1007/978-1-4842-7792-8#about) by *Nadeeshaan Gunasinghe, Nipuna Marcus* - 239 pages
 
 # Visual Studio Code
 
+- Language Server Protocol
+   - [Wikipedia / Language Server Protocol](https://en.wikipedia.org/wiki/Language_Server_Protocol)
+   - [Official page for Language Server Protocol](https://microsoft.github.io/language-server-protocol/)
+   - [**Language Server Protocol and Implementation. Supporting Language-Smart Editing and Programming Tools**](https://link.springer.com/book/10.1007/978-1-4842-7792-8#about) by *Nadeeshaan Gunasinghe, Nipuna Marcus* - 239 pages
 - **Developing Multi-Platform Apps with Visual Studio Code** by *Ovais Mehboob Ahmed Khan , Khusro Habib*
 - Keyboard shortcuts
    - [for Windows](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf)
