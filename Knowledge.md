@@ -3,6 +3,14 @@
    - [Developers spend most of their time figuring the system out](https://lepiter.io/feenk/developers-spend-most-of-their-time-figuri-9q25taswlbzjc5rsufndeu0py/)
    - [Glamorous Toolkit is a knowledge management system](https://gtoolkit.com/)
 
+# Wikipedia
+
+- [Эпистемология](https://ru.wikipedia.org/wiki/%D0%AD%D0%BF%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F)
+
+# Wiktionary
+
+- [гносеология](https://ru.wiktionary.org/wiki/%D0%B3%D0%BD%D0%BE%D1%81%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F)
+
 # [MediaWiki](https://www.mediawiki.org/wiki/MediaWiki)
 
 - **MediaWiki Administrators' Tutorial Guide** by *Mizanur Rahman*
