@@ -5,6 +5,7 @@
    - [1С:Урок](https://urok.1c.ru/)
 - [Математические этюды](https://etudes.ru/)
 - [Cymath](https://www.cymath.com/)
+- [Думай как математик. Как решать любые проблемы быстрее и эффективнее](https://alpinabook.ru/catalog/book-dumay-kak-matematik/) (Барбара Оакли) - 288 стр.
 
 # Linear algebra
 

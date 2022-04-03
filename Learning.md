@@ -2,6 +2,7 @@
 - [Национальный Открытый Университет "ИНТУИТ"](https://intuit.ru/)
    - [Профессиональная переподготовка](https://intuit.ru/studies/professional_retraining/)
 - [Coursera](https://ru.coursera.org/)
+   - [Learning How to Learn: Powerful mental tools to help you master tough subjects](https://www.coursera.org/learn/learning-how-to-learn)
 - [Khan Academy](https://www.khanacademy.org/)
 - [Saylor Academy](https://learn.saylor.org/)
 - [Udacity](https://www.udacity.com/)
