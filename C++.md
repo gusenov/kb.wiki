@@ -17,6 +17,7 @@
 - The Core C++ User Group
    - [GitHub](https://github.com/CoreCppIL)
       - [Presentations and Materials](https://corecppil.github.io/Meetups/)
+- [Lessons learned about how to make a header-file library](https://github.com/nothings/stb/blob/master/docs/stb_howto.txt)
 
 # C++ Standard Library
 
