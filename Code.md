@@ -36,6 +36,8 @@
    - Map
       - [How to name a HashMap in Java?](https://stackoverflow.com/questions/6659455/how-to-name-a-hashmap-in-java)
       - [How should I name a java.util.Map?](https://stackoverflow.com/questions/2253453/how-should-i-name-a-java-util-map)
+   - Templates
+      - [Naming conventions for template types?](https://stackoverflow.com/questions/692752/naming-conventions-for-template-types)
 
 ## Messages
 
