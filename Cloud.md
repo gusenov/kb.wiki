@@ -26,3 +26,8 @@
 # Yandex
 
 - [Yandex.Cloud / Документация](https://cloud.yandex.ru/docs)
+
+# Alibaba
+
+- [Alibaba Cloud: Cloud Computing Services](https://www.alibabacloud.com/)
+   - [Object Storage Service](https://www.alibabacloud.com/help/en/object-storage-service)
