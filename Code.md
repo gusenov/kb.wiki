@@ -85,6 +85,10 @@
       - Framework Design Guidelines
          - [Naming Guidelines](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/naming-guidelines)
 
+# Git
+
+- [Quora / What are the best alternatives for the Git 'master' branch?](https://www.quora.com/What-are-the-best-alternatives-for-the-Git-master-branch)
+
 # Q&A
 
 - [Code Review Stack Exchange](https://codereview.stackexchange.com/)
