@@ -5,6 +5,8 @@
 
 # Code generation
 
+- AI
+   - [O’Reilly / The Quality of Auto-Generated Code](https://www.oreilly.com/radar/the-quality-of-auto-generated-code/)
 - [Code Generation Isa Design Smell](https://wiki.c2.com/?CodeGenerationIsaDesignSmell)
 - Wikipedia
    - [Comparison of code generation tools](https://en.wikipedia.org/wiki/Comparison_of_code_generation_tools)
