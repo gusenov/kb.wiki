@@ -34,6 +34,28 @@
       - [How to name a HashMap in Java?](https://stackoverflow.com/questions/6659455/how-to-name-a-hashmap-in-java)
       - [How should I name a java.util.Map?](https://stackoverflow.com/questions/2253453/how-should-i-name-a-java-util-map)
 
+## Messages
+
+- [Message Naming Conventions](https://jimmybogard.com/message-naming-conventions/)
+   - Message
+      - Commands are an instruction, telling a system to "do something". Commands can be validated, approved/rejected, processed, replied.
+         - ```<Present-tense verb><Subject>```
+            - ```GiveBeer```
+               - ```GiveBeerResult``` - Commands can also have a response, or a reply, which is logically coupled to the command itself.
+               - ```GiveBeerResponse```
+               - ```GiveBeerReply```
+         - ```<Subject><Present-tense verb>``` - This style is useful when our systems are subject first similar to controller actions.
+            - ```BeerGive```
+         - ```<CommandName>Command``` - For scanning/serialization purposes (identify all messages as named "*Command")
+            - ```GiveBeerCommand```
+      - Events on the other hand reflect an immutable fact. We can't approve/reject events in the past.
+         - ```<Subject><Past-tense verb>``` - In english, it's more natural to have the verb second after the subject for past-tense, direct opposite of our commands.
+            - ```BeerPoured```
+         - ```<Past-tense verb><Subject>``` - a bit more awkward than the reversed Command style
+            - ```PouredBeer```
+         - ```<EventName>Event``` - can help metadata-driven systems easily identify the events in a system
+            - ```BeerPouredEvent```
+
 ## CQRS
 
 - [Stack Overflow / CQRS Naming Conventions](https://stackoverflow.com/questions/7025160/cqrs-naming-conventions)
