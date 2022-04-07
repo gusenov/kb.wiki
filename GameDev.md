@@ -79,6 +79,14 @@
 - **Linux Sound Programming** by *Jan Newmarch*
 - [**Game Audio Implementation. A Practical Guide Using the Unreal Engine**](http://www.gameaudioimplementation.com/) by *Richard Stevens and Dave Raybould* - 486 pages
 
+# GUI
+
+- UI интерфейсы из игр
+   - [Game UI Database](https://gameuidatabase.com)
+   - [Interface In Game](https://interfaceingame.com/)
+- [Dear ImGui — GUI-фреймворк на C++ с открытым исходным кодом, используемый при разработке многих игр и приложений, чаще всего при создании инструментов инструментов.](https://github.com/ocornut/imgui)
+   - [Треды, где люди делятся UI](https://github.com/ocornut/imgui/labels/gallery)
+
 # Game Engine
 
 - [FH Vorarlberg / Game Engine Architecture](https://web.archive.org/web/20210317155705/https://homepages.fhv.at/thjo/lecturenotes/sysarch/game-engine-architecture.html)
