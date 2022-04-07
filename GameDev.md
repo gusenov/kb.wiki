@@ -145,6 +145,10 @@
 - [Android Developers](https://developer.android.com/)
    - [Build games for Android](https://developer.android.com/games/)
 
+# Web
+
+- [MDN / Game development](https://developer.mozilla.org/en-US/docs/Games)
+
 # Game engine
 
 ## Unreal Engine
