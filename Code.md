@@ -38,6 +38,9 @@
       - [How should I name a java.util.Map?](https://stackoverflow.com/questions/2253453/how-should-i-name-a-java-util-map)
    - Method
       - [Design Pattern to replace a method with many parameters](https://stackoverflow.com/questions/21376055/design-pattern-to-replace-a-method-with-many-parameters)
+      - [How to name a method which may or may not perform an action depending on a condition?](https://softwareengineering.stackexchange.com/questions/365310/how-to-name-a-method-which-may-or-may-not-perform-an-action-depending-on-a-condi)
+         - ```performActionIfNeeded``` - a method that will cleverly figure out whether an action is needed and only perform it in that case
+         - ```performActionIfWanted``` - a method that will cleverly figure out that you want to perform an action and only perform it in that case
    - Templates
       - [Naming conventions for template types?](https://stackoverflow.com/questions/692752/naming-conventions-for-template-types)
 
