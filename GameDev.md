@@ -324,3 +324,7 @@
    - [Video game monetization](https://en.wikipedia.org/wiki/Video_game_monetization)
    - [Category:Video games by monetization approach](https://en.wikipedia.org/wiki/Category:Video_games_by_monetization_approach)
    - [Category:Virtual economies](https://en.wikipedia.org/wiki/Category:Virtual_economies)
+
+# Open Source
+
+- [Electronic Arts Inc. is pleased to make available open source code ("Source Code") utilized in our products](https://gpl.ea.com/)
