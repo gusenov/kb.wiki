@@ -10,9 +10,12 @@
 - [Declarative 3D for the Web Architecture Community Group](https://www.w3.org/community/declarative3d/)
    - [Why use Declarative 3D](https://www.w3.org/community/declarative3d/wiki/Why_use_Declarative_3D)
 
-# Wikipedia
+# Scene
 
-- [Scene description language](https://en.wikipedia.org/wiki/Scene_description_language)
+- Wikipedia
+   - [Scene description language](https://en.wikipedia.org/wiki/Scene_description_language)
+- GitHub
+   - [Alembic is an open framework for storing and sharing scene data that includes a C++ library, a file format, and client plugins and applications.](https://github.com/alembic/alembic)
 
 # Blender
 
