@@ -13,6 +13,7 @@
       - Dynamic source code generation and compilation
          - [Using the CodeDOM](https://docs.microsoft.com/en-us/dotnet/framework/reflection-and-codedom/using-the-codedom)
 - [**Code Generation in Action**](https://www.manning.com/books/code-generation-in-action) by *JACK HERRINGTON* - 350 pages
+- [Что такое CodeDOM](https://firststeps.ru/dotnet/r.php?118)
 
 # Self-modifying code
 
