@@ -34,6 +34,22 @@
       - [How to name a HashMap in Java?](https://stackoverflow.com/questions/6659455/how-to-name-a-hashmap-in-java)
       - [How should I name a java.util.Map?](https://stackoverflow.com/questions/2253453/how-should-i-name-a-java-util-map)
 
+## CQRS
+
+- [Stack Overflow / CQRS Naming Conventions](https://stackoverflow.com/questions/7025160/cqrs-naming-conventions)
+   - Naming should really just come out of the thing the method is doing.
+   - Make sure that any given method is **either** querying for data or commanding that something happen. I.e. *"Asking for a value should not change the value"*.
+   - CQRS also steers you away from a CRUD application, to a task-based one where you focus more on the problem domain in terms of user interactions than just reading and saving data.
+   - Queries
+      - ```FindXYZ()```, ```GetXYZ(```) or ```LoadXYZ``` - **return** some data, don't **modify** any
+         - ```GetThing()``` methods cannot return ```null``` (they might throw an exception)
+         - ```FindThing()``` *could* return ```null``` if the thing wasn't found
+   - Commands
+      - ```verb-noun``` - you can think in similar terms to PowerShell's cmdlet naming conventions
+      - Implement commands as a CommandProcessor pattern, where commands are actually objects containing parameters (sometimes only a primary key of an entity). There is the code to look for appropriate "processors" for each command's ```Type```.
+      - If you really need a command to be async, then your command's handler might send a message to an ESB to do so.
+   - I have just separated out queries into its own Project, named ```Domain.Read```. It works with simple Repository pattern with CRUD that returns DTO's - This can be used in any RESTfull API's or internally as a DL and data can requested and transformed as needed. So the reading of data is completely isolated from Write commands and Events with Eventual Consistency.
+
 # C
 
 - [Rob Pike: Notes on Programming in C](http://doc.cat-v.org/bell_labs/pikestyle)
