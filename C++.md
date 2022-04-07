@@ -35,6 +35,10 @@
    - [C++ Developer Guide](https://abseil.io/docs/cpp/)
    - [C++ Tips of the Week](https://abseil.io/tips/)
 
+## Boost
+
+- [IBM developerWorks / Technical topics / AIX and UNIX / Technical library / The Boost Serialization library](https://web.archive.org/web/20160119052615/https://www.ibm.com/developerworks/aix/library/au-boostserialization/index.html)
+
 # Books
 
 - Stepanov
