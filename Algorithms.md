@@ -10,6 +10,7 @@
 - [**Dive Into Algorithms. A Pythonic Adventure for the Intrepid Beginner**](https://nostarch.com/Dive-Into-Algorithms) by *Bradford Tuckfield* - 248 pages
 - [**Nature-Inspired Optimization Algorithms with Java. A Look at Optimization Techniques**](https://link.springer.com/book/10.1007/978-1-4842-7401-9#about) by *Shashank Jain* - 175 pages
 - [**A Common-Sense Guide to Data Structures and Algorithms. Level Up Your Core Programming Skills**](https://pragprog.com/titles/jwdsal2/a-common-sense-guide-to-data-structures-and-algorithms-second-edition/) by *Jay Wengrow* - 506 pages
+- [**Algorithmic Thinking. A Problem-Based Introduction**](https://nostarch.com/algorithmic-thinking) by *Daniel Zingaro* - 408 pages
 
 # Courses
 
