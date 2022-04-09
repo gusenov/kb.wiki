@@ -34,7 +34,9 @@
 - Microsoft Docs
    - [Azure Remote Rendering](https://docs.microsoft.com/en-us/azure/remote-rendering/)
 
-# Renderers
+# Rendering
+
+- [**3D Graphics Rendering Cookbook. A comprehensive guide to exploring rendering algorithms in modern OpenGL and Vulkan**](https://www.packtpub.com/product/3d-graphics-rendering-cookbook/9781838986193) by *Sergey Kosarevsky, Viktor Latypov* - 670 pages
 
 ## Filament
 
