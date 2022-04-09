@@ -28,6 +28,7 @@
    - [part II](http://www.olivier-ladeuix.com/blog/2014/04/28/pixar-animation-software-part-ii/)
    - [part III](http://www.olivier-ladeuix.com/blog/2019/05/01/pixar-animation-software-part-iii/)
 - [Hands-On C++ Game Animation Programming](https://www.packtpub.com/product/hands-on-c-game-animation-programming/9781800208087)
+- [**Animating 2D Characters for Games in Blender™**](https://www.barnesandnoble.com/w/animating-2d-characters-for-games-in-blender-alan-thorn/1120649639) by *Alan Thorn* - 132 pages
 - **Game Anim. Video Game Animation Explained** by *Jonathan Cooper*
 - [#анимация — подборка статей на DTF](https://dtf.ru/tag/%D0%B0%D0%BD%D0%B8%D0%BC%D0%B0%D1%86%D0%B8%D1%8F)
 
