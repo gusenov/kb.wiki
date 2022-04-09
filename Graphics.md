@@ -25,6 +25,7 @@
 - [XYZ School / Intro Blender](https://www.school-xyz.com/intro-blender)
 - [agmmnn/awesome-blender: A curated list of awesome Blender addons, tools, tutorials; and 3D resources for everyone.](https://github.com/agmmnn/awesome-blender)
 - [Blender Stack Exchange](https://blender.stackexchange.com/)
+- [**Blender 3D Basics. Beginner's Guide. A quick and easy-to-use guide to create 3D modeling and animation using Blender 2.7**](https://www.packtpub.com/product/blender-3d-basics-beginner-s-guide-second-edition/9781783984909) by *Gordon Fisher* - 526 pages
 
 # Cloud
 
