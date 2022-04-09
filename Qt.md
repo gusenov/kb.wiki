@@ -4,6 +4,12 @@
       - [Model and View Separation](https://felgo.com/doc/apps-howto-model-view-separation/)
 - [GammaRay is a tool to poke around in a Qt-application and also to manipulate the application to some extent](https://github.com/KDAB/GammaRay)
 
+# Codebase
+
+- Woboq Code Browser
+   - [qt5](https://code.woboq.org/qt5/)
+   - [qt6](https://code.woboq.org/qt6/)
+
 # QML
 
 - KDAB
