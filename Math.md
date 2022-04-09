@@ -7,11 +7,6 @@
 - [Cymath](https://www.cymath.com/)
 - [Думай как математик. Как решать любые проблемы быстрее и эффективнее](https://alpinabook.ru/catalog/book-dumay-kak-matematik/) (Барбара Оакли) - 288 стр.
 
-# Linear algebra
-
-- Wikipedia
-   - [Template:Linear algebra](https://en.wikipedia.org/wiki/Template:Linear_algebra)
-
 # Wikipedia
 
 - [List of unsolved problems in mathematics](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics)
@@ -49,23 +44,34 @@
 
 - **Visualizing Mathematics with 3D Printing** by *HENRY SEGERMAN*
 - **Visualizing quaternions** by *ANDREW J. HANSON*
-- [**Mathematical Optimization and Economic Analysis**](https://link.springer.com/book/10.1007/978-0-387-89552-9) by *Mikulás Luptácik* - 294 pages
 
-## Математический анализ
+# Calculus
 
 - Зорич «Математический анализ»
 
-## Теория вероятностей и математическая статистика
+# Probability theory
+
+- Боровков А.А. Теория вероятностей
+
+# Теория вероятностей и математическая статистика
 
 - Ю.В. Прохоров, Л.С. Пономаренко, Лекции по теории вероятностей и математической статистике
 - Гмурман В.Е. Теория вероятностей и математическая статистика
 
-### Теория вероятностей
+# Linear algebra
 
-- Боровков А.А. Теория вероятностей
+- Wikipedia
+   - [Template:Linear algebra](https://en.wikipedia.org/wiki/Template:Linear_algebra)
 
-# Библиотеки
-
-## Numerical linear algebra
+## Numerical linear algebra / applied linear algebra
 
 - [OpenBLAS](https://www.openblas.net/) – это одна из реализаций библиотеки базовых подпрограмм линейной алгебры (BLAS) с открытым исходным кодом. Отличительной особенностью библиотеки, широко используемой в академической среде, является высокий уровень оптимизации кода под различные процессорные архитектуры. Другими словами, она позволяет «выжимать максимум» из каждого поддерживаемого процессора при ее использовании для выполнения операций с векторами и матрицами.
+
+# Mathematical optimization
+
+- [**Mathematical Optimization and Economic Analysis**](https://link.springer.com/book/10.1007/978-0-387-89552-9) by *Mikulás Luptácik* - 294 pages
+
+# Game theory
+
+- [Battleship. Optimal Sunk-cost Strategy](https://www.nulliq.dev/posts/battleship/)
+   - [Радио-Т Подкаст](https://radio-t.com/p/2022/04/02/podcast-800/)
