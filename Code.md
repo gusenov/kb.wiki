@@ -99,6 +99,11 @@
 - [LLVM Coding Standards](https://llvm.org/docs/CodingStandards.html)
 - [GCC Coding Conventions](https://gcc.gnu.org/codingconventions.html)
 
+# Java
+
+- [Java / Technical Details / Code Conventions for the Java Programming Language (1999)](https://www.oracle.com/java/technologies/cc-java-programming-language.html)
+   - [Java / Technologies / Java SE / Code Conventions for the Java Programming Language (1999)](https://www.oracle.com/java/technologies/javase/codeconventions-contents.html)
+
 # Qt
 
 - [Qt Wiki](https://wiki.qt.io/Main)
