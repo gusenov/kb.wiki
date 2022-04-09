@@ -6,9 +6,10 @@
 
 # Books
 
-- **grokking algorithms. An illustrated guide for programmers and other curious people** by *Aditya Y. Bhargava*
-- **Dive Into Algorithms. A Pythonic Adventure for the Intrepid Beginner** by *Bradford Tuckfield*
+- [**grokking algorithms. An illustrated guide for programmers and other curious people**](https://www.manning.com/books/grokking-algorithms) by *Aditya Y. Bhargava* - 256 pages
+- [**Dive Into Algorithms. A Pythonic Adventure for the Intrepid Beginner**](https://nostarch.com/Dive-Into-Algorithms) by *Bradford Tuckfield* - 248 pages
 - [**Nature-Inspired Optimization Algorithms with Java. A Look at Optimization Techniques**](https://link.springer.com/book/10.1007/978-1-4842-7401-9#about) by *Shashank Jain* - 175 pages
+- [**A Common-Sense Guide to Data Structures and Algorithms. Level Up Your Core Programming Skills**](https://pragprog.com/titles/jwdsal2/a-common-sense-guide-to-data-structures-and-algorithms-second-edition/) by *Jay Wengrow* - 506 pages
 
 # Courses
 
