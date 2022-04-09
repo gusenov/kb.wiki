@@ -26,6 +26,8 @@
    - [Documentation](https://stdcxx.apache.org/doc/)
 - [Standard C++ Library (1996)](https://www.math.hkbu.edu.hk/parallel/pgi/doc/pgC++_lib/stdlib.htm)
 - [The Standard Library classes (such as ```std::string``` and ```std::vector```) are not usually regarded as being able to be derived from. They are little black boxes whose functionality is clearly specified in the C++ Standard and which should not be redefined.](https://learnmoderncpp.com/2021/10/21/a-use-case-for-perfect-forwarding/)
+- Stack Overflow
+   - [Where do I find the current C or C++ standard documents?](https://stackoverflow.com/questions/81656/where-do-i-find-the-current-c-or-c-standard-documents)
 - [LLVM C++ Standard Library](https://libcxx.llvm.org/)
 - [GNU C++ Standard Library (libstdc++)](https://github.com/gcc-mirror/gcc/tree/master/libstdc%2B%2B-v3)
 - [opensource.apple.com/source/libcpp](https://opensource.apple.com/source/libcpp/)
