@@ -37,6 +37,7 @@
 # Rendering
 
 - [**3D Graphics Rendering Cookbook. A comprehensive guide to exploring rendering algorithms in modern OpenGL and Vulkan**](https://www.packtpub.com/product/3d-graphics-rendering-cookbook/9781838986193) by *Sergey Kosarevsky, Viktor Latypov* - 670 pages
+- [**Real-Time 3D Rendering with DirectX® and HLSL. A Practical Guide to Graphics Programming**](https://www.informit.com/store/real-time-3d-rendering-with-directx-and-hlsl-a-practical-9780133570175) by *Paul Varcholik* - 592 pages
 
 ## Filament
 
