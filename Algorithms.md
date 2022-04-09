@@ -1,5 +1,9 @@
 - [Programiz / Learn DS & Algorithms](https://www.programiz.com/dsa)
 
+# Apps
+
+- [Algorithms: Explained and Animated](http://algorithm.wiki/)
+
 # Books
 
 - **grokking algorithms. An illustrated guide for programmers and other curious people** by *Aditya Y. Bhargava*
