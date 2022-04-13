@@ -1,11 +1,15 @@
 - [Bloomberg / Paul Ford: What Is Code?](https://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/)
 - [Do I need a State Machine?](https://boost-ext.github.io/sml/)
 - https://vk.com/computer_instructions
+- [How to Get Your Change Into the Linux Kernel or Care And Operation Of Your Linus Torvalds](https://web.archive.org/web/20150117035701/https://kernel.org/doc/Documentation/SubmittingPatches)
+
+# Books
+
 - **Write Great Code** by *Randall Hyde*
    - Volume 1. Understanding the Machine
    - Volume 2. Thinking Low-Level, Writing High-Level
    - Volume 3. Engineering Software
-- [How to Get Your Change Into the Linux Kernel or Care And Operation Of Your Linus Torvalds](https://web.archive.org/web/20150117035701/https://kernel.org/doc/Documentation/SubmittingPatches)
+- [**Beautiful Code**](https://www.oreilly.com/library/view/beautiful-code/9780596510046/) by *Andy Oram, Greg Wilson* - 620 pages
 
 # Search
 
