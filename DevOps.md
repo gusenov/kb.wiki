@@ -1,5 +1,9 @@
 - [Periodic Table of DevOps Tools](https://digital.ai/periodic-table-of-devops-tools)
 
+# Infrastructure as code (IaC)
+
+- [**Terraform Cookbook. Efficiently define, launch, and manage Infrastructure as Code across various cloud platforms**](https://www.packtpub.com/product/terraform-cookbook/9781800207554) by *Mikael Krief* - 366 pages
+
 # CI/CD
 
 - [HEP Software Foundation Training Material](https://github.com/hsf-training)
