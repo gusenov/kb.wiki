@@ -2,6 +2,11 @@
 - **Black Hat Python. Python Programming for Hackers and Pentesters** by *Justin Seitz*
 - **Antivirus Bypass Techniques. Learn practical techniques and tactics to combat, bypass, and evade antivirus software** by *Nir Yehoshua, Uriel Kosayev*
 
+# macOS
+
+- [Apple Support / macOS Security Compliance Project](https://support.apple.com/guide/sccc/macos-security-compliance-project-sccc22685bb2/web)
+   - [GitHub](https://github.com/usnistgov/macos_security#readme)
+
 # Bug Bounty
 
 - **Bug Bounty Hunting Essentials. Quick-paced guide to help white-hat hackers get through bug bounty programs** by *Carlos A. Lozano, Shahmeer Amir*
