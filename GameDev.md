@@ -220,6 +220,11 @@
       - [Stingray](https://www.autodesk.com/products/stingray)
          - [Help](https://help.autodesk.com/view/Stingray/ENU/)
 
+## Apple
+
+- [Apple Developer Documentation / GameplayKit](https://developer.apple.com/documentation/gameplaykit)
+   - [GameplayKit Programming Guide: About GameplayKit](https://developer.apple.com/library/archive/documentation/General/Conceptual/GameplayKit_Guide/index.html#//apple_ref/doc/uid/TP40015172)
+
 # Roadmap
 
 - [A Study Path for Game Programmer](https://github.com/miloyip/game-programmer/)
