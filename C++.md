@@ -57,6 +57,7 @@
 - **Practical C++ Design from Programming to Architecture** by *Adam B. Singer*
 - **C++ Cookbook** by *D. Ryan Stephens, Christopher Diggins, Jonathan Turkanis, and Jeff Cogswell*
 - **C++ High Performance. Boost and optimize the performance of your C++17 code** by *Viktor Sehr*
+- [**introduction to computing systems. from bits & gates to C/C++ & beyond**](https://www.mheducation.com/highered/product/introduction-computing-systems-bits-gates-c-c-beyond-patt-patel/M9781260150537.html) by *Yale N. Patt, J. Patel* - 800 pages
 
 # Courses
 
