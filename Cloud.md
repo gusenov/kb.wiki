@@ -9,6 +9,9 @@
    - [Packt's collection of AWS certification guides](https://www.packtpub.com/eu/tech/aws?released=Available&concept=IT%20Certification)
    - Search
       - [AWS Certified](https://www.packtpub.com/catalogsearch/result/?q=AWS%20Certified)
+   - [**Implementing Cloud Design Patterns for AWS. Solutions and design ideas for solving system design problems **](https://www.packtpub.com/product/implementing-cloud-design-patterns-for-aws-second-edition/9781789136203) by *Sean Keery, Clive Harber, Marcus Young* - 274 pages
+   - [**Learning AWS. Design, build, and deploy responsive applications using AWS cloud components **](https://www.packtpub.com/product/learning-aws-second-edition/9781787281066) by *Aurobindo Sarkar, Amit Shah* - 356 pages
+   - [**AWS Certified Developer – Associate Guide. Your one-stop solution to passing the AWS developer's 2019 (DVA-C01) certification**](https://www.packtpub.com/product/aws-certified-developer-associate-guide-second-edition/9781789617313) by *Vipul Tankariya, Bhavin Parma* - 812 pages
 - [**Serverless Architectures on AWS**](https://www.manning.com/books/serverless-architectures-on-aws-second-edition) by *PETER SBARSKI, YAN CUI, AJAY NAIR* - 256 pages
 
 # Google
@@ -16,10 +19,16 @@
 - [Google Cloud documentation](https://cloud.google.com/docs)
 - [The API Library has documentation, links, and a smart search experience.](https://console.cloud.google.com/apis/library)
 - [Google Cloud Skills Boost](https://www.cloudskillsboost.google/)
+- Books
+   - [**Google Cloud Cookbook. Practical Solutions for Building and Deploying Cloud Services**](https://www.oreilly.com/library/view/google-cloud-cookbook/9781492092889/) by *Rui Costa and Drew Hodun* - 282 pages
+   - [**Getting Started with Containers in Google Cloud Platform. Deploy, Manage, and Secure Containerized Applications**](https://link.springer.com/book/10.1007/978-1-4842-6470-6#about) by *Shimon Ifrah* - 306 pages
+   - [**Building Serverless Applications with Google Cloud Run. A Real-World Guide to Building Production-Ready Services**](https://www.oreilly.com/library/view/building-serverless-applications/9781492057086/) by *Wietse Venema* - 339 pages
+   - [**Architecting Google Cloud Solutions. Learn to design robust and future-proof solutions with Google Cloud technologies**](https://www.packtpub.com/product/architecting-google-cloud-solutions/9781800563308) by *Victor Dantas* - 472 pages
 
 # Oracle
 
 - [Oracle Cloud Infrastructure (OCI) Documentation](https://docs.oracle.com/en-us/iaas/Content/home.htm)
+- [**Getting Started with Oracle Cloud Free Tier. Create Modern Web Applications Using Always Free Resources**](https://link.springer.com/book/10.1007/978-1-4842-6011-1#about) by *Adrian Png, Luc Demanche* - 362 pages
 
 # IBM
 
