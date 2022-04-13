@@ -1,6 +1,18 @@
 - [Онлайн курсы тестировщиков программного обеспечения](https://www.portnov.com/ru/)
 - [Tutorials Point / Software Testing Tutorial](https://www.tutorialspoint.com/software_testing/)
 
+# Taxonomy
+
+- [Taxonomy of software testing in three categories (there is no universal classification)](https://twitter.com/igorwojda/status/1274423213569826817)
+- [Javatpoint](https://www.javatpoint.com/)
+   - Testing Tutorials
+      - [Software Testing](https://www.javatpoint.com/software-testing-tutorial)
+         - [Types of Software Testing](https://www.javatpoint.com/types-of-software-testing)
+- [Software Testing is an Art! / Testing Types](http://www.althority.com/testing_types/)
+- [Quora / What are the different types of testing in software engineering?](https://www.quora.com/What-are-the-different-types-of-testing-in-software-engineering)
+- [Классификация видов тестирования: по целям, уровню, важности](https://qa-academy.by/qaacademy/news/klassifikaciya-vidov-testirovaniya/)
+- [Уровни и виды тестирования (presentation)](https://en.ppt-online.org/316305)
+
 # Коллекции
 
 - https://vk.com/soft_test
