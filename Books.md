@@ -1,3 +1,5 @@
+- [Всенаука / Бесплатные книги](https://vsenauka.ru/knigi/besplatnyie-knigi.html)
+
 # Сервисы для чтения книг
 
 - [Букмейт](https://ru.bookmate.com/books)
