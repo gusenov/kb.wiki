@@ -15,6 +15,8 @@
 
 # Courses
 
+- [OpenDSA](https://opendsa-server.cs.vt.edu/)
+   - [CS3 Data Structures & Algorithms](https://opendsa-server.cs.vt.edu/ODSA/Books/CS3/html/index.html)
 - University of Illinois Urbana-Champaign
    - CS 225: Introduction to Data Structures and Algorithms with C++
       - [Fall 2018](https://courses.engr.illinois.edu/cs225/fa2018/)
