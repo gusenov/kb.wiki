@@ -1,4 +1,5 @@
 - [Онлайн курсы тестировщиков программного обеспечения](https://www.portnov.com/ru/)
+- [Tutorials Point / Software Testing Tutorial](https://www.tutorialspoint.com/software_testing/)
 
 # Коллекции
 
