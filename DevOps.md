@@ -1,3 +1,5 @@
+- [Periodic Table of DevOps Tools](https://digital.ai/periodic-table-of-devops-tools)
+
 # CI/CD
 
 - [HEP Software Foundation Training Material](https://github.com/hsf-training)
