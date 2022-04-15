@@ -26,6 +26,7 @@
       - [b-ok.asia](https://b-ok.asia/)
 - [lib.org.ua](https://lib.org.ua/)
 - [manualzz.com - owner guides and user manuals](https://manualzz.com/)
+- [WiseSoft.Ru - каталог офф-лайн журналов](http://www.wisesoft.ru/)
 
 # Q&A
 
