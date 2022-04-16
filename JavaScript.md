@@ -10,3 +10,7 @@
 # Test
 
 - [**Testing JavaScript Applications**](https://www.manning.com/books/testing-javascript-applications) by *Lucas da Costa* - 512 pages
+
+# Style
+
+- [Airbnb / JavaScript Style Guide](https://github.com/airbnb/javascript)
