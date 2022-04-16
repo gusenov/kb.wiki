@@ -2,6 +2,7 @@
 - [Do I need a State Machine?](https://boost-ext.github.io/sml/)
 - https://vk.com/computer_instructions
 - [How to Get Your Change Into the Linux Kernel or Care And Operation Of Your Linus Torvalds](https://web.archive.org/web/20150117035701/https://kernel.org/doc/Documentation/SubmittingPatches)
+- [Google Style Guides](https://google.github.io/styleguide/)
 
 # Books
 
