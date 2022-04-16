@@ -1,3 +1,15 @@
-- **The Practitioner’s Guide to Graph Data** by *Denise Koessler Gosnell and Matthias Broecheler*
-- [**Hands-On Graph Analytics with Neo4j** by *Estelle Scifo*](https://www.packtpub.com/product/hands-on-graph-analytics-with-neo4j/9781839212611)
-- **Графы в программировании: обработка, визуализация и применение** | *Касьянов Виктор Николаевич, Евстигнеев Владимир Анатольевич*
+- [**The Practitioner’s Guide to Graph Data**](https://www.oreilly.com/library/view/the-practitioners-guide/9781492044062/) by *Denise Koessler Gosnell and Matthias Broecheler* - 420 pages
+- [**Hands-On Graph Analytics with Neo4j** by *Estelle Scifo*](https://www.packtpub.com/product/hands-on-graph-analytics-with-neo4j/9781839212611) - 510 pages
+- **Графы в программировании: обработка, визуализация и применение** | *Касьянов Виктор Николаевич, Евстигнеев Владимир Анатольевич* - 1104 страницы
+- [**Graph Databases**](https://www.oreilly.com/library/view/graph-databases-2nd/9781491930885/) by *Ian Robinson, Jim Webber, and Emil Eifrem* - 238 pages
+
+# Neo4j
+
+- [**Beginning Neo4j. Create relationships and grow your application with Neo4j**](https://link.springer.com/book/10.1007/978-1-4842-1227-1#about) by *Chris Kemper* - 153 pages
+- [**Building Web Applications with Python and Neo4j. Develop exciting real-world Python-based web applications with Neo4j using frameworks such as Flask, Py2neo, and Django **](https://www.packtpub.com/product/building-web-applications-with-python-and-neo4j/9781783983988) by *Sumit Gupta* - 184 pages
+- [**Graph Data Science (GDS). Neo4j Special Edition**](https://neo4j.com/graph-data-science-for-dummies/) by *Amy Hodler and Mark Needham* - 53 pages
+- [**Learning Cypher. Write powerful and efficient queries for Neo4j with Cypher, its official query language**](https://www.packtpub.com/product/learning-cypher/9781783287758) by *Onofrio Panzarino* - 162 pages
+- [**Neo4j Graph Data Modeling. Design efficient and flexible databases by optimizing the power of Neo4j**](https://www.packtpub.com/product/neo4j-graph-data-modeling/9781784393441) by *Mahesh Lal* - 138 pages
+- [**Visual Design of GraphQL Data. A Practical Introduction with Legacy Data and Neo4j **](https://link.springer.com/book/10.1007/978-1-4842-3904-9#about) by *Thomas Frisendal* - 111 pages
+- [**Graph Algorithms. Practical Examples in Apache Spark and Neo4j**] (https://www.oreilly.com/library/view/graph-algorithms/9781492047674/) by *Mark Needham and Amy E. Hodler* - 268 pages
+   - [**Графовые алгоритмы. Практическая реализация на платформах Apache Spark и Neo4j**](https://dmkpress.com/catalog/computer/databases/978-5-97060-799-2/) (*Марк Нидхем, Эми Ходлер*) - 258 страниц

@@ -27,6 +27,10 @@
 
 - [Ontologies with Python](https://www.apress.com/gp/book/9781484265512)
 
+# Graph
+
+- [**The Rise of the Knowledge Graph. Toward Modern Data Integration and the Data Fabric Architecture**](https://www.oreilly.com/library/view/the-rise-of/9781098100407/) by *Sean Martin, Ben Szekely, and Dean Allemang* - 88 pages
+
 # GitHub
 
 - [zadam/trilium: Build your personal knowledge base with Trilium Notes](https://github.com/zadam/trilium)
