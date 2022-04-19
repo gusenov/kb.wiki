@@ -109,6 +109,7 @@
 - [**Foundations of Game Engine Development**](https://foundationsofgameenginedev.com/) by *Eric Lengyel*
    - Volume 1: Mathematics - 200 pages
    - Volume 2: Rendering - 412 pages
+- [**Multi-Threaded Game Engine Design**](https://dl.acm.org/doi/book/10.5555/1942940) by *Jonathan S. Harbour* - 592 pages
 - IndieGameDev
    - [Rendering](https://indiegamedev.net/2020/01/13/game-engine-development-for-the-hobby-developer-part-1-rendering/)
    - [Engine Parts](https://indiegamedev.net/2020/01/15/game-engine-development-for-the-hobby-developer-part-2-engine-parts/)
