@@ -32,6 +32,11 @@
 - **Game Anim. Video Game Animation Explained** by *Jonathan Cooper*
 - [#анимация — подборка статей на DTF](https://dtf.ru/tag/%D0%B0%D0%BD%D0%B8%D0%BC%D0%B0%D1%86%D0%B8%D1%8F)
 
+# Procedural Generation
+
+- [Мне лень рисовать весь этот мир самому. Но зато мне не лень разработать алгоритмы и правила, по которым мой мир будет **генерироваться сам**! Единственный путь, по которому может пойти начинающий инди-разработчик - это путь генерации. Генерации всего! Всего, чего только можно сгенерировать.](https://dtf.ru/indie/921303-ochen-lenivyy-indyuk)
+- [**Procedural Content Generation for C++ Game Development**](https://www.packtpub.com/product/procedural-content-generation-for-c-game-development/9781785886713) by *Dale Green* - 304 pages
+
 # Languages
 
 ## C++
