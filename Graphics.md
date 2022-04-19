@@ -31,6 +31,10 @@
 - [**3D Scientific Visualization with Blender®**](https://www.cv.nrao.edu/~bkent/blender/) by *Brian R Kent, PhD* - 105 pages
    - [Presentation](https://bluewaters.ncsa.illinois.edu/liferay-content/document-library/content/3D%20Scientific%20Visualization%20with%20Blender%20by%20Brian%20Kent.pdf)
 
+# Inkscape
+
+- [**The Book of Inkscape. The Definitive Guide to the Graphics Editor**](https://nostarch.com/inkscape2E) by *Dmitry Kirsanov*
+
 # Cloud
 
 - Microsoft Docs
