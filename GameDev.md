@@ -148,6 +148,7 @@
 - [**Unity Multiplayer Games. Build engaging, fully functional, multiplayer games with Unity engine**](https://www.packtpub.com/product/unity-multiplayer-games/9781849692328) by *Alan R. Stagner* - 242 pages
 - [**Building Multiplayer Games in Unity. Using Mirror Networking**](https://link.springer.com/book/10.1007/978-1-4842-7474-3#about) by *Dylan Engelbrecht* - 235 pages
 - [**Developing Turn-Based Multiplayer Games with GameMaker Studio 2 and NodeJS**](https://link.springer.com/book/10.1007/978-1-4842-3861-5#about) by *Yadu Rajiv* - 206 pages
+- [**Multiplayer Game Programming. Architecting Networked Games**](https://www.oreilly.com/library/view/multiplayer-game-programming/9780134034355/) by *Joshua Glazer, Sanjay Madhav* - 386 pages
 
 # Security
 
