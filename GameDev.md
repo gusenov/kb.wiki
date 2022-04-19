@@ -89,6 +89,10 @@
 - **Linux Sound Programming** by *Jan Newmarch*
 - [**Game Audio Implementation. A Practical Guide Using the Unreal Engine**](http://www.gameaudioimplementation.com/) by *Richard Stevens and Dave Raybould* - 486 pages
 
+# AI
+
+- [**Beginning Game AI with Unity. Programming Artificial Intelligence with C#**](https://link.springer.com/book/10.1007/978-1-4842-6355-6#about) by *Sebastiano M. Cossu* - 143 pages
+
 # GUI
 
 - UI интерфейсы из игр
