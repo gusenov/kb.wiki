@@ -9,6 +9,7 @@
       - [Giant Bomb / We Play The Witness with Jonathan Blow](https://youtu.be/jhEDARvLf90)
       - [GDC / The Art of The Witness](https://youtu.be/A_Gni_2ecd4)
 - Dwarf Fortress
+   - [**Getting Started with Dwarf Fortress**](https://www.oreilly.com/library/view/getting-started-with/9781449339791/) by *Peter Tyson* - 248 pages
    - DTF
       - [700.000 строк кода и 20 лет разработки Dwarf Fortress | Интервью Тарна Адамса](https://dtf.ru/gamedev/953228-700-000-strok-koda-i-20-let-razrabotki-dwarf-fortress-intervyu-tarna-adamsa)
 
