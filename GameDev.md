@@ -169,6 +169,10 @@
 - [Wikipedia / AoS and SoA](https://en.wikipedia.org/wiki/AoS_and_SoA)
 - [**Data-Oriented Programming. Reduce complexity by rethinking data**](https://www.manning.com/books/data-oriented-programming) by *Yehonathan Sharvit* - 451 pages
 
+# SBC
+
+- [**The Fundamentals of C/C++ Game Programming. Using Target-Based Development on SBC’s**](https://www.routledge.com/The-Fundamentals-of-CC-Game-Programming-Using-Target-based-Development/Beuken/p/book/9781498788748) by *Brian Beuken* - 532 pages
+
 # OS
 
 ## Android
@@ -179,6 +183,9 @@
 # Web
 
 - [MDN / Game development](https://developer.mozilla.org/en-US/docs/Games)
+
+
+
 
 # Game engine
 
