@@ -9,6 +9,7 @@
 - [**Computer Graphics from Scratch. A Programmer's Introduction to 3D Rendering** by *Gabriel Gambetta*](https://gabrielgambetta.com/computer-graphics-from-scratch/index.html)
 - [Declarative 3D for the Web Architecture Community Group](https://www.w3.org/community/declarative3d/)
    - [Why use Declarative 3D](https://www.w3.org/community/declarative3d/wiki/Why_use_Declarative_3D)
+- [**Computer Graphics from Scratch. A Programmer's Introduction to 3D Rendering**](https://nostarch.com/computer-graphics-scratch) by *Gabriel Gambetta* - 248 pages
 
 # Scene
 
