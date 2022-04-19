@@ -75,6 +75,10 @@
 - [**Learning Game Physics with Bullet Physics and OpenGL** by *Chris Dickinson*](https://www.packtpub.com/product/learning-game-physics-with-bullet-physics-and-opengl/9781783281879)
   - [examples](https://resources.oreilly.com/examples/9781783281879)
 - **Learning Physics Modeling with PhysX** by *Krishna Kumar*
+- [**Beginning Math and Physics for Game Programmers**](https://www.oreilly.com/library/view/beginning-math-and/0735713901/) by *Wendy Stahler* - 500 pages
+- **Physics modeling for game programmers** by *David Conger* - 513 pages
+- [**Physics for Game Developers**](https://www.oreilly.com/library/view/physics-for-game/9781449361037/) by *Bryan Bywalec, David M Bourg* - 578 pages
+- [**Game Physics**](https://www.sciencedirect.com/book/9780123749031/game-physics) by *David H. Eberly* - 902 pages
 
 # Audio
 
