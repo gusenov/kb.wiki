@@ -148,6 +148,8 @@
 # Security
 
 - **Game hacking. Developing Autonomous Bots for Online Games** by *Nick Cano*
+- [**Practical Video Game Bots. Automating Game Processes using C++, Python, and AutoIt**](https://www.springerprofessional.de/en/practical-video-game-bots/16061922) by *Ilya Shpigor* - 343 pages
+   - [**Боты для компьютерных игр**](https://leanpub.com/video-game-bots/read) by *Илья Шпигорь*
 
 # Data-Oriented Design
 
