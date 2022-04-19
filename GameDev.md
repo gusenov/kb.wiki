@@ -100,6 +100,7 @@
    - [Interface In Game](https://interfaceingame.com/)
 - [Dear ImGui — GUI-фреймворк на C++ с открытым исходным кодом, используемый при разработке многих игр и приложений, чаще всего при создании инструментов инструментов.](https://github.com/ocornut/imgui)
    - [Треды, где люди делятся UI](https://github.com/ocornut/imgui/labels/gallery)
+- **Game Interface Design** by *Brent Fox* - 212 pages
 
 # Game Engine
 
