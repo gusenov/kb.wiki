@@ -23,6 +23,10 @@
 
 - [Introducing Markdown and Pandoc](https://www.apress.com/gp/book/9781484251485)
 
+# LaTeX
+
+- [**LaTeX Beginner's Guide**](https://www.packtpub.com/product/latex-beginner-s-guide/9781847199867) by *Stefan Kottwitz* - 336 pages
+
 # Ontology
 
 - [Ontologies with Python](https://www.apress.com/gp/book/9781484265512)
