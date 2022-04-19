@@ -8,6 +8,11 @@
 - [Курс по машинному обучению от Mail.Ru Group](https://vk.com/@cupmrg-kurs-po-mashinnomu-obucheniu-ot-mailru-group)
    - [Программа курса](cupmrg-kurs-po-mashinnomu-obucheniu-ot-mailru-group.md)
 
+# TensorFlow
+
+- [**Beginning Machine Learning in the Browser. Quick-start Guide to Gait Analysis with JavaScript and TensorFlow.js**](https://link.springer.com/book/10.1007/978-1-4842-6843-8#about) by *Nagender Kumar Suryadevara* - 182 pages
+- [**Convolutional Neural Networks with Swift for Tensorflow. Image Recognition and Dataset Categorization**](https://link.springer.com/book/10.1007/978-1-4842-6168-2#about) by *Brett Koonce* - 245 pages
+
 #  Q&A
 
 - [Cross Validated](https://stats.stackexchange.com/)
