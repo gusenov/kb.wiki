@@ -256,6 +256,18 @@
 - [Apple Developer Documentation / GameplayKit](https://developer.apple.com/documentation/gameplaykit)
    - [GameplayKit Programming Guide: About GameplayKit](https://developer.apple.com/library/archive/documentation/General/Conceptual/GameplayKit_Guide/index.html#//apple_ref/doc/uid/TP40015172)
 
+## SFML
+
+- [**SFML Essentials. A fast-paced, practical guide to building functionally enriched 2D games using the core concepts of SFML**](https://www.packtpub.com/product/sfml-essentials/9781784397326) by *Milcho G. Milchev* - 156 pages
+- [**C++ Game Development By Example. Learn to build games and graphics with SFML, OpenGL, and Vulkan using C++ programming**](https://www.packtpub.com/product/c-game-development-by-example/9781789535303) by *Siddharth Shekar* - 420 pages
+
+## LibGDX
+
+- [**Learning LibGDX Game Development. Wield the power of the LibGDX framework to create a cross-platform game Suryakumar**](https://www.packtpub.com/product/learning-libgdx-game-development-second-edition/9781783554775) by *Balakrishnan Nair, Andreas Oehlke* - 478 pages
+
+
+
+
 # Roadmap
 
 - [A Study Path for Game Programmer](https://github.com/miloyip/game-programmer/)
