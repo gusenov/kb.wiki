@@ -167,6 +167,7 @@
    - [Q&A after Data-Oriented Demo](https://youtu.be/HjyyREM0egw)
 - [Data-Oriented Design](https://www.dataorienteddesign.com/site.php)
 - [Wikipedia / AoS and SoA](https://en.wikipedia.org/wiki/AoS_and_SoA)
+- [**Data-Oriented Programming. Reduce complexity by rethinking data**](https://www.manning.com/books/data-oriented-programming) by *Yehonathan Sharvit* - 451 pages
 
 # OS
 
