@@ -106,6 +106,9 @@
 
 - [FH Vorarlberg / Game Engine Architecture](https://web.archive.org/web/20210317155705/https://homepages.fhv.at/thjo/lecturenotes/sysarch/game-engine-architecture.html)
 - [Game Engine Architecture](https://www.gameenginebook.com/)
+- [**Foundations of Game Engine Development**](https://foundationsofgameenginedev.com/) by *Eric Lengyel*
+   - Volume 1: Mathematics - 200 pages
+   - Volume 2: Rendering - 412 pages
 - IndieGameDev
    - [Rendering](https://indiegamedev.net/2020/01/13/game-engine-development-for-the-hobby-developer-part-1-rendering/)
    - [Engine Parts](https://indiegamedev.net/2020/01/15/game-engine-development-for-the-hobby-developer-part-2-engine-parts/)
