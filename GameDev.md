@@ -193,6 +193,7 @@
 
 - [**Beginning Unreal Engine 4 Blueprints Visual Scripting. Using C++: From Beginner to Pro**](https://link.springer.com/book/10.1007/978-1-4842-6396-9#about) by *Satheesh Pv* - 165 pages
 - [**Unreal Engine 4 Game Development Quick Start Guide. Programming professional 3D games with Unreal Engine 4**](https://www.packtpub.com/product/unreal-engine-4-game-development-quick-start-guide/9781789950687) by *Rachel Cordone* - 202 pages
+- [**Learning C++ by Creating Games with UE4. Learn C++ programming with a fun, real-world application that allows you to create your own games!**](https://www.packtpub.com/product/learning-c-by-creating-games-with-ue4/9781784396572) by *William Sherif* - 342 pages
 - [Tom Looman](https://www.tomlooman.com/)
    - [YouTube](https://www.youtube.com/c/TomLooman1)
       - [Unreal Engine / Developing a C++ Gameplay Framework with Tom Looman](https://www.youtube.com/watch?v=YKhcN8NkIYY)
