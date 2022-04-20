@@ -8,3 +8,8 @@
 # macOS
 
 - **Master kernel programming for efficiency and performance. OS X and iOS Kernel Programming** by *Ole Henry Halvorsen | Douglas Clarke*
+- [**Apple File System Reference**](https://developer.apple.com/support/downloads/Apple-File-System-Reference.pdf)
+
+# BeOS
+
+- [**Practical File System Design with the Be File System**](https://dl.acm.org/doi/10.5555/552604) by *Dominic Giampaolo* - 256 pages
