@@ -1,6 +1,10 @@
 - [Онлайн курсы тестировщиков программного обеспечения](https://www.portnov.com/ru/)
 - [Tutorials Point / Software Testing Tutorial](https://www.tutorialspoint.com/software_testing/)
 
+# Books
+
+- [**Learning Test-Driven Development. A Polyglot Guide to Writing Uncluttered Code**](https://www.oreilly.com/library/view/learning-test-driven-development/9781098106461/) by *Saleem Siddiqui* - 280 pages
+
 # Taxonomy
 
 - [Taxonomy of software testing in three categories (there is no universal classification)](https://twitter.com/igorwojda/status/1274423213569826817)
