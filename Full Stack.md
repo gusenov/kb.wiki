@@ -1,3 +1,4 @@
 - [**Full Stack Serverless. Modern Application Development with React, AWS, and GraphQL**](https://www.oreilly.com/library/view/full-stack-serverless/9781492059882/) by *Nader Dabit* - 184 pages
 - [**Fullstack GraphQL. The Complete Guide to Building GraphQL Clients and Servers**](https://www.newline.co/fullstack-graphql) by *Gaetano Checinski and Roy Derks* - 230 pages
 - [**Spring Boot with React and AWS. Learn to Deploy a Full Stack Spring Boot React Application to AWS**](https://link.springer.com/book/10.1007/978-1-4842-7392-0#about) by *Ravi Kant Soni, Namrata Soni* - 225 pages
+- [**Pro MEAN Stack Development**](https://link.springer.com/book/10.1007/978-1-4842-2044-3) by *Elad Elrom* - 286 pages
