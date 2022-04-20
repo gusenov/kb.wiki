@@ -16,7 +16,8 @@
 
 # Django
 
-- **Decoupled Django: Understand and Build Decoupled Django Architectures for JavaScript Front-ends** by *Valentino Gagliardi*
+- [**Decoupled Django: Understand and Build Decoupled Django Architectures for JavaScript Front-ends**](https://link.springer.com/book/10.1007/978-1-4842-7144-5#about) by *Valentino Gagliardi* - 236 pages
+- [**Building Versatile Mobile Apps with Python and REST. RESTful Web Services with Django and React**](https://link.springer.com/book/10.1007/978-1-4842-6333-4#about) by *Art Yudin* - 348 pages
 
 # Test
 
