@@ -1,3 +1,6 @@
+# Books
+
+- [**User-Driven Applications for Research and Science. Building Programs for Fields with Open Scenarios and Unpredictable User Actions**](https://link.springer.com/book/10.1007/978-1-4842-6488-1#about) by *Sergey Andreyev* - 527 pages
 
 # Figma
 
