@@ -1,0 +1,1 @@
+- [**AR and VR Using the WebXR API. Learn to Create Immersive Content with WebGL, Three.js, and A-Frame**](https://link.springer.com/book/10.1007/978-1-4842-6318-1#about) by *Rakesh Baruah* - 328 pages
