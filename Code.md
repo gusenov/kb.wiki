@@ -150,8 +150,6 @@
 # Q&A
 
 - [Code Review Stack Exchange](https://codereview.stackexchange.com/)
-- [Vi and Vim Stack Exchange](https://vi.stackexchange.com/)
-- [Emacs Stack Exchange](https://emacs.stackexchange.com/)
 
 # LOLZ
 

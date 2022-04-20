@@ -20,3 +20,12 @@
    - [CLion_ReferenceCard_mac.pdf](https://resources.jetbrains.com/storage/products/clion/docs/CLion_ReferenceCard_mac.pdf)
    - [Default Windows / Linux / macOS keymap](https://resources.jetbrains.com/storage/products/clion/docs/CLion_reference_card_all.pdf)
    - [CLion_ReferenceCard.pdf](https://resources.jetbrains.com/storage/products/clion/docs/CLion_ReferenceCard.pdf)
+
+# Vi and Vim
+
+- [**Learning the vi and Vim Editors. Power and Agility Beyond Just Text Editing**](https://www.oreilly.com/library/view/learning-the-vi/9781492078791/) by *Arnold Robbins and Elbert Hannah* - 548 pages
+- [Vi and Vim Stack Exchange](https://vi.stackexchange.com/)
+
+# Emacs
+
+- [Emacs Stack Exchange](https://emacs.stackexchange.com/)
