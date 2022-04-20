@@ -1,3 +1,6 @@
 - **HARDCORE PROGRAMMING FOR MECHANICAL ENGINEERS. Build Engineering Applications from Scratch** by *Ángel Sola Orbaiceta*
-- **Software Engineering for Absolute Beginners. Your Guide to Creating Software Products** by *Nico Loubser*
-- **Software Engineering. A practitioner’s approach** by *Roger S. Pressman*
+
+# Software Engineering
+
+- [**Software Engineering for Absolute Beginners. Your Guide to Creating Software Products**](https://link.springer.com/book/10.1007/978-1-4842-6622-9#about) by *Nico Loubser* - 334 pages
+- [**Software Engineering: A Practitioner's Approach**](https://www.mheducation.com/highered/product/software-engineering-practitioner-s-approach-pressman-maxim/M9781259872976.html) by *Roger Pressman and Bruce Maxim* - 704 pages
