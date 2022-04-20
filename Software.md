@@ -4,6 +4,7 @@
 - ИНТУИТ
    - Программы
       - [Инженерия программного обеспечения](https://intuit.ru/studies/higher_education/3406/info)
+- [**Делай как в Google. Разработка программного обеспечения**](https://www.piter.com/product_by_id/248219750) by *Титус Винтерс, Том Маншрек, Хайрам Райт*
 
 # License
 
