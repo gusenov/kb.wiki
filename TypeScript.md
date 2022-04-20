@@ -1,1 +1,2 @@
+- [**Developing Web Components with TypeScript. Native Web Development Using Thin Libraries**](https://link.springer.com/book/10.1007/978-1-4842-6840-7#about) by *Jörg Krause* - 266 pages
 - **TypeScript: Modern JavaScript Development. Leverage the features of TypeScript to boost your development skills and create captivating web applications. A course in three modules** by *Remo H. Jansen, Vilic Vane, Ivo Gabe de Wolff*
