@@ -1,0 +1,1 @@
+- [**Anyone Can Code. The Art and Science of Logical Creativity **](https://www.routledge.com/Anyone-Can-Code-The-Art-and-Science-of-Logical-Creativity/Arya/p/book/9780367199692) by *Ali Arya* - 600 pages
