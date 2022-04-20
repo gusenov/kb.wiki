@@ -1,2 +1,3 @@
-- **Real-World Kanban. Do Less, Accomplish More with Lean Thinking** by *Mattias Skarin*
+- [**Real-World Kanban. Do Less, Accomplish More with Lean Thinking**](https://pragprog.com/titles/mskanban/real-world-kanban/) by *Mattias Skarin* - 138 pages
+- [**Fixing Your Scrum. Practical Solutions to Common Scrum Problems**](https://pragprog.com/titles/rrscrum/fixing-your-scrum/) by *Ryan Ripley, Todd Miller* - 240 pages
 - [Atlassian / Agile Coach](https://www.atlassian.com/ru/agile)
