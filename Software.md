@@ -5,6 +5,7 @@
    - Программы
       - [Инженерия программного обеспечения](https://intuit.ru/studies/higher_education/3406/info)
 - [**Делай как в Google. Разработка программного обеспечения**](https://www.piter.com/product_by_id/248219750) by *Титус Винтерс, Том Маншрек, Хайрам Райт*
+- [**Software Development Pearls. Lessons from Fifty Years of Software Experience**](https://www.oreilly.com/library/view/software-development-pearls/9780137487806/) by *Karl Wiegers* - 336 pages
 
 # License
 
