@@ -1,3 +1,5 @@
+- [**Software Engineering and Computer Games**](https://www.rudyrucker.com/computergames/) by *Rudy Rucker* - 648 pages
+
 # Patterns
 
 - [Game Programming Patterns](http://gameprogrammingpatterns.com/contents.html)
