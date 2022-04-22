@@ -51,13 +51,40 @@
    - [Elements of Programming](http://elementsofprogramming.com/)
 - ["С++17 STL. Стандартная библиотека шаблонов" (Я.Галовиц)](https://www.packtpub.com/product/c-17-stl-cookbook/9781787120495)
 - **C++17 Standard Library Quick Reference. A Pocket Guide to Data Structures, Algorithms, and Functions** by *Peter Van Weert, Marc Gregoire*
-- **Clean C++20. Sustainable Software Development Patterns and Best Practices** by *Stephan Roth*
 - **Expert C++. Become a proficient programmer by learning coding best practices with C++17 and C++20's latest features** by *Vardan Grigoryan, Shunguang Wu*
 - **Software Architecture with C++. Design modern systems using effective architecture concepts, design patterns, and techniques with C++20** by *Adrian Ostrowski, Piotr Gaczkowski*
 - **Practical C++ Design from Programming to Architecture** by *Adam B. Singer*
 - **C++ Cookbook** by *D. Ryan Stephens, Christopher Diggins, Jonathan Turkanis, and Jeff Cogswell*
 - **C++ High Performance. Boost and optimize the performance of your C++17 code** by *Viktor Sehr*
 - [**introduction to computing systems. from bits & gates to C/C++ & beyond**](https://www.mheducation.com/highered/product/introduction-computing-systems-bits-gates-c-c-beyond-patt-patel/M9781260150537.html) by *Yale N. Patt, J. Patel* - 800 pages
+- [**C++ Coding Standards. 101 Rules, Guidelines, and Best Practices**](https://www.oreilly.com/library/view/c-coding-standards/0321113586/) by *Herb Sutter, Andrei Alexandrescu* - 240 pages
+- [**Large-Scale C++ Volume I: Process and Architecture**](https://www.oreilly.com/library/view/large-scale-c-volume/9780133927573/) by *John Lakos* - 1024 pages
+- [**Beautiful C++. 30 Core Guidelines for Writing Clean, Safe, and Fast Code **](https://www.pearson.com/us/higher-education/program/Davidson-Beautiful-C-30-Core-Guidelines-for-Writing-Clean-Safe-and-Fast-Code/PGM100003103132.html) by *J. Guy Davidson, Kate Gregory* - 352 pages
+- [**Discovering Modern C++**](https://www.pearson.com/us/higher-education/program/Gottschling-Discovering-Modern-C-2nd-Edition/PGM2775899.html) by *Peter Gottschling* - 480 pages
+
+# C++20
+
+- [**C++20**](https://leanpub.com/c20) by *Rainer Grimm* - 600 pages
+- [**C++20 Recipes. A Problem-Solution Approach**](https://link.springer.com/book/10.1007/978-1-4842-5713-5#about) by *J. Burton Browning, Bruce Sutherland* - 630 pages
+- [**Clean C++20. Sustainable Software Development Patterns and Best Practices**](https://link.springer.com/book/10.1007/978-1-4842-5949-8#about) by *Stephan Roth* - 491 pages
+- [**Design Patterns in Modern C++20. Reusable Approaches for Object-Oriented Software Design**](https://link.springer.com/book/10.1007/978-1-4842-7295-4#about) by *Dmitri Nesteruk* - 386 pages
+- [**Modern C++ Programming Cookbook. Master C++ core language and standard library features, with over 100 recipes, updated to C++20**](https://www.packtpub.com/product/modern-c-programming-cookbook-second-edition/9781800208988) by *Marius Bancila* - 750 pages
+
+# Concurrency
+
+- [**Concurrency with Modern C++. What every professional C++ programmer should know about concurrency.**](https://leanpub.com/concurrencywithmodernc) by *Rainer Grimm* - 728 pages
+- [**C++. Практика многопоточного программирования**](https://www.piter.com/collection/bestsellery-manning/product/c-praktika-mnogopotochnogo-programmirovaniya) by *Уильямс Э.* - 640 страниц
+- [**Mastering C++ Multithreading. Write robust, concurrent, and parallel applications**](https://www.packtpub.com/product/mastering-c-multithreading/9781787121706) by *Maya Posch* - 244 pages
+
+# Templates
+
+- [**Шаблоны C++. Справочник разработчика**]() by *Вандевурд, Дэвид, Джосаттис, Николаи М., Грегор, Дуглас.* - 848 страниц
+
+# Optimization
+
+- [**Optimized C++**](https://www.oreilly.com/library/view/optimized-c/9781491922057/) by *Kurt Guntheroth* - 388 pages
+- [**The Art of Writing Efficient Programs. An advanced programmer's guide to efficient hardware utilization and compiler optimizations using C++ examples**](https://www.packtpub.com/product/the-art-of-writing-efficient-programs/9781800208117) by *Fedor G. Pikus* - 464 pages
+- [**C++ High Performance. Master the art of optimizing the functioning of your C++ code**](https://www.packtpub.com/product/c-high-performance-second-edition/9781839216541) by *Björn Andrist, Viktor Sehr* - 540 pages
 
 # Courses
 
@@ -124,6 +151,14 @@
 # Tutorials
 
 - [learncpp.com](https://www.learncpp.com/)
+
+# Reactive
+
+- [**C++ Reactive Programming. Design concurrent and asynchronous applications using the RxCpp library and Modern C++17**](https://www.packtpub.com/product/c-reactive-programming/9781788629775) by *Praseed Pai, Peter Abraham* - 348 pages
+
+# Object
+
+- [**Software Development with C++: Maximizing Reuse with Object Technology**](https://books.google.com/books/about/Software_Development_with_C++.html?id=OuRbAwAAQBAJ) by *Kjell Nielsen* - 474 pages
 
 # LOLZ
 

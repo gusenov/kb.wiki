@@ -2,3 +2,14 @@
 - [cdecl: C gibberish ↔ English](https://cdecl.org/)
 - [C Programming Boot Camp](https://gribblelab.org/teaching/CBootCamp/)
 - [opensource.apple.com/source/Libc](https://opensource.apple.com/source/Libc/)
+
+# Books
+
+- [**C and Python Applications. Embedding Python Code in C Programs, SQL Methods, and Python Sockets**](https://link.springer.com/book/10.1007/978-1-4842-7774-4#about) by *Philip Joyce* - 233 pages
+- [**Smaller C. Lean Code for Small Machines**](https://www.oreilly.com/library/view/smaller-c/9781098100322/) by *Marc Loy* - 314 pages
+- [**Pointers in C Programming. A Modern Approach to Memory Management, Recursive Data Structures, Strings, and Arrays**](https://link.springer.com/book/10.1007/978-1-4842-6927-5#about) by *Thomas Mailund* - 537 pages
+- [**Extreme C**](https://www.packtpub.com/free-ebook/extreme-c/9781789343625) by *Kamran Amini* - 822 pages
+
+# System Programming
+
+- [**Practical System Programming with C. Pragmatic Example Applications in Linux and Unix-Based Operating Systems**](https://link.springer.com/book/10.1007/978-1-4842-6321-1#about) by *Sri Manikanta Palakollu* - 273 pages

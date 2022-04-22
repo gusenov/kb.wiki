@@ -13,6 +13,10 @@
 - [**Algorithmic Thinking. A Problem-Based Introduction**](https://nostarch.com/algorithmic-thinking) by *Daniel Zingaro* - 408 pages
 - [**Graphic Javascript Algorithms**](http://en.verejava.com/) by *YANG HU* - 230 pages
 
+# Строки
+
+- [**String Algorithms in C. Efficient Text Representation and Search**](https://link.springer.com/book/10.1007/978-1-4842-5920-7#about) by *Thomas Mailund* - 293 pages
+
 # Courses
 
 - [OpenDSA](https://opendsa-server.cs.vt.edu/)
