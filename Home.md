@@ -26,7 +26,7 @@
       - [[TypeScript|TypeScript]]
    - R
    - MATLAB
-      - Octave
+      - [[Octave|Octave]]
    - Objective-C
    - Ruby
    - [[PHP|PHP]]
@@ -64,7 +64,6 @@
 - [[Машинное обучение|ML]]
 - [[Моделирование|Simulation]]
 - [[DevOps|DevOps]]
-- [[Архитектура|Architecture]]
 - [[Задачи|Programming problems]]
 - [[Продуктивность|Productivity]]
 - [[Исходный код|Code]]
