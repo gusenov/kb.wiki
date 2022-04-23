@@ -7,6 +7,11 @@
 
 - [Substance](https://en.wikipedia.org/wiki/Substance)
 - [Эпистемология](https://ru.wikipedia.org/wiki/%D0%AD%D0%BF%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F)
+- [Personal knowledge management](https://en.wikipedia.org/wiki/Personal_knowledge_management)
+- [Personal knowledge base](https://en.wikipedia.org/wiki/Personal_knowledge_base)
+- [List of personal information managers](https://en.wikipedia.org/wiki/List_of_personal_information_managers)
+- [Comparison of note-taking software](https://en.wikipedia.org/wiki/Comparison_of_note-taking_software)
+- [Personal wiki](https://en.wikipedia.org/wiki/Personal_wiki)
 
 # Wiktionary
 
