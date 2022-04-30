@@ -38,6 +38,7 @@
    - [[Haskell|Haskell]]
    - [[Lisp|Lisp]]
       - Clojure
+      - [[Racket|Racket]]
    - OCaml
       - F#
    - Erlang
