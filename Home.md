@@ -12,7 +12,7 @@
 - [[Языки моделирования|Modeling languages]]
 - [[Языки программирования|Programming languages]]
    - [[Rust|Rust]]
-   - Swift
+   - [[Swift|Swift]]
    - [[Go|Golang]]
    - [[C|C]]
       - [[C++|C++]]
