@@ -36,7 +36,7 @@
    - Bourne shell
    - [[PowerShell|PowerShell]]
    - [[Haskell|Haskell]]
-   - Lisp
+   - [[Lisp|Lisp]]
       - Clojure
    - OCaml
       - F#
