@@ -13,3 +13,7 @@
 # System Programming
 
 - [**Practical System Programming with C. Pragmatic Example Applications in Linux and Unix-Based Operating Systems**](https://link.springer.com/book/10.1007/978-1-4842-6321-1#about) by *Sri Manikanta Palakollu* - 273 pages
+
+# Wikipedia
+
+- [C POSIX library](https://en.wikipedia.org/wiki/C_POSIX_library)
