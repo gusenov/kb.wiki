@@ -44,6 +44,9 @@
 ## Rust
 
 - **[Hands-on Rust. Effective Learning through 2D Game Development and Play](https://pragprog.com/titles/hwrust/hands-on-rust/)** by *Herbert Wolverson* - 342 pages
+- [Bevy - A data-driven game engine built in Rust](https://bevyengine.org/)
+   - [Learn](https://bevyengine.org/learn/)
+
 ## C++
 
 - YouTube
