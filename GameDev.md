@@ -41,6 +41,9 @@
 
 # Languages
 
+## Rust
+
+- **[Hands-on Rust. Effective Learning through 2D Game Development and Play](https://pragprog.com/titles/hwrust/hands-on-rust/)** by *Herbert Wolverson* - 342 pages
 ## C++
 
 - YouTube
