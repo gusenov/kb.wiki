@@ -100,6 +100,10 @@
 - [OTUS](https://otus.ru/)
    - - [C++ Developer. Professional](https://otus.ru/lessons/cpp-professional/)
 
+# Blogs
+
+- [Fluent C++ - Jonathan Boccara's blog](https://www.fluentcpp.com/)
+
 # Community
 
 - [Хабр / C++](https://habr.com/ru/hub/cpp/)
