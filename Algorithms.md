@@ -24,6 +24,7 @@
 - University of Illinois Urbana-Champaign
    - CS 225: Introduction to Data Structures and Algorithms with C++
       - [Fall 2018](https://courses.engr.illinois.edu/cs225/fa2018/)
+         - [Makefile Tutorial](https://courses.engr.illinois.edu/cs225/fa2018/resources/maketutorial/)
       - [Spring 2022](https://courses.engr.illinois.edu/cs225/sp2022/)
 - University of Southern California
    - [Data Structures and Object Oriented Design](http://bits.usc.edu/cs104/)
