@@ -12,6 +12,7 @@
 
 # QML
 
+- [Often in User Interface (UI) development you need to edit the placement or animations to provide the user experience the design team envisions. This process of trial and error is tedious with the classic *edit-save-run-exit* cycle. QML Live makes this cycle more effective: whenever a file changes, the scene reloads automatically.](https://doc.qt.io/QMLLive/qmllive-index.html)
 - KDAB
    - QML Engine Internals
       - [Part 1: QML File Loading](https://www.kdab.com/qml-engine-internals-part-1-qml-file-loading/)
