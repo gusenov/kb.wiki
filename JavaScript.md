@@ -15,3 +15,7 @@
 
 - [Google JavaScript Style Guide](https://google.github.io/styleguide/jsguide.html)
 - [Airbnb / JavaScript Style Guide](https://github.com/airbnb/javascript)
+
+# Books
+
+- **[Multithreaded JavaScript](https://www.oreilly.com/library/view/multithreaded-javascript/9781098104429/)** by *Thomas Hunter II and Bryan English* - 214 pages
