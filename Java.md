@@ -20,3 +20,8 @@
 # Spring
 
 - **Spring Quick Reference Guide. A Pocket Handbook for Spring Framework, Spring Boot, and More** by *Adam L. Davis*
+
+# Project Object Model (POM)
+
+- [maven.apache.org/guides/introduction/introduction-to-the-pom.html](https://maven.apache.org/guides/introduction/introduction-to-the-pom.html)
+- [maven.apache.org/pom.html](https://maven.apache.org/pom.html)
