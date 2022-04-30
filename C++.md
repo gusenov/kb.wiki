@@ -139,6 +139,12 @@
 
 - [YouTube / The Cherno / Track MEMORY ALLOCATIONS the Easy Way in C++](https://youtu.be/sLlGEUO_EGE)
 
+# Serialization
+
+- [A practical guide to C++ serialization](https://web.archive.org/web/20200720083328/http://www.ocoudert.com/blog/2011/07/09/a-practical-guide-to-c-serialization/)
+- Software Engineering Stack Exchange
+   - [Pros and cons of intrusive and non-intrusive serialization?](https://softwareengineering.stackexchange.com/questions/158618/pros-and-cons-of-intrusive-and-non-intrusive-serialization)
+
 # Reflection
 
 - [Behind the Mirror - Adding Reflection to C++](https://www.gamasutra.com/view/feature/6379/sponsored_feature_behind_the_.php)
