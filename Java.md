@@ -4,10 +4,14 @@
 
 # Books
 
+- **[Java 17 Quick Syntax Reference. A Pocket Guide to the Java SE Language, APIs, and Library](https://link.springer.com/book/10.1007/978-1-4842-7371-5)** by *Mikael Olsson* - 131 pages
+- **[Modernizing Enterprise Java](https://developers.redhat.com/e-books/modernizing-enterprise-java)** by *Markus  Eisele and Natale  Vinto* - 162 pages
 - **Beginning Java MVC 1.0. Model View Controller Development to Build Web, Cloud, and Microservices Applications** by *Peter Späth*
 - **Effective Java** by *Joshua Bloch*
 - **Essential Java for AP CompSci. From Programming to Computer Science** by *Doug Winnie*
 - [**Pro Jakarta Persistence in Jakarta EE 10. An In-Depth Guide to Persistence in Enterprise Java Development**](https://www.oreilly.com/library/view/pro-jakarta-persistence/9781484274439/) by *Lukas Jungmann, Mike Keith, Merrick Schincariol, Massimo Nardone*
+- **[Core Java, Volume I: Fundamentals ](https://www.pearson.com/store/p/core-java-volume-i--fundamentals/P100001123316/9780135166307)** by *Cay S. Horstmann* - 928 pages
+- **[Java: The Complete Reference](https://www.oreilly.com/library/view/java-the-complete/9781260463422/)** by *Herbert Schildt* - 1280 pages
 
 # Conferences
 
@@ -20,6 +24,10 @@
 # Spring
 
 - **Spring Quick Reference Guide. A Pocket Handbook for Spring Framework, Spring Boot, and More** by *Adam L. Davis*
+
+# Coding Interview
+
+- **[The Complete Coding Interview Guide in Java. An effective guide for aspiring Java developers to ace their programming interviews](https://www.packtpub.com/product/the-complete-coding-interview-guide-in-java/9781839212062)** by *Anghel Leonard* - 788 pages
 
 # Project Object Model (POM)
 
