@@ -6,6 +6,7 @@
    - [November 24, 2007](https://web.archive.org/web/20071124210642/http://www.xakep.ru/magazine/xs/052/028/1.asp)
    - [January 29, 2013](https://web.archive.org/web/20130129055842/http://www.xakep.ru/magazine/xs/052/028/1.asp)
 - Wikipedia
+   - [Сущность (информатика)](https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D1%89%D0%BD%D0%BE%D1%81%D1%82%D1%8C_(%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0))
    - [Associative entity](https://en.wikipedia.org/wiki/Associative_entity)
 
 # Wikipedia
