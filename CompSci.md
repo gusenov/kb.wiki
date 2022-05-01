@@ -4,6 +4,8 @@
 
 # Wikipedia
 
+- [Code: The Hidden Language of Computer Hardware and Software](https://en.wikipedia.org/wiki/Code:_The_Hidden_Language_of_Computer_Hardware_and_Software)
+   - [Код. Тайный язык информатики](https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%B4._%D0%A2%D0%B0%D0%B9%D0%BD%D1%8B%D0%B9_%D1%8F%D0%B7%D1%8B%D0%BA_%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B8)
 - [List of unsolved problems in computer science](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_computer_science)
 - [List of unsolved problems in information theory](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_information_theory)
 - [Template:Computer science](https://en.wikipedia.org/wiki/Template:Computer_science)
