@@ -1,1 +1,3 @@
 - [**Cloud-Native Microservices with Apache Pulsar. Build Distributed Messaging Microservices**](https://link.springer.com/book/10.1007/978-1-4842-7839-0#about) by *Rahul Sharma, Mohammad Atyab* - 205 pages
+- **[Bootstrapping Microservices with Docker, Kubernetes, and Terraform. A PROJECT-BASED GUIDE](https://www.manning.com/books/bootstrapping-microservices-with-docker-kubernetes-and-terraform)** by *ASHLEY DAVIS* - 440 pages
+- **[Pro Java Microservices with Quarkus and Kubernetes. A Hands-on Guide](https://link.springer.com/book/10.1007/978-1-4842-7170-4#about)** by *Nebrass Lamouchi* - 406 pages
