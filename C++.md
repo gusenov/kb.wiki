@@ -140,6 +140,7 @@
 # Memory
 
 - [YouTube / The Cherno / Track MEMORY ALLOCATIONS the Easy Way in C++](https://youtu.be/sLlGEUO_EGE)
+- [Consistent Chrome Memory Metrics](https://docs.google.com/document/d/1_WmgE1F5WUrhwkPqJis3dWyOiUmQKvpXp5cd4w86TvA/mobilebasic)
 
 # Serialization
 
