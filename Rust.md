@@ -1,3 +1,5 @@
+- [A Gentle Introduction to Rust](https://stevedonovan.github.io/rust-gentle-intro/)
+
 # Community
 
 - [Хабр / Rust](https://habr.com/ru/hub/rust/)
