@@ -23,7 +23,8 @@
 
 # Spring
 
-- **Spring Quick Reference Guide. A Pocket Handbook for Spring Framework, Spring Boot, and More** by *Adam L. Davis*
+- [**Spring Quick Reference Guide. A Pocket Handbook for Spring Framework, Spring Boot, and More**](https://link.springer.com/book/10.1007/978-1-4842-6144-6#about) by *Adam L. Davis* - 253 pages
+- **[Spring REST. Building Java Microservices and Cloud Applications](https://link.springer.com/book/10.1007/978-1-4842-7477-4#about)** by *Balaji Varanasi, Maxim Bartkov* - 243 pages
 
 # Coding Interview
 
