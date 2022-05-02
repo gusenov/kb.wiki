@@ -15,6 +15,9 @@
    - [Seven](https://pragprog.com/search/?q=Seven)
 - [SitePoint](https://www.sitepoint.com/)
    - [Jump Start](https://www.sitepoint.com/premium/search?q=Jump%2520Start)
+- [Cambridge University Press](https://www.cambridge.org/)
+   - [Cambridge Core - The home of academic content](https://www.cambridge.org/core/)
+      - [Student's Guides](https://www.cambridge.org/core/series/students-guides/DE92BAAE79DC05E3E353080483FF05A0#)
 
 # RU
 
