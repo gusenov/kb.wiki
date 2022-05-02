@@ -286,6 +286,7 @@
 - [XYZ School](https://www.school-xyz.com/courses#!free/all)
 - Harvard University
    - [Game Development Courses](https://pll.harvard.edu/subject/game-development)
+- [Utrecht University (The Netherlands) / Game and Media Technology Program / Nicolas PRONOST](https://perso.liris.cnrs.fr/nicolas.pronost/teaching.html)
 
 # Game Design
 
