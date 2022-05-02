@@ -1,0 +1,1 @@
+- **[Computable Models of the Law. Languages, Dialogues, Games, Ontologies](https://link.springer.com/book/10.1007/978-3-540-85569-9#about)** by *Pompeu Casanovas, Giovanni Sartor, Núria Casellas, Rossella Rubino* - 344 pages
