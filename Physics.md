@@ -1,5 +1,9 @@
 - [Basic Mathematics and Physics to be a Great Amateur Theoretical Physicist](http://www.madscitech.org/theoretical/bmath.html)
 
+# Books
+
+- **[A Student’s Guide to Entropy](https://www.cambridge.org/core/books/students-guide-to-entropy/105B3C2DA0A2DB3F5332ECD773FA5524)** by *DON S. LEMONS* - 200 pages
+
 # Wikipedia
 
 - [List of unsolved problems in physics](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics)
