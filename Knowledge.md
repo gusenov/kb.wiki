@@ -39,6 +39,7 @@
 # Ontology
 
 - [Ontologies with Python](https://www.apress.com/gp/book/9781484265512)
+- **[Building Ontologies with Basic Formal Ontology](https://mitpress.mit.edu/books/building-ontologies-basic-formal-ontology)** by *Robert Arp, Barry Smith, and Andrew D. Spear* - 248 pages
 
 # Graph
 
