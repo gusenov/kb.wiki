@@ -373,6 +373,8 @@
 
 - [App2Top.ru: сайт для разработчиков, издателей и маркетологов игр](https://app2top.ru/)
 - [How to pitch your indie game to publishers, press, youtubers, or your](https://www.tinybuild.com/how-to-pitch-your-game)
+- Трейлеры
+   - [Трейлер игры Citizens: Far Lands на русском языке](https://pikabu.ru/story/ya_polyak_no_ya_zapisal_treyler_nashey_igryi_na_russkom_yazyike_9057423)
 
 # Careers
 
