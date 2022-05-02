@@ -7,6 +7,10 @@
 - [Cymath](https://www.cymath.com/)
 - [Думай как математик. Как решать любые проблемы быстрее и эффективнее](https://alpinabook.ru/catalog/book-dumay-kak-matematik/) (Барбара Оакли) - 288 стр.
 
+# for Programmers
+
+- **[Math for Programmers. 3D graphics, machine learning, and simulations with Python](https://www.manning.com/books/math-for-programmers)** by *Paul Orland* - 688 pages
+
 # Wikipedia
 
 - [List of unsolved problems in mathematics](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics)
@@ -42,8 +46,12 @@
 
 # Книги
 
+- **[Math Without Numbers](https://www.penguinrandomhouse.com/books/609844/math-without-numbers-by-milo-beckman/)** by *Milo Beckman*
 - **Visualizing Mathematics with 3D Printing** by *HENRY SEGERMAN*
 - **Visualizing quaternions** by *ANDREW J. HANSON*
+- **[Real-Life Math](https://www.gale.com/ebooks/9781414404998/real-life-math)** by *K. Lee Lerner and Brenda Wilmoth Lerner*
+- **[Math for Real Life. Teaching Practical Uses for Algebra, Geometry and Trigonometry](https://www.barnesandnoble.com/w/math-for-real-life-jim-libby/1125282975)** by *JiM Libby* - 212 pages
+- **[Learning and Teaching Mathematics using Simulations. Plus 2000 Examples from Physics](https://www.degruyter.com/document/doi/10.1515/9783110250077/html)** by *Dieter Röss* - 238 pages
 
 # Calculus
 
