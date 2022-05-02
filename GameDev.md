@@ -90,6 +90,10 @@
 - **Physics modeling for game programmers** by *David Conger* - 513 pages
 - [**Physics for Game Developers**](https://www.oreilly.com/library/view/physics-for-game/9781449361037/) by *Bryan Bywalec, David M Bourg* - 578 pages
 - [**Game Physics**](https://www.sciencedirect.com/book/9780123749031/game-physics) by *David H. Eberly* - 902 pages
+- **[Physics for Game Programmers](https://link.springer.com/book/10.1007/978-1-4302-0021-5#about)** by *Grant Palmer* - 472 pages
+- **[Physics for Game Developers](https://www.oreilly.com/library/view/physics-for-game/9781449361037/)** by *David M. Bourg and Bryan Bywalec* - 580 pages
+- **[Introduction to Game Physics with Box2D](https://www.routledge.com/Introduction-to-Game-Physics-with-Box2D/Parberry/p/book/9781466565760)** by *Ian Parberry* - 275 pages
+- **[Game Physics Cookbook. Discover over 100 easy-to-follow recipes to help you implement efficient game physics and collision detection in your games](https://www.packtpub.com/product/game-physics-cookbook/9781787123663)** by *Gabor Szauer* - 480 pages
 
 # Audio
 
