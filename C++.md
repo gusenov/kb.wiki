@@ -62,6 +62,7 @@
 - [**Large-Scale C++ Volume I: Process and Architecture**](https://www.oreilly.com/library/view/large-scale-c-volume/9780133927573/) by *John Lakos* - 1024 pages
 - [**Beautiful C++. 30 Core Guidelines for Writing Clean, Safe, and Fast Code **](https://www.pearson.com/us/higher-education/program/Davidson-Beautiful-C-30-Core-Guidelines-for-Writing-Clean-Safe-and-Fast-Code/PGM100003103132.html) by *J. Guy Davidson, Kate Gregory* - 352 pages
 - [**Discovering Modern C++**](https://www.pearson.com/us/higher-education/program/Gottschling-Discovering-Modern-C-2nd-Edition/PGM2775899.html) by *Peter Gottschling* - 480 pages
+- **[Идиомы и паттерны проектирования в современном С++. Применение современных паттернов проектирования к решению типичных задач на С++ для построения надежных приложений](https://dmkpress.com/catalog/computer/programming/c/978-5-97060-786-2/)** by *Федор Г. Пикус* - 452 страницы
 
 # C++20
 
