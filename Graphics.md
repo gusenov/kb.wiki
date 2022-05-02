@@ -30,6 +30,7 @@
 - [**Blender 3D Basics. Beginner's Guide. A quick and easy-to-use guide to create 3D modeling and animation using Blender 2.7**](https://www.packtpub.com/product/blender-3d-basics-beginner-s-guide-second-edition/9781783984909) by *Gordon Fisher* - 526 pages
 - [**3D Scientific Visualization with Blender®**](https://www.cv.nrao.edu/~bkent/blender/) by *Brian R Kent, PhD* - 105 pages
    - [Presentation](https://bluewaters.ncsa.illinois.edu/liferay-content/document-library/content/3D%20Scientific%20Visualization%20with%20Blender%20by%20Brian%20Kent.pdf)
+- **[Bounce Tumble, and Splash! Simulating the Physical World with Blender 3D](https://www.wiley.com/en-us/Bounce%2C+Tumble%2C+and+Splash%21%3A+Simulating+the+Physical+World+with+Blender+3D-p-9780470192801)** by *Tony Mullen* - 400 pages
 
 # Inkscape
 
