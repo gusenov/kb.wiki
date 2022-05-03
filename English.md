@@ -12,6 +12,8 @@
 
 - [Dictionary by Merriam-Webster: America's most-trusted online dictionary](https://www.merriam-webster.com/)
    - [Word of the Day](https://www.merriam-webster.com/word-of-the-day)
+- [WordReference.com](https://www.wordreference.com/)
+   - [Word of the Day](https://daily.wordreference.com/)
 
 # YouTube
 
