@@ -1,3 +1,6 @@
+- [Kaitai Struct: declarative binary format parsing language](http://kaitai.io/)
+   - [GitHub](https://github.com/kaitai-io/kaitai_struct)
+
 # Collections
 
 - [Парсинг](https://vk.com/syntax_analysis)
