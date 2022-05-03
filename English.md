@@ -14,6 +14,7 @@
    - [Word of the Day](https://www.merriam-webster.com/word-of-the-day)
 - [WordReference.com](https://www.wordreference.com/)
    - [Word of the Day](https://daily.wordreference.com/)
+- [WordHippo: Thesaurus and Word Tools](https://www.wordhippo.com/)
 
 # YouTube
 
