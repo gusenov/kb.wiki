@@ -12,6 +12,8 @@
    - [**Getting Started with Dwarf Fortress**](https://www.oreilly.com/library/view/getting-started-with/9781449339791/) by *Peter Tyson* - 248 pages
    - DTF
       - [700.000 строк кода и 20 лет разработки Dwarf Fortress | Интервью Тарна Адамса](https://dtf.ru/gamedev/953228-700-000-strok-koda-i-20-let-razrabotki-dwarf-fortress-intervyu-tarna-adamsa)
+- Universal Paperclips
+   - [Wikipedia](https://en.wikipedia.org/wiki/Universal_Paperclips)
 
 # Wikipedia
 
