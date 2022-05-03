@@ -16,6 +16,12 @@
 - [Object Constraint Language](https://en.wikipedia.org/wiki/Object_Constraint_Language)
 - [**Round-trip engineering (RTE)** is a functionality of software development tools that synchronizes two or more related software artifacts, such as, source code, models, configuration files, and even documentation.](https://en.wikipedia.org/wiki/Round-trip_engineering)
 
+# Eclipse
+
+- [**The Eclipse Modeling Project** focuses on the evolution and promotion of model-based development technologies within the Eclipse community by providing a unified set of modeling frameworks, tooling, and standards implementations.](https://projects.eclipse.org/projects/modeling)
+- [Eclipse Sirius dramatically reduces the time for creating domain-specific modeling workbenches.](https://www.eclipse.org/sirius/)
+   - [How to create and manage Modeling Projects, which are used in Sirius to organize your models and their representations (diagrams, tables, etc.).](https://www.eclipse.org/sirius/doc/user/general/Modeling%20Project.html)
+
 # UML
 
 - [Введение в UML 2.0](http://bourabai.ru/dbt/uml/index.htm)
