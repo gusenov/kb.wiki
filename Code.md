@@ -87,8 +87,13 @@
       - If you really need a command to be async, then your command's handler might send a message to an ESB to do so.
    - I have just separated out queries into its own Project, named ```Domain.Read```. It works with simple Repository pattern with CRUD that returns DTO's - This can be used in any RESTfull API's or internally as a DL and data can requested and transformed as needed. So the reading of data is completely isolated from Write commands and Events with Eventual Consistency.
 
+# GNU Project
+
+- [GNU Coding Standards](https://www.gnu.org/prep/standards/)
+
 # C
 
+- [The C standard library has well defined rules you must follow to avoid name conficts.](https://www.gnu.org/savannah-checkouts/gnu/libc/manual/html_node/Reserved-Names.html)
 - [Rob Pike: Notes on Programming in C](http://doc.cat-v.org/bell_labs/pikestyle)
 
 # C++
@@ -103,6 +108,10 @@
    - [Coding Standard](https://github.com/google/angle/blob/master/doc/CodingStandard.md) for the [ANGLE Project](https://github.com/google/angle)
 - [LLVM Coding Standards](https://llvm.org/docs/CodingStandards.html)
 - [GCC Coding Conventions](https://gcc.gnu.org/codingconventions.html)
+- [The GNU C++ Library Manual](https://gcc.gnu.org/onlinedocs/libstdc++/manual/index.html)
+   - [Part IV.  Appendices](https://gcc.gnu.org/onlinedocs/libstdc++/manual/appendix.html)
+      - [Appendix A.  Contributing](https://gcc.gnu.org/onlinedocs/libstdc++/manual/appendix_contributing.html)
+         - [Coding Style](https://gcc.gnu.org/onlinedocs/libstdc++/manual/source_code_style.html)
 
 # Java
 
