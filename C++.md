@@ -40,6 +40,7 @@
 - [Abseil](https://abseil.io/)
    - [C++ Developer Guide](https://abseil.io/docs/cpp/)
    - [C++ Tips of the Week](https://abseil.io/tips/)
+- [cppreference.com / A list of open source C++ libraries](https://en.cppreference.com/w/cpp/links/libs)
 
 ## Boost
 
