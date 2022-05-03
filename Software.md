@@ -19,3 +19,4 @@
    - [projects.apache.org](https://projects.apache.org/projects.html)
 - [Apple Open Source](https://opensource.apple.com/)
    - [Source Browser](https://opensource.apple.com/source/)
+- [Eclipse projects](https://projects.eclipse.org/)
