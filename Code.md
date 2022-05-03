@@ -147,6 +147,10 @@
 
 - [Quora / What are the best alternatives for the Git 'master' branch?](https://www.quora.com/What-are-the-best-alternatives-for-the-Git-master-branch)
 
+# Microsoft Access
+
+- [Commonly used naming conventions](http://access.mvps.org/access/general/gen0012.htm)
+
 # Q&A
 
 - [Code Review Stack Exchange](https://codereview.stackexchange.com/)
