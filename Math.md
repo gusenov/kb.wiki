@@ -52,6 +52,7 @@
 - **[Real-Life Math](https://www.gale.com/ebooks/9781414404998/real-life-math)** by *K. Lee Lerner and Brenda Wilmoth Lerner*
 - **[Math for Real Life. Teaching Practical Uses for Algebra, Geometry and Trigonometry](https://www.barnesandnoble.com/w/math-for-real-life-jim-libby/1125282975)** by *JiM Libby* - 212 pages
 - **[Learning and Teaching Mathematics using Simulations. Plus 2000 Examples from Physics](https://www.degruyter.com/document/doi/10.1515/9783110250077/html)** by *Dieter Röss* - 238 pages
+- **[Simulation and Gaming for mathematical education: Epistemology and Teaching Strategies](https://www.igi-global.com/book/simulation-gaming-mathematical-education/37295)** by *Angela Piu, Cesare Fregola*
 
 # Calculus
 
