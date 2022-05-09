@@ -306,6 +306,7 @@
 - **Game Balance** by *Ian Schreiber and Brenda Romero*
 - Wikipedia
    - [Category:Video game terminology](https://en.wikipedia.org/wiki/Category:Video_game_terminology)
+   - [4X — eXplore, eXpand, eXploit, eXterminate](https://ru.wikipedia.org/wiki/4X)
 
 ## Platformers
 
