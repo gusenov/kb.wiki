@@ -12,6 +12,7 @@
 - [**A Common-Sense Guide to Data Structures and Algorithms. Level Up Your Core Programming Skills**](https://pragprog.com/titles/jwdsal2/a-common-sense-guide-to-data-structures-and-algorithms-second-edition/) by *Jay Wengrow* - 506 pages
 - [**Algorithmic Thinking. A Problem-Based Introduction**](https://nostarch.com/algorithmic-thinking) by *Daniel Zingaro* - 408 pages
 - [**Graphic Javascript Algorithms**](http://en.verejava.com/) by *YANG HU* - 230 pages
+- **[40 Algorithms Every Programmer Should Know. Hone your problem-solving skills by learning different algorithms and their implementation in Python](https://www.packtpub.com/product/40-algorithms-every-programmer-should-know/9781789801217)** by *Imran Ahmad* - 382 pages
 
 # Строки
 
