@@ -1,3 +1,7 @@
 - **Modern Front-end Architecture. Optimize Your Front-end Development with Components, Storybook, and Mise en Place Philosophy** by *Ryan Lanciaux*
 - [**Modern Front-End Development for Rails. Hotwire, Stimulus, Turbo, and React**](https://pragprog.com/titles/nrclient/modern-front-end-development-for-rails/) by *Noel Rappin* - 396 pages
 - [**The Art of Micro Frontends. Build websites using compositional UIs that grow naturally as your application scales**](https://www.packtpub.com/product/the-art-of-micro-frontends/9781800563568) by *Florian Rappl* - 310 pages
+
+# Interview
+
+- **[De-Coding The Technical Interview Process. Tips and resources for nailing you next techinal interview](https://technicalinterviews.dev/)** by *Emma Bostian*
