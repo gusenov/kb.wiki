@@ -4,4 +4,5 @@
 
 # Kubernetes
 
+- **[OpenShift for Developers. A Guide for Impatient Beginners](https://www.redhat.com/en/openshift-developers-free-ebook-red-hat-openshift)** by *Joshua Wood and Brian Tannous* - 148 pages
 - [**kubectl: CommandLine Kubernetes in a Nutshell. Deploy, manage, and debug container workloads using the Kubernetes CLI**](https://www.packtpub.com/product/kubectl-command-line-kubernetes-in-a-nutshell/9781800561878) by *Rimantas Mocevicius* - 136 pages
