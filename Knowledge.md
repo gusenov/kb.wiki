@@ -13,6 +13,8 @@
 - [List of personal information managers](https://en.wikipedia.org/wiki/List_of_personal_information_managers)
 - [Comparison of note-taking software](https://en.wikipedia.org/wiki/Comparison_of_note-taking_software)
 - [Personal wiki](https://en.wikipedia.org/wiki/Personal_wiki)
+- [List of document markup languages](https://en.wikipedia.org/wiki/List_of_document_markup_languages)
+- [AsciiDoc](https://en.wikipedia.org/wiki/AsciiDoc)
 
 # Wiktionary
 
