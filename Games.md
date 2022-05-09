@@ -26,3 +26,7 @@
 - [Category:Video games by development status](https://en.wikipedia.org/wiki/Category:Video_games_by_development_status)
 - [Category:Video games by country of developer](https://en.wikipedia.org/wiki/Category:Video_games_by_country_of_developer)
 - [Category:Video games developed in the United States](https://en.wikipedia.org/wiki/Category:Video_games_developed_in_the_United_States)
+
+# Подборки
+
+- [Всемирный зал славы видеоигр при Музее Стронга, расположенный в Рочестере, штат Нью-Йорк](https://www.museumofplay.org/exhibits/world-video-game-hall-of-fame/inducted-games/)
