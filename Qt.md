@@ -26,3 +26,15 @@
 - [OpenNet](https://www.opennet.ru/)
    - [qt](https://www.opennet.ru/keywords/qt.html)
    - [qtcreator](https://www.opennet.ru/keywords/qtcreator.html)
+
+# Qt Documentation
+
+- [Qt](https://doc.qt.io/qt/index.html)
+   - [Qt Core](https://doc.qt.io/qt/qtcore-index.html)
+      - [Serializing Qt Data Types](https://doc.qt.io/qt/datastreamformat.html)
+   - [Qt Widgets](https://doc.qt.io/qt/qtwidgets-index.html)
+      - [Qt Widgets C++ Classes](https://doc.qt.io/qt/qtwidgets-module.html)
+   - [Qt Quick Controls](https://doc.qt.io/qt/qtquickcontrols-index.html)
+      - [Qt Quick Controls QML Types](https://doc.qt.io/qt/qtquick-controls2-qmlmodule.html)
+   - [Qt QML](https://doc.qt.io/qt/qtqml-index.html)
+      - [The QML Reference](https://doc.qt.io/qt/qmlreference.html)
