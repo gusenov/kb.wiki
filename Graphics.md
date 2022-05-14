@@ -10,6 +10,8 @@
 - [Declarative 3D for the Web Architecture Community Group](https://www.w3.org/community/declarative3d/)
    - [Why use Declarative 3D](https://www.w3.org/community/declarative3d/wiki/Why_use_Declarative_3D)
 - [**Computer Graphics from Scratch. A Programmer's Introduction to 3D Rendering**](https://nostarch.com/computer-graphics-scratch) by *Gabriel Gambetta* - 248 pages
+- [John Vince](https://dev.johnvince.co.uk/1_2_about.html)
+   - **[Quaternions for Computer Graphics](https://dev.johnvince.co.uk/index.php?p=2_4)** by *John Vince* - 181 pages
 
 # Scene
 
