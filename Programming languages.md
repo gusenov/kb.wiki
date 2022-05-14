@@ -7,3 +7,5 @@
 # Wikipedia
 
 - [Category:Logic programming languages](https://en.wikipedia.org/wiki/Category:Logic_programming_languages)
+- [TIOBE index](https://en.wikipedia.org/wiki/TIOBE_index)
+   - [Индекс TIOBE](https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D0%B4%D0%B5%D0%BA%D1%81_TIOBE)
