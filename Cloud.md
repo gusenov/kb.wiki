@@ -1,3 +1,6 @@
+- Wikipedia
+   - [As a service](https://en.wikipedia.org/wiki/As_a_service)
+
 # Amazon
 
 - [AWS Documentation](https://docs.aws.amazon.com)
