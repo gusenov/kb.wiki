@@ -13,6 +13,8 @@
 - [**Algorithmic Thinking. A Problem-Based Introduction**](https://nostarch.com/algorithmic-thinking) by *Daniel Zingaro* - 408 pages
 - [**Graphic Javascript Algorithms**](http://en.verejava.com/) by *YANG HU* - 230 pages
 - **[40 Algorithms Every Programmer Should Know. Hone your problem-solving skills by learning different algorithms and their implementation in Python](https://www.packtpub.com/product/40-algorithms-every-programmer-should-know/9781789801217)** by *Imran Ahmad* - 382 pages
+- #7daysOfAlgo
+   - **[7 days with Dynamic Programming](https://iq.opengenus.org/)** by *Aditya Chatterjee x Ue Kiao, PhD* - 40 pages
 
 # Строки
 
