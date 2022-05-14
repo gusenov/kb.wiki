@@ -4,18 +4,23 @@
 - [Coursera](https://ru.coursera.org/)
    - [Learning How to Learn: Powerful mental tools to help you master tough subjects](https://www.coursera.org/learn/learning-how-to-learn)
 - [Khan Academy](https://www.khanacademy.org/)
+   - [YouTube / KhanAcademyRussian](https://www.youtube.com/user/KhanAcademyRussian)
 - [Saylor Academy](https://learn.saylor.org/)
 - [Udacity](https://www.udacity.com/)
 - [Pluralsight](https://www.pluralsight.com/browse)
 - [Udemy](https://www.udemy.com)
 - [GeekBrains](https://gb.ru/)
 - [Академия Яндекса](https://academy.yandex.ru/)
+   - [YouTube](https://www.youtube.com/channel/UCTUyoZMfksbNIHfWJjwr5aQ)
 - [LoftBlog](https://loftblog.ru/)
 - [Открытое образование](https://openedu.ru/)
 - [Нетология](https://netology.ru/)
 - [JetBrains Academy](https://www.jetbrains.com/academy/)
 - [Grow with Google](https://grow.google)
 - [Онлайн-курсы Образовательного центра Сириус](https://edu.sirius.online/#/)
+- [Лекториум](https://www.lektorium.tv/)
+   - [YouTube](https://www.youtube.com/user/OpenLektorium)
+- [YouTube / Тинькофф Образование](https://www.youtube.com/channel/UCw2ORfEOUoEe-MNgCCm0aoQ)
 
 # University
 

@@ -16,6 +16,10 @@
 - **Classic Computer Science Problems in Python** by *DAVID KOPEC*
 - [**Computer Science Illuminated**](https://www.jblearning.com/catalog/productdetails/9781284155617) by *Nell Dale, PhD; John Lewis, PhD* - 745 pages
 
+# YouTube
+
+- [Computer Science Center](https://www.youtube.com/channel/UC0YHNueF-3Nh3uQT0P4YQZw)
+
 # Q&A
 
 - [Computer Science Stack Exchange](https://cs.stackexchange.com/)

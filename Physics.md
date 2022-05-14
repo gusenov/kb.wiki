@@ -38,3 +38,7 @@
    - [Хабр / Стивен Вольфрам: кажется, мы близки к пониманию фундаментальной теории физики, и она прекрасна/](https://habr.com/ru/post/518206/)
 - [Why Does the Universe Exist? Some Perspectives from Our Physics Project](https://writings.stephenwolfram.com/2021/04/why-does-the-universe-exist-some-perspectives-from-our-physics-project/)
    - [Хабр / Вселенная Стивена Вольфрама](https://habr.com/ru/post/649483/)
+
+# YouTube
+
+- [Физика от Побединского](https://www.youtube.com/user/PhysFromPobed)

@@ -5,3 +5,7 @@
 # Interview
 
 - **[De-Coding The Technical Interview Process. Tips and resources for nailing you next techinal interview](https://technicalinterviews.dev/)** by *Emma Bostian*
+
+# YouTube
+
+- [Академия Яндекса / Фронтенд](https://www.youtube.com/channel/UCMtlICYxr6Dz_PG9_SVqRYQ)
