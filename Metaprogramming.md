@@ -14,6 +14,17 @@
    - [Dynamic Programming](https://docs.microsoft.com/en-us/dotnet/framework/reflection-and-codedom/)
       - Dynamic source code generation and compilation
          - [Using the CodeDOM](https://docs.microsoft.com/en-us/dotnet/framework/reflection-and-codedom/using-the-codedom)
+   - Visual Studio
+      - IDE
+         - Modeling Architecture 
+            - [Code Generation and T4 Text Templates](https://docs.microsoft.com/en-us/visualstudio/modeling/code-generation-and-t4-text-templates)
+   - [Archive](https://docs.microsoft.com/en-us/archive/)
+      - [MSDN Magazine Issues](https://docs.microsoft.com/en-us/archive/msdn-magazine/msdn-magazine-issues)
+         - [2012](https://docs.microsoft.com/en-us/archive/msdn-magazine/2012/msdn-magazine-issues-from-2012)
+            - [April](https://docs.microsoft.com/en-us/archive/msdn-magazine/2012/april/msdn-magazine-april-2012)
+               - [T4 Templates - Lowering the Barriers to Code Generation with T4](https://docs.microsoft.com/en-us/archive/msdn-magazine/2012/april/t4-templates-lowering-the-barriers-to-code-generation-with-t4)
+            - [May](https://docs.microsoft.com/en-us/archive/msdn-magazine/2012/may/msdn-magazine-may-2012)
+               - [T4 Templates - Managing Complexity in T4 Code-Generation Solutions](https://docs.microsoft.com/en-us/archive/msdn-magazine/2012/may/t4-templates-managing-complexity-in-t4-code-generation-solutions)
 - [**Code Generation in Action**](https://www.manning.com/books/code-generation-in-action) by *JACK HERRINGTON* - 350 pages
 - [Что такое CodeDOM](https://firststeps.ru/dotnet/r.php?118)
 
