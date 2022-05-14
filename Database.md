@@ -1,3 +1,5 @@
+- [Индексирование в базах данных](http://bourabai.ru/dbt/dbms/001.htm)
+
 # Wikipedia
 
 - [Document-oriented database](https://en.wikipedia.org/wiki/Document-oriented_database)
