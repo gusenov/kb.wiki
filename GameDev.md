@@ -219,6 +219,7 @@
 - [Unity Learn platform / Courses & tutorials in game design, VR, AR, & Real-time 3D](https://learn.unity.com)
 - [Unity Game Development Succinctly](https://www.syncfusion.com/ebooks/unity_game_development_succinctly)
 - **Game Development Patterns with Unity 2021. Explore practical game development using software design patterns and best practices in Unity and C#** by *David Baron*
+- **[Unity Certified Programmer Exam Guide. Pass the Unity certification exam with the help of expert tips and techniques](https://www.packtpub.com/product/unity-certified-programmer-exam-guide-second-edition/9781803246215)** by *Philip Walker* - 766 pages
 - The Unity Shaders Bible
    - [Twitter (@ushadersbible)](https://twitter.com/ushadersbible)
 - [GitHub / Unity Technologies](https://github.com/Unity-Technologies)
@@ -229,6 +230,8 @@
    - [2021 Gaming Report](https://create.unity.com/2021-game-report)
       - [Unity Blog / 2021 Gaming Report: Unity insights from 2020 and predicted trends for 2021](https://blog.unity.com/games/2021-gaming-report-unity-insights-from-2020-and-predicted-trends-for-2021)
    - [The mobile gaming trends you need to know for 2022 and beyond](https://create.unity.com/mobile-gaming-trends-2022-e-book)
+- [Game Design & Development Certifications](https://unity.com/products/unity-certifications)
+   - [Программы сертификации в области дизайна и разработки игр](https://unity.com/ru/products/unity-certifications)
 
 ## Godot
 
