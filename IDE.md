@@ -1,5 +1,7 @@
 #  Visual Studio
 
+- [Compare Visual Studio Product Offerings](https://visualstudio.microsoft.com/vs/compare/)
+   - [Сравнение предложений Visual Studio](https://visualstudio.microsoft.com/ru/vs/compare/)
 - [Visual C++ project model](https://pvs-studio.com/en/blog/posts/0173/)
 
 # Visual Studio Code
