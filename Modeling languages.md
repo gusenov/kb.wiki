@@ -17,6 +17,8 @@
 - [**Round-trip engineering (RTE)** is a functionality of software development tools that synchronizes two or more related software artifacts, such as, source code, models, configuration files, and even documentation.](https://en.wikipedia.org/wiki/Round-trip_engineering)
 - [Data-flow diagram](https://en.wikipedia.org/wiki/Data-flow_diagram)
 - [Template:Data model](https://en.wikipedia.org/wiki/Template:Data_model)
+- [Category:Data modeling](https://en.wikipedia.org/wiki/Category:Data_modeling)
+- [Category:Data modeling tools](https://en.wikipedia.org/wiki/Category:Data_modeling_tools)
 
 # Eclipse
 

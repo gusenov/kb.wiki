@@ -11,3 +11,8 @@
    - [Software Engineering Body of Knowledge](https://en.wikipedia.org/wiki/Software_Engineering_Body_of_Knowledge)
 - [Official website / Software Engineering Course (SWEBOK)](https://www.computer.org/education/bodies-of-knowledge/software-engineering)
 - [swebokwiki.org](http://swebokwiki.org)
+
+## Wikipedia
+
+- [Template:Software engineering](https://en.wikipedia.org/wiki/Template:Software_engineering)
+- [Category:Computer-aided software engineering tools](https://en.wikipedia.org/wiki/Category:Computer-aided_software_engineering_tools)
