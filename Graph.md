@@ -3,6 +3,10 @@
 - **Графы в программировании: обработка, визуализация и применение** | *Касьянов Виктор Николаевич, Евстигнеев Владимир Анатольевич* - 1104 страницы
 - [**Graph Databases**](https://www.oreilly.com/library/view/graph-databases-2nd/9781491930885/) by *Ian Robinson, Jim Webber, and Emil Eifrem* - 238 pages
 
+# Wikipedia
+
+- [Category:Graph drawing](https://en.wikipedia.org/wiki/Category:Graph_drawing)
+
 # Neo4j
 
 - [**Beginning Neo4j. Create relationships and grow your application with Neo4j**](https://link.springer.com/book/10.1007/978-1-4842-1227-1#about) by *Chris Kemper* - 153 pages
