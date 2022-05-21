@@ -90,3 +90,7 @@
 
 - [Battleship. Optimal Sunk-cost Strategy](https://www.nulliq.dev/posts/battleship/)
    - [Радио-Т Подкаст](https://radio-t.com/p/2022/04/02/podcast-800/)
+
+# Combinatorics
+
+- **[Problem-Solving Methods in Combinatorics. An Approach to Olympiad Problems](https://link.springer.com/book/10.1007/978-3-0348-0597-1)** by *Pablo Soberón* - 174 pages
