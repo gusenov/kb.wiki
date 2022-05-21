@@ -64,6 +64,7 @@
 # Notes
 
 - [Notion API](https://developers.notion.com/)
+- [Evernote Developers](https://dev.evernote.com/)
 
 # Money
 
