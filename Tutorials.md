@@ -12,6 +12,7 @@
 - [tutorialsteacher.com](https://www.tutorialsteacher.com/)
 - [eTutorials.org](http://etutorials.org/)
 - [OurOwnJava.com](https://ourownjava.com/)
+- [Guru99](https://www.guru99.com/)
 
 # RU
 
