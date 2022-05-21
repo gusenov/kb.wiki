@@ -5,6 +5,7 @@
 
 - [**Computer Organization and Design: The Hardware/Software Interface**](https://www.elsevier.com/books/computer-organization-and-design-mips-edition/patterson/978-0-12-407726-3) by *David A. Patterson, John L. Hennessy* - 800 pages
 - **[Introduction to Computer Organization. An Under-the-Hood Look at Hardware and x86-64 Assembly](https://nostarch.com/introcomporg)** by *Robert G. Plantz* - 502 pages
+- **[Modern Computer Architecture and Organization. Learn x86, ARM, and RISC-V architectures and the design of smartphones, PCs, and cloud servers](https://www.packtpub.com/product/modern-computer-architecture-and-organization-second-edition/9781803234519)** by *Jim Ledin* - 666 pages
 
 # Processors
 
