@@ -26,7 +26,4 @@
 - [Eclipse Sirius dramatically reduces the time for creating domain-specific modeling workbenches.](https://www.eclipse.org/sirius/)
    - [How to create and manage Modeling Projects, which are used in Sirius to organize your models and their representations (diagrams, tables, etc.).](https://www.eclipse.org/sirius/doc/user/general/Modeling%20Project.html)
 
-# UML
 
-- [Введение в UML 2.0](http://bourabai.ru/dbt/uml/index.htm)
-   - [UML. Руководство пользователя (Буч Г., Якобсон А., Рамбо Дж.)](http://bourabai.ru/dbt/uml/content.htm)
