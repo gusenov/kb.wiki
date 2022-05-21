@@ -87,6 +87,19 @@
       - If you really need a command to be async, then your command's handler might send a message to an ESB to do so.
    - I have just separated out queries into its own Project, named ```Domain.Read```. It works with simple Repository pattern with CRUD that returns DTO's - This can be used in any RESTfull API's or internally as a DL and data can requested and transformed as needed. So the reading of data is completely isolated from Write commands and Events with Eventual Consistency.
 
+# Tags
+
+- [Visual Studio / Use the Task List](https://docs.microsoft.com/en-us/visualstudio/ide/using-the-task-list)
+   - HACK
+   - NOTE
+   - TODO
+   - UNDONE
+   - UnresolvedMergeConflict
+- [CLion / TODO comments](https://www.jetbrains.com/help/clion/using-todo.html)
+   - TODO
+   - FIXME
+- [TODO: FIXME, HACK, and XXX](http://www.panozzaj.com/blog/2010/01/15/todo-fixme-hack-and-xxx/)
+
 # GNU Project
 
 - [GNU Coding Standards](https://www.gnu.org/prep/standards/)
