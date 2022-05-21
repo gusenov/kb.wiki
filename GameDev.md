@@ -336,6 +336,9 @@
 
 # Community
 
+- [80 Level](https://80.lv/)
+   - [Gamedev](https://80.lv/articles/gamedev/)
+   - [Animation](https://80.lv/articles/animation/)
 - [GameDev.net](https://www.gamedev.net/)
 - [GameDev.ru](https://gamedev.ru/)
 - [DTF](https://dtf.ru/)
