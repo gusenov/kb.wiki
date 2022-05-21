@@ -59,3 +59,8 @@
 
 - [Computer Graphics Stack Exchange](https://computergraphics.stackexchange.com/)
 - [Graphic Design Stack Exchange](https://graphicdesign.stackexchange.com/)
+
+# NVIDIA
+
+- [NVIDIA Research](http://research.nvidia.com/)
+   - [GitHub](https://github.com/NVlabs)
