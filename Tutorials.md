@@ -13,6 +13,7 @@
 - [eTutorials.org](http://etutorials.org/)
 - [OurOwnJava.com](https://ourownjava.com/)
 - [Guru99](https://www.guru99.com/)
+- [Kardi Teknomo's Tutorial](https://people.revoledu.com/kardi/tutorial/index.html)
 
 # RU
 
