@@ -11,6 +11,8 @@
 
 # Wikipedia
 
+- [Category:Modeling languages](https://en.wikipedia.org/wiki/Category:Modeling_languages)
+- [Category:Software modeling language](https://en.wikipedia.org/wiki/Category:Software_modeling_language)
 - [Model-driven engineering](https://en.wikipedia.org/wiki/Model-driven_engineering)
    - [Разработка, управляемая моделями](https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0,_%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D1%8F%D0%B5%D0%BC%D0%B0%D1%8F_%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8F%D0%BC%D0%B8)
 - [Object Constraint Language](https://en.wikipedia.org/wiki/Object_Constraint_Language)
@@ -19,6 +21,8 @@
 - [Template:Data model](https://en.wikipedia.org/wiki/Template:Data_model)
 - [Category:Data modeling](https://en.wikipedia.org/wiki/Category:Data_modeling)
 - [Category:Data modeling tools](https://en.wikipedia.org/wiki/Category:Data_modeling_tools)
+- [Metamodeling](https://en.wikipedia.org/wiki/Metamodeling)
+   - [Meta-models are closely related to ontologies. Both are often used to describe and analyze the relations between concepts.](https://en.wikipedia.org/wiki/Metamodeling#Relationship_to_ontologies)
 
 # Eclipse
 
@@ -26,4 +30,7 @@
 - [Eclipse Sirius dramatically reduces the time for creating domain-specific modeling workbenches.](https://www.eclipse.org/sirius/)
    - [How to create and manage Modeling Projects, which are used in Sirius to organize your models and their representations (diagrams, tables, etc.).](https://www.eclipse.org/sirius/doc/user/general/Modeling%20Project.html)
 
+# Enterprise
 
+- Wikipedia
+   - [Category:Enterprise modelling](https://en.wikipedia.org/wiki/Category:Enterprise_modelling)

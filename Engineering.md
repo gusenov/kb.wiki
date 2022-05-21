@@ -1,5 +1,11 @@
 - **HARDCORE PROGRAMMING FOR MECHANICAL ENGINEERS. Build Engineering Applications from Scratch** by *Ángel Sola Orbaiceta*
 
+# Requirements engineering (RE)
+
+- Wikipedia
+   - [Requirements engineering](https://en.wikipedia.org/wiki/Requirements_engineering)
+   - [List of requirements engineering tools](https://en.wikipedia.org/wiki/List_of_requirements_engineering_tools)
+
 # Software Engineering
 
 - [**Software Engineering for Absolute Beginners. Your Guide to Creating Software Products**](https://link.springer.com/book/10.1007/978-1-4842-6622-9#about) by *Nico Loubser* - 334 pages

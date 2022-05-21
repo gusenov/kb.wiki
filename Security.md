@@ -38,6 +38,12 @@
 
 - [Microsoft Bounty Programs](https://www.microsoft.com/en-us/msrc/bounty?rtc=1)
 
+# Wikipedia
+
+- [Open-source intelligence](https://en.wikipedia.org/wiki/Open-source_intelligence)
+- [Mandiant](https://en.wikipedia.org/wiki/Mandiant)
+   - [Кевин Мэндиа, ветеран военно-воздушных сил США, основал Mandiant в 2004 году.](https://www.nur.kz/technologies/business/1959854-google-kupit-mandiat-za-54-mlrd-dollarov/)
+
 # rtfm.co.ua / Хранение конфиденциальных данных
 
 - [Linux и ошибка "The name org.freedesktop.secrets was not provided by any .service files"](https://rtfm.co.ua/linux-nexctloud-klient-qtkeychain-i-oshibka-the-name-org-freedesktop-secrets-was-not-provided-by-any-service-files/)

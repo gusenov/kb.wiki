@@ -7,6 +7,9 @@
 - [Category:Systems analysis](https://en.wikipedia.org/wiki/Category:Systems_analysis)
 - [Category:Systems science](https://en.wikipedia.org/wiki/Category:Systems_science)
 - [Category:Systems engineering](https://en.wikipedia.org/wiki/Category:Systems_engineering)
+- [In computer science, **formal specifications** are mathematically based techniques whose purpose are to help with the implementation of systems and software. ](https://en.wikipedia.org/wiki/Formal_specification)
+- [A **specification language** is a formal language in computer science used during systems analysis, requirements analysis, and systems design to describe a system at a much higher level than a programming language, which is used to produce the executable code for a system.](https://en.wikipedia.org/wiki/Specification_language)
+- [**Specification and Description Language (SDL)** is a specification language targeted at the unambiguous specification and description of the behaviour of reactive and distributed systems.](https://en.wikipedia.org/wiki/Specification_and_Description_Language)
 
 # Interview
 
