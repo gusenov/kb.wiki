@@ -105,6 +105,8 @@
 
 # Blogs
 
+- [Microsoft Developer Blogs](https://devblogs.microsoft.com/)
+   - [C++ Team Blog](https://devblogs.microsoft.com/cppblog/)
 - [Fluent C++ - Jonathan Boccara's blog](https://www.fluentcpp.com/)
 
 # Community
