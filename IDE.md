@@ -3,6 +3,15 @@
 - [Compare Visual Studio Product Offerings](https://visualstudio.microsoft.com/vs/compare/)
    - [Сравнение предложений Visual Studio](https://visualstudio.microsoft.com/ru/vs/compare/)
 - [Visual C++ project model](https://pvs-studio.com/en/blog/posts/0173/)
+- [C++ Team Blog](https://devblogs.microsoft.com/cppblog/) / [Edit Your C++ Code while Debugging with Hot Reload in Visual Studio 2022](https://devblogs.microsoft.com/cppblog/edit-your-c-code-while-debugging-with-hot-reload-in-visual-studio-2022/)
+- YouTube
+   - [Microsoft Developer](https://www.youtube.com/c/MicrosoftDeveloper)
+      - [Hot Reload for C++](https://www.youtube.com/watch?v=4NtQTwWREQk&ab_channel=MicrosoftDeveloper)
+   - [Microsoft Visual Studio](https://www.youtube.com/c/visualstudio)
+      - [Hot Reload for C++ games with Visual Studio 2022](https://www.youtube.com/watch?v=x_gr6DNrJuM&ab_channel=MicrosoftVisualStudio)
+- [Microsoft Docs](https://docs.microsoft.com/en-us/)
+   - [Visual Studio product family documentation](https://docs.microsoft.com/en-us/visualstudio/)
+      - - [Write and debug code by using Hot Reload](https://docs.microsoft.com/en-us/visualstudio/debugger/hot-reload)
 
 # Visual Studio Code
 
