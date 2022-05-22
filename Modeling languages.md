@@ -1,5 +1,9 @@
 - [modeling-languages.com](https://modeling-languages.com/)
 
+# Books
+
+- **[Modeling Software with Finite State Machines. A Practical Approach](https://www.taylorfrancis.com/books/mono/10.1201/9781420013641/modeling-software-finite-state-machines-ferdinand-wagner)** by *Ferdinand Wagner* - 392 pages
+
 # Entity–relationship model (ER model)
 
 - Информационное моделирование в ERwin
