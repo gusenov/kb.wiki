@@ -1,3 +1,9 @@
+- [**Aksioma** - Institute for Contemporary Art Ljubljana](https://aksioma.org/)
+- [**Drugo more** (The Other Sea) is a non profit organisation that produces, promotes, researches and disseminates culture](http://drugo-more.hr/en/)
+- [**Furtherfield** is London’s longest running (de)centre for art and technology](https://www.furtherfield.org/)
+- [Institute of Network Cultures](https://networkcultures.org/)
+- [**NeMe** focuses on contemporary theories and their intersection with the arts](https://www.neme.org/)
+- [**State Machines** investigates the new relationships between states, citizens and the stateless made possible by emerging technologies](http://www.statemachines.eu/)
 - **COMPOSITION of OUTDOOR PAINTING** by *EDGAR A. PAYNE*
 - DTF
    - [15 типов композиции для художников](https://dtf.ru/gamedev/734651-15-tipov-kompozicii-dlya-hudozhnikov)
