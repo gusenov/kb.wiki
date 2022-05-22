@@ -20,6 +20,7 @@
    - [Official page for Language Server Protocol](https://microsoft.github.io/language-server-protocol/)
    - [**Language Server Protocol and Implementation. Supporting Language-Smart Editing and Programming Tools**](https://link.springer.com/book/10.1007/978-1-4842-7792-8#about) by *Nadeeshaan Gunasinghe, Nipuna Marcus* - 239 pages
 - **Developing Multi-Platform Apps with Visual Studio Code** by *Ovais Mehboob Ahmed Khan , Khusro Habib*
+- **[Optimizing Visual Studio Code for Python Development. Developing More Efficient and Effective Programs in Python](https://link.springer.com/book/10.1007/978-1-4842-7344-9)** by *Sufyan bin Uzayr* - 205 pages
 - Keyboard shortcuts
    - [for Windows](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf)
    - [for Linux](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-linux.pdf)
