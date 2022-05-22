@@ -9,3 +9,7 @@
 # YouTube
 
 - [Академия Яндекса / Фронтенд](https://www.youtube.com/channel/UCMtlICYxr6Dz_PG9_SVqRYQ)
+
+# Vue.js
+
+- **[Jump Start Vue.js](https://www.sitepoint.com/premium/books/jump-start-vue-js-2nd-edition/)** by *Nilson Jacques* - 164 pages
