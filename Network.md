@@ -1,3 +1,14 @@
+- [wiki.kernel.org](https://wiki.kernel.org/)
+   - [wireless.wiki.kernel.org](https://wireless.wiki.kernel.org/welcome)
+      - [Users](https://wireless.wiki.kernel.org/en/users)
+         - [Existing Linux Wireless drivers](https://wireless.wiki.kernel.org/en/users/Drivers)
+      - [Developers](https://wireless.wiki.kernel.org/en/developers)
+         - [Regulatory database & information](https://wireless.wiki.kernel.org/en/developers/regulatory)
+            - [Central Regulatory Domain Agent](https://wireless.wiki.kernel.org/en/developers/Regulatory/CRDA)
+
+
+# Books
+
 - [**Wireshark Fundamentals. A Network Engineer’s Handbook to Analyzing Network Traffic**](https://link.springer.com/book/10.1007/978-1-4842-8002-7) by *Vinit Jain* - 257 pages
 
 # Wikipedia
