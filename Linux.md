@@ -1,4 +1,5 @@
 - [The Linux Kernel documentation](https://www.kernel.org/doc/html/latest/index.html)
+- [Ubuntu Manpage](https://manpages.ubuntu.com/manpages/)
 
 # Q&A
 
