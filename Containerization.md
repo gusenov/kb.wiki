@@ -2,6 +2,10 @@
    - [Introduction to Docker](https://hsf-training.github.io/hsf-training-docker/)
    - [Introduction to Singularity](https://hsf-training.github.io/hsf-training-singularity-webpage/)
 
+# Docker
+
+- **[A Complete Guide to Docker for Operations and Development. Test-Prep for the Docker Certified Associate (DCA) Exam](https://link.springer.com/book/10.1007/978-1-4842-8117-8)** by *Engy Fouda* - 201 pages
+
 # Kubernetes
 
 - **[OpenShift for Developers. A Guide for Impatient Beginners](https://www.redhat.com/en/openshift-developers-free-ebook-red-hat-openshift)** by *Joshua Wood and Brian Tannous* - 148 pages
