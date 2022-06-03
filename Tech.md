@@ -1,6 +1,21 @@
 - [Thoughtworks / Technology Radar](https://www.thoughtworks.com/radar)
 - [Trending repositories on GitHub](https://github.com/trending)
 
+# [//build/](https://mybuild.microsoft.com/en-US/home)
+
+- 2022
+   - [Build recap (Satya Nadella 2022 Build Keynote)](https://www.youtube.com/watch?v=By3p7KLssvU)
+      - [1) Developer flow](https://www.youtube.com/watch?v=yDnmj1kh_TY)
+      - [2) Cloud ubiquity](https://www.youtube.com/watch?v=dQHVYsRwyOo)
+      - [3) App ubiquity](https://www.youtube.com/watch?v=4Se0rLJhR6A)
+      - [4) Cloud-native](https://www.youtube.com/watch?v=U5QjD4wFdZY)
+      - [5) Unified data](https://www.youtube.com/watch?v=CM3ClsBXDB8)
+      - [6) Models as platforms](https://www.youtube.com/watch?v=sOgi94TrfuE)
+      - [7) Hybrid AI](https://www.youtube.com/watch?v=gODywMgru_8)
+      - [8) Low-code/no-code](https://www.youtube.com/watch?v=zoea9zBMUZk)
+      - [9) Collaborative apps](https://www.youtube.com/watch?v=P1-Yg5Tpbm4)
+      - [10) Metaverse](https://www.youtube.com/watch?v=rnJHHamrflw)
+
 # Gartner
 
 - Top Strategic Technology Trends
