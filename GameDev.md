@@ -435,3 +435,7 @@
 # Glossary
 
 - [PlayStation's ultimate list of gaming terms](https://www.playstation.com/en-in/editorial/this-month-on-playstation/playstation-ultimate-gaming-glossary/)
+
+# Cloud
+
+- [Microsoft Azure for Game Development](https://azure.microsoft.com/en-us/solutions/gaming/)
