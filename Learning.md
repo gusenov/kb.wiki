@@ -22,6 +22,7 @@
    - [YouTube](https://www.youtube.com/user/OpenLektorium)
 - [YouTube / Тинькофф Образование](https://www.youtube.com/channel/UCw2ORfEOUoEe-MNgCCm0aoQ)
 - [**«Теории и практики»** — это сайт о современных знаниях](https://theoryandpractice.ru/)
+- [learn.epam.com](https://learn.epam.com/)
 
 # University
 
