@@ -5,7 +5,9 @@
       - [Developers](https://wireless.wiki.kernel.org/en/developers)
          - [Regulatory database & information](https://wireless.wiki.kernel.org/en/developers/regulatory)
             - [Central Regulatory Domain Agent](https://wireless.wiki.kernel.org/en/developers/Regulatory/CRDA)
-
+- [How-To Geek / Why Wi-Fi Channels 12, 13, and 14 Are Illegal in the USA](https://www.howtogeek.com/402142/why-wi-fi-channels-12-13-and-14-are-illegal-in-the-usa/)
+- [United States Frequency Allocation Chart](https://www.ntia.doc.gov/page/2011/united-states-frequency-allocation-chart)
+   - [PDF](https://www.ntia.doc.gov/files/ntia/publications/january_2016_spectrum_wall_chart.pdf)
 
 # Books
 
