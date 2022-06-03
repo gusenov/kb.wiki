@@ -15,6 +15,9 @@
 - [Personal wiki](https://en.wikipedia.org/wiki/Personal_wiki)
 - [List of document markup languages](https://en.wikipedia.org/wiki/List_of_document_markup_languages)
 - [AsciiDoc](https://en.wikipedia.org/wiki/AsciiDoc)
+- [Semantic Web](https://en.wikipedia.org/wiki/Semantic_Web)
+   - [Семантическая паутина](https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%BC%D0%B0%D0%BD%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%B0%D1%83%D1%82%D0%B8%D0%BD%D0%B0)
+      - *Семантическая паутина состоит из машинно-читаемых элементов — узлов семантической сети, с опорой на онтологии. Благодаря этому программы-клиенты получают возможность непосредственно получать из интернета утверждения вида «предмет — вид взаимосвязи — другой предмет» и вычислять по ним логические заключения.*
 
 # Wiktionary
 
