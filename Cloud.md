@@ -1,6 +1,10 @@
 - Wikipedia
    - [As a service](https://en.wikipedia.org/wiki/As_a_service)
 
+# Books
+
+- **[Systematic Cloud Migration. A Hands-On Guide to Architecture, Design, and Technical Implementation](https://link.springer.com/book/10.1007/978-1-4842-7252-7)** by *Taras Gleb* - 230 pages
+
 # Amazon
 
 - [AWS Documentation](https://docs.aws.amazon.com)
