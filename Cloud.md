@@ -4,6 +4,7 @@
 # Books
 
 - **[Systematic Cloud Migration. A Hands-On Guide to Architecture, Design, and Technical Implementation](https://link.springer.com/book/10.1007/978-1-4842-7252-7)** by *Taras Gleb* - 230 pages
+- **[Introducing Microsoft Orleans. Implementing Cloud-Native Services with a Virtual Actor Framework](https://www.springerprofessional.de/en/introducing-microsoft-orleans/22833694)** by *Thomas Nelson* - 214 pages
 
 # Amazon
 
