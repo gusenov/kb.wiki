@@ -226,6 +226,7 @@
 - [Unity Learn platform / Courses & tutorials in game design, VR, AR, & Real-time 3D](https://learn.unity.com)
 - [Unity Game Development Succinctly](https://www.syncfusion.com/ebooks/unity_game_development_succinctly)
 - **Game Development Patterns with Unity 2021. Explore practical game development using software design patterns and best practices in Unity and C#** by *David Baron*
+- **[Game Development with Unity for .NET Developers. The ultimate guide to creating games with Unity and Microsoft Game Stack](https://www.packtpub.com/product/game-development-with-unity-for-net-developers/9781801078078)** by *Jiadong Chen* - 584 pages
 - **[Unity Certified Programmer Exam Guide. Pass the Unity certification exam with the help of expert tips and techniques](https://www.packtpub.com/product/unity-certified-programmer-exam-guide-second-edition/9781803246215)** by *Philip Walker* - 766 pages
 - The Unity Shaders Bible
    - [Twitter (@ushadersbible)](https://twitter.com/ushadersbible)
