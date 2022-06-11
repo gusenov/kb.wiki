@@ -33,7 +33,7 @@
    - SQL
       - PL/SQL
       - Transact-SQL
-   - Bourne shell
+   - [[Bourne shell|bash]]
    - [[PowerShell|PowerShell]]
    - [[Haskell|Haskell]]
    - [[Lisp|Lisp]]
@@ -56,7 +56,7 @@
 - [[Знания|Knowledge]]
 - [[Игры|Games]]
 - [[Разработка компьютерных игр|GameDev]]
-- [[Art|Art]]
+- [[Arts & Culture|Arts & Culture]]
 - [[Техническая документация вендоров|Documentation]]
 - [[Кибербезопасность|Security]]
 - [[Графика|Graphics]]
