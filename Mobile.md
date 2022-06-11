@@ -1,0 +1,1 @@
+- **[Mobile App Reverse Engineering. Get started with discovering, analyzing, and exploring the internals of Android and iOS apps](https://www.packtpub.com/product/mobile-app-reverse-engineering/9781801073394)** by *Abhinav Mishra* - 166 pages
