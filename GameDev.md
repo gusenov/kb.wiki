@@ -425,6 +425,10 @@
 # Open Source
 
 - [Electronic Arts Inc. is pleased to make available open source code ("Source Code") utilized in our products](https://gpl.ea.com/)
+- [GitHub: Where the world builds software](https://github.com/)
+   - [The GitHub Blog](https://github.blog/)
+      - [gamedev](https://github.blog/tag/gamedev/)
+      - [Top games + source code from Gamedev.js Jam 2022](https://github.blog/2022-05-31-top-games-source-code-from-gamedev-js-jam-2022/)
 
 # 3D
 
