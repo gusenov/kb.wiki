@@ -11,6 +11,7 @@
 - [AWS Documentation](https://docs.aws.amazon.com)
    - [AWS Step Functions Documentation](https://docs.aws.amazon.com/step-functions/)
    - [AWS Glue is a serverless data-preparation service for extract, transform, and load (ETL) operations.](https://docs.aws.amazon.com/glue/)
+   - [AWS SDK for Java](https://docs.aws.amazon.com/AWSJavaSDK/latest/javadoc/)
 - [Getting Started with Amazon Web Services](https://aws.amazon.com/getting-started/)
    - [Hands-On Tutorials for Amazon Web Services (AWS)](https://aws.amazon.com/getting-started/hands-on/)
 - Packt
