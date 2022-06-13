@@ -12,3 +12,7 @@
 
 - **Full Explanation of Central Processing Unit (CPU)** by *DAYONG LI*
 - vk.com/comp_proc
+
+# Wikipedia
+
+- [List of HDL (hardware description languages) simulators](https://en.wikipedia.org/wiki/List_of_HDL_simulators)

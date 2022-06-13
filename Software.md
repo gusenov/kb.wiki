@@ -24,3 +24,11 @@
 - [Google Open Source / Projects](https://opensource.google/projects)
    - [The Chromium Projects](https://www.chromium.org/chromium-projects/)
       - [Git repositories on chromium](https://chromium.googlesource.com/)
+
+# Wikipedia
+
+- [Category:Software comparisons](https://en.wikipedia.org/wiki/Category:Software_comparisons)
+- [List of GNU packages](https://en.wikipedia.org/wiki/List_of_GNU_packages)
+- [List of free and open-source software packages](https://en.wikipedia.org/wiki/List_of_free_and_open-source_software_packages)
+- [KDE Applications](https://en.wikipedia.org/wiki/KDE_Applications)
+- [GNOME Core Applications](https://en.wikipedia.org/wiki/GNOME_Core_Applications)

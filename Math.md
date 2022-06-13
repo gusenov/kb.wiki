@@ -84,6 +84,7 @@
 
 # Mathematical optimization
 
+- [List of optimization software](https://en.wikipedia.org/wiki/List_of_optimization_software)
 - [**Mathematical Optimization and Economic Analysis**](https://link.springer.com/book/10.1007/978-0-387-89552-9) by *Mikulás Luptácik* - 294 pages
 
 # Game theory
