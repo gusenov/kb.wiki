@@ -21,3 +21,6 @@
    - [Source Browser](https://opensource.apple.com/source/)
 - [Eclipse projects](https://projects.eclipse.org/)
 - [IBM Documentation / Product list](https://www.ibm.com/docs/en/products)
+- [Google Open Source / Projects](https://opensource.google/projects)
+   - [The Chromium Projects](https://www.chromium.org/chromium-projects/)
+      - [Git repositories on chromium](https://chromium.googlesource.com/)
