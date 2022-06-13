@@ -51,3 +51,8 @@
 
 - [Alibaba Cloud: Cloud Computing Services](https://www.alibabacloud.com/)
    - [Object Storage Service](https://www.alibabacloud.com/help/en/object-storage-service)
+
+# VK (Mail.Ru)
+
+- [VK Cloud Solutions](https://mcs.mail.ru/)
+   - [Документация по сервисам](https://mcs.mail.ru/docs)

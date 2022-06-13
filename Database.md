@@ -11,7 +11,7 @@
 
 # IMDB (in-memory database)
 
-- [Tarantool, an in-memory computing platform](https://www.tarantool.io/en/) (самый удачный программный продукт Mail.ru)
+- [Tarantool, an in-memory computing platform](https://www.tarantool.io/en/) (самый удачный программный продукт Mail.Ru)
    - *[По словам разработчиков, главное достоинство Tarantool — способность эффективно работать при высоких нагрузках и с большими объемами данных. В Mail.Ru уверяют, что один сервер с Tarantool заменяет более 30 серверов с обычной СУБД, поскольку его производительность составляет миллион транзакций в секунду на одном ядре простейшего commodity-сервера. По словам авторов проекта, Tarantool отменяет необходимость формирования гетерогенной системы из SQL СУБД, NoSQL СУБД, с ним не нужно создавать огромные кластера и докупать лишнее железо.](https://www.cnews.ru/news/top/2019-09-09_iz_mailru_ushel_sozdatel_samogo)*
    - [Документация на русском языке](https://www.tarantool.io/ru/doc/latest/)
       - [Руководство пользователя](https://www.tarantool.io/ru/doc/latest/book/)
