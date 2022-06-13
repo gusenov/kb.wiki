@@ -8,6 +8,8 @@
 - [NVIDIA Developer](https://developer.nvidia.com/)
 - Red Hat
    - [Red Hat IT topics](https://www.redhat.com/en/topics)
+- 1С
+   - [1С-Битрикс Разработчикам](https://dev.1c-bitrix.ru/)
 
 # Cloud
 
