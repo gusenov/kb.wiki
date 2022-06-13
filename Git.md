@@ -19,3 +19,9 @@
 - [**Automating Workflows with GitHub Actions. Automate software development workflows and seamlessly deploy your applications using GitHub Actions**](https://www.packtpub.com/product/automating-workflows-with-github-actions/9781800560406) by *Priscila Heller* - 216 pages
 - [**GitHub Skills** meets you where you are and helps you develop new strengths, as well as make developing on GitHub even more efficient](https://skills.github.com/)
 
+# GitLab
+
+- [GitLab Documentation](https://docs.gitlab.com/)
+   - [Use GitLab](https://docs.gitlab.com/ee/user/)
+      - [Plan and track work](https://docs.gitlab.com/ee/topics/plan_and_track.html)
+         - [Wiki](https://docs.gitlab.com/ee/user/project/wiki/)
