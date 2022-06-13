@@ -32,6 +32,9 @@
    - [CLion_ReferenceCard_mac.pdf](https://resources.jetbrains.com/storage/products/clion/docs/CLion_ReferenceCard_mac.pdf)
    - [Default Windows / Linux / macOS keymap](https://resources.jetbrains.com/storage/products/clion/docs/CLion_reference_card_all.pdf)
    - [CLion_ReferenceCard.pdf](https://resources.jetbrains.com/storage/products/clion/docs/CLion_ReferenceCard.pdf)
+- [JetBrains Product Documentation](https://www.jetbrains.com/help/)
+   - [CLion](https://www.jetbrains.com/help/clion)
+      - [Performance tuning tips](https://www.jetbrains.com/help/clion/performance-tuning-tips.html)
 
 # Vi and Vim
 
