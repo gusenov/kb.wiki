@@ -406,6 +406,8 @@
 # Competition
 
 - [Indie Cup](https://indiecup.net/)
+- [itch.io / Game jams](https://itch.io/jams)
+   - [GitHub](https://github.itch.io/)
 
 # News
 
