@@ -52,6 +52,9 @@
   - [Microsoft Developer](https://developer.microsoft.com/en-us/)
   - [Microsoft Learn | Microsoft Docs](https://docs.microsoft.com/en-us/learn/)
 - [Apple Developer](https://developer.apple.com/)
+   - [Apple Developer Documentation](https://developer.apple.com/documentation)
+      - [Technologies](https://developer.apple.com/documentation/technologies)
+         - [**Foundation** *Access essential data types, collections, and operating-system services to define the base layer of functionality for your app.*](https://developer.apple.com/documentation/foundation/)
 
 # Browsers
 
