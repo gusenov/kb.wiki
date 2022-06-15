@@ -1,2 +1,7 @@
 - **Linux Containers and Virtualization. A Kernel Perspective** by *Shashank Mohan Jain*
 - vk.com/understanding_virtualization
+
+# Wikipedia
+
+- [Software-defined data center](https://en.wikipedia.org/wiki/Software-defined_data_center)
+   - *all elements of the infrastructure — networking, storage, CPU and security – are virtualized and delivered as a service*

@@ -19,6 +19,11 @@
    - [Список стран по скорости Интернета](https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D1%81%D1%82%D1%80%D0%B0%D0%BD_%D0%BF%D0%BE_%D1%81%D0%BA%D0%BE%D1%80%D0%BE%D1%81%D1%82%D0%B8_%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B5%D1%82%D0%B0)
 - [List of WLAN channels](https://en.wikipedia.org/wiki/List_of_WLAN_channels)
 - [Comparison of FTP client software](https://en.wikipedia.org/wiki/Comparison_of_FTP_client_software#Free_and_open-source_software)
+- [**Backbone** or **core network**](https://en.wikipedia.org/wiki/Backbone_network)
+- [Tier 1 network](https://en.wikipedia.org/wiki/Tier_1_network)
+- [**Network switching subsystem (NSS)** (or **GSM core network**)](https://en.wikipedia.org/wiki/Network_switching_subsystem)
+- [Software-defined networking](https://en.wikipedia.org/wiki/Software-defined_networking)
+- [Software-defined mobile network](https://en.wikipedia.org/wiki/Software-defined_mobile_network)
 
 # Apps
 

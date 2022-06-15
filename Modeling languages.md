@@ -27,6 +27,8 @@
 - [Category:Data modeling tools](https://en.wikipedia.org/wiki/Category:Data_modeling_tools)
 - [Metamodeling](https://en.wikipedia.org/wiki/Metamodeling)
    - [Meta-models are closely related to ontologies. Both are often used to describe and analyze the relations between concepts.](https://en.wikipedia.org/wiki/Metamodeling#Relationship_to_ontologies)
+- [Semantic data model](https://en.wikipedia.org/wiki/Semantic_data_model)
+- [Information model](https://en.wikipedia.org/wiki/Information_model)
 
 # Eclipse
 

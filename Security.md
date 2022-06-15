@@ -40,6 +40,7 @@
 
 # Wikipedia
 
+- [Software-defined protection](https://en.wikipedia.org/wiki/Software-defined_protection)
 - [Open-source intelligence](https://en.wikipedia.org/wiki/Open-source_intelligence)
 - [Mandiant](https://en.wikipedia.org/wiki/Mandiant)
    - [Кевин Мэндиа, ветеран военно-воздушных сил США, основал Mandiant в 2004 году.](https://www.nur.kz/technologies/business/1959854-google-kupit-mandiat-za-54-mlrd-dollarov/)
