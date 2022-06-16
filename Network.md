@@ -24,6 +24,11 @@
 - [**Network switching subsystem (NSS)** (or **GSM core network**)](https://en.wikipedia.org/wiki/Network_switching_subsystem)
 - [Software-defined networking](https://en.wikipedia.org/wiki/Software-defined_networking)
 - [Software-defined mobile network](https://en.wikipedia.org/wiki/Software-defined_mobile_network)
+- [Template:Satellite constellations](https://en.wikipedia.org/wiki/Template:Satellite_constellations)
+- [Satellite constellation](https://en.wikipedia.org/wiki/Satellite_constellation)
+   - [Satellite internet constellation](https://en.wikipedia.org/wiki/Satellite_internet_constellation)
+      - [Starlink (SpaceX)](https://en.wikipedia.org/wiki/Starlink)
+      - [Kuiper Systems (Amazon)](https://en.wikipedia.org/wiki/Kuiper_Systems)
 
 # Apps
 
