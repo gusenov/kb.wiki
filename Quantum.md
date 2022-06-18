@@ -1,3 +1,6 @@
+- [ПостНаука](https://postnauka.ru/)
+   - [Гиды](https://postnauka.ru/guides)
+      - [Квантовый компьютер](https://postnauka.ru/guides/156100)
 # Books
 
 - **[Essential Mathematics for Quantum Computing. A beginner's guide to just the math you need without needless complexities](https://www.packtpub.com/product/essential-mathematics-for-quantum-computing/9781801073141)** by *Leonard S. Woody III* - 252 pages
