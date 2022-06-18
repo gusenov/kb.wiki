@@ -16,6 +16,9 @@
 - [Quora / What are the different types of testing in software engineering?](https://www.quora.com/What-are-the-different-types-of-testing-in-software-engineering)
 - [Классификация видов тестирования: по целям, уровню, важности](https://qa-academy.by/qaacademy/news/klassifikaciya-vidov-testirovaniya/)
 - [Уровни и виды тестирования (presentation)](https://en.ppt-online.org/316305)
+- [Types of Software Testing](https://www.functionize.com/blog/types-of-software-testing)
+   - FUNCTIONAL - WHAT a system does
+   - NONFUNCTIONAL - HOW well the system does it within design & resource constraints
 
 # Коллекции
 
