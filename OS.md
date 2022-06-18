@@ -9,6 +9,8 @@
 
 - **Master kernel programming for efficiency and performance. OS X and iOS Kernel Programming** by *Ole Henry Halvorsen | Douglas Clarke*
 - [**Apple File System Reference**](https://developer.apple.com/support/downloads/Apple-File-System-Reference.pdf)
+- [How to get a Sample Process or Spindump](https://helpx.adobe.com/photoshop/kb/how-to-get-a-process-sample-or-spindump.html)
+   - [Как получить выборку процесса или Spindump](https://helpx.adobe.com/ru/photoshop/kb/how-to-get-a-process-sample-or-spindump.html#)
 
 # BeOS
 
