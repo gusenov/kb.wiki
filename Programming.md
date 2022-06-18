@@ -1,9 +1,11 @@
 - Programming as Theory Building (1985)
-  - [HackerNoon / Programming as Theory Building](https://hackernoon.com/programming-as-theory-building-lts3eqr)
-  - [Programming as Theory Building](https://software-carpentry.org/blog/2016/10/programming-as-theory-building.html)
-     - [scan here](https://pages.cs.wisc.edu/~remzi/Naur.pdf)
-  - [Medium / Jimmy Zhang / Peter Naur On Why Programs Are More Than Just Text](https://medium.com/@JimmyZhang/peter-naur-on-why-programs-are-more-than-just-text-67e3febb84f3)
-  - [Hacker News](https://news.ycombinator.com/item?id=10833278)
+   - [HackerNoon / Programming as Theory Building](https://hackernoon.com/programming-as-theory-building-lts3eqr)
+   - [Programming as Theory Building](https://software-carpentry.org/blog/2016/10/programming-as-theory-building.html)
+      - [scan here](https://pages.cs.wisc.edu/~remzi/Naur.pdf)
+   - [Medium / Jimmy Zhang / Peter Naur On Why Programs Are More Than Just Text](https://medium.com/@JimmyZhang/peter-naur-on-why-programs-are-more-than-just-text-67e3febb84f3)
+   - [Hacker News](https://news.ycombinator.com/item?id=10833278)
+- [Xakep / Что нужно знать каждому программисту по версии Google](https://xakep.ru/2014/12/01/google-programmers/)
+   - [PDF](google-programmers.pdf)
 
 # Wikipedia
 
