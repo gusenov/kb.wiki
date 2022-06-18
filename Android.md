@@ -1,2 +1,4 @@
+- [Android Developers](https://developer.android.com/)
+   - [With **Google Play Instant**, people can use an app or game without installing it first](https://developer.android.com/topic/google-play-instant)
 - **Android Software Internals Quick Reference. A Field Manual and Security Reference Guide to Java-based Android Components** by *James Stevenson*
 - [**Android Animations by Tutorials**](https://www.raywenderlich.com/books/android-animations-by-tutorials/v1.0) by *Filip Babić, Prateek Prasad & Alex Sullivan* - 221 pages
