@@ -1,5 +1,6 @@
 - [Thoughtworks / Technology Radar](https://www.thoughtworks.com/radar)
 - [Trending repositories on GitHub](https://github.com/trending)
+- [Stack Overflow Insights](https://insights.stackoverflow.com/survey)
 
 # Conferences
 
