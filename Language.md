@@ -1,3 +1,5 @@
+- [Хабр / Изучение языков — Говорим не только на родном](https://habr.com/ru/hub/learning_languages/)
+
 # Wikipedia
 
 - [List of countries and territories where English is an official language](https://en.wikipedia.org/wiki/List_of_countries_and_territories_where_English_is_an_official_language)
