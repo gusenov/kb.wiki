@@ -465,3 +465,4 @@
    - [Cloud gaming](https://en.wikipedia.org/wiki/Cloud_gaming)
       - [Облачные игры](https://ru.wikipedia.org/wiki/%D0%9E%D0%B1%D0%BB%D0%B0%D1%87%D0%BD%D1%8B%D0%B5_%D0%B8%D0%B3%D1%80%D1%8B)
 - [Microsoft Azure for Game Development](https://azure.microsoft.com/en-us/solutions/gaming/)
+- [How-To Geek / Cloud Gaming](https://www.howtogeek.com/category/cloud-gaming/)
