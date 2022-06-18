@@ -1,3 +1,4 @@
+- [Python documentation](https://docs.python.org)
 - Stepik
    - [Программирование на Python](https://stepik.org/67)
 
