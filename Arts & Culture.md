@@ -1,3 +1,4 @@
+- [Arzamas.academy — проект, посвященный истории культуры](https://arzamas.academy/)
 - [**Aksioma** - Institute for Contemporary Art Ljubljana](https://aksioma.org/)
 - [**Drugo more** (The Other Sea) is a non profit organisation that produces, promotes, researches and disseminates culture](http://drugo-more.hr/en/)
 - [**Furtherfield** is London’s longest running (de)centre for art and technology](https://www.furtherfield.org/)
