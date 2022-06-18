@@ -1,6 +1,11 @@
 - [ПостНаука](https://postnauka.ru/)
    - [Гиды](https://postnauka.ru/guides)
       - [Квантовый компьютер](https://postnauka.ru/guides/156100)
+- [Краткое руководство по основам программирования квантовых компьютеров](https://3dnews.ru/1068093/predstavleno-kratkoe-rukovodstvo-po-osnovam-programmirovaniya-kvantovih-kompyuterov)
+   - [Quantum computer programming basics](https://www.sciencedaily.com/releases/2022/06/220614184103.htm)
+   - [ACM Transactions on Quantum Computing / Quantum Algorithm Implementations for Beginners](https://dl.acm.org/doi/10.1145/3517340)
+   - [Руководство в формате PDF на английском языке](https://dl.acm.org/doi/pdf/10.1145/3517340)
+
 # Books
 
 - **[Essential Mathematics for Quantum Computing. A beginner's guide to just the math you need without needless complexities](https://www.packtpub.com/product/essential-mathematics-for-quantum-computing/9781801073141)** by *Leonard S. Woody III* - 252 pages
