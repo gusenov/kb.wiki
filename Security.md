@@ -3,6 +3,14 @@
 - **Antivirus Bypass Techniques. Learn practical techniques and tactics to combat, bypass, and evade antivirus software** by *Nir Yehoshua, Uriel Kosayev*
 - [**File System Forensic Analysis**](https://www.oreilly.com/library/view/file-system-forensic/0321268172/) by *Brian Carrier* - 600 pages
 
+# Authentication
+
+- Wikipedia
+   - [Multi-factor authentication](https://en.wikipedia.org/wiki/Multi-factor_authentication)
+   - [Universal 2nd Factor](https://en.wikipedia.org/wiki/Universal_2nd_Factor)
+   - [Authenticator](https://en.wikipedia.org/wiki/Authenticator)
+   - [Google Authenticator](https://en.wikipedia.org/wiki/Google_Authenticator)
+
 # macOS
 
 - [Apple Support / macOS Security Compliance Project](https://support.apple.com/guide/sccc/macos-security-compliance-project-sccc22685bb2/web)

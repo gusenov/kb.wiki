@@ -153,6 +153,9 @@
 
 # Multiplayer
 
+- Wikipedia
+   - [Lag (video games)](https://en.wikipedia.org/wiki/Lag_(video_games))
+      - [Cloud gaming](https://en.wikipedia.org/wiki/Lag_(video_games)#Cloud_gaming)
 - [GitHub / A Curated List of Game Network Programming Resources](https://github.com/MFatihMAR/Game-Networking-Resources)
 - [Development and Deployment of Multiplayer Online Games: from social games to MMOFPS, with stock exchanges in between](http://ithare.com/contents-of-development-and-deployment-of-massively-multiplayer-games-from-social-games-to-mmofps-with-stock-exchanges-in-between/)
    - [Leanpub](https://leanpub.com/u/nobugs)

@@ -15,6 +15,14 @@
 
 # Wikipedia
 
+- [Bandwidth](https://en.wikipedia.org/wiki/Bandwidth)
+   - [Bandwidth (signal processing)](https://en.wikipedia.org/wiki/Bandwidth_(signal_processing)) or *analog bandwidth*, *frequency bandwidth*, or *radio bandwidth*, a measure of the width of a frequency range
+   - [Bandwidth (computing)](https://en.wikipedia.org/wiki/Bandwidth_(computing)), the rate of data transfer, bit rate or throughput
+- [Packet loss](https://en.wikipedia.org/wiki/Packet_loss)
+- [Jitter](https://en.wikipedia.org/wiki/Jitter)
+- [Packet delay variation](https://en.wikipedia.org/wiki/Packet_delay_variation)
+- [ping (networking utility)](https://en.wikipedia.org/wiki/Ping_(networking_utility))
+- [Ping time](https://en.wikipedia.org/wiki/Lag_(video_games)#Ping_time)
 - [List of countries by Internet connection speeds](https://en.wikipedia.org/wiki/List_of_countries_by_Internet_connection_speeds)
    - [Список стран по скорости Интернета](https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D1%81%D1%82%D1%80%D0%B0%D0%BD_%D0%BF%D0%BE_%D1%81%D0%BA%D0%BE%D1%80%D0%BE%D1%81%D1%82%D0%B8_%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B5%D1%82%D0%B0)
 - [List of WLAN channels](https://en.wikipedia.org/wiki/List_of_WLAN_channels)
@@ -29,6 +37,7 @@
    - [Satellite internet constellation](https://en.wikipedia.org/wiki/Satellite_internet_constellation)
       - [Starlink (SpaceX)](https://en.wikipedia.org/wiki/Starlink)
       - [Kuiper Systems (Amazon)](https://en.wikipedia.org/wiki/Kuiper_Systems)
+- [Near-field communication](https://en.wikipedia.org/wiki/Near-field_communication)
 
 # Apps
 
