@@ -101,7 +101,10 @@
 - Stepik
    - [Программирование на языке C++](https://stepik.org/course/7/promo#toc)
 - [OTUS](https://otus.ru/)
-   - - [C++ Developer. Professional](https://otus.ru/lessons/cpp-professional/)
+   - [C++ Developer. Professional](https://otus.ru/lessons/cpp-professional/)
+- [University of Waterloo](https://uwaterloo.ca/)
+   - [Department of Electrical and Computer Engineering](https://uwaterloo.ca/electrical-computer-engineering/)
+      - **[ECE 050 Introduction to Programming](https://ece.uwaterloo.ca/~ece050/)** *This is a course designed to teach a new student how to program in C++. It does not assume any prior knowledge of programming.*
 
 # Blogs
 
