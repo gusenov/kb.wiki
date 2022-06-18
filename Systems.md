@@ -14,6 +14,7 @@
 - [**Specification and Description Language (SDL)** is a specification language targeted at the unambiguous specification and description of the behaviour of reactive and distributed systems.](https://en.wikipedia.org/wiki/Specification_and_Description_Language)
 - [Hyperscale computing](https://en.wikipedia.org/wiki/Hyperscale_computing)
    - *In computing, **hyperscale** is the ability of an architecture to scale appropriately as increased demand is added to the system.*
+- [Система массового обслуживания](https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0_%D0%BC%D0%B0%D1%81%D1%81%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE_%D0%BE%D0%B1%D1%81%D0%BB%D1%83%D0%B6%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F)
 
 # Interview
 

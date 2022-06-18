@@ -1,7 +1,24 @@
 - [Thoughtworks / Technology Radar](https://www.thoughtworks.com/radar)
 - [Trending repositories on GitHub](https://github.com/trending)
 
-# [//build/](https://mybuild.microsoft.com/en-US/home)
+# Conferences
+
+- Wikipedia
+   - [Category:Computer-related events](https://en.wikipedia.org/wiki/Category:Computer-related_events)
+      - [Category:Google events](https://en.wikipedia.org/wiki/Category:Google_events)
+      - [Category:Microsoft events](https://en.wikipedia.org/wiki/Category:Microsoft_events)
+      - [Category:Computer conferences](https://en.wikipedia.org/wiki/Category:Computer_conferences)
+         - [Category:Computer science conferences](https://en.wikipedia.org/wiki/Category:Computer_science_conferences)
+            - [Category:Software engineering conferences](https://en.wikipedia.org/wiki/Category:Software_engineering_conferences)
+               - [Google I/O](https://en.wikipedia.org/wiki/Google_I/O)
+         - [Category:Apple Inc. conferences](https://en.wikipedia.org/wiki/Category:Apple_Inc._conferences)
+            - [Apple Worldwide Developers Conference](https://en.wikipedia.org/wiki/Apple_Worldwide_Developers_Conference)
+               - [Worldwide Developers Conference](https://ru.wikipedia.org/wiki/Worldwide_Developers_Conference)
+         - [Category:Microsoft conferences](https://en.wikipedia.org/wiki/Category:Microsoft_conferences)
+            - [Microsoft Build](https://en.wikipedia.org/wiki/Microsoft_Build)
+         - [Category:Video game conferences](https://en.wikipedia.org/wiki/Category:Video_game_conferences)
+
+## [//build/](https://mybuild.microsoft.com/en-US/home)
 
 - 2022
    - [Build recap (Satya Nadella 2022 Build Keynote)](https://www.youtube.com/watch?v=By3p7KLssvU)
