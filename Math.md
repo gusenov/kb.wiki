@@ -60,6 +60,11 @@
 - [Berdov Math](https://www.youtube.com/user/berdovcom)
 - [Геометрия ПРОСТО.](https://www.youtube.com/channel/UCqFPTca-Ph64osKOiZfkylQ)
 
+# Trigonometry
+
+- YouTube
+   - [Уроки Шаталова / Тригонометрия](https://www.youtube.com/playlist?list=PLQelkEOscFG-m50VZjkErP_Tx3C01YgV3)
+
 # Calculus
 
 - Зорич «Математический анализ»
