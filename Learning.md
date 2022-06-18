@@ -1,3 +1,7 @@
+- [MIT OpenCourseWare | Free Online Course Materials](https://ocw.mit.edu/)
+   - [Explore](https://ocw.mit.edu/search)
+   - [Лайфхакер / Учебные курсы MIT теперь доступны для всех совершенно бесплатно](https://lifehacker.ru/mit-courses/)
+      - [PDF](mit-courses.pdf)
 - [Stepik](https://stepik.org/)
 - [Национальный Открытый Университет "ИНТУИТ"](https://intuit.ru/)
    - [Профессиональная переподготовка](https://intuit.ru/studies/professional_retraining/)
