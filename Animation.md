@@ -1,5 +1,7 @@
 - [**Computer Animation. Algorithms and Techniques**](https://www.elsevier.com/books/computer-animation/parent/978-0-12-532000-9) by *Rick Parent* - 542 pages
 - [**The Art of Coding. The Language of Drawing, Graphics, and Animation**](https://www.routledge.com/The-Art-of-Coding-The-Language-of-Drawing-Graphics-and-Animation/al-Rifaie-Ursyn-Wyeld/p/book/9781138629646) by *Mohammad Majid al-Rifaie, Anna Ursyn, Theodor Wyeld* - 318 pages
+- [DTF / Microsoft опубликовала в открытом доступе исходный код 3D Movie Maker (1995)](https://dtf.ru/life/1185852-microsoft-opublikovala-v-otkrytom-dostupe-ishodnyy-kod-3d-movie-maker-ob-etom-poprosili-v-tvittere)
+   - [microsoft/Microsoft-3D-Movie-Maker](https://github.com/microsoft/Microsoft-3D-Movie-Maker)
 
 # Solutions
 
