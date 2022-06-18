@@ -1,4 +1,5 @@
 - [A Gentle Introduction to Rust](https://stevedonovan.github.io/rust-gentle-intro/)
+- [Tproger / Rust](https://tproger.ru/tag/rust/)
 
 # Community
 
