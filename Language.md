@@ -51,3 +51,9 @@
 - [Chinese Language Stack Exchange](https://chinese.stackexchange.com/)
 - [Italian Language Stack Exchange](https://italian.stackexchange.com/)
 - [Korean Language Stack Exchange](https://korean.stackexchange.com/)
+
+# Lections
+
+- [ЛитРес](https://www.litres.ru)
+   - [Т. В. Черниговская](https://www.litres.ru/t-v-chernigovskaya/)
+      - [Лекция «Язык, мозг и гены»](https://www.litres.ru/t-v-chernigovskaya/lekciya-yazyk-mozg-i-geny-20150870/)
