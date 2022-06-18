@@ -2,6 +2,11 @@
 - [ACM Digital Library](https://dl.acm.org/)
    - [Computing Classification System](https://dl.acm.org/ccs)
 
+# Courses
+
+- [Пикабу / Гарвардский курс CS50 на русском. Все серии](https://pikabu.ru/story/garvardskiy_kurs_cs50_na_russkom_vse_serii_5033731)
+   - [PDF](garvardskiy_kurs_cs50_na_russkom_vse_serii.pdf)
+
 # Wikipedia
 
 - [Code: The Hidden Language of Computer Hardware and Software](https://en.wikipedia.org/wiki/Code:_The_Hidden_Language_of_Computer_Hardware_and_Software)
