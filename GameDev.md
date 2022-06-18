@@ -390,6 +390,8 @@
   - [Games](https://www.routledge.com/search?sb=SCAR4040)
   - [Game Development & Production](https://www.routledge.com/search?sb=CGD14)
   - [Gaming](https://www.routledge.com/search?sb=SCAR6025)
+  - [Video Games](https://www.routledge.com/search?sb=SCHU151593)
+  - [Game Art](https://www.routledge.com/search?sb=CGD13)
 - [Apress / Game Development](https://www.apress.com/gp/game-development)
 
 # Q&A
