@@ -26,6 +26,7 @@
     - [PDF](How%20to%20Become%20a%20Pure%20Mathematician%20by%20Terry%20Tao.pdf)
     - [Blogger](http://hbpms.blogspot.com/)
 - [Textbooks in Mathematics](http://webuser.unicas.it/pagliarone/mathtexbooks2.htm)
+- [twirpx.com / Академическая и специальная литература / Математика](https://www.twirpx.com/files/science/mathematics/)
 - https://vk.com/the_science_of_quantity
 - https://vk.com/mathematical_analysis
 
@@ -77,6 +78,7 @@
 - Wikipedia
    - [Теория массового обслуживания](https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F_%D0%BC%D0%B0%D1%81%D1%81%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE_%D0%BE%D0%B1%D1%81%D0%BB%D1%83%D0%B6%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F)
    - [Категория:Теория массового обслуживания](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F_%D0%BC%D0%B0%D1%81%D1%81%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE_%D0%BE%D0%B1%D1%81%D0%BB%D1%83%D0%B6%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F)
+- [twirpx.com / Академическая и специальная литература / Математика / Теория вероятностей и математическая статистика / Теория вероятностей / Теория массового обслуживания (теория очередей)](https://www.twirpx.com/files/science/mathematics/tvms/probability_theory/queuing_theory/)
 
 # O.R. (operations research, operational research)
 
