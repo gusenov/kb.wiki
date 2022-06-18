@@ -1,4 +1,5 @@
 - [interviewing.io](https://interviewing.io/recordings)
+- [Tproger / Материалы для подготовки к собеседованию и разборы распространенных задач](https://tproger.ru/tag/job-interview/)
 
 # Books
 
