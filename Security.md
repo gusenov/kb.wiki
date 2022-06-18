@@ -10,6 +10,8 @@
    - [Universal 2nd Factor](https://en.wikipedia.org/wiki/Universal_2nd_Factor)
    - [Authenticator](https://en.wikipedia.org/wiki/Authenticator)
    - [Google Authenticator](https://en.wikipedia.org/wiki/Google_Authenticator)
+- [How to use the Microsoft Authenticator app](https://support.microsoft.com/en-us/account-billing/how-to-use-the-microsoft-authenticator-app-9783c865-0308-42fb-a519-8cf666fe0acc)
+   - *With this free app, you can sign in to your personal or work/school Microsoft account without using a password. You’ll use a fingerprint, face recognition, or a PIN for security.*
 
 # macOS
 
