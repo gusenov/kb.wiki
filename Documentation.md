@@ -71,6 +71,12 @@
 - [Notion API](https://developers.notion.com/)
 - [Evernote Developers](https://dev.evernote.com/)
 
+# E-commerce
+
+- [Ozon Tech](https://tech.ozon.ru/)
+   - [GitHub](https://github.com/ozontech)
+   - Стек: JavaScript, Python, Node.js, React, NGINX, HTML5, Java, PostgreSQL, Ubuntu, TypeScript, Vue.js, C#, Kafka, Go, Kotlin, Hadoop, iOS, Vertica
+
 # Money
 
 - [webmoney.ru / Разработчикам / Интерфейсы](https://www.webmoney.ru/rus/developers/api.shtml)
