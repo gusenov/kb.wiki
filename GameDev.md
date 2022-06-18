@@ -320,6 +320,13 @@
 - Wikipedia
    - [Category:Video game terminology](https://en.wikipedia.org/wiki/Category:Video_game_terminology)
    - [4X — eXplore, eXpand, eXploit, eXterminate](https://ru.wikipedia.org/wiki/4X)
+- Reverse Design by [*Patrick Holleman*](https://www.routledge.com/search?author=Patrick%20Holleman)
+   - **[Final Fantasy VI](https://www.routledge.com/Reverse-Design-Final-Fantasy-VI/Holleman/p/book/9781138323964)** 
+   - **[Chrono Trigger](https://www.routledge.com/Reverse-Design-Chrono-Trigger/Holleman/p/book/9781138323735)**
+   - **[Super Mario World](https://www.routledge.com/Reverse-Design-Super-Mario-World/Holleman/p/book/9781138323254)** 
+   - **[Half-Life](https://www.routledge.com/Reverse-Design-Half-Life/Holleman/p/book/9781138323902)**
+   - **[Final Fantasy VII](https://www.routledge.com/Reverse-Design-Final-Fantasy-VII/Holleman/p/book/9781138324107)** 
+   - **[Diablo II](https://www.routledge.com/Reverse-Design-Diablo-II/Holleman/p/book/9781138323278)**
 
 ## Platformers
 
