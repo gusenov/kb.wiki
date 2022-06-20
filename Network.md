@@ -39,6 +39,11 @@
       - [Kuiper Systems (Amazon)](https://en.wikipedia.org/wiki/Kuiper_Systems)
 - [Near-field communication](https://en.wikipedia.org/wiki/Near-field_communication)
 
+# Mobile networks
+
+- [Quora / What is the difference between E, H, H+, 3G, 4G?](https://www.quora.com/What-is-the-difference-between-E-H-H+-3G-4G)
+- [TelecomTalk / What is the difference between G, E, 3G, H, H+ and 4G symbols? We find out!](https://telecomtalk.info/difference-between-g-e-3g-h-4g-symbols-we-find-out/121666/)
+
 # Apps
 
 - Google Play
