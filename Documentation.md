@@ -21,6 +21,7 @@
 # Search
 
 - Google
+  - [Wikipedia / Template:Google LLC](https://en.wikipedia.org/wiki/Template:Google_LLC)
   - [Google Developers](https://developers.google.com/)
     - [Blogger](https://developers.google.com/blogger/)
     - [Google Drive](https://developers.google.com/drive/)

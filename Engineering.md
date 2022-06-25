@@ -22,3 +22,4 @@
 
 - [Template:Software engineering](https://en.wikipedia.org/wiki/Template:Software_engineering)
 - [Category:Computer-aided software engineering tools](https://en.wikipedia.org/wiki/Category:Computer-aided_software_engineering_tools)
+- [Category:Software engineering books](https://en.wikipedia.org/wiki/Category:Software_engineering_books)

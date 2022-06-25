@@ -8,6 +8,12 @@
 - [Курс по машинному обучению от Mail.Ru Group](https://vk.com/@cupmrg-kurs-po-mashinnomu-obucheniu-ot-mailru-group)
    - [Программа курса](cupmrg-kurs-po-mashinnomu-obucheniu-ot-mailru-group.md)
 
+# Wikipedia
+
+- [Transformer (machine learning model)](https://en.wikipedia.org/wiki/Transformer_(machine_learning_model))
+- [Template:Differentiable computing](https://en.wikipedia.org/wiki/Template:Differentiable_computing)
+- [Differentiable programming](https://en.wikipedia.org/wiki/Differentiable_programming)
+
 # Math
 
 - **[MATH FOR DEEP LEARNING. What You Need to Know to Understand Neural Networks](https://nostarch.com/math-deep-learning)** by *Ronald T. Kneusel* - 344 p.

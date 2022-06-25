@@ -15,4 +15,6 @@
 
 # Wikipedia
 
+- [Template:Processor technologies](https://en.wikipedia.org/wiki/Template:Processor_technologies)
 - [List of HDL (hardware description languages) simulators](https://en.wikipedia.org/wiki/List_of_HDL_simulators)
+- [Multiplexer](https://en.wikipedia.org/wiki/Multiplexer)
