@@ -1,3 +1,6 @@
+- Tomomi Imura: I am trying to describe complex matters in simple doodles!
+   - [GitHub / girliemac / a-picture-is-worth-a-1000-words](https://github.com/girliemac/a-picture-is-worth-a-1000-words)
+   - [Twitter / @girlie_mac](https://twitter.com/girlie_mac)
 - [DigitalOcean / Development and sysadmin tutorials](https://www.digitalocean.com/community/tutorials)
 - [GeeksforGeeks](https://www.geeksforgeeks.org/)
 - [tutorialspoint.com](https://www.tutorialspoint.com/index.htm)
