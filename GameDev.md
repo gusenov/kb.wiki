@@ -396,6 +396,12 @@
   - [Video Games](https://www.routledge.com/search?sb=SCHU151593)
   - [Game Art](https://www.routledge.com/search?sb=CGD13)
 - [Apress / Game Development](https://www.apress.com/gp/game-development)
+- [O’Reilly](https://www.oreilly.com/)
+   - Topics
+      - [Game Development](https://www.oreilly.com/search/?topics=Game%20Development)
+      - [Video Game Design](https://www.oreilly.com/search/?topics=Video%20Game%20Design)
+      - [Games & Gaming](https://www.oreilly.com/search/?topics=Games%20%26%20Gaming)
+      - [PyGame](https://www.oreilly.com/search/?topics=PyGame)
 
 # Q&A
 
