@@ -2,6 +2,7 @@
 - General unofficial reference
    - [cppreference.com](https://en.cppreference.com/w/Main_Page)
       - [C++ Standard Library headers](https://en.cppreference.com/w/cpp/header)
+      - [Concurrency support library](https://en.cppreference.com/w/cpp/thread)
    - [cplusplus.com - The C++ Resources Network](http://cplusplus.com/)
 - [More C++ Idioms](https://en.wikibooks.org/wiki/More_C%2B%2B_Idioms)
 - [Старые вопросы на экзамен по C++](http://neerc.ifmo.ru/wiki/index.php?title=Старые_вопросы_на_экзамен_по_C%2B%2B)
