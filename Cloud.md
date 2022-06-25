@@ -22,6 +22,7 @@
 - [Getting Started with Amazon Web Services](https://aws.amazon.com/getting-started/)
    - [Hands-On Tutorials for Amazon Web Services (AWS)](https://aws.amazon.com/getting-started/hands-on/)
 - [SDKs and Programming Toolkits for AWS](https://aws.amazon.com/tools/)
+- [AWS Toolkit for Visual Studio Code](https://aws.amazon.com/visualstudiocode/)
 - TechCrunch
    - [AWS](https://techcrunch.com/tag/aws/)
 - Packt
