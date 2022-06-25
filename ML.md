@@ -11,6 +11,9 @@
    - [Википедия](https://ru.wikipedia.org/wiki/OpenAI)
       - *Илон Маск и Сэм Альтман (президент венчурного фонда Y Combinator) запустили OpenAI в конце 2015.*
    - [GitHub](https://github.com/openai/)
+- [Hugging Face – The AI community building the future.](https://huggingface.co/)
+   - [GitHub](https://github.com/huggingface)
+   - [Сервис DALL-E Mini, первая версия нейросети от OpenAI: на любой текстовый запрос он выдаёт результат в виде коллажа из девяти изображений.](https://huggingface.co/spaces/dalle-mini/dalle-mini)
 
 # Wikipedia
 
