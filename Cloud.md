@@ -27,6 +27,8 @@
    - [**Learning AWS. Design, build, and deploy responsive applications using AWS cloud components **](https://www.packtpub.com/product/learning-aws-second-edition/9781787281066) by *Aurobindo Sarkar, Amit Shah* - 356 pages
    - [**AWS Certified Developer – Associate Guide. Your one-stop solution to passing the AWS developer's 2019 (DVA-C01) certification**](https://www.packtpub.com/product/aws-certified-developer-associate-guide-second-edition/9781789617313) by *Vipul Tankariya, Bhavin Parma* - 812 pages
 - [**Serverless Architectures on AWS**](https://www.manning.com/books/serverless-architectures-on-aws-second-edition) by *PETER SBARSKI, YAN CUI, AJAY NAIR* - 256 pages
+- Certification
+   - [luminousmen / Remote AWS Certification Exam](https://luminousmen.com/post/remote-aws-certification-exam)
 
 # Google
 
