@@ -180,6 +180,13 @@
 
 - [**Software Development with C++: Maximizing Reuse with Object Technology**](https://books.google.com/books/about/Software_Development_with_C++.html?id=OuRbAwAAQBAJ) by *Kjell Nielsen* - 474 pages
 
+# Live
+
+- GitHub
+   - [fungos/cr: cr.h: A Simple C Hot Reload Header-only Library](https://github.com/fungos/cr)
+   - [crosire/blink: A tool which allows you to edit source code of any MSVC C++ project live at runtime](https://github.com/crosire/blink)
+   - [ddovod/jet-live: c++ hot code reload for linux and macos](https://github.com/ddovod/jet-live)
+
 # LOLZ
 
 - [C++ is notoriously hard to parse. Most people who try to do this properly end up taking apart a compiler.](https://stackoverflow.com/a/1445024/12847278)

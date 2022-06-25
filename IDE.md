@@ -12,6 +12,9 @@
 - [Microsoft Docs](https://docs.microsoft.com/en-us/)
    - [Visual Studio product family documentation](https://docs.microsoft.com/en-us/visualstudio/)
       - - [Write and debug code by using Hot Reload](https://docs.microsoft.com/en-us/visualstudio/debugger/hot-reload)
+- reddit
+   - [r/programming](https://www.reddit.com/r/programming/)
+      - [Edit Your C++ Code while Debugging with Hot Reload in Visual Studio 2022](https://www.reddit.com/r/programming/comments/ov08l1/edit_your_c_code_while_debugging_with_hot_reload/)
 
 # Visual Studio Code
 

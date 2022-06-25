@@ -72,6 +72,12 @@
    - [Game Description Language](https://en.wikipedia.org/wiki/Game_Description_Language)
 - [ggp.stanford.edu/ggp/notes/gdl.html](http://ggp.stanford.edu/ggp/notes/gdl.html)
 
+# Hot Reloading
+
+- [Hot Reloading C++ Code (or How I Learned to Stop Worrying and Loathe the Linker) – JonCodesThings](https://joncodesthings.net/2019/02/23/hot-reloading-c-code-or-how-i-learned-to-stop-worrying-and-loath-the-linker/)
+- Game Development Stack Exchange
+   - [hot reload - How can one implement hot-swappable C++ modules?](https://gamedev.stackexchange.com/questions/221/how-can-one-implement-hot-swappable-c-modules)
+
 # Math
 
 - **Matrix Transforms for Computer Games and Animation** by *John Vince*
