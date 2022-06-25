@@ -35,6 +35,7 @@
 
 # Коллекции
 
+- [vc.ru / Machine learning](https://vc.ru/ml)
 - https://vk.com/machine_learning_and_data_mining
 - https://vk.com/neural_network_society
 - https://vk.com/analysis_of_data
