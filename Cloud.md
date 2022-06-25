@@ -1,5 +1,10 @@
 - Wikipedia
    - [As a service](https://en.wikipedia.org/wiki/As_a_service)
+- [diagrams.mingrammer.com](https://diagrams.mingrammer.com/)
+   - [GitHub](https://github.com/mingrammer/diagrams)
+   - [Alex Xu on Twitter: "Would it be nice if the code we wrote automatically turned into architecture diagrams?](https://twitter.com/alexxubyte/status/1538912376354877440)
+- [Ballerina is an open-source programming language for the cloud that makes it easier to use, combine, and create network services.](https://ballerina.io/)
+   - [Twitter](https://twitter.com/ballerinalang)
 
 # Books
 
