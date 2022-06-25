@@ -7,6 +7,10 @@
    - [Анализ данных в R](https://stepik.org/129)
 - [Курс по машинному обучению от Mail.Ru Group](https://vk.com/@cupmrg-kurs-po-mashinnomu-obucheniu-ot-mailru-group)
    - [Программа курса](cupmrg-kurs-po-mashinnomu-obucheniu-ot-mailru-group.md)
+- [OpenAI](https://openai.com/)
+   - [Википедия](https://ru.wikipedia.org/wiki/OpenAI)
+      - *Илон Маск и Сэм Альтман (президент венчурного фонда Y Combinator) запустили OpenAI в конце 2015.*
+   - [GitHub](https://github.com/openai/)
 
 # Wikipedia
 
