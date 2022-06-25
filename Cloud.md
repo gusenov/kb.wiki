@@ -21,6 +21,7 @@
    - [AWS SDK for Java](https://docs.aws.amazon.com/AWSJavaSDK/latest/javadoc/)
 - [Getting Started with Amazon Web Services](https://aws.amazon.com/getting-started/)
    - [Hands-On Tutorials for Amazon Web Services (AWS)](https://aws.amazon.com/getting-started/hands-on/)
+- [SDKs and Programming Toolkits for AWS](https://aws.amazon.com/tools/)
 - TechCrunch
    - [AWS](https://techcrunch.com/tag/aws/)
 - Packt
