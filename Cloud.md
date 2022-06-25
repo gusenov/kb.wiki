@@ -1,3 +1,5 @@
+- TechCrunch
+   - [cloud computing](https://techcrunch.com/tag/cloud-computing/)
 - Wikipedia
    - [As a service](https://en.wikipedia.org/wiki/As_a_service)
 - [diagrams.mingrammer.com](https://diagrams.mingrammer.com/)
@@ -19,6 +21,8 @@
    - [AWS SDK for Java](https://docs.aws.amazon.com/AWSJavaSDK/latest/javadoc/)
 - [Getting Started with Amazon Web Services](https://aws.amazon.com/getting-started/)
    - [Hands-On Tutorials for Amazon Web Services (AWS)](https://aws.amazon.com/getting-started/hands-on/)
+- TechCrunch
+   - [AWS](https://techcrunch.com/tag/aws/)
 - Packt
    - [Packt's collection of AWS certification guides](https://www.packtpub.com/eu/tech/aws?released=Available&concept=IT%20Certification)
    - Search
