@@ -18,4 +18,6 @@
 
 # Interview
 
-- **[System Design Interview: An Insider’s Guide](https://bytebytego.com/)** by *Alex Xu*
+- Alex Xu
+   - **[System Design Interview: An Insider’s Guide](https://bytebytego.com/)** by *Alex Xu*
+   - [Twitter / @alexxubyte](https://twitter.com/alexxubyte)
