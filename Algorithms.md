@@ -16,6 +16,20 @@
 - #7daysOfAlgo
    - **[7 days with Dynamic Programming](https://iq.opengenus.org/)** by *Aditya Chatterjee x Ue Kiao, PhD* - 40 pages
 
+## Donald E. Knuth
+
+- O’Reilly
+   - [Concrete Mathematics: A Foundation for Computer Science, 2nd Edition](https://www.oreilly.com/library/view/concrete-mathematics-a/9780134389974/)
+   - Art of Computer Programming
+      - [Art of Computer Programming, The: Volume 1: Fundamental Algorithms](https://www.oreilly.com/library/view/art-of-computer/9780321635754/)
+      - [Art of Computer Programming, Volume 2: Seminumerical Algorithms, 3rd Edition](https://www.oreilly.com/library/view/art-of-computer/9780321635778/)
+      - [Art of Computer Programming, The: Volume 3: Sorting and Searching](https://www.oreilly.com/library/view/art-of-computer/9780321635792/)
+   - [The Art of Computer Programming: MMIX - A RISC Computer for the New Millennium, Volume 1, Fascicle 1](https://www.oreilly.com/library/view/the-art-of/9780321637369/)
+   - [The Art of Computer Programming, Volume 4, Fascicle 1: Bitwise Tricks & Techniques; Binary Decision Diagrams](https://www.oreilly.com/library/view/the-art-of/9780321637413/)
+   - [Art of Computer Programming, Volume 4A, The: Combinatorial Algorithms, Part 1](https://www.oreilly.com/library/view/art-of-computer/9780133488869/)
+   - [The Art of Computer Programming: Satisfiability, Volume 4, Fascicle 6](https://www.oreilly.com/library/view/the-art-of/9780134394572/)
+   - [The Art of Computer Programming, Volume 4, Fascicle 5: Mathematical Preliminaries Redux; Introduction to Backtracking; Dancing Links](https://www.oreilly.com/library/view/the-art-of/9780134671857/)
+
 # Строки
 
 - [**String Algorithms in C. Efficient Text Representation and Search**](https://link.springer.com/book/10.1007/978-1-4842-5920-7#about) by *Thomas Mailund* - 293 pages
