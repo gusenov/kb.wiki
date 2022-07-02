@@ -1,4 +1,7 @@
-- [Thoughtworks / Technology Radar](https://www.thoughtworks.com/radar)
+- Thoughtworks 
+   - [Technology Radar](https://www.thoughtworks.com/radar)
+      - [Techniques | Thoughtworks](https://www.thoughtworks.com/radar/techniques)
+         - [Mechanical sympathy](https://www.thoughtworks.com/radar/techniques/mechanical-sympathy)
 - [Trending repositories on GitHub](https://github.com/trending)
 - [Stack Overflow Insights](https://insights.stackoverflow.com/survey)
 - [TechCrunch – Startup and Technology News](https://techcrunch.com/)

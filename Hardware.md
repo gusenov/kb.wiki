@@ -22,3 +22,15 @@
 - [Template:Processor technologies](https://en.wikipedia.org/wiki/Template:Processor_technologies)
 - [List of HDL (hardware description languages) simulators](https://en.wikipedia.org/wiki/List_of_HDL_simulators)
 - [Multiplexer](https://en.wikipedia.org/wiki/Multiplexer)
+
+# Mechanical Sympathy
+
+- Martin Thompson
+  - [mechanical-sympathy.blogspot.com](https://mechanical-sympathy.blogspot.com/)
+     - [Why Mechanical Sympathy?](https://mechanical-sympathy.blogspot.com/2011/07/why-mechanical-sympathy.html)
+  - [Build Stuff 2013](https://www.infoq.com/build-stuff-2013/)
+     - [Mechanical Sympathy](https://www.infoq.com/presentations/mechanical-sympathy/)
+- [Google Группы / mechanical-sympathy](https://groups.google.com/g/mechanical-sympathy/)
+- [bugzmanov/mechanical_sympathy: Curated list of resources dedicated to hardware and low level design](https://github.com/bugzmanov/mechanical_sympathy)
+- YouTube
+   - [How Fast is Your Computer? | DESIGNING FOR HIGH PERFORMANCE (Mechanical Sympathy)](https://www.youtube.com/watch?v=0reMVgn6kRo)
