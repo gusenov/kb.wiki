@@ -13,6 +13,10 @@
 - **Full Explanation of Central Processing Unit (CPU)** by *DAYONG LI*
 - vk.com/comp_proc
 
+# Memory
+
+- [RAM Anatomy Poster](https://twitter.com/konradkokosa/status/1479149178341240834)
+
 # Wikipedia
 
 - [Template:Processor technologies](https://en.wikipedia.org/wiki/Template:Processor_technologies)
