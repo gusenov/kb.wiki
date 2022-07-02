@@ -16,3 +16,7 @@
 # BeOS
 
 - [**Practical File System Design with the Be File System**](https://dl.acm.org/doi/10.5555/552604) by *Dominic Giampaolo* - 256 pages
+
+# Коллекции
+
+- [penberg/awesome-os: A curated list of resources on operating system design and implementation.](https://github.com/penberg/awesome-os/)
