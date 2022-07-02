@@ -47,6 +47,10 @@
 
 # Книги
 
+- O’Reilly
+   - [Math](https://www.oreilly.com/search/?topics=Math)
+   - [Math, Science, Engineering](https://www.oreilly.com/search/?topics=Math%2C%20Science%2C%20Engineering)
+   - [Mathematica](https://www.oreilly.com/search/?topics=Mathematica)
 - **[Math Without Numbers](https://www.penguinrandomhouse.com/books/609844/math-without-numbers-by-milo-beckman/)** by *Milo Beckman*
 - **Visualizing Mathematics with 3D Printing** by *HENRY SEGERMAN*
 - **Visualizing quaternions** by *ANDREW J. HANSON*
