@@ -35,6 +35,14 @@
 - [**Serverless Architectures on AWS**](https://www.manning.com/books/serverless-architectures-on-aws-second-edition) by *PETER SBARSKI, YAN CUI, AJAY NAIR* - 256 pages
 - Certification
    - [luminousmen / Remote AWS Certification Exam](https://luminousmen.com/post/remote-aws-certification-exam)
+- [AWS Well-Architected Framework](https://wa.aws.amazon.com/index.en.html)
+   - [Concepts](https://wa.aws.amazon.com/wat.concepts.wa-concepts.en.html)
+      - [Mechanical Sympathy](https://wa.aws.amazon.com/wat.concept.mechanical-sympathy.en.html)
+- [AWS Architecture Center](https://aws.amazon.com/architecture/)
+   - [AWS Well-Architected](https://aws.amazon.com/architecture/well-architected/)
+      - [AWS Well-Architected Framework Overview](https://docs.aws.amazon.com/wellarchitected/latest/framework/)
+      - AWS Well-Architected Lenses
+         - [Games Industry Lens](https://docs.aws.amazon.com/wellarchitected/latest/games-industry-lens/)
 
 # Google
 
