@@ -2,6 +2,7 @@
 - **Black Hat Python. Python Programming for Hackers and Pentesters** by *Justin Seitz*
 - **Antivirus Bypass Techniques. Learn practical techniques and tactics to combat, bypass, and evade antivirus software** by *Nir Yehoshua, Uriel Kosayev*
 - [**File System Forensic Analysis**](https://www.oreilly.com/library/view/file-system-forensic/0321268172/) by *Brian Carrier* - 600 pages
+- **[Theoretical Cybersecurity. Principles and Advanced Concepts](https://link.springer.com/book/10.1007/978-1-4842-8300-4)** by *Dr. Jacob G. Oakley, Michael Butler, Wayne York, Dr. Matthew Puckett, Dr. J. Louis Sewell* - 213 pages
 
 # Authentication
 
