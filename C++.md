@@ -140,9 +140,17 @@
 
 # Build
 
+- [Makefile Tutorial By Example](https://theicfire.github.io/makefiletutorial)
+
+## CMake
+
+- [Documentation](https://cmake.org/documentation/)
+   - Reference Documentation
+      - [Online documentation](https://cmake.org/cmake/help/latest/)
+   - Training Materials
+      - [CMake Tutorial](https://cmake.org/documentation/)
 - [More Modern CMake](https://hsf-training.github.io/hsf-training-cmake-webpage/)
 - [**CMake Cookbook** by *By Radovan Bast, Roberto Di Remigio*](https://www.packtpub.com/product/cmake-cookbook/9781788470711)
-- [Makefile Tutorial By Example](https://theicfire.github.io/makefiletutorial)
 
 # Memory
 
