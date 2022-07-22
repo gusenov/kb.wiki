@@ -12,18 +12,18 @@
 - [[Языки моделирования|Modeling languages]]
 - [[Языки программирования|Programming languages]]
    - [[Rust|Rust]]
-   - [[Swift|Swift]]
+   - [[Swift|Swift]] (преемник Objective-C)
    - [[Go|Golang]]
    - [[C|C]]
       - [[C++|C++]]
    - [[Java|Java]]
       - Groovy
       - Scala
-      - [[Kotlin|Kotlin]]
+      - [[Kotlin|Kotlin]] (считается преемником Java)
    - [[C#|C Sharp]]
    - [[Python|Python]]
    - [[JavaScript|JavaScript]]
-      - [[TypeScript|TypeScript]]
+      - [[TypeScript|TypeScript]] (способен полностью заменить JavaScript)
    - R
    - MATLAB
       - [[Octave|Octave]]

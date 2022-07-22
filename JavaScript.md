@@ -1,3 +1,4 @@
+- [Современный учебник JavaScript](https://learn.javascript.ru/)
 - [MDN](https://developer.mozilla.org/en-US/)
    - [Web Technologies](https://developer.mozilla.org/en-US/docs/Web)
       - [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)

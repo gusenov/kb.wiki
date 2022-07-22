@@ -193,3 +193,4 @@
 - [```move``` follows a nice old C++ tradition. Just like ```move``` doesn't move, ```remove``` doesn't remove and ```delete``` does not delete its argument :)](https://stackoverflow.com/questions/42795683/using-an-object-after-stdmove-doesnt-result-in-a-compilation-error#comment72706352_42795683)
 - [Name of C/C++ stdlib naming convention? It's called "Whatever shit we happened to come up with this week".](https://stackoverflow.com/questions/1734277/name-of-c-c-stdlib-naming-convention#comment1614250_1734277)
 - [What is ```std::decay``` and when it should be used? It's obviously used to decay radioactive ```std::atomic``` types into non-radioactive ones.](https://stackoverflow.com/a/25732651)
+- [```std::advance``` - "We're Not Retreating; We're Advancing in a Different Direction"](https://stackoverflow.com/questions/48322288/how-can-i-go-decrement-the-iterator-of-a-stdmap-by-a-certain-number#comment83629642_48322319)
