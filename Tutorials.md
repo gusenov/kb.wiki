@@ -17,6 +17,8 @@
 - [OurOwnJava.com](https://ourownjava.com/)
 - [Guru99](https://www.guru99.com/)
 - [Kardi Teknomo's Tutorial](https://people.revoledu.com/kardi/tutorial/index.html)
+- [Free How-To Tutorials & Online Courses by Envato Tuts+](https://tutsplus.com/)
+   - [Code Courses](https://code.tutsplus.com/courses)
 
 # RU
 
