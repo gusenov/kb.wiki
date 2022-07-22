@@ -23,6 +23,10 @@
 
 # Blender
 
+- [Blender Documentation](https://docs.blender.org/)
+   - [User Manual](https://docs.blender.org/manual/en/latest/)
+   - [Python API](https://docs.blender.org/api/current/)
+   - [Developer Wiki](https://wiki.blender.org/wiki/Main_Page)
 - [**Blender 3D: A Beginners 15 Step Exercise Book**](https://blenderzen.com/) by *Thomas Mc Donald*
 - [**The Blender Python API: Precision 3D Modeling and Add-on Development**](https://link.springer.com/book/10.1007/978-1-4842-2802-9#about) by *Chris Conlan* - 138 pages
 - [**Core Blender Development. Understanding the Essential Source Code**](https://link.springer.com/book/10.1007/978-1-4842-6415-7#about) by *Brad E. Hollister* - 244 pages
