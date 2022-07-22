@@ -11,6 +11,10 @@
 
 - **[Math for Programmers. 3D graphics, machine learning, and simulations with Python](https://www.manning.com/books/math-for-programmers)** by *Paul Orland* - 688 pages
 
+# for Data Science
+
+- **[Essential Math for Data Science. Take Control of Your Data with Fundamental Linear Algebra, Probability, and Statistics](https://www.oreilly.com/library/view/essential-math-for/9781098102920/)** by *Thomas Nield* - 347 pages
+
 # Wikipedia
 
 - [Arity](https://en.wikipedia.org/wiki/Arity)
