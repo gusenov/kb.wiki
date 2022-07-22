@@ -150,7 +150,12 @@
    - [GTS: A multi-processor scheduling framework for games engines](https://gametechdev.github.io/GTS-GamesTaskScheduler/documentation/html/index.html)
    - [Designing the Framework of a Parallel Game Engine](https://www.intel.com/content/dam/develop/external/us/en/documents/designing-a-parallel-game-engine-155986.pdf)
 - [Bitsquid / Task Management - A Practical Example](http://bitsquid.blogspot.com/2010/03/task-management-practical-example.html)
-- [Pastagames / Fiber based job system](http://danglingpointers.com/post/job-system/)
+- Christian Gyrling
+   - [Christian Gyrling / GDC 2015 Presentation – Parallelizing the Naughty Dog Engine](http://www.swedishcoding.com/2015/03/08/gdc-2015-presentation-parallelizing-the-naughty-dog-engine/)
+   - [GDC Vault / Fiber-based job system (Christian Gyrling)](https://gdcvault.com/play/1022186/Parallelizing-the-Naughty-Dog-Engine)
+   - [Our Machinery / Fiber based job system](https://ourmachinery.com/post/fiber-based-job-system/)
+   - [Pastagames / Fiber based job system](http://danglingpointers.com/post/job-system/)
+   - [Implementation of a fiber based job system as stb like single header library](https://pjako.github.io/fiber-based-job-system/)
 
 # Games
 
