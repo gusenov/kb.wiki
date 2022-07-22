@@ -18,3 +18,10 @@
 
 - [Arts & Crafts Stack Exchange](https://crafts.stackexchange.com/)
 - [Worldbuilding Stack Exchange](https://worldbuilding.stackexchange.com/)
+
+# Wikipedia
+
+- [Category:Painting techniques](https://en.wikipedia.org/wiki/Category:Painting_techniques)
+- [Category:Artistic techniques by art](https://en.wikipedia.org/wiki/Category:Artistic_techniques_by_art)
+- [Category:Artistic techniques](https://en.wikipedia.org/wiki/Category:Artistic_techniques)
+- [Category:Creativity techniques](https://en.wikipedia.org/wiki/Category:Creativity_techniques)
