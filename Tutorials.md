@@ -19,6 +19,8 @@
 - [Kardi Teknomo's Tutorial](https://people.revoledu.com/kardi/tutorial/index.html)
 - [Free How-To Tutorials & Online Courses by Envato Tuts+](https://tutsplus.com/)
    - [Code Courses](https://code.tutsplus.com/courses)
+- [Topcoder / Thrive / Tutorials And Workshops That Matter](https://www.topcoder.com/thrive)
+   - [Concurrency](https://www.topcoder.com/thrive/search?tags=Concurrency)
 
 # RU
 
