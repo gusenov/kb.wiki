@@ -13,6 +13,7 @@
 - [John Vince](https://dev.johnvince.co.uk/1_2_about.html)
    - **[Quaternions for Computer Graphics](https://dev.johnvince.co.uk/index.php?p=2_4)** by *John Vince* - 181 pages
 - [A Primer on Bézier Curves](https://pomax.github.io/bezierinfo/)
+- [Shadertoy](https://www.shadertoy.com/)
 
 # Scene
 
