@@ -3,6 +3,7 @@
 # Books
 
 - **[DevOps for the Desperate. A Hands-On Survival Guide](https://nostarch.com/devops-desperate)** by *Bradley Smith* - 176 p.
+- **[DevOps in Python. Infrastructure as Python](https://www.oreilly.com/library/view/devops-in-python/9781484244333/)** by *Moshe Zadka* - 185 pages
 
 # Infrastructure as code (IaC)
 
