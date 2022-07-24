@@ -30,3 +30,8 @@
 # Подборки
 
 - [Всемирный зал славы видеоигр при Музее Стронга, расположенный в Рочестере, штат Нью-Йорк](https://www.museumofplay.org/exhibits/world-video-game-hall-of-fame/inducted-games/)
+
+# Статистика
+
+- [SteamDB](https://steamdb.info/)
+- [Steam 250](https://steam250.com/)
