@@ -37,6 +37,7 @@
    - [**AWS Certified Developer – Associate Guide. Your one-stop solution to passing the AWS developer's 2019 (DVA-C01) certification**](https://www.packtpub.com/product/aws-certified-developer-associate-guide-second-edition/9781789617313) by *Vipul Tankariya, Bhavin Parma* - 812 pages
 - [**Serverless Architectures on AWS**](https://www.manning.com/books/serverless-architectures-on-aws-second-edition) by *PETER SBARSKI, YAN CUI, AJAY NAIR* - 256 pages
 - Certification
+   - [reddit.com/r/AWSCertifications](https://www.reddit.com/r/AWSCertifications/)
    - [luminousmen / Remote AWS Certification Exam](https://luminousmen.com/post/remote-aws-certification-exam)
 - [AWS Well-Architected Framework](https://wa.aws.amazon.com/index.en.html)
    - [Concepts](https://wa.aws.amazon.com/wat.concepts.wa-concepts.en.html)
