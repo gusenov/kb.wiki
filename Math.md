@@ -76,6 +76,10 @@
 
 # Calculus
 
+- Calculus Made Easy, by Silvanus P. Thompson, 1910
+   - [Twitter / How a book written in 1910 could teach you calculus better than several books of today](https://twitter.com/Rainmaker1973/status/1550843176851841031)
+   - [PDF](http://djm.cc/library/Calculus_Made_Easy_Thompson.pdf)
+   - [with the table of contents](http://calculusmadeeasy.org/)
 - Зорич «Математический анализ»
 
 # Probability theory
