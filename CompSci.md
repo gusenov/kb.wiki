@@ -23,6 +23,8 @@
 
 - **Classic Computer Science Problems in Python** by *DAVID KOPEC*
 - [**Computer Science Illuminated**](https://www.jblearning.com/catalog/productdetails/9781284155617) by *Nell Dale, PhD; John Lewis, PhD* - 745 pages
+- [Читаем Тьюринга (Чарлз Петцольд)](https://dmkpress.com/catalog/computer/software_development/978-5-97060-010-8/)
+   - [рецензия на книгу](http://samag.ru/uart/more/217)
 
 # YouTube
 
