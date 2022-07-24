@@ -45,7 +45,7 @@
    - Prolog
    - D
    - Perl
-   - Pascal
+   - [[Pascal|Pascal]]
       - Object Pascal
          - [[Delphi|Delphi]]
    - Basic

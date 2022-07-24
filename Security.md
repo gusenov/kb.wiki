@@ -57,6 +57,10 @@
 - [Open-source intelligence](https://en.wikipedia.org/wiki/Open-source_intelligence)
 - [Mandiant](https://en.wikipedia.org/wiki/Mandiant)
    - [Кевин Мэндиа, ветеран военно-воздушных сил США, основал Mandiant в 2004 году.](https://www.nur.kz/technologies/business/1959854-google-kupit-mandiat-za-54-mlrd-dollarov/)
+- [Essential elements of information](https://en.wikipedia.org/wiki/Essential_elements_of_information)
+- [Category:Intelligence assessment](https://en.wikipedia.org/wiki/Category:Intelligence_assessment)
+- [Category:Business intelligence](https://en.wikipedia.org/wiki/Category:Business_intelligence)
+- [Category:Intelligence gathering disciplines](https://en.wikipedia.org/wiki/Category:Intelligence_gathering_disciplines)
 
 # Anonymity
 

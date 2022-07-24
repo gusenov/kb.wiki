@@ -8,3 +8,6 @@
 
 - [OpenAPI Specification](https://en.wikipedia.org/wiki/OpenAPI_Specification)
 - [RAML (software)](https://en.wikipedia.org/wiki/RAML_(software))
+- [Web Services Description Language](https://en.wikipedia.org/wiki/Web_Services_Description_Language)
+- [Interface description language](https://en.wikipedia.org/wiki/Interface_description_language)
+- [Remote procedure call](https://en.wikipedia.org/wiki/Remote_procedure_call)

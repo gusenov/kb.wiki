@@ -24,6 +24,11 @@
 - [Multiplexer](https://en.wikipedia.org/wiki/Multiplexer)
 - [Template:Programmable logic](https://en.wikipedia.org/wiki/Template:Programmable_logic)
 - [Reconfigurable computing](https://en.wikipedia.org/wiki/Reconfigurable_computing)
+- [Barebone computer](https://en.wikipedia.org/wiki/Barebone_computer)
+- [Small form factor (desktop and motherboard)](https://en.wikipedia.org/wiki/Small_form_factor_(desktop_and_motherboard))
+- [Template:Computer sizes](https://en.wikipedia.org/wiki/Template:Computer_sizes)
+- [Template:Computer form factors](https://en.wikipedia.org/wiki/Template:Computer_form_factors)
+- [Category:Classes of computers](https://en.wikipedia.org/wiki/Category:Classes_of_computers)
 
 # Mechanical Sympathy
 

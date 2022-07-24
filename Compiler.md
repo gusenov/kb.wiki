@@ -34,3 +34,7 @@
 # Community
 
 - [Хабр / Компиляторы](https://habr.com/ru/hub/compilers/)
+
+# Wikipedia
+
+- [Template:Application binary interface](https://en.wikipedia.org/wiki/Template:Application_binary_interface)

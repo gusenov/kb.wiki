@@ -2,3 +2,4 @@
 
 - [WebDAV (Web Distributed Authoring and Versioning)](https://en.wikipedia.org/wiki/WebDAV)
    - [WebDAV (Web Distributed Authoring and Versioning) или просто DAV — набор расширений и дополнений к протоколу HTTP, поддерживающих совместную работу пользователей над редактированием файлов и управление файлами на удаленных веб-серверах.](https://ru.wikipedia.org/wiki/WebDAV)
+- [Template:File sharing](https://en.wikipedia.org/wiki/Template:File_sharing)
