@@ -1,3 +1,5 @@
+- [ForkLog / Что такое IPFS?](https://forklog.com/chto-takoe-ipfs/)
+
 # Wikipedia
 
 - [WebDAV (Web Distributed Authoring and Versioning)](https://en.wikipedia.org/wiki/WebDAV)
