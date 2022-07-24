@@ -492,3 +492,7 @@
 - [Twitter / Intel Gaming (@IntelGaming)](https://twitter.com/IntelGaming)
 - [Game Development](https://www.intel.com/content/www/us/en/developer/topic-technology/gamedev/overview.html)
 - [GameDev Technical Library](https://www.intel.com/content/www/us/en/developer/topic-technology/gamedev/documentation.html?s=Newest)
+
+# CI/CD
+
+- [The GitHub Blog / Managing a game dev community with GitHub Actions](https://github.blog/2022-07-06-managing-a-game-dev-community/)
