@@ -9,3 +9,11 @@
 # Courses
 
 - [HTML Academy: интерактивные онлайн-курсы по HTML, CSS и JavaScript](https://htmlacademy.ru/)
+
+# Wikipedia
+
+- [Category:Web frameworks](https://en.wikipedia.org/wiki/Category:Web_frameworks)
+- [Category:JavaScript web frameworks](https://en.wikipedia.org/wiki/Category:JavaScript_web_frameworks)
+- [Category:JavaScript libraries](https://en.wikipedia.org/wiki/Category:JavaScript_libraries)
+- [Category:Static website generators](https://en.wikipedia.org/wiki/Category:Static_website_generators)
+- [Category:Free static website generators](https://en.wikipedia.org/wiki/Category:Free_static_website_generators)
