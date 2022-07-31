@@ -2,3 +2,4 @@
 - [**Fullstack GraphQL. The Complete Guide to Building GraphQL Clients and Servers**](https://www.newline.co/fullstack-graphql) by *Gaetano Checinski and Roy Derks* - 230 pages
 - [**Spring Boot with React and AWS. Learn to Deploy a Full Stack Spring Boot React Application to AWS**](https://link.springer.com/book/10.1007/978-1-4842-7392-0#about) by *Ravi Kant Soni, Namrata Soni* - 225 pages
 - [**Pro MEAN Stack Development**](https://link.springer.com/book/10.1007/978-1-4842-2044-3) by *Elad Elrom* - 286 pages
+- **[Full-Stack Web Development with GraphQL and React. Taking React from frontend to full-stack with GraphQL and Apollo](https://www.packtpub.com/product/full-stack-web-development-with-graphql-and-react-second-edition/9781801077880)** by *Sebastian Grebe* - 472 pages
