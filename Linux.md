@@ -9,3 +9,7 @@
 # Коллекции
 
 - https://vk.com/linux_computer_os
+
+# Books
+
+- **[Learning Modern Linux. A Handbook for the Cloud Native Practitioner](https://www.oreilly.com/library/view/learning-modern-linux/9781098108939/)** by *Michael Hausenblas* - 258 pages
