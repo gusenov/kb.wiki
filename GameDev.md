@@ -80,6 +80,8 @@
 
 # Math
 
+- [Vectozavr](https://vectozavr.ru/)
+   - [YouTube](https://www.youtube.com/c/vectozavr)
 - **Matrix Transforms for Computer Games and Animation** by *John Vince*
 - [Engineering Notes](http://danceswithcode.net/engineeringnotes/)
   - [Rotating Points in Two-Dimensions](http://danceswithcode.net/engineeringnotes/rotations_in_2d/rotations_in_2d.html)
