@@ -1,6 +1,7 @@
 # Books
 
 - [**Practical API Architecture and Development with Azure and AWS. Design and Implementation of APIs for the Cloud**](https://link.springer.com/book/10.1007/978-1-4842-3555-3#about) by *Thurupathan Vijayakumar* - 173 pages
+- **[Building Python Web APIs with FastAPI. A fast-paced guide to building high-performance, robust web APIs with very little boilerplate code](https://www.packtpub.com/product/building-web-apis-with-fastapi-and-python/9781801076630)** by *Abdulazeez Abdulazeez Adeshina* - 216 pages
 - [**API Testing and Development with Postman. A practical guide to creating, testing, and managing APIs for automated software testing**](https://www.packtpub.com/product/api-testing-and-development-with-postman/9781800569201) by *Dave Westerveld* - 340 pages
 - [**API Design Patterns**](https://www.manning.com/books/api-design-patterns) by *JJ Geewax* - 480 pages
 
