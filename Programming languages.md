@@ -14,3 +14,9 @@
 - [Structured program theorem](https://en.wikipedia.org/wiki/Structured_program_theorem)
 - [Category:Programming language theory](https://en.wikipedia.org/wiki/Category:Programming_language_theory)
 - [Interface description language](https://en.wikipedia.org/wiki/Interface_description_language)
+
+# Books
+
+- Язык компьютера (1989)
+   - [Лайвлиб](https://www.livelib.ru/book/1000687705-yazyk-kompyutera)
+   - [OZON](https://www.ozon.ru/product/yazyk-kompyutera-6242203/?sh=ML1RfkuyKg)
