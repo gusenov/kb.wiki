@@ -13,3 +13,4 @@
 # Books
 
 - **[Learning Modern Linux. A Handbook for the Cloud Native Practitioner](https://www.oreilly.com/library/view/learning-modern-linux/9781098108939/)** by *Michael Hausenblas* - 258 pages
+- [**Introducing Linux Distros**](https://link.springer.com/book/10.1007/978-1-4842-1392-6) by *Jose Dieguez Castro* - 366 pages
