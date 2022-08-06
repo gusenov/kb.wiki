@@ -27,3 +27,7 @@
 # Q&A
 
 - [Software Quality Assurance & Testing Stack Exchange](https://sqa.stackexchange.com/)
+
+# Wikipedia
+
+- [Template:Software quality](https://en.wikipedia.org/wiki/Template:Software_quality)
