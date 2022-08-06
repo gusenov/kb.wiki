@@ -108,6 +108,7 @@
 
 - Wikipedia
    - [Template:Linear algebra](https://en.wikipedia.org/wiki/Template:Linear_algebra)
+- [Devpractice Team. Линейная алгебра на Python](https://devpractice.ru/book-linalg-python/) - 114 страниц
 
 ## Numerical linear algebra / applied linear algebra
 
