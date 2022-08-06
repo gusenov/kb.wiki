@@ -48,3 +48,7 @@
 - https://vk.com/neural_network_society
 - https://vk.com/analysis_of_data
 - https://vk.com/intelligent_agents
+
+# Books
+
+- **[Programming Collective Intelligence](https://www.oreilly.com/library/view/programming-collective-intelligence/9780596529321/)** by *Toby Segaran* - 362 pages
