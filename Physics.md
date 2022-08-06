@@ -5,6 +5,9 @@
 - **[A Student’s Guide to Entropy](https://www.cambridge.org/core/books/students-guide-to-entropy/105B3C2DA0A2DB3F5332ECD773FA5524)** by *DON S. LEMONS* - 200 pages
 - ФИЗИКА (ДЖ. ОРИР)
 - Популярная физика (Дж. Орир)
+- Применение методов теории информации в физике (Х.Хармут) - 344 с.
+- **Sequency Theory. Foundations and Applications** by *Henning F. Harmuth*
+   - Теория секвентного анализа. Основы и применения (Х.Хармут)
 
 # Wikipedia
 
