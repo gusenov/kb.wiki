@@ -41,6 +41,10 @@
 - **[Bounce Tumble, and Splash! Simulating the Physical World with Blender 3D](https://www.wiley.com/en-us/Bounce%2C+Tumble%2C+and+Splash%21%3A+Simulating+the+Physical+World+with+Blender+3D-p-9780470192801)** by *Tony Mullen* - 400 pages
 - **[Introduction to Blender 3.0. Learn Organic and Architectural Modeling, Lighting, Materials, Painting, Rendering, and Compositing with Blender](https://link.springer.com/book/10.1007/978-1-4842-7954-0)** by *Gianpiero Moioli* - 466 pages
 
+# Maya
+
+- Понимая MAYA (С. Цыпцын)
+
 # Inkscape
 
 - [**The Book of Inkscape. The Definitive Guide to the Graphics Editor**](https://nostarch.com/inkscape2E) by *Dmitry Kirsanov*
