@@ -5,6 +5,8 @@
 # Books
 
 - **Automate the Boring Stuff with Python. Practical Programming for Total Beginners** by *Al Sweigart*
+- [**Essential SQLAlchemy**](https://www.oreilly.com/library/view/essential-sqlalchemy-2nd/9781491916544/) by *Jason Myers and Rick Copeland* - 206 pages
+- [**Math Adventures with Python. An Illustrated Guide to Exploring Math with Code**](https://nostarch.com/mathadventures) by *Peter Farrell* - 304 pages
 
 # Коллекции
 
@@ -24,3 +26,4 @@
 # Test
 
 - [**Python Unit Test Automation. Automate, Organize, and Execute Unit Tests in Python**](https://link.springer.com/book/10.1007/978-1-4842-7854-3#about) by *Ashwin Pajankar* - 209 pages
+- [**Python Testing with pytest. Simple, Rapid, Effective, and Scalable**](https://pragprog.com/titles/bopytest2/python-testing-with-pytest-second-edition/) by *Brian Okken* - 272 pages
