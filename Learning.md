@@ -12,6 +12,7 @@
 - [Saylor Academy](https://learn.saylor.org/)
 - [Udacity](https://www.udacity.com/)
 - [Pluralsight](https://www.pluralsight.com/browse)
+   - [pluralsight.com/guides](https://www.pluralsight.com/guides/)
 - [Udemy](https://www.udemy.com)
 - [GeekBrains](https://gb.ru/)
 - [Академия Яндекса](https://academy.yandex.ru/)
