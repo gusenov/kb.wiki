@@ -56,3 +56,11 @@
 - https://vk.com/basic_english_speaking
 - https://vk.com/eng_for_it
 - https://vk.com/business_english_online_free
+
+# IELTS
+
+- [Collins](https://collins.co.uk/)
+   - [English Language Teaching](https://collins.co.uk/pages/elt)
+      - [English for Exams](https://collins.co.uk/pages/elt-english-for-exams)
+         - [Collins English for IELTS](https://collins.co.uk/pages/elt-english-for-exams-ielts)
+            - [Get Ready for IELTS](https://collins.co.uk/collections/get-ready-for-ielts)
