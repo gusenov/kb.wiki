@@ -4,6 +4,7 @@
 - [Школа веб-разработки WebCademy.ru](https://vk.com/webcademy)
    - [Оцените свой уровень знаний: дотягивает ли он до позиции Junior?](https://vk.com/wall-40137828_5760)
       - [PDF](webcademy-chek-list-uzhe-dzhunior-ili-esche-lamer.pdf)
+- [frontend.turing.edu](https://frontend.turing.edu/)
 
 # Interview
 
