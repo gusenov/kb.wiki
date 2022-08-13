@@ -91,8 +91,11 @@
 
 # Physics
 
-- [**Learning Game Physics with Bullet Physics and OpenGL** by *Chris Dickinson*](https://www.packtpub.com/product/learning-game-physics-with-bullet-physics-and-opengl/9781783281879)
-  - [examples](https://resources.oreilly.com/examples/9781783281879)
+- Bullet Physics
+   - [**Learning Game Physics with Bullet Physics and OpenGL** by *Chris Dickinson*](https://www.packtpub.com/product/learning-game-physics-with-bullet-physics-and-opengl/9781783281879)
+      - [examples](https://resources.oreilly.com/examples/9781783281879)
+   - [Bullet’s Collision Algorithm](https://andysomogyi.github.io/mechanica/bullet.html)
+      - This document attempts to better document the Bullet physics library, much of it based direclty on the [Bullet Wiki](http://www.bulletphysics.org/mediawiki-1.5.8/index.php/Tutorial_Articles/)
 - **Learning Physics Modeling with PhysX** by *Krishna Kumar*
 - [**Beginning Math and Physics for Game Programmers**](https://www.oreilly.com/library/view/beginning-math-and/0735713901/) by *Wendy Stahler* - 500 pages
 - **Physics modeling for game programmers** by *David Conger* - 513 pages
