@@ -96,6 +96,10 @@
       - [examples](https://resources.oreilly.com/examples/9781783281879)
    - [Bullet’s Collision Algorithm](https://andysomogyi.github.io/mechanica/bullet.html)
       - This document attempts to better document the Bullet physics library, much of it based direclty on the [Bullet Wiki](http://www.bulletphysics.org/mediawiki-1.5.8/index.php/Tutorial_Articles/)
+   - Autodesk
+      - [Maya 2022 Help](https://help.autodesk.com/view/MAYAUL/2022/ENU/)
+         - [Simulation and Effects](https://help.autodesk.com/view/MAYAUL/2022/ENU/?guid=GUID-04EA8AE9-5081-426F-8122-D56461A69B0A)
+            - [Bullet Rigid and Soft Body Dynamics](https://help.autodesk.com/view/MAYAUL/2022/ENU/?guid=GUID-CC0BDE04-468D-4383-9553-14157E23D171)
 - **Learning Physics Modeling with PhysX** by *Krishna Kumar*
 - [**Beginning Math and Physics for Game Programmers**](https://www.oreilly.com/library/view/beginning-math-and/0735713901/) by *Wendy Stahler* - 500 pages
 - **Physics modeling for game programmers** by *David Conger* - 513 pages
