@@ -1,5 +1,6 @@
 - [PowerShell Documentation](https://docs.microsoft.com/en-us/powershell/)
    - [How to Support Jobs](https://docs.microsoft.com/en-us/powershell/scripting/developer/cmdlet/how-to-support-jobs)
+- [ShellGeek / PowerShell Approved Verbs](https://shellgeek.com/powershell-approved-verbs/)
 
 # Books
 
