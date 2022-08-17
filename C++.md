@@ -167,6 +167,16 @@
 
 - [Behind the Mirror - Adding Reflection to C++](https://www.gamasutra.com/view/feature/6379/sponsored_feature_behind_the_.php)
 
+# Polymorphism
+
+- [Microsoft Developer Blogs](https://devblogs.microsoft.com/)
+   - [C++ Team Blog](https://devblogs.microsoft.com/cppblog/)
+      - [proxy: Runtime Polymorphism Made Easier Than Ever](https://devblogs.microsoft.com/cppblog/proxy-runtime-polymorphism-made-easier-than-ever/)
+- YouTube
+   - [NDC Conferences - YouTube](https://www.youtube.com/c/NDCConferences)
+      - [Sean Parent / Better Code: Runtime Polymorphism](https://www.youtube.com/watch?v=QGcVXgEVMJg)
+         - *The requirements of a polymorphic type, by definition, comes from its use, and there are no polymorphic types, only polymorphic use of similar types. Inheritance is the base class of evil.*
+
 # Test
 
 - GoogleTest User’s Guide
