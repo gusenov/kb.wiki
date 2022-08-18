@@ -52,3 +52,4 @@
 # Books
 
 - **[Programming Collective Intelligence](https://www.oreilly.com/library/view/programming-collective-intelligence/9780596529321/)** by *Toby Segaran* - 362 pages
+- **[Machine Learning for Streaming Data with Python: Rapidly build practical online machine learning solutions using River and other top key frameworks](https://www.packtpub.com/product/machine-learning-for-streaming-data-with-python/9781803248363)** by *Joos Korstanje* - 258 pages
