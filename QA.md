@@ -31,3 +31,12 @@
 # Wikipedia
 
 - [Template:Software quality](https://en.wikipedia.org/wiki/Template:Software_quality)
+- [Test double](https://en.wikipedia.org/wiki/Test_double)
+
+# Test Doubles
+
+- Stack Overflow
+   - [unit testing - What's the difference between faking, mocking, and stubbing?](https://stackoverflow.com/questions/346372/whats-the-difference-between-faking-mocking-and-stubbing)
+- Medium
+   - [Test Doubles: Dummy, Stub, Spy, Mock & Fake](https://jesusvalerareales.medium.com/testing-with-test-doubles-7c3abb9eb3f2)
+- [Dummy vs. Stub vs. Spy vs. Fake vs. Mock (Niraj Bhatt)](https://nirajrules.wordpress.com/2011/08/27/dummy-vs-stub-vs-spy-vs-fake-vs-mock/)
