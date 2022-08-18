@@ -1,5 +1,9 @@
 - [Programiz / Learn DS & Algorithms](https://www.programiz.com/dsa)
 
+# Wikipedia
+
+- [Correctness (computer science)](https://en.wikipedia.org/wiki/Correctness_(computer_science))
+
 # Apps
 
 - [Algorithms: Explained and Animated](http://algorithm.wiki/)

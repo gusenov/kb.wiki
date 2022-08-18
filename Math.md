@@ -25,6 +25,7 @@
    - [Нерешённые проблемы статистики](https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D1%80%D0%B5%D1%88%D1%91%D0%BD%D0%BD%D1%8B%D0%B5_%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D1%8B_%D1%81%D1%82%D0%B0%D1%82%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8)
 - [List of unsolved problems in fair division](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_fair_division)
 - [Template:Matrix classes](https://en.wikipedia.org/wiki/Template:Matrix_classes)
+- [Invariant (mathematics)](https://en.wikipedia.org/wiki/Invariant_(mathematics))
 
 # Коллекции
 
@@ -69,6 +70,14 @@
 
 - [Berdov Math](https://www.youtube.com/user/berdovcom)
 - [Геометрия ПРОСТО.](https://www.youtube.com/channel/UCqFPTca-Ph64osKOiZfkylQ)
+
+# Geometry
+
+## Computational geometry
+
+- Wikipedia
+   - [Category:Computational geometry](https://en.wikipedia.org/wiki/Category:Computational_geometry)
+   - [Category:Geometric data structures](https://en.wikipedia.org/wiki/Category:Geometric_data_structures)
 
 # Trigonometry
 
@@ -130,3 +139,8 @@
 # Combinatorics
 
 - **[Problem-Solving Methods in Combinatorics. An Approach to Olympiad Problems](https://link.springer.com/book/10.1007/978-3-0348-0597-1)** by *Pablo Soberón* - 174 pages
+
+# Mathematical logic
+
+- Wikipedia
+   - [Judgment (mathematical logic)](https://en.wikipedia.org/wiki/Judgment_(mathematical_logic))

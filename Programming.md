@@ -14,6 +14,9 @@
 - [Category:Computer programming books](https://en.wikipedia.org/wiki/Category:Computer_programming_books)
 - [Цикломатическая сложность](https://ru.wikipedia.org/wiki/%D0%A6%D0%B8%D0%BA%D0%BB%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D0%BB%D0%BE%D0%B6%D0%BD%D0%BE%D1%81%D1%82%D1%8C)
 - [Порядок выполнения](https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D1%80%D1%8F%D0%B4%D0%BE%D0%BA_%D0%B2%D1%8B%D0%BF%D0%BE%D0%BB%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F)
+- [Invariant-based programming](https://en.wikipedia.org/wiki/Invariant-based_programming)
+- [Design by contract](https://en.wikipedia.org/wiki/Design_by_contract)
+- [Assertion (software development)](https://en.wikipedia.org/wiki/Assertion_(software_development))
 
 # Books
 
