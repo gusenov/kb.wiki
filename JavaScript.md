@@ -20,3 +20,4 @@
 # Books
 
 - **[Multithreaded JavaScript](https://www.oreilly.com/library/view/multithreaded-javascript/9781098104429/)** by *Thomas Hunter II and Bryan English* - 214 pages
+- **[JavaScript from Frontend to Backend. Learn full stack JavaScript development using the MEVN stack with quick and easy steps](https://www.packtpub.com/product/javascript-from-frontend-to-backend/9781801070317)** by *Eric Sarrion* - 336 pages
