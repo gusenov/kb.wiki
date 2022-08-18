@@ -13,6 +13,7 @@
 
 # Books
 
+- **[GPT-3. Building Innovative NLP Products Using Large Language Models](https://www.oreilly.com/library/view/gpt-3/9781098113612/)** by *Sandra Kublik and Shubham Saboo* - 148 pages
 - **[Natural Language Processing with Flair. A practical guide to understanding and solving NLP problems with Flair](https://www.packtpub.com/product/natural-language-processing-with-flair/9781801072311)** by *Tadej Magajna* - 200 pages
 
 # Neural nets
