@@ -5,3 +5,4 @@
 - *Mahmoud Parsian*
    - [**Data Algorithms**](https://www.oreilly.com/library/view/data-algorithms/9781491906170/) - 776 pages
    - [**Data Algorithms with Spark**](https://www.oreilly.com/library/view/data-algorithms-with/9781492082378/) - 435 pages
+- **[Advanced Analytics with PySpark. Patterns for Learning from Data at Scale Using Python and Spark](https://www.oreilly.com/library/view/advanced-analytics-with/9781098103644/)** by *Akash Tandon, Sandy Ryza, Uri Laserson, Sean Owen, and Josh Wills* - 233 pages
