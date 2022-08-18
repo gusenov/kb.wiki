@@ -52,6 +52,7 @@
 - Microsoft
   - [Microsoft Developer](https://developer.microsoft.com/en-us/)
   - [Microsoft Learn | Microsoft Docs](https://docs.microsoft.com/en-us/learn/)
+  - [github.com/MicrosoftDocs](https://github.com/MicrosoftDocs)
 - [Apple Developer](https://developer.apple.com/)
    - [Apple Developer Documentation](https://developer.apple.com/documentation)
       - [Technologies](https://developer.apple.com/documentation/technologies)
