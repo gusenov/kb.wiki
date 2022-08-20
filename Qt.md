@@ -38,3 +38,8 @@
       - [Qt Quick Controls QML Types](https://doc.qt.io/qt/qtquick-controls2-qmlmodule.html)
    - [Qt QML](https://doc.qt.io/qt/qtqml-index.html)
       - [The QML Reference](https://doc.qt.io/qt/qmlreference.html)
+
+# Apps
+
+- Приложения в Google Play
+   - [QML Live Scripting by Felgo](https://play.google.com/store/apps/details?id=net.vplay.apps.QMLLive)

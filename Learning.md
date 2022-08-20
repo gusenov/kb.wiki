@@ -38,3 +38,15 @@
 # Roadmaps
 
 - [roadmap.sh](https://roadmap.sh/)
+
+# Apps
+
+- Приложения в Google Play
+   - [Khan Academy](https://play.google.com/store/apps/details?id=org.khanacademy.android)
+   - [Coursera](https://play.google.com/store/apps/details?id=org.coursera.android)
+   - [LinkedIn Learning](https://play.google.com/store/apps/details?id=com.linkedin.android.learning)
+   - [freeCodeCamp - learn to code](https://play.google.com/store/apps/details?id=org.freecodecamp)
+   - [Udemy - онлайн-курсы](https://play.google.com/store/apps/details?id=com.udemy.android)
+   - [edX электронное образование - курсы от Harvard](https://play.google.com/store/apps/details?id=org.edx.mobile)
+   - [Stepik: онлайн курсы](https://play.google.com/store/apps/details?id=org.stepic.droid)
+   - [GeeksforGeeks - Learn To Code](https://play.google.com/store/apps/details?id=free.programming.programming)

@@ -35,3 +35,8 @@
 
 - [SteamDB](https://steamdb.info/)
 - [Steam 250](https://steam250.com/)
+
+# Apps
+
+- Приложения в Google Play
+   - [NVIDIA GeForce NOW](https://play.google.com/store/apps/details?id=com.nvidia.geforcenow)
