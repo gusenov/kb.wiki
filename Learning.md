@@ -29,6 +29,8 @@
 - [**«Теории и практики»** — это сайт о современных знаниях](https://theoryandpractice.ru/)
 - [learn.epam.com](https://learn.epam.com/)
 - [skills.enbek.kz](https://skills.enbek.kz/)
+- [Simplilearn](https://www.simplilearn.com/)
+   - [Resources](https://www.simplilearn.com/resources)
 
 # University
 
