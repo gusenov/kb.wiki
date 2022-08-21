@@ -18,6 +18,12 @@
 - [Template:Computer science](https://en.wikipedia.org/wiki/Template:Computer_science)
    - [Шаблон:Основные направления информатики](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D1%8B%D0%B5_%D0%BD%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F_%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B8)
 - [Category:Computer science books](https://en.wikipedia.org/wiki/Category:Computer_science_books)
+- [Category:Models of computation](https://en.wikipedia.org/wiki/Category:Models_of_computation)
+- [Stream processing](https://en.wikipedia.org/wiki/Stream_processing)
+   - [Stream programming libraries and languages](https://en.wikipedia.org/wiki/Stream_processing#Stream_programming_libraries_and_languages)
+- [Category:Scheduling (computing)](https://en.wikipedia.org/wiki/Category:Scheduling_(computing))
+- [Category:Job scheduling](https://en.wikipedia.org/wiki/Category:Job_scheduling)
+- [Batch processing](https://en.wikipedia.org/wiki/Batch_processing)
 
 # Books
 

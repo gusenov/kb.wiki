@@ -1,3 +1,7 @@
 # Books
 
 - **[Parallel and High Performance Computing](https://www.manning.com/books/parallel-and-high-performance-computing)** by *Robert Robey and Yuliana Zamora* - 704 pages
+
+# Wikipedia
+
+- [Template:Parallel computing](https://en.wikipedia.org/wiki/Template:Parallel_computing)
