@@ -21,6 +21,7 @@
    - [Code Courses](https://code.tutsplus.com/courses)
 - [Topcoder / Thrive / Tutorials And Workshops That Matter](https://www.topcoder.com/thrive)
    - [Concurrency](https://www.topcoder.com/thrive/search?tags=Concurrency)
+- [drstearns.github.io/tutorials](https://drstearns.github.io/tutorials/)
 
 # RU
 
