@@ -20,4 +20,16 @@
 
 # Books
 
+- [Structure and Interpretation of Computer Programs](https://web.archive.org/web/20220806152519/https://mitpress.mit.edu/sites/default/files/sicp/full-text/book/book.html)
+   - 1 Building Abstractions with Procedures
+   - 2 Building Abstractions with Data
+   - 3 Modularity, Objects, and State
+   - 4 Metalinguistic Abstraction
+   - 5 Computing with Register Machines
 - [**Anyone Can Code. The Art and Science of Logical Creativity **](https://www.routledge.com/Anyone-Can-Code-The-Art-and-Science-of-Logical-Creativity/Arya/p/book/9780367199692) by *Ali Arya* - 600 pages
+
+# Courses
+
+- MIT OpenCourseWare
+   - Electrical Engineering and Computer Science
+      - [Structure and Interpretation of Computer Programs (2005)](https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/)
