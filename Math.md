@@ -6,6 +6,13 @@
 - [Математические этюды](https://etudes.ru/)
 - [Cymath](https://www.cymath.com/)
 - [Думай как математик. Как решать любые проблемы быстрее и эффективнее](https://alpinabook.ru/catalog/book-dumay-kak-matematik/) (Барбара Оакли) - 288 стр.
+- [Wolfram](https://www.wolfram.com/)
+   - [MathWorld](https://mathworld.wolfram.com/)
+   - [Demonstrations Project](https://demonstrations.wolfram.com/)
+   - [Language](https://www.wolfram.com/language/)
+      - [Wolfram Language Tutorial: Fast Introduction for Programmers](https://www.wolfram.com/language/fast-introduction-for-programmers/en/)
+      - [An Elementary Introduction to the Wolfram Language by Stephen Wolfram](https://www.wolfram.com/language/elementary-introduction/)
+      - [Wolfram Language & System Documentation Center](https://reference.wolfram.com/language/)
 
 # for Programmers
 
