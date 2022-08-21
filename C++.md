@@ -5,8 +5,6 @@
       - [Concurrency support library](https://en.cppreference.com/w/cpp/thread)
    - [cplusplus.com - The C++ Resources Network](http://cplusplus.com/)
 - [More C++ Idioms](https://en.wikibooks.org/wiki/More_C%2B%2B_Idioms)
-- [Старые вопросы на экзамен по C++](http://neerc.ifmo.ru/wiki/index.php?title=Старые_вопросы_на_экзамен_по_C%2B%2B)
-   - [PDF](%D0%A1%D1%82%D0%B0%D1%80%D1%8B%D0%B5+%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0+%D1%8D%D0%BA%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD+%D0%BF%D0%BE+C%2B%2B+%E2%80%94+%D0%92%D0%B8%D0%BA%D0%B8%D0%BA%D0%BE%D0%BD%D1%81%D0%BF%D0%B5%D0%BA%D1%82%D1%8B.pdf)
 - [nextptr.com](https://www.nextptr.com/)
 - [CppCon 2017 / “10 Things Junior C++ Devs Don't Get”](https://youtu.be/dSSIXKe6iXE)
 - [Bjarne Stroustrup](https://www.stroustrup.com/)
@@ -204,6 +202,29 @@
    - [fungos/cr: cr.h: A Simple C Hot Reload Header-only Library](https://github.com/fungos/cr)
    - [crosire/blink: A tool which allows you to edit source code of any MSVC C++ project live at runtime](https://github.com/crosire/blink)
    - [ddovod/jet-live: c++ hot code reload for linux and macos](https://github.com/ddovod/jet-live)
+
+# Interview Questions
+
+- [Logicmojo](https://logicmojo.com/)
+   - [Top 100 C++ Interview Questions](https://logicmojo.com/cpp-interview-question)
+- [Старые вопросы на экзамен по C++](http://neerc.ifmo.ru/wiki/index.php?title=Старые_вопросы_на_экзамен_по_C%2B%2B)
+   - [PDF](CPP.pdf)
+- GeeksforGeeks
+   - [Top 50 C++ Interview Questions (2022)](https://www.geeksforgeeks.org/top-50-cpp-interview-questions-2022/)
+- Tutorials Point
+   - [C++ Interview Questions](https://www.tutorialspoint.com/cplusplus/cpp_interview_questions.htm)
+- JavaTpoint
+   - [Top 39 C++ Interview Questions](https://www.javatpoint.com/cpp-interview-questions)
+- Toptal
+   - [24 Essential C++ Interview Questions and Answers](https://www.toptal.com/c-plus-plus/interview-questions)
+- [Software Testing Help](https://www.softwaretestinghelp.com/)
+   - [70+ Most Important C++ Interview Questions and Answers](https://www.softwaretestinghelp.com/cpp-interview-questions/)
+- [InterviewBit](https://www.interviewbit.com/)
+   - [C++ Interview Questions](https://www.interviewbit.com/cpp-interview-questions/)
+- [Simplilearn](https://www.simplilearn.com/)
+   - [Top 60 C++ Interview Questions And Answers for Freshers to Experienced](https://www.simplilearn.com/tutorials/cpp-tutorial/cpp-interview-questions)
+- [Interview Kickstart](https://www.interviewkickstart.com/)
+   - [Top C++ Interview Questions for Experienced Developers](https://www.interviewkickstart.com/interview-questions/cpp-interview-questions-for-experienced-developers)
 
 # LOLZ
 
