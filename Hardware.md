@@ -29,6 +29,7 @@
 - [Template:Computer sizes](https://en.wikipedia.org/wiki/Template:Computer_sizes)
 - [Template:Computer form factors](https://en.wikipedia.org/wiki/Template:Computer_form_factors)
 - [Category:Classes of computers](https://en.wikipedia.org/wiki/Category:Classes_of_computers)
+- [Hardware description language](https://en.wikipedia.org/wiki/Hardware_description_language)
 
 # Mechanical Sympathy
 
@@ -41,3 +42,7 @@
 - [bugzmanov/mechanical_sympathy: Curated list of resources dedicated to hardware and low level design](https://github.com/bugzmanov/mechanical_sympathy)
 - YouTube
    - [How Fast is Your Computer? | DESIGNING FOR HIGH PERFORMANCE (Mechanical Sympathy)](https://www.youtube.com/watch?v=0reMVgn6kRo)
+
+# Hardware description language
+
+- [**Clash** is a functional hardware description language that borrows both its syntax and semantics from the functional programming language Haskell.](https://clash-lang.org/)
