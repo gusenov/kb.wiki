@@ -198,6 +198,9 @@
 
 # Data-Oriented Design
 
+- Wikipedia
+   - [Data-oriented design](https://en.wikipedia.org/wiki/Data-oriented_design)
+   - [AoS and SoA](https://en.wikipedia.org/wiki/AoS_and_SoA)
 - [A curated list of data oriented design resources](https://github.com/dbartolini/data-oriented-design)
 - [Mike Acton "Data-Oriented Design and C++"](https://youtu.be/rX0ItVEVjHc)
 - [Data-oriented design – Games from Within](https://gamesfromwithin.com/category/data-oriented-design)
@@ -206,7 +209,6 @@
 - [Data-Oriented Demo: SOA, composition](https://youtu.be/ZHqFrNyLlpA)
    - [Q&A after Data-Oriented Demo](https://youtu.be/HjyyREM0egw)
 - [Data-Oriented Design](https://www.dataorienteddesign.com/site.php)
-- [Wikipedia / AoS and SoA](https://en.wikipedia.org/wiki/AoS_and_SoA)
 - [**Data-Oriented Programming. Reduce complexity by rethinking data**](https://www.manning.com/books/data-oriented-programming) by *Yehonathan Sharvit* - 451 pages
 
 # SBC

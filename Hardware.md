@@ -30,6 +30,7 @@
 - [Template:Computer form factors](https://en.wikipedia.org/wiki/Template:Computer_form_factors)
 - [Category:Classes of computers](https://en.wikipedia.org/wiki/Category:Classes_of_computers)
 - [Hardware description language](https://en.wikipedia.org/wiki/Hardware_description_language)
+- [Category:Memory management](https://en.wikipedia.org/wiki/Category:Memory_management)
 
 # Mechanical Sympathy
 
