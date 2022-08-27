@@ -10,6 +10,7 @@
 
 # Search
 
+- [**Google Scholar** provides a simple way to broadly search for scholarly literature.](https://scholar.google.com/)
 - [IEEE Xplore](https://ieeexplore.ieee.org/Xplore/home.jsp)
 - [Semantic Scholar | AI-Powered Research Tool](https://www.semanticscholar.org/)
 
