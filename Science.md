@@ -25,3 +25,4 @@
 # Scientific journals
 
 - [**Communications of the ACM** is the leading print and online publication for the computing and information technology fields.](https://cacm.acm.org/)
+- [**Nature Communications** is an open access journal that publishes high-quality research in biology, health, physics, chemistry, Earth sciences, and all related areas.](https://www.nature.com/ncomms/)
