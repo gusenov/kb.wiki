@@ -3,9 +3,10 @@
 - [New Scientist](https://www.newscientist.com/)
 - [DTF / Научпоп](https://dtf.ru/science)
 
-# Q&A
+# Patents
 
 - [Ask Patents](https://patents.stackexchange.com/)
+- [Search and read the full text of patents from around the world with **Google Patents**, and find prior art in our index of non-patent literature.](https://patents.google.com/)
 
 # Search
 
