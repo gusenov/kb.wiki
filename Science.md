@@ -22,3 +22,6 @@
 - [Scientific journal](https://en.wikipedia.org/wiki/Scientific_journal)
 - [Communications of the ACM](https://en.wikipedia.org/wiki/Communications_of_the_ACM)
 
+# Scientific journals
+
+- [**Communications of the ACM** is the leading print and online publication for the computing and information technology fields.](https://cacm.acm.org/)
