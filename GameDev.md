@@ -203,13 +203,20 @@
    - [AoS and SoA](https://en.wikipedia.org/wiki/AoS_and_SoA)
 - [A curated list of data oriented design resources](https://github.com/dbartolini/data-oriented-design)
 - [Mike Acton "Data-Oriented Design and C++"](https://youtu.be/rX0ItVEVjHc)
-- [Data-oriented design – Games from Within](https://gamesfromwithin.com/category/data-oriented-design)
+- [Games from Within / Data-oriented design](https://gamesfromwithin.com/category/data-oriented-design)
+   - [Data-Oriented Design (Or Why You Might Be Shooting Yourself in The Foot With OOP)](https://gamesfromwithin.com/data-oriented-design)
+      - [Хабр / Data-Oriented Design (или почему, используя ООП, вы, возможно, стреляете себе в ногу)](https://habr.com/ru/post/472052/)
 - [CppCon 2018 / Stoyan Nikolov “OOP Is Dead, Long Live Data-oriented Design”](https://youtu.be/yy8jQgmhbAU)
    - [OOP Is Dead, Long Live Data-Oriented Design](https://youtu.be/g1TsP60z2OQ)
 - [Data-Oriented Demo: SOA, composition](https://youtu.be/ZHqFrNyLlpA)
    - [Q&A after Data-Oriented Demo](https://youtu.be/HjyyREM0egw)
 - [Data-Oriented Design](https://www.dataorienteddesign.com/site.php)
 - [**Data-Oriented Programming. Reduce complexity by rethinking data**](https://www.manning.com/books/data-oriented-programming) by *Yehonathan Sharvit* - 451 pages
+- [An introduction to Data Oriented Design with Rust](https://jamesmcm.github.io/blog/2020/07/25/intro-dod/)
+   - [Хабр / Знакомимся с дата-ориентированным проектированием на примере Rust](https://habr.com/ru/company/timeweb/blog/683386/)
+- Хабр
+   - Теги:
+      - [data-oriented design](https://habr.com/ru/search/?q=%5Bdata-oriented%20design%5D)
 
 # SBC
 
