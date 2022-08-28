@@ -37,6 +37,7 @@
 
 - Harvard University
    - [Catalog of Courses](https://pll.harvard.edu/catalog)
+   - [YouTube](https://www.youtube.com/c/harvard)
 
 # Roadmaps
 
