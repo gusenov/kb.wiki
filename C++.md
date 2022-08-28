@@ -226,6 +226,12 @@
 - [Interview Kickstart](https://www.interviewkickstart.com/)
    - [Top C++ Interview Questions for Experienced Developers](https://www.interviewkickstart.com/interview-questions/cpp-interview-questions-for-experienced-developers)
 
+# Online
+
+- [Compiler Explorer](https://godbolt.org/)
+- [Quick C++ Benchmarks](https://quick-bench.com/)
+- [C++ Insights](https://cppinsights.io/)
+
 # LOLZ
 
 - [C++ is notoriously hard to parse. Most people who try to do this properly end up taking apart a compiler.](https://stackoverflow.com/a/1445024/12847278)
