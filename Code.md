@@ -17,6 +17,7 @@
 - [Tabnine](https://www.tabnine.com/code)
 - [ProgramCreek.com](https://www.programcreek.com/)
 - [HotExamples](https://hotexamples.com/)
+- [Sourcegraph](https://sourcegraph.com/search)
 
 # Naming convention
 
