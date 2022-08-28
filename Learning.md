@@ -31,6 +31,7 @@
 - [skills.enbek.kz](https://skills.enbek.kz/)
 - [Simplilearn](https://www.simplilearn.com/)
    - [Resources](https://www.simplilearn.com/resources)
+- [Codecademy](https://www.codecademy.com/)
 
 # University
 
