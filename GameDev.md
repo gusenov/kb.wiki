@@ -118,7 +118,9 @@
 - **Game Audio Programming 3. Principles and Practices** edited by *Guy Somberg*
 - **Linux Sound Programming** by *Jan Newmarch*
 - [**Game Audio Implementation. A Practical Guide Using the Unreal Engine**](http://www.gameaudioimplementation.com/) by *Richard Stevens and Dave Raybould* - 486 pages
-- [DSP Motion. *Draw* sounds for your games and animations](https://twitter.com/tsugistudio/status/1544225968013066241)
+- DSP Motion
+   - [DSP Motion. *Draw* sounds for your games and animations](https://twitter.com/tsugistudio/status/1544225968013066241)
+   - [DTF / DSP Motion позволяет рисовать звуковые эффекты для ваших анимаций](https://dtf.ru/s/gamedevnews/185268-dsp-motion-pozvolyaet-risovat-zvukovye-effekty-dlya-vashih-animaciy)
 
 # AI
 
