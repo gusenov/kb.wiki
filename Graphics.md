@@ -15,6 +15,11 @@
 - [A Primer on Bézier Curves](https://pomax.github.io/bezierinfo/)
 - [Shadertoy](https://www.shadertoy.com/)
 
+# Wikipedia
+
+- [Category:Computer graphics data structures](https://en.wikipedia.org/wiki/Category:Computer_graphics_data_structures)
+- [Category:Geometric data structures](https://en.wikipedia.org/wiki/Category:Geometric_data_structures)
+
 # Scene
 
 - Wikipedia

@@ -6,3 +6,4 @@
 - [Category:Distributed data structures](https://en.wikipedia.org/wiki/Category:Distributed_data_structures)
 - [Template:CS trees](https://en.wikipedia.org/wiki/Template:CS_trees)
    - [AVL tree](https://en.wikipedia.org/wiki/AVL_tree)
+- [Category:Trees (data structures)](https://en.wikipedia.org/wiki/Category:Trees_(data_structures))
