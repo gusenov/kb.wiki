@@ -216,6 +216,9 @@
 - [**Data-Oriented Programming. Reduce complexity by rethinking data**](https://www.manning.com/books/data-oriented-programming) by *Yehonathan Sharvit* - 451 pages
 - [An introduction to Data Oriented Design with Rust](https://jamesmcm.github.io/blog/2020/07/25/intro-dod/)
    - [Хабр / Знакомимся с дата-ориентированным проектированием на примере Rust](https://habr.com/ru/company/timeweb/blog/683386/)
+- Andrew Kelley
+   - [Learning Data Oriented Design was the key to the next power-up for me.](https://twitter.com/andy_kelley/status/1463226468440240130)
+   - [A Practical Guide to Applying Data-Oriented Design](https://media.handmade-seattle.com/practical-data-oriented-design/)
 - Хабр
    - Теги:
       - [data-oriented design](https://habr.com/ru/search/?q=%5Bdata-oriented%20design%5D)
