@@ -49,6 +49,7 @@
 # Maya
 
 - Понимая MAYA (С. Цыпцын)
+- **[Beginning VFX with Autodesk Maya. Create Industry-Standard Visual Effects from Scratch](https://www.oreilly.com/library/view/beginning-vfx-with/9781484278574/)** by *Abhishek Kumar* - 400 pages
 
 # Inkscape
 
