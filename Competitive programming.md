@@ -1,5 +1,7 @@
 - [LeetCode - Online Programming Learning Platform](https://leetcode.com/)
    - [Problems](https://leetcode.com/problemset/all/)
+- Coding Ninjas
+   - [Learn Why Competitive Programming for competitive programming for free](https://www.codingninjas.com/free-content/competitive-programming-course)
 
 # Books
 
