@@ -1,4 +1,5 @@
 - [Basic Mathematics and Physics to be a Great Amateur Theoretical Physicist](http://www.madscitech.org/theoretical/bmath.html)
+- [Образовательный проект А.Н.Варгина - физика студентам и школьникам](https://web.archive.org/web/20101103011608/http://www.vargin.mephi.ru/)
 
 # Books
 
