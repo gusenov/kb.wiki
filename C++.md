@@ -18,6 +18,8 @@
       - [Presentations and Materials](https://corecppil.github.io/Meetups/)
 - [Lessons learned about how to make a header-file library](https://github.com/nothings/stb/blob/master/docs/stb_howto.txt)
 - [hackingcpp.com](https://hackingcpp.com/index.html)
+- [gibsjose/cpp-cheat-sheet: C++ Syntax, Data Structures, and Algorithms Cheat Sheet](https://github.com/gibsjose/cpp-cheat-sheet)
+   - [C++ Data Structures and Algorithms Cheat Sheet](https://github.com/gibsjose/cpp-cheat-sheet/blob/master/Data%20Structures%20and%20Algorithms.md)
 
 # C++ Standard Library
 
