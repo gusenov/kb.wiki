@@ -20,3 +20,7 @@
 # Коллекции
 
 - [penberg/awesome-os: A curated list of resources on operating system design and implementation.](https://github.com/penberg/awesome-os/)
+
+# Wikipedia
+
+- [Template:Operating systems](https://en.wikipedia.org/wiki/Template:Operating_systems)

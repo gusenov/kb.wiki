@@ -14,6 +14,7 @@
 - [Structured program theorem](https://en.wikipedia.org/wiki/Structured_program_theorem)
 - [Category:Programming language theory](https://en.wikipedia.org/wiki/Category:Programming_language_theory)
 - [Interface description language](https://en.wikipedia.org/wiki/Interface_description_language)
+- [Template:Query languages](https://en.wikipedia.org/wiki/Template:Query_languages)
 
 # Books
 

@@ -7,3 +7,5 @@
 - [Template:CS trees](https://en.wikipedia.org/wiki/Template:CS_trees)
    - [AVL tree](https://en.wikipedia.org/wiki/AVL_tree)
 - [Category:Trees (data structures)](https://en.wikipedia.org/wiki/Category:Trees_(data_structures))
+- [Category:String data structures](https://en.wikipedia.org/wiki/Category:String_data_structures)
+- [Template:Strings](https://en.wikipedia.org/wiki/Template:Strings)
