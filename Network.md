@@ -8,6 +8,7 @@
 - [How-To Geek / Why Wi-Fi Channels 12, 13, and 14 Are Illegal in the USA](https://www.howtogeek.com/402142/why-wi-fi-channels-12-13-and-14-are-illegal-in-the-usa/)
 - [United States Frequency Allocation Chart](https://www.ntia.doc.gov/page/2011/united-states-frequency-allocation-chart)
    - [PDF](https://www.ntia.doc.gov/files/ntia/publications/january_2016_spectrum_wall_chart.pdf)
+- [zoidbergwill/awesome-ebpf: A curated list of awesome projects related to eBPF.](https://github.com/zoidbergwill/awesome-ebpf)
 
 # Books
 
