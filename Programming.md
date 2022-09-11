@@ -33,3 +33,11 @@
 - MIT OpenCourseWare
    - Electrical Engineering and Computer Science
       - [Structure and Interpretation of Computer Programs (2005)](https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/)
+
+# Стандарты
+
+- [CNews / В России утвержден профессиональный стандарт программиста. Кто обязан ему соответствовать](https://www.cnews.ru/news/top/2022-08-23_mintrud_utverdil_oblegchennyj)
+
+# LOLZ
+
+- [You don't have to pass parameters if every variable is a global variable](https://twitter.com/nixcraft/status/1538842814905458688)
