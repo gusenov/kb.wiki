@@ -1,3 +1,5 @@
+- [Simplilearn / Data Structure Tutorial](https://www.simplilearn.com/tutorials/data-structure-tutorial)
+
 # Wikipedia
 
 - [Template:Data structures](https://en.wikipedia.org/wiki/Template:Data_structures)
