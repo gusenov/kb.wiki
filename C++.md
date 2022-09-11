@@ -21,6 +21,18 @@
 - [gibsjose/cpp-cheat-sheet: C++ Syntax, Data Structures, and Algorithms Cheat Sheet](https://github.com/gibsjose/cpp-cheat-sheet)
    - [C++ Data Structures and Algorithms Cheat Sheet](https://github.com/gibsjose/cpp-cheat-sheet/blob/master/Data%20Structures%20and%20Algorithms.md)
 
+# Standards
+
+- Stack Overflow
+   - [Where do I find the current C or C++ standard documents?](https://stackoverflow.com/questions/81656/where-do-i-find-the-current-c-or-c-standard-documents)
+- [Open Standards](https://www.open-std.org/)
+   - [ISO/IEC JTC1/SC22 - Programming languages and, operating systems](https://www.open-std.org/jtc1/sc22/)
+      - [ISO/IEC JTC1/SC22/WG21 - The C++ Standards Committee - ISOCPP](https://www.open-std.org/jtc1/sc22/wg21/)
+         - [C++ Standards Committee Papers](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/)
+- [Short-URL links to the C++ current working draft and draft standards, and committee papers](https://wg21.link/)
+- [timsong-cpp/cppwp: HTML version of the current C++ working paper](https://github.com/timsong-cpp/cppwp)
+   - [Draft C++ Standard](https://timsong-cpp.github.io/cppwp/)
+
 # C++ Standard Library
 
 - [MSVC's implementation of the C++ Standard Library](https://github.com/microsoft/STL)
