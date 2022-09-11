@@ -32,6 +32,7 @@
 - [Simplilearn](https://www.simplilearn.com/)
    - [Resources](https://www.simplilearn.com/resources)
 - [Codecademy](https://www.codecademy.com/)
+- [Материалы для курсов в Институте Программных Систем и в Волгатехе](https://ps-group.github.io/)
 
 # University
 
