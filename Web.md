@@ -5,6 +5,7 @@
 # Books
 
 - **[The Jamstack Book. Beyond static sites with JavaScript, APIs, and markup](https://www.manning.com/books/the-jamstack-book)** by *Raymond Camden, Brian Rinald* - 280 pages
+- **[Web App Development and Real-Time Web Analytics with Python. Develop and Integrate Machine Learning Algorithms into Web Apps](https://link.springer.com/book/10.1007/978-1-4842-7783-6)** by *Tshepo Chris Nokeri* - 226 pages
 
 # Courses
 
