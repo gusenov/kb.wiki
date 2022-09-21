@@ -5,6 +5,7 @@
 
 # Python
 
+- [IBM Developer / Metaprogramming in Python](https://developer.ibm.com/tutorials/ba-metaprogramming-python/)
 - **[Metaprogramming with Python](https://www.packtpub.com/product/metaprogramming-with-python/9781838554651)** by *Sulekha AloorRavi* - 402 pages
 
 # Code generation
