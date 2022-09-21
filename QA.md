@@ -1,3 +1,4 @@
+- [Perforce / Guide to Software Quality](https://www.perforce.com/resources/guide-to-software-quality)
 - [Онлайн курсы тестировщиков программного обеспечения](https://www.portnov.com/ru/)
 - [Tutorials Point / Software Testing Tutorial](https://www.tutorialspoint.com/software_testing/)
 
