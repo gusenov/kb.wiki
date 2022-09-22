@@ -5,3 +5,7 @@
 
 - [Парсинг](https://vk.com/syntax_analysis)
 - [Регулярные выражения](https://vk.com/regular_expressions)
+
+# Wikipedia
+
+- [Lexical token, a word or other atomic parse element](https://en.wikipedia.org/wiki/Lexical_analysis#Token)

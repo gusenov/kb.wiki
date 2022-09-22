@@ -21,6 +21,8 @@
 - [Category:Scholarly search services](https://en.wikipedia.org/wiki/Category:Scholarly_search_services)
 - [Scientific journal](https://en.wikipedia.org/wiki/Scientific_journal)
 - [Communications of the ACM](https://en.wikipedia.org/wiki/Communications_of_the_ACM)
+- [Heuristic](https://en.wikipedia.org/wiki/Heuristic)
+   - [Эвристика](https://ru.wikipedia.org/wiki/%D0%AD%D0%B2%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B0)
 
 # Scientific journals
 

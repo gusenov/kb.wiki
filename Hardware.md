@@ -55,3 +55,8 @@
 - [Mac Mini](https://en.wikipedia.org/wiki/Mac_Mini)
 - [Intel NUC](https://en.wikipedia.org/wiki/Next_Unit_of_Computing)
 - [Asus VivoMini](https://en.wikipedia.org/wiki/Asus_Vivo#VivoMini)
+
+# SBC
+
+- [Single-board computer](https://en.wikipedia.org/wiki/Single-board_computer)
+- [Raspberry Pi](https://en.wikipedia.org/wiki/Raspberry_Pi)

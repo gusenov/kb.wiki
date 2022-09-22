@@ -56,7 +56,7 @@
 - [[Знания|Knowledge]]
 - [[Игры|Games]]
 - [[Разработка компьютерных игр|GameDev]]
-- [[Arts & Culture|Arts & Culture]]
+- [[Arts & Culture|Arts and Culture]]
 - [[Техническая документация вендоров|Documentation]]
 - [[Кибербезопасность|Security]]
 - [[Графика|Graphics]]

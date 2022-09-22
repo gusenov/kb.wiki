@@ -7,3 +7,5 @@
 - [Template:File sharing](https://en.wikipedia.org/wiki/Template:File_sharing)
 - [Template:File systems](https://en.wikipedia.org/wiki/Template:File_systems)
 - [List of file systems](https://en.wikipedia.org/wiki/List_of_file_systems)
+- [file URI scheme](https://en.wikipedia.org/wiki/File_URI_scheme)
+   - [File (схема URI)](https://ru.wikipedia.org/wiki/File_(%D1%81%D1%85%D0%B5%D0%BC%D0%B0_URI))
