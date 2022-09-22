@@ -29,3 +29,4 @@
 - [METANIT.COM](https://metanit.com/)
 - [Ravesli](https://ravesli.com/)
 - [CoderLessons.com](https://coderlessons.com/)
+- [ПЕРВЫЕ ШАГИ](https://firststeps.ru/)
