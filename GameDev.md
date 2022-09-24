@@ -335,6 +335,10 @@
 
 - [**Learning LibGDX Game Development. Wield the power of the LibGDX framework to create a cross-platform game Suryakumar**](https://www.packtpub.com/product/learning-libgdx-game-development-second-edition/9781783554775) by *Balakrishnan Nair, Andreas Oehlke* - 478 pages
 
+## Flame engine
+
+- **[Building Games with Flutter. The ultimate guide to creating multiplatform games using the Flame engine in Flutter 3](https://www.packtpub.com/product/building-games-with-flutter/9781801816984)** by *Paul Teale* - 224 pages
+
 
 
 
