@@ -12,7 +12,6 @@
 - [[Языки моделирования|Modeling languages]]
 - [[Языки программирования|Programming languages]]
    - [[Rust|Rust]]
-   - [[Swift|Swift]] (преемник Objective-C)
    - [[Go|Golang]]
    - [[C|C]]
       - [[C++|C++]]
@@ -28,6 +27,7 @@
    - MATLAB
       - [[Octave|Octave]]
    - Objective-C
+      - [[Swift|Swift]] (преемник Objective-C)
    - Ruby
    - [[PHP|PHP]]
    - SQL
