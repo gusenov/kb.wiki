@@ -6,3 +6,7 @@
    - [MongoDB Manual](https://docs.mongodb.com/manual/)
       - [Introduction](https://docs.mongodb.com/manual/introduction/)
       - [Installation](https://docs.mongodb.com/manual/installation/)
+
+# Amazon DocumentDB
+
+- [Amazon DocumentDB (with MongoDB compatibility)](https://aws.amazon.com/documentdb/)
