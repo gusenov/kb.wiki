@@ -58,6 +58,7 @@
    - [**Getting Started with Containers in Google Cloud Platform. Deploy, Manage, and Secure Containerized Applications**](https://link.springer.com/book/10.1007/978-1-4842-6470-6#about) by *Shimon Ifrah* - 306 pages
    - [**Building Serverless Applications with Google Cloud Run. A Real-World Guide to Building Production-Ready Services**](https://www.oreilly.com/library/view/building-serverless-applications/9781492057086/) by *Wietse Venema* - 339 pages
    - [**Architecting Google Cloud Solutions. Learn to design robust and future-proof solutions with Google Cloud technologies**](https://www.packtpub.com/product/architecting-google-cloud-solutions/9781800563308) by *Victor Dantas* - 472 pages
+   - **[Professional Cloud Architect – Google Cloud Certification Guide. Build a solid foundation in Google Cloud Platform to achieve the most lucrative IT certification](https://www.packtpub.com/product/professional-cloud-architect-google-cloud-certification-guide-second-edition/9781801812290)** by *Konrad Cłapa, Brian Gerrard* - 664 pages
 
 # Oracle
 
