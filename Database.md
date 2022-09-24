@@ -12,6 +12,7 @@
 - [Database index](https://en.wikipedia.org/wiki/Database_index)
    - [Индекс (базы данных)](https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D0%B4%D0%B5%D0%BA%D1%81_(%D0%B1%D0%B0%D0%B7%D1%8B_%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85))
 - [Category:Database index techniques](https://en.wikipedia.org/wiki/Category:Database_index_techniques)
+- [Шаблон:Базы данных](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%91%D0%B0%D0%B7%D1%8B_%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85)
 
 # IMDB (in-memory database)
 
