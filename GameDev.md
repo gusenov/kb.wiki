@@ -291,6 +291,7 @@
 ## Roblox
 
 - **Coding Roblox Games Made Easy. The ultimate guide to creating games with Roblox Studio and Lua programming** by *Zander Brumbaugh*
+- **[Mastering Roblox Coding](https://www.packtpub.com/product/mastering-roblox-coding/9781801814041)** by *Mark Kiepe* - 424 pages
 
 ## Amazon Lumberyard
 
