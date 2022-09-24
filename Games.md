@@ -33,6 +33,7 @@
 
 # Статистика
 
+- [Страница с рейтингами продаж и онлайна в Steam](https://store.steampowered.com/charts/)
 - [SteamDB](https://steamdb.info/)
 - [Steam 250](https://steam250.com/)
 
