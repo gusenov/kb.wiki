@@ -21,6 +21,8 @@
 - [Transformer (machine learning model)](https://en.wikipedia.org/wiki/Transformer_(machine_learning_model))
 - [Template:Differentiable computing](https://en.wikipedia.org/wiki/Template:Differentiable_computing)
 - [Differentiable programming](https://en.wikipedia.org/wiki/Differentiable_programming)
+- [TensorFlow](https://ru.wikipedia.org/wiki/TensorFlow) (Google)
+- [PyTorch](https://ru.wikipedia.org/wiki/PyTorch) (Facebook)
 
 # Math
 

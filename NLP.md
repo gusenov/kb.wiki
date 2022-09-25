@@ -10,6 +10,7 @@
 # Wikipedia
 
 - [Category:Virtual assistants](https://en.wikipedia.org/wiki/Category:Virtual_assistants)
+- [Generative Pre-trained Transformer 3 (GPT-3)](https://en.wikipedia.org/wiki/GPT-3)
 
 # Books
 

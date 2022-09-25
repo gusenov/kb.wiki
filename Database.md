@@ -13,6 +13,8 @@
    - [Индекс (базы данных)](https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D0%B4%D0%B5%D0%BA%D1%81_(%D0%B1%D0%B0%D0%B7%D1%8B_%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85))
 - [Category:Database index techniques](https://en.wikipedia.org/wiki/Category:Database_index_techniques)
 - [Шаблон:Базы данных](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%91%D0%B0%D0%B7%D1%8B_%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85)
+- [List of column-oriented DBMSes](https://en.wikipedia.org/wiki/List_of_column-oriented_DBMSes)
+   - *DuckDB (C++) - an embeddable, in-process, column-oriented SQL OLAP RDBMS*
 
 # IMDB (in-memory database)
 
@@ -25,3 +27,8 @@
                - [Avro-схемы](https://www.tarantool.io/ru/doc/latest/book/app_server/creating_app/#avro-schemas)
                   - *С точки зрения avro-схемы, конвертация JSON-документов в кортежи – «flattening» (конвертация в плоские файлы), а восстановление оригинальных документов – «unflattening» (конвертация из плоских файлов).*
                   - *Для каждой сущности необходимо определить схему в синтаксисе [схемы Apache Avro](https://en.wikipedia.org/wiki/Apache_Avro), где мы перечисляем поля сущности с их наименованиями и [типами данных по Avro](http://avro.apache.org/docs/current/spec.html#schema_primitive).*
+
+# Relational
+
+- Wikipedia
+   - [Amazon Aurora](https://en.wikipedia.org/wiki/Amazon_Aurora)
