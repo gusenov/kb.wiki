@@ -1,4 +1,6 @@
 - [wiki.c2.com/?FlowBasedProgramming](https://wiki.c2.com/?FlowBasedProgramming)
+- [The state of Flow-based Programming - A system brought to life](https://blog.kodigy.com/post/state-of-flow-based-programming/)
+   - [Hacker News](https://news.ycombinator.com/item?id=32635336)
 
 # Wikipedia
 
