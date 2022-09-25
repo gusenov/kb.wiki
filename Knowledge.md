@@ -65,6 +65,7 @@
 - [zadam/trilium: Build your personal knowledge base with Trilium Notes](https://github.com/zadam/trilium)
 - [standardnotes/app: An end-to-end encrypted notes app for digitalists and professionals](https://github.com/standardnotes/app)
    - [Demo](https://standardnotes.com/demo)
+- [AppFlowy-IO/AppFlowy: AppFlowy is an open-source alternative to Notion](https://github.com/AppFlowy-IO/AppFlowy)
 
 # Коллекции
 
