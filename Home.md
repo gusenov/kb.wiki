@@ -11,10 +11,10 @@
    - [[Разработка приложений для встроенных систем|Embedded]]
 - [[Языки моделирования|Modeling languages]]
 - [[Языки программирования|Programming languages]]
-   - [[Rust|Rust]]
    - [[Go|Golang]]
    - [[C|C]]
       - [[C++|C++]]
+         - [[Rust|Rust]] ([promising replacement for C and C++, particularly for systems-level programming, infrastructure projects, embedded software development](https://www.zdnet.com/article/programming-languages-its-time-to-stop-using-c-and-c-for-new-projects-says-microsoft-azure-cto/))
    - [[Java|Java]]
       - Groovy
       - Scala
