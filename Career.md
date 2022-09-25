@@ -1,0 +1,1 @@
+- [The Scoop: Netflix’s historic introduction of levels for software engineers - The Pragmatic Engineer](https://blog.pragmaticengineer.com/netflix-levels/)
