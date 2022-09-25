@@ -11,6 +11,16 @@
 - [Tabnine (Code Faster with AI Code Completions)](https://www.tabnine.com/)
 - [Kite - Free AI Coding Assistant and Code Auto-Complete Plugin](https://www.kite.com/)
 
+# Images
+
+- [stability.ai](https://stability.ai/)
+   - [Wikipedia](https://en.wikipedia.org/wiki/Stable_Diffusion)
+   - [CompVis/stable-diffusion: A latent text-to-image diffusion model](https://github.com/CompVis/stable-diffusion)
+- [Midjourney](https://www.midjourney.com/home/)
+   - [Wikipedia](https://en.wikipedia.org/wiki/Midjourney)
+- [DALL·E: Creating Images from Text](https://openai.com/blog/dall-e/)
+   - [Wikipedia](https://en.wikipedia.org/wiki/DALL-E)
+
 # Conferences
 
 - [re:MARS is Amazon's global AI event for Machine Learning, Automation, Robotics, and Space.](https://remars.amazonevents.com/)
