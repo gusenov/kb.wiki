@@ -5,6 +5,10 @@
 
 # Wikipedia
 
+- Software
+   - [Comparison of note-taking software](https://en.wikipedia.org/wiki/Comparison_of_note-taking_software)
+   - [List of concept- and mind-mapping software](https://en.wikipedia.org/wiki/List_of_concept-_and_mind-mapping_software#Free_and_open-source)
+   - [Comparison of wiki software](https://en.wikipedia.org/wiki/Comparison_of_wiki_software)
 - [Ontology (information science)](https://en.wikipedia.org/wiki/Ontology_(information_science))
 - [Ontology components](https://en.wikipedia.org/wiki/Ontology_components)
 - [Substance](https://en.wikipedia.org/wiki/Substance)
@@ -12,14 +16,12 @@
 - [Personal knowledge management](https://en.wikipedia.org/wiki/Personal_knowledge_management)
 - [Personal knowledge base](https://en.wikipedia.org/wiki/Personal_knowledge_base)
 - [List of personal information managers](https://en.wikipedia.org/wiki/List_of_personal_information_managers)
-- [Comparison of note-taking software](https://en.wikipedia.org/wiki/Comparison_of_note-taking_software)
 - [Personal wiki](https://en.wikipedia.org/wiki/Personal_wiki)
 - [List of document markup languages](https://en.wikipedia.org/wiki/List_of_document_markup_languages)
 - [AsciiDoc](https://en.wikipedia.org/wiki/AsciiDoc)
 - [Semantic Web](https://en.wikipedia.org/wiki/Semantic_Web)
    - [Семантическая паутина](https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%BC%D0%B0%D0%BD%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%B0%D1%83%D1%82%D0%B8%D0%BD%D0%B0)
       - *Семантическая паутина состоит из машинно-читаемых элементов — узлов семантической сети, с опорой на онтологии. Благодаря этому программы-клиенты получают возможность непосредственно получать из интернета утверждения вида «предмет — вид взаимосвязи — другой предмет» и вычислять по ним логические заключения.*
-- [List of concept- and mind-mapping software](https://en.wikipedia.org/wiki/List_of_concept-_and_mind-mapping_software#Free_and_open-source)
 - [Semantic network](https://en.wikipedia.org/wiki/Semantic_network)
 - [Knowledge representation and reasoning](https://en.wikipedia.org/wiki/Knowledge_representation_and_reasoning)
 - [Knowledge base](https://en.wikipedia.org/wiki/Knowledge_base)
@@ -28,6 +30,11 @@
 - [Semantic triple](https://en.wikipedia.org/wiki/Semantic_triple)
 - [Resource Description Framework](https://en.wikipedia.org/wiki/Resource_Description_Framework)
 - [Content format](https://en.wikipedia.org/wiki/Content_format)
+- [Chrestomathy](https://en.wikipedia.org/wiki/Chrestomathy)
+- [Category:Anthologies](https://en.wikipedia.org/wiki/Category:Anthologies)
+   - *An anthology, literally "a garland" or "collection of flowers", is a collection of literary works, originally of poems.*
+- [List of content management systems](https://en.wikipedia.org/wiki/List_of_content_management_systems)
+- [Category:Free content management systems](https://en.wikipedia.org/wiki/Category:Free_content_management_systems)
 
 # Wiktionary
 
