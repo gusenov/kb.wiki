@@ -41,6 +41,8 @@
 - [Near-field communication](https://en.wikipedia.org/wiki/Near-field_communication)
 - [Category:Protocols by OSI layer](https://en.wikipedia.org/wiki/Category:Protocols_by_OSI_layer)
 - [Category:Application layer protocols](https://en.wikipedia.org/wiki/Category:Application_layer_protocols)
+- [Rate limiting](https://en.wikipedia.org/wiki/Rate_limiting)
+- [Reliability (computer networking)](https://en.wikipedia.org/wiki/Reliability_(computer_networking))
 
 # Mobile networks
 

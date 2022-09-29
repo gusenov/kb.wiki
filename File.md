@@ -10,3 +10,8 @@
 - [file URI scheme](https://en.wikipedia.org/wiki/File_URI_scheme)
    - [File (схема URI)](https://ru.wikipedia.org/wiki/File_(%D1%81%D1%85%D0%B5%D0%BC%D0%B0_URI))
 - [Append-only](https://en.wikipedia.org/wiki/Append-only)
+- [File format](https://en.wikipedia.org/wiki/File_format)
+- [Configuration file](https://en.wikipedia.org/wiki/Configuration_file)
+- [TOML](https://en.wikipedia.org/wiki/TOML)
+- [YAML](https://en.wikipedia.org/wiki/YAML)
+- [INI file](https://en.wikipedia.org/wiki/INI_file)

@@ -9,3 +9,4 @@
 - [Template:Parallel computing](https://en.wikipedia.org/wiki/Template:Parallel_computing)
 - [Category:Concurrent computing](https://en.wikipedia.org/wiki/Category:Concurrent_computing)
 - [Category:Concurrent programming languages](https://en.wikipedia.org/wiki/Category:Concurrent_programming_languages)
+- [Load balancing (computing)](https://en.wikipedia.org/wiki/Load_balancing_(computing))

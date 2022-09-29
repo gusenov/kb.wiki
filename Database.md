@@ -15,6 +15,7 @@
 - [Шаблон:Базы данных](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%91%D0%B0%D0%B7%D1%8B_%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85)
 - [List of column-oriented DBMSes](https://en.wikipedia.org/wiki/List_of_column-oriented_DBMSes)
    - *DuckDB (C++) - an embeddable, in-process, column-oriented SQL OLAP RDBMS*
+- [Redis (Remote Dictionary Server)](https://en.wikipedia.org/wiki/Redis) is an in-memory data structure store, used as a distributed, in-memory key–value database, cache and message broker, with optional durability.
 
 # IMDB (in-memory database)
 

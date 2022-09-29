@@ -17,7 +17,6 @@
 # Q&A
 
 - [Arts & Crafts Stack Exchange](https://crafts.stackexchange.com/)
-- [Worldbuilding Stack Exchange](https://worldbuilding.stackexchange.com/)
 
 # Wikipedia
 

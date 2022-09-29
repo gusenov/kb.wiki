@@ -33,6 +33,7 @@
 - [List of unsolved problems in fair division](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_fair_division)
 - [Template:Matrix classes](https://en.wikipedia.org/wiki/Template:Matrix_classes)
 - [Invariant (mathematics)](https://en.wikipedia.org/wiki/Invariant_(mathematics))
+- [Sigmoid function](https://en.wikipedia.org/wiki/Sigmoid_function)
 
 # Коллекции
 
