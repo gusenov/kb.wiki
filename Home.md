@@ -51,7 +51,7 @@
    - Basic
       - Visual Basic
          - Visual Basic .NET
-   - Assembly language
+   - [[Assembly language|Assembly]]
 - [[Парадигмы программирования|Programming paradigms]]
 - [[Знания|Knowledge]]
 - [[Игры|Games]]
