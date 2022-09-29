@@ -22,6 +22,7 @@
 - **[Django 4 for the Impatient. Learn the core concepts of Python web development with Django in one weekend](https://www.packtpub.com/product/django-4-for-the-impatient/9781803245836)** by *Greg Lim, Daniel Correa* - 190 pages
 - [**Decoupled Django: Understand and Build Decoupled Django Architectures for JavaScript Front-ends**](https://link.springer.com/book/10.1007/978-1-4842-7144-5#about) by *Valentino Gagliardi* - 236 pages
 - [**Building Versatile Mobile Apps with Python and REST. RESTful Web Services with Django and React**](https://link.springer.com/book/10.1007/978-1-4842-6333-4#about) by *Art Yudin* - 348 pages
+- **[Building SPAs with Django and HTML Over the Wire. Learn to build real-time single page applications with Python](https://www.packtpub.com/product/building-spas-with-django-and-html-over-the-wire/9781803240190)** by *Andros Fenollosa* - 264 pages
 
 # Test
 
