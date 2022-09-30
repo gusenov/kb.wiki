@@ -24,3 +24,14 @@
 - Язык компьютера (1989)
    - [Лайвлиб](https://www.livelib.ru/book/1000687705-yazyk-kompyutera)
    - [OZON](https://www.ozon.ru/product/yazyk-kompyutera-6242203/?sh=ML1RfkuyKg)
+
+# Rankings
+
+- IEEE Spectrum
+   - [Top Programming Languages 2022](https://spectrum.ieee.org/top-programming-languages-2022)
+   - [How We Judge the Top Programming Languages](https://spectrum.ieee.org/top-programming-languages-methods)
+- [PYPL PopularitY of Programming Language index](https://pypl.github.io/PYPL.html)
+- [TIOBE Index](https://www.tiobe.com/tiobe-index/)
+- RedMonk Top 20 Languages Over Time:
+   - [January 2022](https://redmonk.com/rstephens/2022/03/28/top-20-jan-2022/)
+   - [January 2021](https://redmonk.com/kfitzpatrick/2021/03/02/redmonk-top-20-languages-over-time-january-2021/)
