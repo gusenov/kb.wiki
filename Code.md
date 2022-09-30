@@ -4,6 +4,12 @@
 - [How to Get Your Change Into the Linux Kernel or Care And Operation Of Your Linus Torvalds](https://web.archive.org/web/20150117035701/https://kernel.org/doc/Documentation/SubmittingPatches)
 - [Google Style Guides](https://google.github.io/styleguide/)
 
+# Wikipedia
+
+- [Category:Source code](https://en.wikipedia.org/wiki/Category:Source_code)
+- [Coding conventions](https://en.wikipedia.org/wiki/Coding_conventions)
+   - [List of coding standards](https://en.wikipedia.org/wiki/Coding_conventions#List_of_coding_standards)
+
 # Books
 
 - **Write Great Code** by *Randall Hyde*

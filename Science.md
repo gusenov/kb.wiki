@@ -16,6 +16,7 @@
 
 # Wikipedia
 
+- [Style guide](https://en.wikipedia.org/wiki/Style_guide)
 - [Template:Academic publishing](https://en.wikipedia.org/wiki/Template:Academic_publishing)
 - [Category:Academic publishing](https://en.wikipedia.org/wiki/Category:Academic_publishing)
 - [Category:Scholarly search services](https://en.wikipedia.org/wiki/Category:Scholarly_search_services)
