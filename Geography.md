@@ -1,3 +1,7 @@
+- Индекс iPhone: сколько дней нужно, чтобы заработать на новый флагман от Apple?
+   - [2022](https://www.picodi.com/kz/sekreti-ekonomii/iphone-index-2022)
+   - [2021](https://www.picodi.com/kz/sekreti-ekonomii/iphone-index-2021)
+
 # Wikipedia
 
 - [Category:Lists of countries](https://en.wikipedia.org/wiki/Category:Lists_of_countries)
