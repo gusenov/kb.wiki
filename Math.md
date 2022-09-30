@@ -34,6 +34,7 @@
 - [Template:Matrix classes](https://en.wikipedia.org/wiki/Template:Matrix_classes)
 - [Invariant (mathematics)](https://en.wikipedia.org/wiki/Invariant_(mathematics))
 - [Sigmoid function](https://en.wikipedia.org/wiki/Sigmoid_function)
+- [Шаблон:Векторы и матрицы](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%92%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D1%8B_%D0%B8_%D0%BC%D0%B0%D1%82%D1%80%D0%B8%D1%86%D1%8B)
 
 # Коллекции
 

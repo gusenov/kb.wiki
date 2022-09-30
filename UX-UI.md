@@ -9,3 +9,4 @@
 # Wikipedia
 
 - [Human interface guidelines](https://en.wikipedia.org/wiki/Human_interface_guidelines)
+- [Cognitive dimensions of notations](https://en.wikipedia.org/wiki/Cognitive_dimensions_of_notations)

@@ -16,6 +16,8 @@
 - [Category:Programming language theory](https://en.wikipedia.org/wiki/Category:Programming_language_theory)
 - [Interface description language](https://en.wikipedia.org/wiki/Interface_description_language)
 - [Template:Query languages](https://en.wikipedia.org/wiki/Template:Query_languages)
+- [Comparison of programming languages](https://en.wikipedia.org/wiki/Comparison_of_programming_languages)
+   - [Comparison of programming languages (syntax)](https://en.wikipedia.org/wiki/Comparison_of_programming_languages_(syntax))
 
 # Books
 

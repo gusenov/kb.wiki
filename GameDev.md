@@ -429,6 +429,11 @@
 - [DevGAMM](https://devgamm.com/ru/)
 - [Google for Games Developer Summit](https://gamedevsummit.withgoogle.com/)
 
+# Awards
+
+- CEDEC
+   - [Wikipedia](https://en.wikipedia.org/wiki/CEDEC_Awards)
+
 # Magazine
 
 - IEEE Spectrum

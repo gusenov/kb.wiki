@@ -9,6 +9,9 @@
 - [Category:Source code](https://en.wikipedia.org/wiki/Category:Source_code)
 - [Coding conventions](https://en.wikipedia.org/wiki/Coding_conventions)
    - [List of coding standards](https://en.wikipedia.org/wiki/Coding_conventions#List_of_coding_standards)
+- [List of tools for static code analysis](https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis)
+- [Indentation style](https://en.wikipedia.org/wiki/Indentation_style)
+- [Hungarian notation](https://en.wikipedia.org/wiki/Hungarian_notation)
 
 # Books
 
