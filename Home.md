@@ -26,7 +26,7 @@
    - R
    - MATLAB
       - [[Octave|Octave]]
-   - Objective-C
+   - [[Objective-C|Objective-C]]
       - [[Swift|Swift]] (преемник Objective-C)
    - Ruby
    - [[PHP|PHP]]
