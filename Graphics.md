@@ -19,6 +19,7 @@
 
 - [Category:Computer graphics data structures](https://en.wikipedia.org/wiki/Category:Computer_graphics_data_structures)
 - [Category:Geometric data structures](https://en.wikipedia.org/wiki/Category:Geometric_data_structures)
+- [Fraps](https://en.wikipedia.org/wiki/Fraps)
 
 # Scene
 

@@ -25,6 +25,8 @@
 - [Heuristic](https://en.wikipedia.org/wiki/Heuristic)
    - [Эвристика](https://ru.wikipedia.org/wiki/%D0%AD%D0%B2%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B0)
 - [Фаза](https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B7%D0%B0)
+- [Toy problem](https://en.wikipedia.org/wiki/Toy_problem)
+- [Citizen science](https://en.wikipedia.org/wiki/Citizen_science)
 
 # Scientific journals
 
