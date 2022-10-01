@@ -77,6 +77,7 @@
 - [**Beautiful C++. 30 Core Guidelines for Writing Clean, Safe, and Fast Code **](https://www.pearson.com/us/higher-education/program/Davidson-Beautiful-C-30-Core-Guidelines-for-Writing-Clean-Safe-and-Fast-Code/PGM100003103132.html) by *J. Guy Davidson, Kate Gregory* - 352 pages
 - [**Discovering Modern C++**](https://www.pearson.com/us/higher-education/program/Gottschling-Discovering-Modern-C-2nd-Edition/PGM2775899.html) by *Peter Gottschling* - 480 pages
 - **[Идиомы и паттерны проектирования в современном С++. Применение современных паттернов проектирования к решению типичных задач на С++ для построения надежных приложений](https://dmkpress.com/catalog/computer/programming/c/978-5-97060-786-2/)** by *Федор Г. Пикус* - 452 страницы
+- **[C++ Software Design: Design Principles and Patterns for High-Quality Software](https://www.oreilly.com/library/view/c-software-design/9781098113155/)** by *Klaus Iglberger* - 435 pages
 
 # C++20
 
@@ -137,10 +138,20 @@
 # Conferences
 
 - [CppCon](https://cppcon.org/)
+   - Reddit
+      - cpp
+         - [Must watch playlist of cppcon videos for junior/intermediate programmers?](https://www.reddit.com/r/cpp/comments/ryx1nc/must_watch_playlist_of_cppcon_videos_for/)
    - [YouTube](https://www.youtube.com/user/CppCon)
       - Search
          - [Performance](https://www.youtube.com/user/CppCon/search?query=Performance)
          - [Efficiency](https://www.youtube.com/user/CppCon/search?query=Efficiency)
+      - Back To Basics
+         - [2021](https://www.youtube.com/playlist?list=PLHTh1InhhwT4TJaHBVWzvBOYhp27UO7mI)
+         - [2020](https://www.youtube.com/playlist?list=PLHTh1InhhwT5o3GwbFYy3sR7HDNRA353e)
+         - [2019](https://www.youtube.com/playlist?list=PLHTh1InhhwT4CTnVjJqnAKeMfGzOWjsRa)
+      - CppCon 2021 - Klaus Iglberger - Back to Basics: Designing Classes
+         - [part 1 of 2](https://www.youtube.com/watch?v=motLOioLJfg)
+         - [part 2 of 2](https://www.youtube.com/watch?v=O65lEiYkkbc)
 
 # Podcasts
 
