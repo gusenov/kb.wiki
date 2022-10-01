@@ -18,6 +18,7 @@
 
 # Books
 
+- **[Analysis of Algorithms](https://books.google.kz/books/about/Analysis_of_Algorithms.html?id=y-tRnU0trOUC)** by *Jeffrey J. McConnell* - 451 pages
 - [**grokking algorithms. An illustrated guide for programmers and other curious people**](https://www.manning.com/books/grokking-algorithms) by *Aditya Y. Bhargava* - 256 pages
 - [**Dive Into Algorithms. A Pythonic Adventure for the Intrepid Beginner**](https://nostarch.com/Dive-Into-Algorithms) by *Bradford Tuckfield* - 248 pages
 - [**Nature-Inspired Optimization Algorithms with Java. A Look at Optimization Techniques**](https://link.springer.com/book/10.1007/978-1-4842-7401-9#about) by *Shashank Jain* - 175 pages
