@@ -18,3 +18,13 @@
    - [nanomsg.org](https://nanomsg.org/)
 - [nsqio/nsq: A realtime distributed messaging platform](https://github.com/nsqio/nsq)
 - [NATS - The Cloud Native Messaging System](https://github.com/nats-io)
+- [LMAX-Exchange/disruptor: High Performance Inter-Thread Messaging Library](https://github.com/LMAX-Exchange/disruptor)
+   - [lmax-exchange.github.io/disruptor](https://lmax-exchange.github.io/disruptor/)
+
+# Coral Blocks / [CoralQueue](https://www.coralblocks.com/index.php/category/coralqueue/)
+
+**CoralQueue** is a ultra-low-latency, high-performance, lock-free, garbage-free, concurrent queue, demultiplexer, multiplexer, mpmc queue and splitter. 
+It uses *memory barriers* instead of locks to allow Java Threads to exchange messages in under 15 nanoseconds with top throughput of 97 million messages per second.
+
+- [Getting Started with CoralQueue](https://www.coralblocks.com/index.php/getting-started-with-coralqueue/)
+- [Demultiplexing with CoralQueue for Parallel Processing](https://www.coralblocks.com/index.php/demultiplexing-with-coralqueue-for-parallel-processing/)
