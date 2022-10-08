@@ -1,8 +1,17 @@
 # Wikipedia
 
+- [Категория:Основные положения и определения в химии](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D1%8B%D0%B5_%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F_%D0%B8_%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F_%D0%B2_%D1%85%D0%B8%D0%BC%D0%B8%D0%B8)
 - [List of unsolved problems in chemistry](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_chemistry)
    - [Нерешённые проблемы химии](https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D1%80%D0%B5%D1%88%D1%91%D0%BD%D0%BD%D1%8B%D0%B5_%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D1%8B_%D1%85%D0%B8%D0%BC%D0%B8%D0%B8)
 - [List of Nobel laureates in Chemistry](https://en.wikipedia.org/wiki/List_of_Nobel_laureates_in_Chemistry)
+- [Skeletal formula](https://en.wikipedia.org/wiki/Skeletal_formula)
+   - [Скелетная формула](https://ru.wikipedia.org/wiki/%D0%A1%D0%BA%D0%B5%D0%BB%D0%B5%D1%82%D0%BD%D0%B0%D1%8F_%D1%84%D0%BE%D1%80%D0%BC%D1%83%D0%BB%D0%B0)
+- [Template:Molecular visualization](https://en.wikipedia.org/wiki/Template:Molecular_visualization)
+   - [Шаблон:Визуализация молекул](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%92%D0%B8%D0%B7%D1%83%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F_%D0%BC%D0%BE%D0%BB%D0%B5%D0%BA%D1%83%D0%BB)
+- [Chemical formula](https://en.wikipedia.org/wiki/Chemical_formula)
+- [Category:Chemical formulas](https://en.wikipedia.org/wiki/Category:Chemical_formulas)
+- [Chemical structure](https://en.wikipedia.org/wiki/Chemical_structure)
+- [Category:Chemical structures](https://en.wikipedia.org/wiki/Category:Chemical_structures)
 
 # Books
 

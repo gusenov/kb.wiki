@@ -8,3 +8,7 @@
 - [Kroki!](https://kroki.io/)
    - *Kroki provides a unified API with support for BlockDiag (BlockDiag, SeqDiag, ActDiag, NwDiag, PacketDiag, RackDiag), BPMN, Bytefield, C4 (with PlantUML), Ditaa, Erd, Excalidraw, GraphViz, Mermaid, Nomnoml, Pikchr, PlantUML, Structurizr, SvgBob, UMLet, Vega, Vega-Lite, WaveDrom... and more to come!*
    - [GitHub](https://github.com/yuzutech/kroki)
+
+# Wikipedia
+
+- [Template:Visualization](https://en.wikipedia.org/wiki/Template:Visualization)
