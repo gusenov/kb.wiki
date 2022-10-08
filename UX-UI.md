@@ -10,3 +10,4 @@
 
 - [Human interface guidelines](https://en.wikipedia.org/wiki/Human_interface_guidelines)
 - [Cognitive dimensions of notations](https://en.wikipedia.org/wiki/Cognitive_dimensions_of_notations)
+- [Template:GUI widgets](https://en.wikipedia.org/wiki/Template:GUI_widgets)

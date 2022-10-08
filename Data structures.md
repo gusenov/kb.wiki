@@ -11,3 +11,4 @@
 - [Category:Trees (data structures)](https://en.wikipedia.org/wiki/Category:Trees_(data_structures))
 - [Category:String data structures](https://en.wikipedia.org/wiki/Category:String_data_structures)
 - [Template:Strings](https://en.wikipedia.org/wiki/Template:Strings)
+- [Opaque data type](https://en.wikipedia.org/wiki/Opaque_data_type)

@@ -18,6 +18,7 @@
 - [Invariant-based programming](https://en.wikipedia.org/wiki/Invariant-based_programming)
 - [Design by contract](https://en.wikipedia.org/wiki/Design_by_contract)
 - [Assertion (software development)](https://en.wikipedia.org/wiki/Assertion_(software_development))
+- [Category:Programming constructs](https://en.wikipedia.org/wiki/Category:Programming_constructs)
 
 # Books
 
