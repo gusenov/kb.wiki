@@ -27,6 +27,9 @@
 - [Фаза](https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B7%D0%B0)
 - [Toy problem](https://en.wikipedia.org/wiki/Toy_problem)
 - [Citizen science](https://en.wikipedia.org/wiki/Citizen_science)
+- [Clarivate](https://en.wikipedia.org/wiki/Clarivate)
+- [Scientometrics](https://en.wikipedia.org/wiki/Scientometrics)
+- [Template:Science and technology studies](https://en.wikipedia.org/wiki/Template:Science_and_technology_studies)
 
 # Scientific journals
 

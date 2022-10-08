@@ -14,11 +14,18 @@
    - [Universal 2nd Factor](https://en.wikipedia.org/wiki/Universal_2nd_Factor)
    - [Authenticator](https://en.wikipedia.org/wiki/Authenticator)
    - [Google Authenticator](https://en.wikipedia.org/wiki/Google_Authenticator)
+   - [Single sign-on](https://en.wikipedia.org/wiki/Single_sign-on)
 - [How to use the Microsoft Authenticator app](https://support.microsoft.com/en-us/account-billing/how-to-use-the-microsoft-authenticator-app-9783c865-0308-42fb-a519-8cf666fe0acc)
    - *With this free app, you can sign in to your personal or work/school Microsoft account without using a password. You’ll use a fingerprint, face recognition, or a PIN for security.*
 - [Authy | Two-factor Authentication (2FA) App & Guides](https://authy.com/)
    - [Authy vs. Google Authenticator](https://authy.com/blog/authy-vs-google-authenticator/)
 
+## Identity and access management (IAM)
+
+- Wikipedia
+   - [Amazon Cognito, a user identity service by Amazon Web Services (AWS)](https://en.wikipedia.org/wiki/Cognito)
+   - [Okta, Inc.](https://en.wikipedia.org/wiki/Okta,_Inc.)
+   - [Keycloak](https://en.wikipedia.org/wiki/Keycloak)
 # macOS
 
 - [Apple Support / macOS Security Compliance Project](https://support.apple.com/guide/sccc/macos-security-compliance-project-sccc22685bb2/web)

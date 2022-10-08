@@ -31,6 +31,7 @@
 - [List of unsolved problems in statistics - Wikipedia](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_statistics)
    - [Нерешённые проблемы статистики](https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D1%80%D0%B5%D1%88%D1%91%D0%BD%D0%BD%D1%8B%D0%B5_%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D1%8B_%D1%81%D1%82%D0%B0%D1%82%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8)
 - [List of unsolved problems in fair division](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_fair_division)
+- [Fields Medal](https://en.wikipedia.org/wiki/Fields_Medal)
 - [Template:Matrix classes](https://en.wikipedia.org/wiki/Template:Matrix_classes)
 - [Invariant (mathematics)](https://en.wikipedia.org/wiki/Invariant_(mathematics))
 - [Sigmoid function](https://en.wikipedia.org/wiki/Sigmoid_function)
