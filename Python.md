@@ -28,3 +28,17 @@
 
 - [**Python Unit Test Automation. Automate, Organize, and Execute Unit Tests in Python**](https://link.springer.com/book/10.1007/978-1-4842-7854-3#about) by *Ashwin Pajankar* - 209 pages
 - [**Python Testing with pytest. Simple, Rapid, Effective, and Scalable**](https://pragprog.com/titles/bopytest2/python-testing-with-pytest-second-edition/) by *Brian Okken* - 272 pages
+
+# Tkinter (Python's de-facto standard GUI)
+
+- [Python documentation](https://docs.python.org/)
+   - [The Python Standard Library](https://docs.python.org/library/)
+      - [tkinter — Python interface to Tcl/Tk](https://docs.python.org/library/tkinter.html)
+- [Python Wiki](https://wiki.python.org/moin/)
+   - [TkInter](https://wiki.python.org/moin/TkInter)
+- [TkDocs](https://tkdocs.com/index.html)
+   - [Tutorial](https://tkdocs.com/tutorial/index.html)
+      - [A First (Real) Example](https://tkdocs.com/tutorial/firstexample.html)
+      - [Treeview](https://tkdocs.com/tutorial/tree.html)
+   - Resources
+      - [Shipman Tkinter Reference](https://tkdocs.com/shipman/index.html)
