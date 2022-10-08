@@ -26,6 +26,10 @@
    - [Amazon Cognito, a user identity service by Amazon Web Services (AWS)](https://en.wikipedia.org/wiki/Cognito)
    - [Okta, Inc.](https://en.wikipedia.org/wiki/Okta,_Inc.)
    - [Keycloak](https://en.wikipedia.org/wiki/Keycloak)
+- GitHub
+   - [Auth0](https://github.com/auth0)
+   - [ory/kratos: cloud native Identity and User Management System](https://github.com/ory/kratos)
+
 # macOS
 
 - [Apple Support / macOS Security Compliance Project](https://support.apple.com/guide/sccc/macos-security-compliance-project-sccc22685bb2/web)

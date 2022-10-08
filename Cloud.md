@@ -18,6 +18,8 @@
 
 # Amazon
 
+- [Amazon Web Services (AWS)](https://aws.amazon.com/)
+   - [Amazon Cognito - Customer Identity and Access Management (IAM)](https://aws.amazon.com/cognito/)
 - [AWS Documentation](https://docs.aws.amazon.com)
    - [AWS Step Functions Documentation](https://docs.aws.amazon.com/step-functions/)
    - [AWS Glue is a serverless data-preparation service for extract, transform, and load (ETL) operations.](https://docs.aws.amazon.com/glue/)
