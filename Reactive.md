@@ -5,3 +5,7 @@
 # Wikipedia
 
 - [Stream processing](https://en.wikipedia.org/wiki/Stream_processing)
+
+# GitHub
+
+- [LeeCampbell/RxCookbook: Collection of recipes and snippets helping you create useful Rx code](https://github.com/LeeCampbell/RxCookbook)
