@@ -504,6 +504,8 @@
    - [The GitHub Blog](https://github.blog/)
       - [gamedev](https://github.blog/tag/gamedev/)
       - [Top games + source code from Gamedev.js Jam 2022](https://github.blog/2022-05-31-top-games-source-code-from-gamedev-js-jam-2022/)
+- [SOSCSRPG – Scott's Open-Source C# Role-Playing Game](https://soscsrpg.com/)
+   - [GitHub](https://github.com/SOSCSRPG/SOSCSRPG)
 
 # 3D
 
