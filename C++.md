@@ -165,6 +165,15 @@
 
 - [Makefile Tutorial By Example](https://theicfire.github.io/makefiletutorial)
 
+## IWYU
+
+- [Unreal Engine Documentation / Include What You Use (IWYU) for Unreal Engine Programming](https://docs.unrealengine.com/en-US/include-what-you-use-iwyu-for-unreal-engine-programming/)
+- [include-what-you-use - A tool for use with clang to analyze #includes in C and C++ source files](https://include-what-you-use.org/)
+   - [GitHub](https://github.com/include-what-you-use/include-what-you-use)
+   - Incredibuild
+      - [Optimizing C++ header files](https://www.incredibuild.com/blog/optimizing-cpp-header-files)
+      - ['Include What You Use': How To Avoid Issues](https://www.incredibuild.com/blog/include-what-you-use-how-to-best-utilize-this-tool-and-avoid-common-issues)
+
 ## CMake
 
 - [Documentation](https://cmake.org/documentation/)
