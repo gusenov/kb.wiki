@@ -12,6 +12,8 @@
 
 # QML
 
+- [A Book about Qt5](https://qmlbook.github.io/)
+- [Furkanzmc/QML-Coding-Guide: A collection of good practices when writing QML code](https://github.com/Furkanzmc/QML-Coding-Guide)
 - [Often in User Interface (UI) development you need to edit the placement or animations to provide the user experience the design team envisions. This process of trial and error is tedious with the classic *edit-save-run-exit* cycle. QML Live makes this cycle more effective: whenever a file changes, the scene reloads automatically.](https://doc.qt.io/QMLLive/qmllive-index.html)
 - KDAB
    - QML Engine Internals
@@ -19,6 +21,7 @@
       - [Part 2: Bindings](https://www.kdab.com/qml-engine-internals-part-2-bindings/)
       - [Part 3: Binding Types](https://www.kdab.com/qml-engine-internals-part-3-binding-types/)
       - [Part 4: Custom Parsers](https://www.kdab.com/qml-engine-internals-part-4-custom-parsers/)
+- [PureQML](https://pureqml.com/)
 
 # News
 
