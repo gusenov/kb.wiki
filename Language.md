@@ -15,6 +15,9 @@
 - [Category:Grammar frameworks](https://en.wikipedia.org/wiki/Category:Grammar_frameworks)
 - [Template:Formal semantics](https://en.wikipedia.org/wiki/Template:Formal_semantics)
 - [Metalanguage](https://en.wikipedia.org/wiki/Metalanguage)
+- [Chomsky hierarchy](https://en.wikipedia.org/wiki/Chomsky_hierarchy)
+- [Template:Formal languages and grammars](https://en.wikipedia.org/wiki/Template:Formal_languages_and_grammars)
+- [Backus–Naur form](https://en.wikipedia.org/wiki/Backus%E2%80%93Naur_form)
 
 # Books
 

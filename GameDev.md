@@ -373,6 +373,8 @@
 - Wikipedia
    - [Category:Video game terminology](https://en.wikipedia.org/wiki/Category:Video_game_terminology)
    - [4X — eXplore, eXpand, eXploit, eXterminate](https://ru.wikipedia.org/wiki/4X)
+   - [Game mechanics](https://en.wikipedia.org/wiki/Game_mechanics)
+   - [Template:Video game gameplay](https://en.wikipedia.org/wiki/Template:Video_game_gameplay)
 - Reverse Design by [*Patrick Holleman*](https://www.routledge.com/search?author=Patrick%20Holleman)
    - **[Final Fantasy VI](https://www.routledge.com/Reverse-Design-Final-Fantasy-VI/Holleman/p/book/9781138323964)** 
    - **[Chrono Trigger](https://www.routledge.com/Reverse-Design-Chrono-Trigger/Holleman/p/book/9781138323735)**

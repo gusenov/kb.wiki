@@ -7,3 +7,8 @@
 - [Хабр](https://habr.com/)
 - [DEV Community](https://dev.to/)
 - [DZone](https://dzone.com/)
+
+# People
+
+- [John McAfee](https://en.wikipedia.org/wiki/John_McAfee)
+- [Ian Murdock](https://en.wikipedia.org/wiki/Ian_Murdock)

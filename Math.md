@@ -145,6 +145,8 @@
 - [The Evolution of Trust – an interactive guide to the game theory of why & how we trust each other](https://ncase.me/trust/)
 - [Battleship. Optimal Sunk-cost Strategy](https://www.nulliq.dev/posts/battleship/)
    - [Радио-Т Подкаст](https://radio-t.com/p/2022/04/02/podcast-800/)
+- Wikipedia
+   - [Template:Game theory](https://en.wikipedia.org/wiki/Template:Game_theory)
 
 # Combinatorics
 
@@ -154,6 +156,8 @@
 
 - Wikipedia
    - [Judgment (mathematical logic)](https://en.wikipedia.org/wiki/Judgment_(mathematical_logic))
+   - [Automated theorem proving](https://en.wikipedia.org/wiki/Automated_theorem_proving)
+   - [Category:Automated theorem proving](https://en.wikipedia.org/wiki/Category:Automated_theorem_proving)
 
 # Apps
 

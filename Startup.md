@@ -5,6 +5,7 @@
 
 - [Revenue model](https://en.wikipedia.org/wiki/Revenue_model)
 - [As a service](https://en.wikipedia.org/wiki/As_a_service)
+- [Category:Venture capital firms of the United States](https://en.wikipedia.org/wiki/Category:Venture_capital_firms_of_the_United_States)
 
 # Books
 

@@ -19,6 +19,8 @@
 - [Comparison of programming languages](https://en.wikipedia.org/wiki/Comparison_of_programming_languages)
    - [Comparison of programming languages (syntax)](https://en.wikipedia.org/wiki/Comparison_of_programming_languages_(syntax))
 - [Sigil (computer programming)](https://en.wikipedia.org/wiki/Sigil_(computer_programming))
+- [Syntax (programming languages)](https://en.wikipedia.org/wiki/Syntax_(programming_languages))
+- [Standard library](https://en.wikipedia.org/wiki/Standard_library)
 
 # Books
 

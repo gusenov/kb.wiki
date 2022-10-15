@@ -20,6 +20,8 @@
 - [Category:Computer graphics data structures](https://en.wikipedia.org/wiki/Category:Computer_graphics_data_structures)
 - [Category:Geometric data structures](https://en.wikipedia.org/wiki/Category:Geometric_data_structures)
 - [Fraps](https://en.wikipedia.org/wiki/Fraps)
+- [Шаблон:ATI](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:ATI)
+- [Template:3D software](https://en.wikipedia.org/wiki/Template:3D_software)
 
 # Scene
 
