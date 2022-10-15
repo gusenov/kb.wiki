@@ -180,7 +180,7 @@
    - Reference Documentation
       - [Online documentation](https://cmake.org/cmake/help/latest/)
    - Training Materials
-      - [CMake Tutorial](https://cmake.org/documentation/)
+      - [CMake Tutorial](https://cmake.org/cmake/help/latest/guide/tutorial/index.html)
 - [More Modern CMake](https://hsf-training.github.io/hsf-training-cmake-webpage/)
 - [**CMake Cookbook** by *By Radovan Bast, Roberto Di Remigio*](https://www.packtpub.com/product/cmake-cookbook/9781788470711)
 
@@ -198,6 +198,10 @@
 # Reflection
 
 - [Behind the Mirror - Adding Reflection to C++](https://www.gamasutra.com/view/feature/6379/sponsored_feature_behind_the_.php)
+
+# RTTI
+
+- [Магия C++. Как выжить без динамической идентификации типов и не сойти с ума](https://xakep.ru/2019/03/14/cpp-magic/)
 
 # Polymorphism
 
