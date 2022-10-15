@@ -2,6 +2,7 @@
    - [Problems](https://leetcode.com/problemset/all/)
       - [Subtree of Another Tree](https://leetcode.com/problems/subtree-of-another-tree/)
 - [Wolfram Challenges: Programming Puzzles for the Wolfram Language](https://challenges.wolframcloud.com/)
+- [Структуры данных и проблемы с алгоритмами](https://www.techiedelight.com/ru/data-structures-and-algorithms-problems/)
 
 # Books
 
