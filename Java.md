@@ -8,6 +8,7 @@
 - [mkyong.com](https://mkyong.com/)
 - [Javarush](https://javarush.ru/)
 - [Язык программирования Java. Основы](http://it.kgsu.ru/JA_OS/)
+- [Apache Tapestry](https://tapestry.apache.org/) *A component-oriented framework for creating highly scalable web applications in Java.*
 
 # Books
 
