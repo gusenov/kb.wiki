@@ -93,3 +93,8 @@
 # Image Processing
 
 - **[Raspberry Pi Image Processing Programming. With NumPy, SciPy, Matplotlib, and OpenCV](https://link.springer.com/book/10.1007/978-1-4842-8270-0)** by *Ashwin Pajankar* - 245 pages
+
+# Human
+
+- [Golaem | human ex machina](https://golaem.com/)
+   - [Golaem Crowd Documentation](https://golaem.com/content/doc/golaem-crowd-documentation/)
