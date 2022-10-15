@@ -348,6 +348,11 @@
 
 - **[Building Games with Flutter. The ultimate guide to creating multiplatform games using the Flame engine in Flutter 3](https://www.packtpub.com/product/building-games-with-flutter/9781801816984)** by *Paul Teale* - 224 pages
 
+## MonoGame
+
+- [MonoGame.Extended: Extensions to make MonoGame more awesome](https://www.monogameextended.net/)
+   - [GitHub](https://github.com/craftworkgames/MonoGame.Extended)
+
 
 
 
