@@ -158,6 +158,8 @@
    - [Judgment (mathematical logic)](https://en.wikipedia.org/wiki/Judgment_(mathematical_logic))
    - [Automated theorem proving](https://en.wikipedia.org/wiki/Automated_theorem_proving)
    - [Category:Automated theorem proving](https://en.wikipedia.org/wiki/Category:Automated_theorem_proving)
+- GitHub
+   - [vprover/vampire: The Vampire Theorem Prover](https://github.com/vprover/vampire)
 
 # Apps
 
