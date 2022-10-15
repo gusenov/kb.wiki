@@ -18,6 +18,7 @@
 - [**Pro Jakarta Persistence in Jakarta EE 10. An In-Depth Guide to Persistence in Enterprise Java Development**](https://www.oreilly.com/library/view/pro-jakarta-persistence/9781484274439/) by *Lukas Jungmann, Mike Keith, Merrick Schincariol, Massimo Nardone*
 - **[Core Java, Volume I: Fundamentals ](https://www.pearson.com/store/p/core-java-volume-i--fundamentals/P100001123316/9780135166307)** by *Cay S. Horstmann* - 928 pages
 - **[Java: The Complete Reference](https://www.oreilly.com/library/view/java-the-complete/9781260463422/)** by *Herbert Schildt* - 1280 pages
+- **[Java Pocket Guide: Instant Help for Java Programmers](https://www.oreilly.com/library/view/java-pocket-guide/9781491938683/)** by *Robert Liguori, Patricia Liguori* - 288 pages
 
 # Conferences
 
