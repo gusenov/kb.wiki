@@ -7,6 +7,7 @@
 - [Java Documentation](https://docs.oracle.com/en/java/index.html)
 - [mkyong.com](https://mkyong.com/)
 - [Javarush](https://javarush.ru/)
+- [Язык программирования Java. Основы](http://it.kgsu.ru/JA_OS/)
 
 # Books
 
