@@ -1,5 +1,6 @@
 - [VentureBeat](https://venturebeat.com/)
 - [Премиальные инструменты самовыражения будут ведущей бизнес-моделью… Этот рынок на десятки, если не сотни миллиардов долларов.](https://vc.ru/social/151392-mezhdu-facebook-i-telegram-vypuskniki-y-combinator-iz-rossii-sdelali-messendzher-openland-i-rasskazali-zachem-on-nuzhen)
+- [Google Ventures](https://www.gv.com/)
 
 # Wikipedia
 
