@@ -1,3 +1,10 @@
+# Naming conventions
+
+- [Google Cloud](https://cloud.google.com/)
+   - [Cloud APIs](https://cloud.google.com/apis/)
+      - [API design guide](https://cloud.google.com/apis/design/)
+         - [Naming conventions](https://cloud.google.com/apis/design/naming_convention)
+
 # Books
 
 - [**Practical API Architecture and Development with Azure and AWS. Design and Implementation of APIs for the Cloud**](https://link.springer.com/book/10.1007/978-1-4842-3555-3#about) by *Thurupathan Vijayakumar* - 173 pages
