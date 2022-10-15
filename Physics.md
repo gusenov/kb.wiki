@@ -1,5 +1,7 @@
 - [Basic Mathematics and Physics to be a Great Amateur Theoretical Physicist](http://www.madscitech.org/theoretical/bmath.html)
 - [Образовательный проект А.Н.Варгина - физика студентам и школьникам](https://web.archive.org/web/20101103011608/http://www.vargin.mephi.ru/)
+- [HELICS (Hierarchical Engine for Large-scale Infrastructure Co-Simulation) documentation](https://docs.helics.org/en/latest/index.html)
+   - *HELICS is an open-source cyber-physical-energy co-simulation framework for energy systems, with a strong tie to the electric power system.*
 
 # Books
 
