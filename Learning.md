@@ -33,6 +33,7 @@
    - [Resources](https://www.simplilearn.com/resources)
 - [Codecademy](https://www.codecademy.com/)
 - [Материалы для курсов в Институте Программных Систем и в Волгатехе](https://ps-group.github.io/)
+- [Pikabu Study](https://study.pikabu.ru/)
 
 # University
 
