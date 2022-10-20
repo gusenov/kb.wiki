@@ -21,3 +21,8 @@
 # Books
 
 - **[Data Lakehouse in Action](https://www.packtpub.com/product/data-lakehouse-in-action/9781801815932)** by *Pradeep Menon* - 206 pages
+
+# JSON
+
+- [JSON Schema](https://json-schema.org/)
+   - [Implementations](https://json-schema.org/implementations.html)
