@@ -24,3 +24,4 @@
 # Wikipedia
 
 - [Template:Operating systems](https://en.wikipedia.org/wiki/Template:Operating_systems)
+- [Template:IBM operating systems](https://en.wikipedia.org/wiki/Template:IBM_operating_systems)

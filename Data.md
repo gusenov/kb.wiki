@@ -16,6 +16,7 @@
    - [Metadata and schema](https://en.wikipedia.org/wiki/JSON#Metadata_and_schema)
 - [Marshalling (computer science)](https://en.wikipedia.org/wiki/Marshalling_(computer_science))
 - [Data integrity](https://en.wikipedia.org/wiki/Data_integrity), the maintenance of, and the assurance of the accuracy and consistency of, data over its entire life-cycle.
+- [Comparison of data-serialization formats](https://en.wikipedia.org/wiki/Comparison_of_data-serialization_formats)
 
 # Books
 

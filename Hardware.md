@@ -30,6 +30,7 @@
 - [Category:Classes of computers](https://en.wikipedia.org/wiki/Category:Classes_of_computers)
 - [Hardware description language](https://en.wikipedia.org/wiki/Hardware_description_language)
 - [Category:Memory management](https://en.wikipedia.org/wiki/Category:Memory_management)
+- [Template:IBM midrange computers](https://en.wikipedia.org/wiki/Template:IBM_midrange_computers)
 
 # Mechanical Sympathy
 
