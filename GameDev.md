@@ -268,6 +268,8 @@
 ### 5
 
 - **[Elevating Game Experiences with Unreal Engine 5](https://www.packtpub.com/product/elevating-game-experiences-with-unreal-engine-5-second-edition/9781803239866)** by *Gonçalo Marques, Devin Sherry, David Pereira, Hammad Fozi* - 760 pages
+- [Nanite Teacher’s Guide](https://www.unrealengine.com/en-US/blog/download-the-new-nanite-teacher-s-guide)
+   - [PDF](https://cdn2.unrealengine.com/nanite-for-educators-and-students-2-b01ced77f058.pdf)
 
 ## Unity
 
