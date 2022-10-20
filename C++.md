@@ -20,6 +20,7 @@
 - [hackingcpp.com](https://hackingcpp.com/index.html)
 - [gibsjose/cpp-cheat-sheet: C++ Syntax, Data Structures, and Algorithms Cheat Sheet](https://github.com/gibsjose/cpp-cheat-sheet)
    - [C++ Data Structures and Algorithms Cheat Sheet](https://github.com/gibsjose/cpp-cheat-sheet/blob/master/Data%20Structures%20and%20Algorithms.md)
+- [YouTube / Jamie King / C++ vPointers and vTables](https://www.youtube.com/watch?v=Eaz0P_gJ9FE)
 
 # Standards
 
