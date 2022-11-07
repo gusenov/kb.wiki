@@ -15,6 +15,11 @@
 - [A Primer on Bézier Curves](https://pomax.github.io/bezierinfo/)
 - [Shadertoy](https://www.shadertoy.com/)
 
+# OpenGL
+
+- GitHub
+   - [g-truc/glm: OpenGL Mathematics (GLM)](https://github.com/g-truc/glm)
+
 # Wikipedia
 
 - [Category:Computer graphics data structures](https://en.wikipedia.org/wiki/Category:Computer_graphics_data_structures)
