@@ -4,3 +4,7 @@
 # Wikipedia
 
 - [Shebang (Unix)](https://en.wikipedia.org/wiki/Shebang_(Unix))
+
+# LOLZ
+
+- [This second form (```function_name () { command... }```) will cheer the hearts of C programmers.](https://tldp.org/LDP/abs/html/functions.html)
