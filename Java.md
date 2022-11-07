@@ -56,4 +56,7 @@
 
 # [GraalVM](https://www.graalvm.org/)
 
+- [GraalVM as a Platform](https://www.graalvm.org/graalvm-as-a-platform/) *GraalVM is an open ecosystem and allows users to implement a custom language or tool on top of it with the Truffle language implementation framework which offers APIs for writing interpreters for programming languages in the form of Java programs.*
+   - [Truffle Language Implementation Framework](https://www.graalvm.org/graalvm-as-a-platform/language-implementation-framework/) *The Truffle language implementation framework (Truffle) is an open source library for building tools and programming languages implementations as interpreters for self-modifying Abstract Syntax Trees.*
+- [GitHub](https://github.com/oracle/graal)
 - **[Supercharge Your Applications with GraalVM. Hands-on examples to optimize and extend your code using GraalVM's high performance and polyglot capabilities](https://www.packtpub.com/product/supercharge-your-applications-with-graalvm/9781800564909)** by *A B Vijay Kumar* - 360 pages
