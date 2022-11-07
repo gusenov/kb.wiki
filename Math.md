@@ -36,6 +36,7 @@
 - [Invariant (mathematics)](https://en.wikipedia.org/wiki/Invariant_(mathematics))
 - [Sigmoid function](https://en.wikipedia.org/wiki/Sigmoid_function)
 - [Шаблон:Векторы и матрицы](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%92%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D1%8B_%D0%B8_%D0%BC%D0%B0%D1%82%D1%80%D0%B8%D1%86%D1%8B)
+- [Шаблон:Математическое ПО](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5_%D0%9F%D0%9E)
 
 # Коллекции
 
@@ -124,16 +125,28 @@
 - Wikipedia
    - [Категория:Исследование операций](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%98%D1%81%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B9)
 
-# Linear algebra
+# Algebra
+
+## Linear algebra
 
 - Wikipedia
    - [Template:Linear algebra](https://en.wikipedia.org/wiki/Template:Linear_algebra)
 - [Devpractice Team. Линейная алгебра на Python](https://devpractice.ru/book-linalg-python/) - 114 страниц
 
-## Numerical linear algebra / applied linear algebra
+### Numerical linear algebra / applied linear algebra
 
 - [OpenBLAS](https://www.openblas.net/) – это одна из реализаций библиотеки базовых подпрограмм линейной алгебры (BLAS) с открытым исходным кодом. Отличительной особенностью библиотеки, широко используемой в академической среде, является высокий уровень оптимизации кода под различные процессорные архитектуры. Другими словами, она позволяет «выжимать максимум» из каждого поддерживаемого процессора при ее использовании для выполнения операций с векторами и матрицами.
-- [Wikipedia / Armadillo (C++ library)](https://en.wikipedia.org/wiki/Armadillo_(C%2B%2B_library))
+- Wikipedia
+   - [Armadillo (C++ library)](https://en.wikipedia.org/wiki/Armadillo_(C%2B%2B_library))
+   - [Eigen](https://ru.wikipedia.org/wiki/Eigen)
+
+## Computer algebra / algebraic computation / symbolic computation
+
+- Wikipedia
+   - [Computer algebra](https://en.wikipedia.org/wiki/Computer_algebra)
+      - [Символьные вычисления](https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BC%D0%B2%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5_%D0%B2%D1%8B%D1%87%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F)
+   - [Computer algebra system](https://en.wikipedia.org/wiki/Computer_algebra_system)
+      - [Система компьютерной алгебры](https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0_%D0%BA%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80%D0%BD%D0%BE%D0%B9_%D0%B0%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D1%8B)
 
 # Mathematical optimization
 

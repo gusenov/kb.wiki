@@ -22,6 +22,12 @@
 - **[Java: The Complete Reference](https://www.oreilly.com/library/view/java-the-complete/9781260463422/)** by *Herbert Schildt* - 1280 pages
 - **[Java Pocket Guide: Instant Help for Java Programmers](https://www.oreilly.com/library/view/java-pocket-guide/9781491938683/)** by *Robert Liguori, Patricia Liguori* - 288 pages
 
+# Wikipedia
+
+- [Template:Java Virtual Machine](https://en.wikipedia.org/wiki/Template:Java_Virtual_Machine)
+- [List of Java virtual machines](https://en.wikipedia.org/wiki/List_of_Java_virtual_machines)
+- [List of JVM languages](https://en.wikipedia.org/wiki/List_of_JVM_languages)
+
 # Serialization
 
 - [Зачем использовать SerialVersionUID внутри Serializable класса в Java](https://javarush.ru/groups/posts/1034-zachem-ispoljhzovatjh-serialversionuid-vnutri-serializable-klassa-v-java)

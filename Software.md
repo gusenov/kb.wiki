@@ -33,3 +33,4 @@
 - [KDE Applications](https://en.wikipedia.org/wiki/KDE_Applications)
 - [GNOME Core Applications](https://en.wikipedia.org/wiki/GNOME_Core_Applications)
 - [Template:Apache Software Foundation](https://en.wikipedia.org/wiki/Template:Apache_Software_Foundation)
+- [Template:Oracle FOSS](https://en.wikipedia.org/wiki/Template:Oracle_FOSS)

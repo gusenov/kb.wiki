@@ -9,3 +9,9 @@
    - [GitHub](https://github.com/rive-app)
    - [Rive Help Center](https://help.rive.app/)
 - [**Animancer** is a Unity plugin which allows you to play animations on demand and control their details directly, without all the restrictions and extra preparation required by other systems.](https://kybernetik.com.au/animancer/)
+
+# Wikipedia
+
+- [Template:Animation editors](https://en.wikipedia.org/wiki/Template:Animation_editors)
+- [Template:Adobe Flash](https://en.wikipedia.org/wiki/Template:Adobe_Flash)
+- [Adobe Animate](https://en.wikipedia.org/wiki/Adobe_Animate)
