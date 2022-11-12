@@ -1,5 +1,3 @@
-- [IBM Developer](https://developer.ibm.com/)
-   - [Tutorials](https://developer.ibm.com/tutorials/)
 - [Oracle Developers Portal](https://developer.oracle.com/)
 - Mail.Ru
    - [YouTube / Технострим](https://www.youtube.com/channel/UCmqEpAsQMcsYaeef4qgECvQ)
@@ -11,6 +9,12 @@
    - [Red Hat IT topics](https://www.redhat.com/en/topics)
 - 1С
    - [1С-Битрикс Разработчикам](https://dev.1c-bitrix.ru/)
+
+# IBM
+
+- [IBM Developer](https://developer.ibm.com/)
+   - [Tutorials](https://developer.ibm.com/tutorials/)
+- [IBM Redbooks](https://www.redbooks.ibm.com/)
 
 # Cloud
 
