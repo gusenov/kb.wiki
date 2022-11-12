@@ -73,6 +73,7 @@
 # IBM
 
 - [IBM Cloud Learn Hub](https://www.ibm.com/cloud/learn)
+   - [What is SOA (Service-Oriented Architecture)?](https://www.ibm.com/cloud/learn/soa)
 
 # Yandex
 
