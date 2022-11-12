@@ -76,6 +76,12 @@
 - **[Beginning VFX with Autodesk Maya. Create Industry-Standard Visual Effects from Scratch](https://www.oreilly.com/library/view/beginning-vfx-with/9781484278574/)** by *Abhishek Kumar* - 400 pages
 - [Maya Math · A series of videos covering the basics of vector and matrix math and how we can use this in Maya.](https://saihtam.com/posts/maya-math/)
 
+# Rigging
+
+- [Cult of Rig – Rigging by First Principles](http://www.cultofrig.com/)
+   - [IK Explained](http://www.cultofrig.com/2018/01/17/season-01-episode-08-ik-explained/)
+   - [YouTube](https://www.youtube.com/c/CultofRig)
+
 # Inkscape
 
 - [**The Book of Inkscape. The Definitive Guide to the Graphics Editor**](https://nostarch.com/inkscape2E) by *Dmitry Kirsanov*
