@@ -98,6 +98,7 @@
 
 ## Engines
 
+- [Evolution of Programmable Models for Graphics Engines (High Performance Graphics 2017)](https://www.highperformancegraphics.org/wp-content/uploads/2017/Special-Session/HPG2017_EvolutionProgrammableModels.pdf)
 - [LiteFX - Open-source, modern and flexible computer graphics and rendering engine, written in C++20 with support for Vulkan and DirectX 12.](https://litefx.crudolph.io/)
    - [GitHub](https://github.com/crud89/LiteFX)
 
