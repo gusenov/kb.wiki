@@ -5,6 +5,7 @@
    - [Alex Xu on Twitter: "Would it be nice if the code we wrote automatically turned into architecture diagrams?](https://twitter.com/alexxubyte/status/1538912376354877440)
 - [Ballerina is an open-source programming language for the cloud that makes it easier to use, combine, and create network services.](https://ballerina.io/)
    - [Twitter](https://twitter.com/ballerinalang)
+- [Pluralsight / Patterns of Cloud Integration](https://www.pluralsight.com/courses/cloud-integration-patterns)
 
 # Wikipedia
 
