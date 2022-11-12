@@ -108,6 +108,7 @@
 - Best guide to making a PBR render engine
    - [reddit](https://www.reddit.com/r/gamedev/comments/94gxk3/comment/e3ld9o0/?utm_source=share&utm_medium=web2x&context=3)
    - [Physically Based Rendering in Filament](https://google.github.io/filament/Filament.md.html)
+- [Support for animations · Issue #458 · google/filament](https://github.com/google/filament/issues/458)
 
 # Q&A
 
