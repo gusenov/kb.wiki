@@ -184,3 +184,12 @@
       - [GeoGebra Geometry](https://play.google.com/store/apps/details?id=org.geogebra.android.geometry)
       - [GeoGebra Graphing Calculator](https://play.google.com/store/apps/details?id=org.geogebra.android)
       - [GeoGebra Scientific Calculator](https://play.google.com/store/apps/details?id=org.geogebra.android.scicalc)
+
+# Animations
+
+- Stack Exchange
+   - [Mathematics Stack Exchange](https://math.stackexchange.com/)
+      - [graphing functions - Best program for creating educational math animations?](https://math.stackexchange.com/questions/1260051/best-program-for-creating-educational-math-animations)
+- [reddit / math / Best program for creating educational math animations?](https://www.reddit.com/r/math/comments/34gove/best_program_for_creating_educational_math/)
+- [Towards Data Science / How to Create Mathematical Animations like 3Blue1Brown Using Python](https://towardsdatascience.com/how-to-create-mathematical-animations-like-3blue1brown-using-python-f571fb9da3d1)
+- [Creating math animations in Python with Manim](https://gilberttanner.com/blog/creating-math-animations-in-python-with-manim/)

@@ -34,6 +34,8 @@
 - [**Animating 2D Characters for Games in Blender™**](https://www.barnesandnoble.com/w/animating-2d-characters-for-games-in-blender-alan-thorn/1120649639) by *Alan Thorn* - 132 pages
 - **Game Anim. Video Game Animation Explained** by *Jonathan Cooper*
 - [#анимация — подборка статей на DTF](https://dtf.ru/tag/%D0%B0%D0%BD%D0%B8%D0%BC%D0%B0%D1%86%D0%B8%D1%8F)
+- [cprogramming.com / Game Programming in C and C++](https://www.cprogramming.com/game-programming.html)
+   - [Designing An Object Oriented Animation Engine](https://www.cprogramming.com/tutorial/animation/animation_engine_design.html)
 
 # Procedural Generation
 

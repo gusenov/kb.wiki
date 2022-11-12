@@ -2,6 +2,7 @@
 - [**The Art of Coding. The Language of Drawing, Graphics, and Animation**](https://www.routledge.com/The-Art-of-Coding-The-Language-of-Drawing-Graphics-and-Animation/al-Rifaie-Ursyn-Wyeld/p/book/9781138629646) by *Mohammad Majid al-Rifaie, Anna Ursyn, Theodor Wyeld* - 318 pages
 - [DTF / Microsoft опубликовала в открытом доступе исходный код 3D Movie Maker (1995)](https://dtf.ru/life/1185852-microsoft-opublikovala-v-otkrytom-dostupe-ishodnyy-kod-3d-movie-maker-ob-etom-poprosili-v-tvittere)
    - [microsoft/Microsoft-3D-Movie-Maker](https://github.com/microsoft/Microsoft-3D-Movie-Maker)
+- [Understanding Linear Interpolation in UI Animation](https://www.freecodecamp.org/news/understanding-linear-interpolation-in-ui-animations-74701eb9957c/)
 
 # Solutions
 
@@ -17,3 +18,77 @@
 - [Adobe Animate](https://en.wikipedia.org/wiki/Adobe_Animate)
 - [Category:2D animation software](https://en.wikipedia.org/wiki/Category:2D_animation_software)
 - [Lottie (file format)](https://en.wikipedia.org/wiki/Lottie_(file_format))
+
+# Stack Exchange
+
+- Stack Overflow
+   - ['animation' questions](https://stackoverflow.com/questions/tagged/animation)
+- Game Development Stack Exchange
+   - ['animation' questions](https://gamedev.stackexchange.com/questions/tagged/animation)
+   - [c++ - Animation Blending Basics](https://gamedev.stackexchange.com/questions/22402/animation-blending-basics)
+
+# Lottie
+
+- [LottieFiles: Download Free lightweight animations for website & apps.](https://lottiefiles.com/)
+- [Alibaba Cloud Community / Fish-Lottie: How to Implement a High-performance Animation Framework with Dart?](https://www.alibabacloud.com/blog/fish-lottie-how-to-implement-a-high-performance-animation-framework-with-dart_596876)
+
+# Flutter
+
+- [Flutter - Build apps for any screen](https://flutter.dev/)
+   - [Flutter documentation](https://docs.flutter.dev/)
+      - [User interface](https://docs.flutter.dev/development/ui)
+         - [Animations](https://docs.flutter.dev/development/ui/animations)
+
+# Qt
+
+- [Smooth animations using the QtQuick Canvas](https://woboq.com/blog/animations-using-the-qtquick-canvas.html)
+
+# ozz-animation
+
+- [ozz-animation - open source c++ skeletal animation library and toolset](http://guillaumeblanc.github.io/ozz-animation/)
+   - [Samples](http://guillaumeblanc.github.io/ozz-animation/samples/)
+      - [Animation blending](http://guillaumeblanc.github.io/ozz-animation/samples/blend/)
+- [GitHub](https://github.com/guillaumeblanc/ozz-animation/)
+
+# [OpenToonz - An open-source full-featured 2D animation creation software](https://opentoonz.github.io/e/index.html)
+
+- [OpenToonz User Manual](https://opentoonz.readthedocs.io/en/latest/)
+   - [Editing Using Spreadsheet and Curves](https://opentoonz.readthedocs.io/en/latest/editing_curves_and_numerical_columns.html)
+
+# Unreal Engine
+
+- [Unreal Engine Documentation](https://docs.unrealengine.com/en-US/)
+   - [Animating Characters and Objects](https://docs.unrealengine.com/en-US/animating-characters-and-objects-in-unreal-engine/)
+      - [Skeletal Mesh Animation System](https://docs.unrealengine.com/en-US/skeletal-mesh-animation-system-in-unreal-engine/)
+         - [Animation Workflow Guides and Examples](https://docs.unrealengine.com/en-US/animation-workflow-guides-and-examples-in-unreal-engine/)
+            - [Blending Animations](https://docs.unrealengine.com/en-US/blending-animations-in-unreal-engine/)
+
+# Unity
+
+- [Unity Blog](https://blog.unity.com/)
+   - [Technology](https://blog.unity.com/technology)
+      - [Animation C# Jobs](https://blog.unity.com/technology/animation-c-jobs)
+
+# [Godot Engine - Free and open source 2D and 3D game engine](https://godotengine.org/)
+
+- [Godot Docs](https://docs.godotengine.org/en/stable/)
+   - Tutorials
+      - [Animation](https://docs.godotengine.org/en/stable/tutorials/animation/index.html)
+         - [Using AnimationTree](https://docs.godotengine.org/en/stable/tutorials/animation/animation_tree.html)
+
+# Windows
+
+- [Microsoft Learn: Build skills that open doors in your career](https://learn.microsoft.com/en-us/)
+   - [Windows Documentation](https://learn.microsoft.com/en-us/windows/)
+      - [Build desktop Windows apps using the Win32 API](https://learn.microsoft.com/en-us/windows/win32/)
+         - [Windows Animation Manager](https://learn.microsoft.com/en-us/windows/win32/uianimation/)
+            - [Windows Animation Development Guide](https://learn.microsoft.com/en-us/windows/win32/uianimation/windows-animation-developer-guide)
+               - [Windows Animation Tasks](https://learn.microsoft.com/en-us/windows/win32/uianimation/using-windows-animation)
+                  - [Create Animation Variables](https://learn.microsoft.com/en-us/windows/win32/uianimation/create-animation-variables)
+
+# [Toon Boom Animation](https://www.toonboom.com/)
+
+- [Toon Boom Learn](https://learn.toonboom.com/)
+   - [Modules - Learning Blocks](https://learn.toonboom.com/modules)
+      - [Introduction to Animation with Harmony Essentials](https://learn.toonboom.com/modules/introduction-to-animation)
+         - [Timeline View](https://learn.toonboom.com/modules/introduction-to-animation/topic/timeline-view)
