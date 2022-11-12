@@ -49,6 +49,8 @@
       - [AWS Well-Architected Framework Overview](https://docs.aws.amazon.com/wellarchitected/latest/framework/)
       - AWS Well-Architected Lenses
          - [Games Industry Lens](https://docs.aws.amazon.com/wellarchitected/latest/games-industry-lens/)
+- [AWS Workshops](https://workshops.aws/)
+   - [Modern application integration patterns](https://catalog.us-east-1.prod.workshops.aws/workshops/be7e1ee7-b91f-493d-93b0-8f7c5b002479/en-US)
 
 # Google
 
