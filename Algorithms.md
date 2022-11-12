@@ -62,3 +62,8 @@
 # Коллекции
 
 - https://vk.com/algorithms_and_data_structures
+
+# Stack Exchange
+
+- Software Engineering Stack Exchange
+   - ['algorithms' Questions](https://softwareengineering.stackexchange.com/questions/tagged/algorithms)
