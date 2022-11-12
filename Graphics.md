@@ -128,3 +128,12 @@
 
 - [Golaem | human ex machina](https://golaem.com/)
    - [Golaem Crowd Documentation](https://golaem.com/content/doc/golaem-crowd-documentation/)
+
+# Courses
+
+- [Notes on the introduction to Visual Computing in the Master of Science in Informatics (Mosig) at Grenoble university](https://morpheo.inrialpes.fr/people/Boyer/Teaching/Mosig/)
+- [CG Master Academy - Online Courses in Art, Games & VFX](https://www.cgmasteracademy.com/)
+
+# Conferences
+
+- [High Performance Graphics](https://highperformancegraphics.org/)
