@@ -53,6 +53,8 @@
 
 - [Blender Documentation](https://docs.blender.org/)
    - [User Manual](https://docs.blender.org/manual/en/latest/)
+      - [Editors](https://docs.blender.org/manual/en/latest/editors/)
+         - [Timeline](https://docs.blender.org/manual/en/latest/editors/timeline.html)
    - [Python API](https://docs.blender.org/api/current/)
    - [Developer Wiki](https://wiki.blender.org/wiki/Main_Page)
 - [**Blender 3D: A Beginners 15 Step Exercise Book**](https://blenderzen.com/) by *Thomas Mc Donald*
