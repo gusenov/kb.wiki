@@ -1,8 +1,6 @@
 - [videoinfographica — блог о видео, дизайне, графике и маркетинге](https://videoinfographica.com/)
 - [Modeling and recognition of 2D/3D images](https://api-2d3d-cad.com/)
 - [Learn Computer Graphics From Scratch!](https://www.scratchapixel.com/)
-- [Pixar Graphics Technologies](https://graphics.pixar.com/)
-   - [Library](https://graphics.pixar.com/library/)
 - [Anton's OpenGL 4 Tutorials book](https://github.com/capnramses/antons_opengl_tutorials_book)
 - **Beginning PBR Texturing. Learn Physically Based Rendering with Allegorithmic’s Substance Painter** by *Abhishek Kumar*
 - **Raspberry Pi GPU Audio Video Programming** by *Jan Newmarch*
@@ -14,6 +12,16 @@
    - **[Quaternions for Computer Graphics](https://dev.johnvince.co.uk/index.php?p=2_4)** by *John Vince* - 181 pages
 - [A Primer on Bézier Curves](https://pomax.github.io/bezierinfo/)
 - [Shadertoy](https://www.shadertoy.com/)
+
+# Pixar
+
+- [Khan Academy / Pixar in a Box](https://www.khanacademy.org/computing/pixar)
+- [Pixar Graphics Technologies](https://graphics.pixar.com/)
+   - [Library](https://graphics.pixar.com/library/)
+- [The Science Behind Pixar](https://sciencebehindpixar.org/)
+   - [Steps of Pixar's production pipeline](https://sciencebehindpixar.org/explore)
+- [API Design for C++](https://apibook.com/blog/author)
+   - [*Dr. Reddy worked for 6 years at Pixar Animation Studios where he was lead engineer for the studioâ€™s in-house animation system, known as Marionette.*](https://apibook.com/blog/author)
 
 # OpenGL
 
