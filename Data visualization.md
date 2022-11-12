@@ -1,5 +1,6 @@
 - [HEP Software Foundation Training Material](https://github.com/hsf-training)
    - [Matplotlib](https://hsf-training.github.io/hsf-training-matplotlib/)
+- [BiRT - Business Intelligence Reporting Tool](https://eclipse.github.io/birt-website/) *With BIRT you can create data visualizations, dashboards and reports that can be embedded into web applications and rich clients.*
 
 # Diagrams
 
