@@ -34,6 +34,9 @@
 - [Codecademy](https://www.codecademy.com/)
 - [Материалы для курсов в Институте Программных Систем и в Волгатехе](https://ps-group.github.io/)
 - [Pikabu Study](https://study.pikabu.ru/)
+- [Cisco Networking Academy](https://www.netacad.com/)
+   - [Programming courses](https://www.netacad.com/courses/programming)
+      - [CPA: Programming Essentials in C++](https://www.netacad.com/courses/programming/essentials-programming-c-plus-plus)
 
 # University
 
