@@ -3,6 +3,7 @@
    - [Computing Classification System](https://dl.acm.org/ccs)
 - [What every computer science major should know](https://matt.might.net/articles/what-cs-majors-should-know/)
    - [PDF](what-cs-majors-should-know.pdf)
+- [Computer Systems Fundamentals](https://w3.cs.jmu.edu/kirkpams/OpenCSF/Books/csf/html/)
 
 # Courses
 
