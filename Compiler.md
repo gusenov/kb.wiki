@@ -51,3 +51,15 @@
 - [Syntax diagram](https://en.wikipedia.org/wiki/Syntax_diagram)
 - [Abstract syntax tree](https://en.wikipedia.org/wiki/Abstract_syntax_tree)
 
+# Python
+
+- [Python Documentation](https://docs.python.org/)
+   - [The Python Standard Library](https://docs.python.org/3/library/)
+      - [Python Language Services](https://docs.python.org/3/library/language.html)
+         - [ast — Abstract Syntax Trees](https://docs.python.org/library/ast.html)
+
+# Go
+
+- zupzup
+   - [Basic AST Traversal](https://zupzup.org/go-ast-traversal/)
+   - [Basic AST Manipulation](https://www.zupzup.org/ast-manipulation-go/)
