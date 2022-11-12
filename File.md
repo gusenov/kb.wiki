@@ -15,3 +15,5 @@
 - [TOML](https://en.wikipedia.org/wiki/TOML)
 - [YAML](https://en.wikipedia.org/wiki/YAML)
 - [INI file](https://en.wikipedia.org/wiki/INI_file)
+- [Category:Lists of file formats](https://en.wikipedia.org/wiki/Category:Lists_of_file_formats)
+- [Category:Computer file formats](https://en.wikipedia.org/wiki/Category:Computer_file_formats)

@@ -35,6 +35,7 @@
    - *An anthology, literally "a garland" or "collection of flowers", is a collection of literary works, originally of poems.*
 - [List of content management systems](https://en.wikipedia.org/wiki/List_of_content_management_systems)
 - [Category:Free content management systems](https://en.wikipedia.org/wiki/Category:Free_content_management_systems)
+- [Sitemaps](https://en.wikipedia.org/wiki/Sitemaps)
 
 # Wiktionary
 

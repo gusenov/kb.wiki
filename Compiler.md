@@ -49,3 +49,5 @@
 - [AOT-компиляция](https://ru.wikipedia.org/wiki/AOT-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B8%D0%BB%D1%8F%D1%86%D0%B8%D1%8F)
 - [JIT-компиляция](https://ru.wikipedia.org/wiki/JIT-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B8%D0%BB%D1%8F%D1%86%D0%B8%D1%8F)
 - [Syntax diagram](https://en.wikipedia.org/wiki/Syntax_diagram)
+- [Abstract syntax tree](https://en.wikipedia.org/wiki/Abstract_syntax_tree)
+

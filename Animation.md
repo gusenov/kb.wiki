@@ -15,3 +15,5 @@
 - [Template:Animation editors](https://en.wikipedia.org/wiki/Template:Animation_editors)
 - [Template:Adobe Flash](https://en.wikipedia.org/wiki/Template:Adobe_Flash)
 - [Adobe Animate](https://en.wikipedia.org/wiki/Adobe_Animate)
+- [Category:2D animation software](https://en.wikipedia.org/wiki/Category:2D_animation_software)
+- [Lottie (file format)](https://en.wikipedia.org/wiki/Lottie_(file_format))

@@ -27,6 +27,12 @@
 - [Fraps](https://en.wikipedia.org/wiki/Fraps)
 - [Шаблон:ATI](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:ATI)
 - [Template:3D software](https://en.wikipedia.org/wiki/Template:3D_software)
+- [Template:Vector graphics markup languages](https://en.wikipedia.org/wiki/Template:Vector_graphics_markup_languages)
+- [Template:Image processing software](https://en.wikipedia.org/wiki/Template:Image_processing_software)
+- [Visual computing](https://en.wikipedia.org/wiki/Visual_computing) is a generic term for all computer science disciplines dealing with images and 3D models, such as computer graphics, image processing, visualization, computer vision, virtual and augmented reality and video processing.
+- [Screen space ambient occlusion](https://en.wikipedia.org/wiki/Screen_space_ambient_occlusion)
+- [Deferred shading](https://en.wikipedia.org/wiki/Deferred_shading)
+- [OpenGL Mathematics](https://ru.wikipedia.org/wiki/OpenGL_Mathematics)
 
 # Scene
 
