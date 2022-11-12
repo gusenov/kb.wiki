@@ -1,8 +1,21 @@
 - [Standard C++](https://isocpp.org/std/the-standard)
 - General unofficial reference
    - [cppreference.com](https://en.cppreference.com/w/Main_Page)
-      - [C++ Standard Library headers](https://en.cppreference.com/w/cpp/header)
-      - [Concurrency support library](https://en.cppreference.com/w/cpp/thread)
+      - [C++ reference](https://en.cppreference.com/w/cpp)
+         - [External Links](https://en.cppreference.com/w/cpp/links)
+         - [Non-ANSI/ISO Libraries](https://en.cppreference.com/w/cpp/links/libs)
+         - [Index](https://en.cppreference.com/w/cpp/index)
+         - [std Symbol Index](https://en.cppreference.com/w/cpp/symbol_index)
+         - 
+         - [C++ Standard Library headers](https://en.cppreference.com/w/cpp/header)
+         - [Concurrency support library](https://en.cppreference.com/w/cpp/thread)
+      - [C reference](https://en.cppreference.com/w/c)
+         - [External Links](https://en.cppreference.com/w/c/links)
+         - [Non-ANSI/ISO Libraries](https://en.cppreference.com/w/c/links/libs)
+         - [Index](https://en.cppreference.com/w/c/index)
+         - [Symbol Index(https://en.cppreference.com/w/c/index)
+      - [Offline archive](https://en.cppreference.com/w/Cppreference:Archives)
+         - [An unofficial fork that is updated more frequently](https://github.com/PeterFeicht/cppreference-doc)
    - [cplusplus.com - The C++ Resources Network](http://cplusplus.com/)
 - [More C++ Idioms](https://en.wikibooks.org/wiki/More_C%2B%2B_Idioms)
 - [nextptr.com](https://www.nextptr.com/)
@@ -204,6 +217,15 @@
 # RTTI
 
 - [Магия C++. Как выжить без динамической идентификации типов и не сойти с ума](https://xakep.ru/2019/03/14/cpp-magic/)
+
+# Encapsulation
+
+- Namespaces
+   - [CppDepend Blog / 7 Common reasons of using the namespaces in a C++ project](https://cppdepend.com/blog/?p=336)
+      - A common idiom in modern C++, pioneered by the developers of the Boost libraries, is to separate symbols that form part of the implementation of your module (that is, don’t form part of the public API) but that have to be publicly available into a separate sub-namespace, by convention named detail. For example in the boost::math documentation, it’s specified that: *Functions not intended for use by applications are in ```boost::math::detail```.*
+   - [reddit / cpp / Correct way to use namespace ```detail```](https://www.reddit.com/r/cpp/comments/3cryhl/correct_way_to_use_namespace_detail/)
+   - [C++ Forum](https://cplusplus.com/forum/) / [Is this a good convention for namespaces](https://cplusplus.com/forum/general/69837/)
+   - [cboard.cprogramming.com / namespace and data hiding](https://cboard.cprogramming.com/cplusplus-programming/117448-namespace-data-hiding.html)
 
 # Polymorphism
 
