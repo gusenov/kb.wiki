@@ -1,5 +1,8 @@
 - [Android Developers](https://developer.android.com/)
    - [With **Google Play Instant**, people can use an app or game without installing it first](https://developer.android.com/topic/google-play-instant)
+   - [**Android Jetpack** is a suite of libraries to help developers follow best practices, reduce boilerplate code, and write code that works consistently across Android versions and devices so that developers can focus on the code they care about.](https://developer.android.com/jetpack)
+      - [Libraries](https://developer.android.com/jetpack/androidx/explorer)
+         - [Room persistence library  |  Create, store, and manage persistent data backed by a SQLite database.](https://developer.android.com/jetpack/androidx/releases/room)
 - Udemy
    - [Jetpack Compose Crash course for Android with Kotlin](https://www.udemy.com/course/jetpack-compose-masterclass/)
 
