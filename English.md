@@ -64,3 +64,13 @@
       - [English for Exams](https://collins.co.uk/pages/elt-english-for-exams)
          - [Collins English for IELTS](https://collins.co.uk/pages/elt-english-for-exams-ielts)
             - [Get Ready for IELTS](https://collins.co.uk/collections/get-ready-for-ielts)
+
+# Apps
+
+- Приложения в Google Play
+   - [BBC Learning English](https://play.google.com/store/apps/details?id=uk.co.bbc.learningenglish)
+   - [British Council EnglishScore](https://play.google.com/store/apps/details?id=com.englishscore)
+   - [Busuu - Изучай английский](https://play.google.com/store/apps/details?id=com.busuu.android.en)
+   - [Английский язык с Lingualeo](https://play.google.com/store/apps/details?id=com.lingualeo.android)
+   - [Duolingo: изучай языки](https://play.google.com/store/apps/details?id=com.duolingo)
+   - [Memrise: изучение языков](https://play.google.com/store/apps/details?id=com.memrise.android.memrisecompanion)
