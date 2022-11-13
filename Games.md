@@ -1,6 +1,8 @@
 - Kerbal Space Program
    - [Wikipedia](https://en.wikipedia.org/wiki/Kerbal_Space_Program)
    - [reddit](https://www.reddit.com/r/KerbalSpaceProgram/)
+- Portal
+   - [Wikipedia](https://en.wikipedia.org/wiki/Portal_(series))
 - [The Witness](http://the-witness.net/)
    - [Development Blog](http://the-witness.net/news/page/19/)
       - [Testing the Jai Compiler – The Witness](http://the-witness.net/news/2018/03/testing-the-jai-compiler/)
