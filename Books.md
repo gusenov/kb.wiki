@@ -20,10 +20,9 @@
 
 # Download
 
-- [Z-Library](https://z-lib.org/)
-   - Books
-      - [book4you.org](https://book4you.org/)
-      - [b-ok.asia](https://b-ok.asia/)
+- Z-Library
+   - [Википедия](https://ru.wikipedia.org/wiki/Z-Library)
+   - [CNews / ФБР заблокировали доступ к Z-Library. Студенты и преподаватели сравнивают происходящее с поджогом Александрийской библиотеки.](https://www.cnews.ru/news/top/2022-11-08_vlasti_ssha_obyavili_ohotu)
 - [lib.org.ua](https://lib.org.ua/)
 - [manualzz.com - owner guides and user manuals](https://manualzz.com/)
 - [WiseSoft.Ru - каталог офф-лайн журналов](http://www.wisesoft.ru/)
