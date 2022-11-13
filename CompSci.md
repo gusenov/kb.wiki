@@ -5,6 +5,12 @@
    - [PDF](what-cs-majors-should-know.pdf)
 - [Computer Systems Fundamentals](https://w3.cs.jmu.edu/kirkpams/OpenCSF/Books/csf/html/)
 
+# Float
+
+- [Numerical Computation Guide](https://docs.oracle.com/cd/E19957-01/806-3568/ncgTOC.html)
+   - [What Every Computer Scientist Should Know About Floating-Point Arithmetic](https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html#674) [PDF](https://docs.oracle.com/cd/E19957-01/800-7895/800-7895.pdf)
+- [In general, with floating point numbers, there is a problem with loss of precision when you do computations involving large numbers added to small numbers; the small numbers tend to get dropped and go toward zero. This is a general thing about computers, not just graphics (it is the price we pay for being able to pretend we can store real numbers in small amounts of memory).](http://the-witness.net/news/2022/02/a-shader-trick/)
+
 # Courses
 
 - [Пикабу / Гарвардский курс CS50 на русском. Все серии](https://pikabu.ru/story/garvardskiy_kurs_cs50_na_russkom_vse_serii_5033731)
