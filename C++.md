@@ -150,6 +150,8 @@
 # Коллекции
 
 - https://vk.com/c_plus_plus_programming_language
+- GitHub
+   - [MattPD/cpplinks: A categorized list of C++ resources.](https://github.com/MattPD/cpplinks)
 
 # Conferences
 
@@ -204,6 +206,16 @@
 
 - [YouTube / The Cherno / Track MEMORY ALLOCATIONS the Easy Way in C++](https://youtu.be/sLlGEUO_EGE)
 - [Consistent Chrome Memory Metrics](https://docs.google.com/document/d/1_WmgE1F5WUrhwkPqJis3dWyOiUmQKvpXp5cd4w86TvA/mobilebasic)
+- Daniel Lemire ([simdjson](https://github.com/simdjson/simdjson))
+   - [How fast can you allocate a large block of memory in C++?](https://lemire.me/blog/2020/01/14/how-fast-can-you-allocate-a-large-block-of-memory-in-c/)
+   - [Measuring memory usage: virtual versus real memory](https://lemire.me/blog/2021/07/29/measuring-memory-usage-virtual-versus-real-memory/)
+      - [A little C++ program under Linux which prints out the memory usage at regular intervals within the loop](https://github.com/lemire/Code-used-on-Daniel-Lemire-s-blog/tree/master/2021/07/29)
+   - [Measuring the memory usage of your C++ program](https://lemire.me/blog/2022/11/10/measuring-the-memory-usage-of-your-c-program/)
+      - [A little C++ program to measure actual memory usage in terms of allocated pages attributed to the program](https://github.com/lemire/Code-used-on-Daniel-Lemire-s-blog/tree/master/2022/11/10)
+- [KDE Applications / Heaptrack](https://apps.kde.org/heaptrack/)
+- GitHub
+   - [MattPD/cpplinks · Memory - Profiling](https://github.com/MattPD/cpplinks/blob/master/performance.tools.md#memory---profiling)
+   - [koute/bytehound: A memory profiler for Linux.](https://github.com/koute/bytehound)
 
 # Serialization
 
