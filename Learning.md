@@ -17,6 +17,7 @@
 - [GeekBrains](https://gb.ru/)
 - [Академия Яндекса](https://academy.yandex.ru/)
    - [YouTube](https://www.youtube.com/channel/UCTUyoZMfksbNIHfWJjwr5aQ)
+   - [Хендбуки Академии Яндекса](https://academy.yandex.ru/handbook)
 - [LoftBlog](https://loftblog.ru/)
 - [Открытое образование](https://openedu.ru/)
 - [Нетология](https://netology.ru/)

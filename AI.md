@@ -13,6 +13,7 @@
 
 # Images
 
+- [Что такое генеративная графика](https://academy.yandex.ru/journal/chto-takoe-generativnaya-grafika)
 - [stability.ai](https://stability.ai/)
    - [Wikipedia](https://en.wikipedia.org/wiki/Stable_Diffusion)
    - [CompVis/stable-diffusion: A latent text-to-image diffusion model](https://github.com/CompVis/stable-diffusion)

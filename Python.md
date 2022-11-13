@@ -1,6 +1,7 @@
 - [Python documentation](https://docs.python.org)
 - Stepik
    - [Программирование на Python](https://stepik.org/67)
+- [Хендбуки Академии Яндекса / Основы Python](https://academy.yandex.ru/handbook/python)
 
 # Books
 

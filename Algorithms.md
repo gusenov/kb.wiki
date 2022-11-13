@@ -1,5 +1,6 @@
 - [Programiz / Learn DS & Algorithms](https://www.programiz.com/dsa)
 - [Big-O Cheat Sheet](https://www.bigocheatsheet.com/)
+- [Хендбуки Академии Яндекса / Основы алгоритмов](https://academy.yandex.ru/handbook/algorithms)
 
 # Wikipedia
 
