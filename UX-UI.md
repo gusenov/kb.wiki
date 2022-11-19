@@ -1,3 +1,6 @@
+- [User Experience Stack Exchange](https://ux.stackexchange.com/)
+   - [Grammar for describing UI design](https://ux.stackexchange.com/questions/74262/grammar-for-describing-ui-design)
+
 # Books
 
 - [**User-Driven Applications for Research and Science. Building Programs for Fields with Open Scenarios and Unpredictable User Actions**](https://link.springer.com/book/10.1007/978-1-4842-6488-1#about) by *Sergey Andreyev* - 527 pages
