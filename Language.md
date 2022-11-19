@@ -18,6 +18,11 @@
 - [Chomsky hierarchy](https://en.wikipedia.org/wiki/Chomsky_hierarchy)
 - [Template:Formal languages and grammars](https://en.wikipedia.org/wiki/Template:Formal_languages_and_grammars)
 - [Backus–Naur form](https://en.wikipedia.org/wiki/Backus%E2%80%93Naur_form)
+- [Generative grammar](https://en.wikipedia.org/wiki/Generative_grammar)
+   - [Порождающая грамматика](https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D1%80%D0%BE%D0%B6%D0%B4%D0%B0%D1%8E%D1%89%D0%B0%D1%8F_%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0)
+- [Syntactic hierarchy](https://en.wikipedia.org/wiki/Syntactic_hierarchy)
+- [Category:Dependency grammar](https://en.wikipedia.org/wiki/Category:Dependency_grammar)
+- [Link grammar](https://en.wikipedia.org/wiki/Link_grammar)
 
 # Books
 

@@ -37,6 +37,10 @@
 - [Sigmoid function](https://en.wikipedia.org/wiki/Sigmoid_function)
 - [Шаблон:Векторы и матрицы](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%92%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D1%8B_%D0%B8_%D0%BC%D0%B0%D1%82%D1%80%D0%B8%D1%86%D1%8B)
 - [Шаблон:Математическое ПО](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5_%D0%9F%D0%9E)
+- [Permutation](https://en.wikipedia.org/wiki/Permutation)
+- [Finite element method](https://en.wikipedia.org/wiki/Finite_element_method)
+- [Category:Finite element software](https://en.wikipedia.org/wiki/Category:Finite_element_software)
+- [RFEM](https://en.wikipedia.org/wiki/RFEM)
 
 # Коллекции
 
@@ -168,6 +172,7 @@
 # Mathematical logic
 
 - Wikipedia
+   - [Template:Mathematical logic](https://en.wikipedia.org/wiki/Template:Mathematical_logic)
    - [Judgment (mathematical logic)](https://en.wikipedia.org/wiki/Judgment_(mathematical_logic))
    - [Automated theorem proving](https://en.wikipedia.org/wiki/Automated_theorem_proving)
    - [Category:Automated theorem proving](https://en.wikipedia.org/wiki/Category:Automated_theorem_proving)

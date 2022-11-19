@@ -5,3 +5,20 @@
 - [Шаблон:Философия сознания](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%A4%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84%D0%B8%D1%8F_%D1%81%D0%BE%D0%B7%D0%BD%D0%B0%D0%BD%D0%B8%D1%8F)
 - [Transhumanism](https://en.wikipedia.org/wiki/Transhumanism)
    - [Трансгуманизм](https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%B0%D0%BD%D1%81%D0%B3%D1%83%D0%BC%D0%B0%D0%BD%D0%B8%D0%B7%D0%BC)
+- [Buddhism](https://en.wikipedia.org/wiki/Buddhism)
+   - [Ātman](https://en.wikipedia.org/wiki/%C4%80tman_(Buddhism)) is the concept of self.
+      - Most Buddhist traditions and texts reject the premise of a permanent, unchanging atman (self, soul).
+      - However, some Buddhist schools, present the notion of an atman or permanent "Self", although mostly referring to an [Absolute](https://en.wikipedia.org/wiki/Absolute_(philosophy)) and not to a personal self.
+- [Hinduism](https://en.wikipedia.org/wiki/Hinduism)
+   - [Namaste](https://en.wikipedia.org/wiki/Namaste) is a customary non-contact manner of respectfully greeting and honoring a person or group, used at any time of day.
+- [Abrahamic religions](https://en.wikipedia.org/wiki/Abrahamic_religions)
+   - [Amen](https://en.wikipedia.org/wiki/Amen) used as a concluding word.
+      - Common English translations of the word amen include "verily", "truly", "it is true", and "let it be so".
+      - It is also used colloquially, to express strong agreement.
+   - [Islam](https://en.wikipedia.org/wiki/Islam)
+      - [Inshallah](https://en.wikipedia.org/wiki/Inshallah) is an expression meaning "if God wills" or "God willing".
+         - Required the use of it when speaking on future events.
+         - Used to refer to events that one hopes will happen in the future.
+      - [Subhan Allah](https://en.wikipedia.org/wiki/Tasbih)
+         - The phrase translates to "Glory be to God" but a more literal translation is, "God is above [all things]".
+         - "God is above that which they describe".

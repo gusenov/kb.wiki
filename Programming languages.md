@@ -21,6 +21,8 @@
 - [Sigil (computer programming)](https://en.wikipedia.org/wiki/Sigil_(computer_programming))
 - [Syntax (programming languages)](https://en.wikipedia.org/wiki/Syntax_(programming_languages))
 - [Standard library](https://en.wikipedia.org/wiki/Standard_library)
+- [Timeline of programming languages](https://en.wikipedia.org/wiki/Timeline_of_programming_languages)
+- [Category:Formal languages](https://en.wikipedia.org/wiki/Category:Formal_languages)
 
 # Books
 

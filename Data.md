@@ -12,8 +12,6 @@
    - [Data Format Description Language](https://en.wikipedia.org/wiki/Data_Format_Description_Language)
 - [Template:Data exchange](https://en.wikipedia.org/wiki/Template:Data_exchange)
 - [XML Schema (W3C)](https://en.wikipedia.org/wiki/XML_Schema_(W3C))
-- [JSON](https://en.wikipedia.org/wiki/JSON)
-   - [Metadata and schema](https://en.wikipedia.org/wiki/JSON#Metadata_and_schema)
 - [Marshalling (computer science)](https://en.wikipedia.org/wiki/Marshalling_(computer_science))
 - [Data integrity](https://en.wikipedia.org/wiki/Data_integrity), the maintenance of, and the assurance of the accuracy and consistency of, data over its entire life-cycle.
 - [Comparison of data-serialization formats](https://en.wikipedia.org/wiki/Comparison_of_data-serialization_formats)
@@ -26,5 +24,9 @@
 
 # JSON
 
+- Wikipedia
+   - [JSON](https://en.wikipedia.org/wiki/JSON)
+      - [Metadata and schema](https://en.wikipedia.org/wiki/JSON#Metadata_and_schema)
+   - [JSON-LD](https://en.wikipedia.org/wiki/JSON-LD)
 - [JSON Schema](https://json-schema.org/)
    - [Implementations](https://json-schema.org/implementations.html)

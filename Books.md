@@ -20,6 +20,8 @@
 
 # Download
 
+- Library Genesis
+   - [Википедия](https://ru.wikipedia.org/wiki/Library_Genesis)
 - Z-Library
    - [Википедия](https://ru.wikipedia.org/wiki/Z-Library)
    - [CNews / ФБР заблокировали доступ к Z-Library. Студенты и преподаватели сравнивают происходящее с поджогом Александрийской библиотеки.](https://www.cnews.ru/news/top/2022-11-08_vlasti_ssha_obyavili_ohotu)
@@ -37,3 +39,7 @@
    - YouTube
       - [МДС Архив](https://www.youtube.com/user/walter101111/videos)
       - [Радио "Модель для сборки"](https://www.youtube.com/watch?v=ZFYMP93xQvs)
+
+# Википедия
+
+- [Категория:Электронные библиотеки](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5_%D0%B1%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA%D0%B8)

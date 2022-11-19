@@ -11,6 +11,7 @@
 - [NATS Messaging](https://en.wikipedia.org/wiki/NATS_Messaging) is an open-source messaging system (sometimes called message-oriented middleware).
 - [Web Application Messaging Protocol](https://en.wikipedia.org/wiki/Web_Application_Messaging_Protocol)
 - [Publish–subscribe pattern](https://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern)
+- [Category:Message-oriented middleware](https://en.wikipedia.org/wiki/Category:Message-oriented_middleware)
 
 # GitHub
 

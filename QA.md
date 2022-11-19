@@ -34,6 +34,7 @@
 
 - [Template:Software quality](https://en.wikipedia.org/wiki/Template:Software_quality)
 - [Test double](https://en.wikipedia.org/wiki/Test_double)
+- [Fuzzing](https://en.wikipedia.org/wiki/Fuzzing)
 
 # Test Doubles
 
