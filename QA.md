@@ -5,6 +5,11 @@
 
 # Books
 
+- [The Fuzzing Book](https://www.fuzzingbook.org/)
+   - [YouTube](https://www.youtube.com/playlist?list=PL6dh-k4faL8rlGz3x78O2rr1Gz5NN6wMI)
+   - [GitHub](https://github.com/uds-se/fuzzingbook)
+   - [Twitter](https://twitter.com/fuzzingbook)
+   - [Fuzzing with Generators](https://www.fuzzingbook.org/html/GeneratorGrammarFuzzer.html)
 - [**Learning Test-Driven Development. A Polyglot Guide to Writing Uncluttered Code**](https://www.oreilly.com/library/view/learning-test-driven-development/9781098106461/) by *Saleem Siddiqui* - 280 pages
 
 # Taxonomy
