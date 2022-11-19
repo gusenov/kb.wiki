@@ -1,4 +1,5 @@
 - [VentureBeat](https://venturebeat.com/)
+   - [GamesBeat News](https://venturebeat.com/category/games/)
 - [Премиальные инструменты самовыражения будут ведущей бизнес-моделью… Этот рынок на десятки, если не сотни миллиардов долларов.](https://vc.ru/social/151392-mezhdu-facebook-i-telegram-vypuskniki-y-combinator-iz-rossii-sdelali-messendzher-openland-i-rasskazali-zachem-on-nuzhen)
 - [Google Ventures](https://www.gv.com/)
 - [CNBC](https://www.cnbc.com/world/?region=world) *International Business, World News & Global Stock Market Analysis*
