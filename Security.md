@@ -1,3 +1,5 @@
+- [Google Cloud Blog / Identity & Security](https://cloud.google.com/blog/products/identity-security/) How Google Cloud achieves confidentiality, data integrity, availability, non-repudiation and authentication of your data.
+
 # Books
 
 - [**PGP & GPG: Email for the Practical Paranoid**](https://books.google.kz/books?id=wTx_xj12ZzsC) by *Michael Lucas* - 216 pages
