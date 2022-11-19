@@ -2,6 +2,7 @@
    - [Разработчики тратят время на познание](https://radio-t.com/p/2022/04/02/podcast-800/)
    - [Developers spend most of their time figuring the system out](https://lepiter.io/feenk/developers-spend-most-of-their-time-figuri-9q25taswlbzjc5rsufndeu0py/)
    - [Glamorous Toolkit is a knowledge management system](https://gtoolkit.com/)
+- [DokuWiki](https://www.dokuwiki.org/dokuwiki)
 
 # Wikipedia
 
