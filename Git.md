@@ -30,6 +30,9 @@
       - [Plan and track work](https://docs.gitlab.com/ee/topics/plan_and_track.html)
          - [Wiki](https://docs.gitlab.com/ee/user/project/wiki/)
 
-# Stack Overflow
+# Stack Exchange
 
-- [Why does git store file contents as a blob?](https://stackoverflow.com/questions/48959416/why-does-git-store-file-contents-as-a-blob)
+- Stack Overflow
+   - [Why does git store file contents as a blob?](https://stackoverflow.com/questions/48959416/why-does-git-store-file-contents-as-a-blob)
+- Super User
+   - [encryption - Setting up an encrypted git-repository](https://superuser.com/questions/1162907/setting-up-an-encrypted-git-repository)
