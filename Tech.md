@@ -5,6 +5,8 @@
 - [Trending repositories on GitHub](https://github.com/trending)
 - [Stack Overflow Insights](https://insights.stackoverflow.com/survey)
 - [TechCrunch – Startup and Technology News](https://techcrunch.com/)
+- LinkedIn
+   - [MIT Technology Review](https://www.linkedin.com/company/mit-technology-review/) / [What's Next in Tech](https://www.linkedin.com/newsletters/what-s-next-in-tech-6998292087490101249/) Your weekly dose of what’s up in emerging technology.
 
 # Conferences
 
