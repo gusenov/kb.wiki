@@ -18,3 +18,7 @@
 # Q&A
 
 - [Quantum Computing Stack Exchange](https://quantumcomputing.stackexchange.com/)
+
+# Race
+
+- [Marketplace / Inside the high stakes of the quantum computing race](https://www.marketplace.org/shows/marketplace-tech/inside-the-high-stakes-of-the-quantum-computing-race/)\
