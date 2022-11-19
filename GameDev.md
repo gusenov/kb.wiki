@@ -195,6 +195,7 @@
 - [**Building Multiplayer Games in Unity. Using Mirror Networking**](https://link.springer.com/book/10.1007/978-1-4842-7474-3#about) by *Dylan Engelbrecht* - 235 pages
 - [**Developing Turn-Based Multiplayer Games with GameMaker Studio 2 and NodeJS**](https://link.springer.com/book/10.1007/978-1-4842-3861-5#about) by *Yadu Rajiv* - 206 pages
 - [**Multiplayer Game Programming. Architecting Networked Games**](https://www.oreilly.com/library/view/multiplayer-game-programming/9780134034355/) by *Joshua Glazer, Sanjay Madhav* - 386 pages
+- [Amazon GameLift](https://aws.amazon.com/gamelift/) Enhance session-based multiplayer experiences with dedicated cloud servers
 
 # Security
 
@@ -551,9 +552,18 @@
 - [Game Development](https://www.intel.com/content/www/us/en/developer/topic-technology/gamedev/overview.html)
 - [GameDev Technical Library](https://www.intel.com/content/www/us/en/developer/topic-technology/gamedev/documentation.html?s=Newest)
 
+# Amazon
+
+- [AWS for Games - Game Development Solutions in the Cloud to help you build, run, and grow your games.](https://aws.amazon.com/gametech/?sc_ichannel=ha&sc_icampaign=acq_awsblogsb&sc_icontent=gametech-resources)
+- [AWS for Games Blog](https://aws.amazon.com/ru/blogs/gametech/)
+
 # CI/CD
 
 - [The GitHub Blog / Managing a game dev community with GitHub Actions](https://github.blog/2022-07-06-managing-a-game-dev-community/)
+
+# Prefab
+
+- [AWS for Games Blog](https://aws.amazon.com/ru/blogs/gametech/) / - [The Journey to Prefabs](https://aws.amazon.com/ru/blogs/gametech/the-journey-to-prefabs/)
 
 # Subscription
 
