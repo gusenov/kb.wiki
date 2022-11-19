@@ -573,6 +573,7 @@
 
 # Prefab
 
+- [Game Developer](https://www.gamedeveloper.com/) / [A Prefab Primer](https://www.gamedeveloper.com/audio/a-prefab-primer)
 - [AWS for Games Blog](https://aws.amazon.com/ru/blogs/gametech/) / - [The Journey to Prefabs](https://aws.amazon.com/ru/blogs/gametech/the-journey-to-prefabs/)
 
 # Subscription
