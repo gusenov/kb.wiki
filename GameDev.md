@@ -116,6 +116,9 @@
 - **[Physics for Game Developers](https://www.oreilly.com/library/view/physics-for-game/9781449361037/)** by *David M. Bourg and Bryan Bywalec* - 580 pages
 - **[Introduction to Game Physics with Box2D](https://www.routledge.com/Introduction-to-Game-Physics-with-Box2D/Parberry/p/book/9781466565760)** by *Ian Parberry* - 275 pages
 - **[Game Physics Cookbook. Discover over 100 easy-to-follow recipes to help you implement efficient game physics and collision detection in your games](https://www.packtpub.com/product/game-physics-cookbook/9781787123663)** by *Gabor Szauer* - 480 pages
+- [CG Channel](http://www.cgchannel.com/)
+   - [physics](http://www.cgchannel.com/tag/physics/)
+      - [Nvidia open-sources PhysX 5](http://www.cgchannel.com/2022/11/nvidia-open-sources-physx-5/)
 
 # Audio
 
