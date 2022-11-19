@@ -36,6 +36,8 @@
 - [#анимация — подборка статей на DTF](https://dtf.ru/tag/%D0%B0%D0%BD%D0%B8%D0%BC%D0%B0%D1%86%D0%B8%D1%8F)
 - [cprogramming.com / Game Programming in C and C++](https://www.cprogramming.com/game-programming.html)
    - [Designing An Object Oriented Animation Engine](https://www.cprogramming.com/tutorial/animation/animation_engine_design.html)
+- [unrealengine.com/en-US/feed/all/animation](https://www.unrealengine.com/en-US/feed/all/animation)
+   - [Break into 3D animation with our free starter course](https://www.unrealengine.com/en-US/blog/break-into-3d-animation-with-our-free-starter-course)
 
 # Procedural Generation
 
