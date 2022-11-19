@@ -202,6 +202,10 @@
 - [More Modern CMake](https://hsf-training.github.io/hsf-training-cmake-webpage/)
 - [**CMake Cookbook** by *By Radovan Bast, Roberto Di Remigio*](https://www.packtpub.com/product/cmake-cookbook/9781788470711)
 
+# Package
+
+- [vcpkg - Open source C/C++ dependency manager from Microsoft](https://vcpkg.io/en/index.html)
+
 # Memory
 
 - [YouTube / The Cherno / Track MEMORY ALLOCATIONS the Easy Way in C++](https://youtu.be/sLlGEUO_EGE)
