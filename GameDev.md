@@ -257,6 +257,9 @@
 
 ## [Unreal Engine](https://www.unrealengine.com/)
 
+- [Epic Dev](https://dev.epicgames.com/en-US/home)
+   - [Epic Developer Community](https://dev.epicgames.com/community/)
+      - [Learning](https://dev.epicgames.com/community/learning)
 - [Unreal Engine Documentation](https://docs.unrealengine.com/)
    - [Using Live Coding to recompile Unreal Engine Applications at Runtime](https://docs.unrealengine.com/5.0/en-US/using-live-coding-to-recompile-unreal-engine-applications-at-runtime/)
 - [Tom Looman](https://www.tomlooman.com/)
