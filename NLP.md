@@ -22,3 +22,10 @@
 - YaLM-100B
    - [vc.ru / Machine learning / «Яндекс» выложил в открытый доступ нейросеть YaLM 100B для генерации текстов на русском и английском](https://vc.ru/ml/448692-yandeks-vylozhil-v-otkrytyy-dostup-neyroset-yalm-100b-dlya-generacii-tekstov-na-russkom-i-angliyskom)
    - [GitHub](https://github.com/yandex/YaLM-100B)
+
+# Google
+
+- [Google Cloud](https://cloud.google.com/)
+   - [Cloud Natural Language](https://cloud.google.com/natural-language/)
+      - [Documentation](https://cloud.google.com/natural-language/docs/)
+         - [Analyzing Syntax](https://cloud.google.com/natural-language/docs/analyzing-syntax)
