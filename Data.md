@@ -30,3 +30,8 @@
    - [JSON-LD](https://en.wikipedia.org/wiki/JSON-LD)
 - [JSON Schema](https://json-schema.org/)
    - [Implementations](https://json-schema.org/implementations.html)
+      - [Generators from schemas](https://json-schema.org/implementations.html#generators-from-schemas)
+      - [Data from schemas](https://json-schema.org/implementations.html#data-from-schemas)
+- Stack Exchange
+   - Stack Overflow
+      - [java - Generate sample Json output from Json Schema](https://stackoverflow.com/questions/21894873/generate-sample-json-output-from-json-schema)
