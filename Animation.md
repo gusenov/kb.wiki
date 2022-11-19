@@ -42,6 +42,10 @@
 # Qt
 
 - [Smooth animations using the QtQuick Canvas](https://woboq.com/blog/animations-using-the-qtquick-canvas.html)
+- GitHub
+   - [Qt](https://github.com/qt)
+      - [Qt3D](https://github.com/qt/qt3d)
+         - [src/animation](https://github.com/qt/qt3d/tree/dev/src/animation)
 
 # ozz-animation
 
