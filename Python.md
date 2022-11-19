@@ -43,3 +43,10 @@
       - [Treeview](https://tkdocs.com/tutorial/tree.html)
    - Resources
       - [Shipman Tkinter Reference](https://tkdocs.com/shipman/index.html)
+
+# Visual Studio Code
+
+- [Python in Visual Studio Code](https://code.visualstudio.com/docs/languages/python)
+- Visual Studio Marketplace
+   - [Microsoft](https://marketplace.visualstudio.com/publishers/Microsoft)
+      - [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
