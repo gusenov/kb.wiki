@@ -4,6 +4,8 @@
 - [CNBC](https://www.cnbc.com/world/?region=world) *International Business, World News & Global Stock Market Analysis*
    - [Make It](https://www.cnbc.com/make-it/)
       - [Side Hustles](https://www.cnbc.com/make-it/side-hustles/)
+- [The US Sun](https://www.the-sun.com/)
+   - [Side hustle](https://www.the-sun.com/topic/side-hustle/)
 
 # Wikipedia
 
