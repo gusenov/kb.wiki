@@ -1,3 +1,4 @@
+- **[Demystifying Cryptography with OpenSSL 3.0. Discover the best techniques to enhance your network security with OpenSSL 3.0](https://www.packtpub.com/product/demystifying-cryptography-with-openssl-30/9781800560345)** by *Alexei Khlebnikov* - 342 pages
 - **[Cryptography and Cryptanalysis in Java. Creating and Programming Advanced Algorithms with Java SE 17 LTS and Jakarta EE 10](https://link.springer.com/book/10.1007/978-1-4842-8105-5)** by *Stefania Loredana Nita, Marius Iulian Mihailescu* - 227 pages
 
 # Wikipedia
