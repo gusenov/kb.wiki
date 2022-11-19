@@ -21,6 +21,7 @@
    - [Wikipedia](https://en.wikipedia.org/wiki/Midjourney)
 - [DALL·E: Creating Images from Text](https://openai.com/blog/dall-e/)
    - [Wikipedia](https://en.wikipedia.org/wiki/DALL-E)
+   - [Twitter / @weirddalle](https://twitter.com/weirddalle)
 
 # Conferences
 
