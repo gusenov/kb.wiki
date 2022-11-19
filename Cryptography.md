@@ -4,3 +4,9 @@
 # Wikipedia
 
 - [Template:Cryptographic software](https://en.wikipedia.org/wiki/Template:Cryptographic_software)
+
+# Quantum
+
+- Google Cloud Blog
+   - [How Google is preparing for a post-quantum world](https://cloud.google.com/blog/products/identity-security/how-google-is-preparing-for-a-post-quantum-world)
+   - [Why Google now uses post-quantum cryptography for internal comms](https://cloud.google.com/blog/products/identity-security/why-google-now-uses-post-quantum-cryptography-for-internal-comms)
