@@ -1,4 +1,5 @@
 - [Всенаука / Бесплатные книги](https://vsenauka.ru/knigi/besplatnyie-knigi.html)
+- [AlternativeTo / News & Books Apps](https://alternativeto.net/category/books--news/)
 
 # Сервисы для чтения книг
 
