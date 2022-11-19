@@ -35,6 +35,24 @@
 - MIT OpenCourseWare
    - Electrical Engineering and Computer Science
       - [Structure and Interpretation of Computer Programs (2005)](https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/)
+- [Stanford University](https://www.stanford.edu/)
+   - [CS106B: Programming Abstractions](http://cs106b.stanford.edu/)
+      - [Spring 2018](https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1186/)
+         - [Assignment 3B: Grammar Solver](https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1186/assn/grammarSolver.html)
+- [University of Washington](http://www.washington.edu/)
+   - [Paul G. Allen School of Computer Science & Engineering](https://www.cs.washington.edu/)
+      - [CSE143: Computer Programming II](https://courses.cs.washington.edu/courses/cse143/)
+         - [Autumn 2020](https://courses.cs.washington.edu/courses/cse143/20au/)
+            - [Language Generator](https://courses.cs.washington.edu/courses/cse143/20au/language-generator/)
+- [Kent State University](https://www.kent.edu/)
+   - [Computer Science](https://www.kent.edu/cs)
+      - [Structure of Programming Languages CS 43101, Fall 2004](http://www.cs.kent.edu/~durand/CS43101Fall2004/CS43101F04.html)
+         - [Syntax Part1](http://www.cs.kent.edu/~durand/CS43101Fall2004/syntax.html)
+         - [Syntax Part 2](http://www.cs.kent.edu/~durand/CS43101Fall2004/Syntax_Meets_Semantics.pdf) [Semantics Intro](http://www.cs.kent.edu/~durand/CS43101Fall2004/semantics.html)
+- [Hobart and William Smith Colleges](https://hws.edu/)
+   - [HWS Department of Mathematics and Computer Science](https://math.hws.edu/)
+      - [CPSC 225: Intermediate Programming, Spring 2019](https://math.hws.edu/eck/cs225/)
+         - [s10/lab3/SimpleRandomSentences.java](https://math.hws.edu/eck/cs225/s10/lab3/SimpleRandomSentences.java)
 
 # Стандарты
 
