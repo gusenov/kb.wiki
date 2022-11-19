@@ -20,3 +20,8 @@
 # Q&A
 
 - [Chemistry Stack Exchange](https://chemistry.stackexchange.com/)
+
+# Quantum
+
+- [The world's largest quantum chemistry dataset to empower new materials design and drug discovery](https://phys.org/news/2022-11-world-largest-quantum-chemistry-dataset.html)
+   - [AIRI-Institute/nablaDFT: nablaDFT: Large-Scale Conformational Energy and Hamiltonian Prediction benchmark and dataset](https://github.com/AIRI-Institute/nablaDFT)
