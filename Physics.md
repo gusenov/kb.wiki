@@ -5,6 +5,7 @@
 
 # Books
 
+- **[LEARN PHYSICS WITH FUNCTIONAL PROGRAMMING. A Hands-on Guide to Exploring Physics with Haskell](https://lpfp.io/)** by *Scott N. Walck* - 648 pages
 - **[A Student’s Guide to Entropy](https://www.cambridge.org/core/books/students-guide-to-entropy/105B3C2DA0A2DB3F5332ECD773FA5524)** by *DON S. LEMONS* - 200 pages
 - ФИЗИКА (ДЖ. ОРИР)
 - Популярная физика (Дж. Орир)
