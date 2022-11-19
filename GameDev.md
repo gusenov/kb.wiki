@@ -90,6 +90,9 @@
   - [Rotations in Three-Dimensions: Euler Angles and Rotation Matrices](http://danceswithcode.net/engineeringnotes/rotations_in_3d/rotations_in_3d_part1.html)
   - [Rotation Quaternions, and How to Use Them](http://danceswithcode.net/engineeringnotes/quaternions/quaternions.html)
   - [Interpolation](http://danceswithcode.net/engineeringnotes/interpolation/interpolation.html)
+- [Freya Holmér](https://acegikmo.com/)
+   - [YouTube](https://www.youtube.com/acegikmo)
+      - [Math for Game Devs [2022]](https://www.youtube.com/playlist?list=PLImQaTpSAdsArRFFj8bIfqMk2X7Vlf3XF)
 
 # Physics
 
