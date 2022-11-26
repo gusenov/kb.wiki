@@ -57,3 +57,8 @@
 # Xcode
 
 - [Xcode Cloud](https://developer.apple.com/xcode-cloud/)
+
+# Eclipse
+
+- Wikipedia
+   - [Template:Eclipse plugins](https://en.wikipedia.org/wiki/Template:Eclipse_plugins)

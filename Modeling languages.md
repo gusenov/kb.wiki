@@ -18,7 +18,9 @@
 - [Category:Modeling languages](https://en.wikipedia.org/wiki/Category:Modeling_languages)
 - [Category:Software modeling language](https://en.wikipedia.org/wiki/Category:Software_modeling_language)
 - [Model-driven engineering](https://en.wikipedia.org/wiki/Model-driven_engineering)
+   - [Tools](https://en.wikipedia.org/wiki/Model-driven_engineering#Tools)
    - [Разработка, управляемая моделями](https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0,_%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D1%8F%D0%B5%D0%BC%D0%B0%D1%8F_%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8F%D0%BC%D0%B8)
+- [Eclipse Modeling Framework](https://en.wikipedia.org/wiki/Eclipse_Modeling_Framework)
 - [Object Constraint Language](https://en.wikipedia.org/wiki/Object_Constraint_Language)
 - [**Round-trip engineering (RTE)** is a functionality of software development tools that synchronizes two or more related software artifacts, such as, source code, models, configuration files, and even documentation.](https://en.wikipedia.org/wiki/Round-trip_engineering)
 - [Data-flow diagram](https://en.wikipedia.org/wiki/Data-flow_diagram)
@@ -34,6 +36,15 @@
 - [Object model](https://en.wikipedia.org/wiki/Object_model)
 - [Mathematical model](https://en.wikipedia.org/wiki/Mathematical_model)
 - [Category:Building information modeling](https://en.wikipedia.org/wiki/Category:Building_information_modeling)
+- [Category:Model checking](https://en.wikipedia.org/wiki/Category:Model_checking)
+- [Model checking](https://en.wikipedia.org/wiki/Model_checking)
+- [List of model checking tools](https://en.wikipedia.org/wiki/List_of_model_checking_tools)
+- [Kripke structure (model checking)](https://en.wikipedia.org/wiki/Kripke_structure_(model_checking))
+- [XML Metadata Interchange](https://en.wikipedia.org/wiki/XML_Metadata_Interchange)
+- [Meta-Object Facility](https://en.wikipedia.org/wiki/Meta-Object_Facility)
+   - For defining metamodels, MOF plays exactly the role that EBNF plays for defining programming language grammars. MOF is a Domain Specific Language (DSL) used to define metamodels, just as EBNF is a DSL for defining grammars. Similarly to EBNF, MOF could be defined in MOF.
+   - [Метаобъектное средство](https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%82%D0%B0%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BD%D0%BE%D0%B5_%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2%D0%BE)
+- [Integrated enterprise modeling](https://en.wikipedia.org/wiki/Integrated_enterprise_modeling)
 
 # Eclipse
 

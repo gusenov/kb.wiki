@@ -8,6 +8,7 @@
 
 - [Category:Systems theory](https://en.wikipedia.org/wiki/Category:Systems_theory)
 - [Category:Systems analysis](https://en.wikipedia.org/wiki/Category:Systems_analysis)
+   - [Категория:Системный анализ](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BD%D1%8B%D0%B9_%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7)
 - [Category:Systems science](https://en.wikipedia.org/wiki/Category:Systems_science)
 - [Template:Systems science](https://en.wikipedia.org/wiki/Template:Systems_science)
 - [Systems science](https://en.wikipedia.org/wiki/Systems_science)
@@ -30,6 +31,7 @@
 - [Classical control theory](https://en.wikipedia.org/wiki/Classical_control_theory)
 - [Category:Classical control theory](https://en.wikipedia.org/wiki/Category:Classical_control_theory)
 - [State observer](https://en.wikipedia.org/wiki/State_observer)
+- [Transition system](https://en.wikipedia.org/wiki/Transition_system)
 
 # Interview
 

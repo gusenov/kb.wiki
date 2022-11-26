@@ -12,3 +12,4 @@
 - [Category:String data structures](https://en.wikipedia.org/wiki/Category:String_data_structures)
 - [Template:Strings](https://en.wikipedia.org/wiki/Template:Strings)
 - [Opaque data type](https://en.wikipedia.org/wiki/Opaque_data_type)
+- [Dynamization](https://en.wikipedia.org/wiki/Dynamization)

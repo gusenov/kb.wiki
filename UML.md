@@ -25,6 +25,7 @@
 - [UML tool](https://en.wikipedia.org/wiki/UML_tool)
 - [List of Unified Modeling Language tools](https://en.wikipedia.org/wiki/List_of_Unified_Modeling_Language_tools)
 - [PlantUML](https://en.wikipedia.org/wiki/PlantUML)
+- [Template:UML](https://en.wikipedia.org/wiki/Template:UML)
 
 # IBM
 
