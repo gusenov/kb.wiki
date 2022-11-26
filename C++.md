@@ -263,6 +263,7 @@
       - [gMock for Dummies](https://github.com/google/googletest/blob/master/docs/gmock_for_dummies.md)
       - [gMock Cheat Sheet](https://github.com/google/googletest/blob/master/docs/gmock_cheat_sheet.md)
 - **Modern C++ Programming with Test-Driven Development** by *Jeff Langr*
+- **[Test-Driven Development with C++: A simple guide to writing bug-free Agile code](https://books.google.kz/books?id=ZNSYEAAAQBAJ)** by *Abdul Wahid Tanner* ([GitHub](https://github.com/PacktPublishing/Test-Driven-Development-with-CPP))
 
 # Tutorials
 
