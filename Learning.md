@@ -39,6 +39,9 @@
    - [Programming courses](https://www.netacad.com/courses/programming)
       - [CPA: Programming Essentials in C++](https://www.netacad.com/courses/programming/essentials-programming-c-plus-plus)
 - [Sololearn: Learn to Code](https://www.sololearn.com/)
+- [freeCodeCamp.org](https://www.freecodecamp.org/)
+   - [YouTube](https://www.youtube.com/@freecodecamp)
+   - [Google Play](https://play.google.com/store/apps/details?id=org.freecodecamp)
 
 # University
 
@@ -57,7 +60,6 @@
    - [Khan Academy](https://play.google.com/store/apps/details?id=org.khanacademy.android)
    - [Coursera](https://play.google.com/store/apps/details?id=org.coursera.android)
    - [LinkedIn Learning](https://play.google.com/store/apps/details?id=com.linkedin.android.learning)
-   - [freeCodeCamp - learn to code](https://play.google.com/store/apps/details?id=org.freecodecamp)
    - [Udemy - онлайн-курсы](https://play.google.com/store/apps/details?id=com.udemy.android)
    - [edX электронное образование - курсы от Harvard](https://play.google.com/store/apps/details?id=org.edx.mobile)
    - [Stepik: онлайн курсы](https://play.google.com/store/apps/details?id=org.stepic.droid)

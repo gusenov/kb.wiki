@@ -6,3 +6,9 @@
 # GitHub
 
 - [crossbario/crossbar: Crossbar.io - WAMP application router](https://github.com/crossbario/crossbar)
+
+# Courses
+
+- [freeCodeCamp.org](https://www.freecodecamp.org/)
+   - [Microservices and Software System Design Course](https://www.freecodecamp.org/news/microservices-and-software-system-design-course/)
+      - [YouTube](https://www.youtube.com/watch?v=hmkF77F9TLw)
