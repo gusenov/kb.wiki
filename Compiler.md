@@ -13,6 +13,7 @@
    - [Lexical Analysis](https://docs.oracle.com/cd/E19504-01/802-5880/6i9k05dgg/index.html)
    - [yacc -- A Compiler Compiler](https://docs.oracle.com/cd/E19504-01/802-5880/6i9k05dgt/index.html)
    - [m4 Macro Processor](https://docs.oracle.com/cd/E19504-01/802-5880/6i9k05di4/index.html)
+- [Grammar: The language of languages (BNF, EBNF, ABNF and more)](https://matt.might.net/articles/grammars-bnf-ebnf/)
 
 # Books
 
