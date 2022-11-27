@@ -37,9 +37,13 @@
   - [Академия Яндекса](https://academy.yandex.ru/)
      - [VK](https://vk.com/yandex.academy)
 
+# Meta
+
+- [Meta for Developers](https://developers.facebook.com/)
+- [Engineering at Meta](https://engineering.fb.com/)
+
 # Social
 
-- [Facebook for Developers](https://developers.facebook.com/)
 - [Разработчикам](https://vk.com/dev/)
 - [Instagram Developer Documentation](https://www.instagram.com/developer/)
 - [Twitter Developer Platform | Use Cases, Tutorials, & Documentation](https://developer.twitter.com/en)
