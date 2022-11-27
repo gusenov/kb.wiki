@@ -29,6 +29,8 @@
    - [Hands-On Tutorials for Amazon Web Services (AWS)](https://aws.amazon.com/getting-started/hands-on/)
 - [SDKs and Programming Toolkits for AWS](https://aws.amazon.com/tools/)
 - [AWS Toolkit for Visual Studio Code](https://aws.amazon.com/visualstudiocode/)
+- [Learn AWS with Training and Certification](https://aws.amazon.com/training/)
+   - [Learning by Role or Solution](https://aws.amazon.com/training/learn-about/)
 - TechCrunch
    - [AWS](https://techcrunch.com/tag/aws/)
 - Packt
@@ -38,7 +40,6 @@
    - [**Implementing Cloud Design Patterns for AWS. Solutions and design ideas for solving system design problems **](https://www.packtpub.com/product/implementing-cloud-design-patterns-for-aws-second-edition/9781789136203) by *Sean Keery, Clive Harber, Marcus Young* - 274 pages
    - [**Learning AWS. Design, build, and deploy responsive applications using AWS cloud components **](https://www.packtpub.com/product/learning-aws-second-edition/9781787281066) by *Aurobindo Sarkar, Amit Shah* - 356 pages
    - [**AWS Certified Developer – Associate Guide. Your one-stop solution to passing the AWS developer's 2019 (DVA-C01) certification**](https://www.packtpub.com/product/aws-certified-developer-associate-guide-second-edition/9781789617313) by *Vipul Tankariya, Bhavin Parma* - 812 pages
-- [**Serverless Architectures on AWS**](https://www.manning.com/books/serverless-architectures-on-aws-second-edition) by *PETER SBARSKI, YAN CUI, AJAY NAIR* - 256 pages
 - Certification
    - [reddit.com/r/AWSCertifications](https://www.reddit.com/r/AWSCertifications/)
    - [luminousmen / Remote AWS Certification Exam](https://luminousmen.com/post/remote-aws-certification-exam)
@@ -54,6 +55,7 @@
    - [Modern application integration patterns](https://catalog.us-east-1.prod.workshops.aws/workshops/be7e1ee7-b91f-493d-93b0-8f7c5b002479/en-US)
 - Books
    - **[AWS for Non-Engineers](https://www.manning.com/books/aws-for-non-engineers)** by *HIROKO NISHIMURA* - 176 pages
+   - [**Serverless Architectures on AWS**](https://www.manning.com/books/serverless-architectures-on-aws-second-edition) by *PETER SBARSKI, YAN CUI, AJAY NAIR* - 256 pages
 
 # Google
 
