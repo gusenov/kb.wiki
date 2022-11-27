@@ -74,3 +74,9 @@
    - [Английский язык с Lingualeo](https://play.google.com/store/apps/details?id=com.lingualeo.android)
    - [Duolingo: изучай языки](https://play.google.com/store/apps/details?id=com.duolingo)
    - [Memrise: изучение языков](https://play.google.com/store/apps/details?id=com.memrise.android.memrisecompanion)
+
+# Books
+
+- "Happy English" (Т.Б. Клементьева; Bruce Monk)
+   - [Лайвлиб](https://www.livelib.ru/book/1000011228-happy-english-activity-book-schastlivyj-anglijskij-sbornik-uprazhnenij-56-klassy-t-klementeva)
+   - [LibeX](http://www.libex.ru/detail/book283880.html)
