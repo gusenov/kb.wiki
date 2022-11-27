@@ -36,6 +36,8 @@
 - [YouTube / Jamie King / C++ vPointers and vTables](https://www.youtube.com/watch?v=Eaz0P_gJ9FE)
 - [CodeProject / C++](https://www.codeproject.com/Tags/Cplusplus)
 - [Хендбуки Академии Яндекса / Основы С++](https://academy.yandex.ru/handbook/cpp)
+- [PVS‑Studio is a solution to enhance code quality, security (SAST), and safety](https://pvs-studio.com/en/)
+   - [Posts: C++](https://pvs-studio.com/en/blog/posts/cpp/)
 
 # Standards
 
