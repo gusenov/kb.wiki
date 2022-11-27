@@ -39,6 +39,7 @@
 - [Sitemaps](https://en.wikipedia.org/wiki/Sitemaps)
 - [Moodle](https://en.wikipedia.org/wiki/Moodle)
 - [Ontology language](https://en.wikipedia.org/wiki/Ontology_language)
+- [Номинация](https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D0%BC%D0%B8%D0%BD%D0%B0%D1%86%D0%B8%D1%8F) *процесс наименования*
 
 # Wiktionary
 

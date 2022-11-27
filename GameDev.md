@@ -1,5 +1,15 @@
 - [**Software Engineering and Computer Games**](https://www.rudyrucker.com/computergames/) by *Rudy Rucker* - 648 pages
 
+# Device
+
+- Steam Deck
+   - [Wikipedia](https://en.wikipedia.org/wiki/Steam_Deck)
+# Developers
+
+- [Valve](https://www.valvesoftware.com/en/)
+   - Wikipedia
+      - [Template:Valve](https://en.wikipedia.org/wiki/Template:Valve)
+      - [Gaben](https://en.wikipedia.org/wiki/Gabe_Newell)
 # Patterns
 
 - [Game Programming Patterns](http://gameprogrammingpatterns.com/contents.html)
@@ -162,6 +172,8 @@
    - [List of game engines](https://en.wikipedia.org/wiki/List_of_game_engines)
    - [Category:Free game engines](https://en.wikipedia.org/wiki/Category:Free_game_engines)
    - [List of game engine recreations](https://en.wikipedia.org/wiki/List_of_game_engine_recreations)
+   - [Template:Video game engines](https://en.wikipedia.org/wiki/Template:Video_game_engines)
+      - [Шаблон:Игровые движки](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%98%D0%B3%D1%80%D0%BE%D0%B2%D1%8B%D0%B5_%D0%B4%D0%B2%D0%B8%D0%B6%D0%BA%D0%B8)
 
 # Job System
 
@@ -248,6 +260,11 @@
    - [Build games for Android](https://developer.android.com/games/)
    - [Instant play games](https://developer.android.com/topic/google-play-instant/instant-play-games)
       - *Full games that are packaged using Google Play Instant are eligible to be featured prominently on the homepage of the [Google Play Games app](https://play.google.com/store/apps/details?id=com.google.android.play.games). These instant games are full experience games, not trial versions. Players tap on the **Instant play** button to play the full game without needing to install it first.*
+
+## Linux
+
+- SteamOS
+   - [Wikipedia](https://en.wikipedia.org/wiki/SteamOS)
 
 # Web
 

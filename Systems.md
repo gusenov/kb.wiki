@@ -32,6 +32,7 @@
 - [Category:Classical control theory](https://en.wikipedia.org/wiki/Category:Classical_control_theory)
 - [State observer](https://en.wikipedia.org/wiki/State_observer)
 - [Transition system](https://en.wikipedia.org/wiki/Transition_system)
+- [List of types of equilibrium](https://en.wikipedia.org/wiki/List_of_types_of_equilibrium) *the condition of a system in which all competing influences are balanced*
 
 # Interview
 

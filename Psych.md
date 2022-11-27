@@ -1,5 +1,7 @@
 # Wikipedia
 
+- [List of cognitive biases](https://en.wikipedia.org/wiki/List_of_cognitive_biases)
+   - [Список когнитивных искажений](https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BA%D0%BE%D0%B3%D0%BD%D0%B8%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D1%85_%D0%B8%D1%81%D0%BA%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9)
 - [Compulsive hoarding](https://en.wikipedia.org/wiki/Compulsive_hoarding)
 - [I'm OK – You're OK](https://en.wikipedia.org/wiki/I%27m_OK_%E2%80%93_You%27re_OK)
    - The phrase I'm OK, You're OK is one of four "life positions" that each of us may take. The four positions are:

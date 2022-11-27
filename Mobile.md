@@ -2,3 +2,7 @@
    - [OWASP Mobile Security Testing Guide](https://owasp.org/www-project-mobile-security-testing-guide/)
       - [GitBook](https://mobile-security.gitbook.io/)
 - **[Mobile App Reverse Engineering. Get started with discovering, analyzing, and exploring the internals of Android and iOS apps](https://www.packtpub.com/product/mobile-app-reverse-engineering/9781801073394)** by *Abhinav Mishra* - 166 pages
+
+# Wikipedia
+
+- [Template:Mobile operating systems](https://en.wikipedia.org/wiki/Template:Mobile_operating_systems)

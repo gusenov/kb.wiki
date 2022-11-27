@@ -10,5 +10,6 @@
 
 # People
 
+- [Kim Dotcom](https://en.wikipedia.org/wiki/Kim_Dotcom)
 - [John McAfee](https://en.wikipedia.org/wiki/John_McAfee)
 - [Ian Murdock](https://en.wikipedia.org/wiki/Ian_Murdock)
