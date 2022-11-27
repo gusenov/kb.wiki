@@ -4,12 +4,15 @@
 
 - Steam Deck
    - [Wikipedia](https://en.wikipedia.org/wiki/Steam_Deck)
+   - *«В моем ПК стоит процессор AMD, видеокарта Nvidia, сам ПК от Falcon Northwest, плюс у меня есть мышь Corsair, клавиатура Logitech и монитор Samsung. Именно эта взаимозаменяемость деталей, совместимость и открытость платформы позволяют нам создавать такие продукты, как Steam Deck» (Габен)*
+
 # Developers
 
 - [Valve](https://www.valvesoftware.com/en/)
    - Wikipedia
       - [Template:Valve](https://en.wikipedia.org/wiki/Template:Valve)
       - [Gaben](https://en.wikipedia.org/wiki/Gabe_Newell)
+
 # Patterns
 
 - [Game Programming Patterns](http://gameprogrammingpatterns.com/contents.html)
