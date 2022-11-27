@@ -50,3 +50,7 @@
 - Visual Studio Marketplace
    - [Microsoft](https://marketplace.visualstudio.com/publishers/Microsoft)
       - [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
+
+# Consulting
+
+- [Trey Hunner](https://treyhunner.com/) help Python developers level-up their skills through [Python Morsels](https://www.pythonmorsels.com/), weekly Python exercise service.
