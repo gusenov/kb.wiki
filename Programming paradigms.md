@@ -1,3 +1,5 @@
+- [Jakob Jenkov / Programming Paradigms](https://jenkov.com/tutorials/dev-essentials/programming-paradigms.html)
+
 - Императивная
     - [[Объектно-ориентированная парадигма|OO]]
 - [[Декларативная|Declarative]]
