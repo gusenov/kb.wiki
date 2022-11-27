@@ -10,3 +10,7 @@
 - Методы и алгоритмы
    - [[Событийно-ориентированное|Event]]
    - [[Реактивное|Reactive]]
+
+# Wikipedia
+
+- [Component-based software engineering](https://en.wikipedia.org/wiki/Component-based_software_engineering)

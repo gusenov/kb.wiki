@@ -19,6 +19,7 @@
 - [Design by contract](https://en.wikipedia.org/wiki/Design_by_contract)
 - [Assertion (software development)](https://en.wikipedia.org/wiki/Assertion_(software_development))
 - [Category:Programming constructs](https://en.wikipedia.org/wiki/Category:Programming_constructs)
+- [Function (computer programming)](https://en.wikipedia.org/wiki/Function_(computer_programming))
 
 # Books
 

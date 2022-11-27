@@ -45,6 +45,7 @@
    - For defining metamodels, MOF plays exactly the role that EBNF plays for defining programming language grammars. MOF is a Domain Specific Language (DSL) used to define metamodels, just as EBNF is a DSL for defining grammars. Similarly to EBNF, MOF could be defined in MOF.
    - [Метаобъектное средство](https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%82%D0%B0%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BD%D0%BE%D0%B5_%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2%D0%BE)
 - [Integrated enterprise modeling](https://en.wikipedia.org/wiki/Integrated_enterprise_modeling)
+- [Z notation](https://en.wikipedia.org/wiki/Z_notation) *is a formal specification language used for describing and modelling computing systems.*
 
 # Eclipse
 

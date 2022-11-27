@@ -1,3 +1,5 @@
 # Wiki
 
+- [Code refactoring](https://en.wikipedia.org/wiki/Code_refactoring)
 - [Корабль Тесея](https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D1%80%D0%B0%D0%B1%D0%BB%D1%8C_%D0%A2%D0%B5%D1%81%D0%B5%D1%8F)
+- [Duplicate code](https://en.wikipedia.org/wiki/Duplicate_code)
