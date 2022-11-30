@@ -221,6 +221,9 @@
 
 - [DZone Integration / Database Synchronisation Is an Integration Pattern!](https://dzone.com/articles/-database-synchronisation-is-an-integration-patter)
 
+# Wikipedia
+
+- [Change data capture](https://en.wikipedia.org/wiki/Change_data_capture)
 
 # Stack Exchange
 
