@@ -35,3 +35,7 @@
 - Stack Exchange
    - Stack Overflow
       - [java - Generate sample Json output from Json Schema](https://stackoverflow.com/questions/21894873/generate-sample-json-output-from-json-schema)
+
+# Playbook
+
+- [Thoughtworks / Modern data engineering playbook](https://www.thoughtworks.com/en-cl/what-we-do/data-and-ai/modern-data-engineering-playbook)
