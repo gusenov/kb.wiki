@@ -9,6 +9,7 @@
 - [Category:Systems theory](https://en.wikipedia.org/wiki/Category:Systems_theory)
 - [Category:Systems analysis](https://en.wikipedia.org/wiki/Category:Systems_analysis)
    - [Категория:Системный анализ](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BD%D1%8B%D0%B9_%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7)
+- [Event partitioning](https://en.wikipedia.org/wiki/Event_partitioning) *is an easy-to-apply systems analysis technique that helps the analyst organize requirements for large systems into a collection of smaller, simpler, minimally-connected, easier-to-understand "mini systems" / use cases.*
 - [Category:Systems science](https://en.wikipedia.org/wiki/Category:Systems_science)
 - [Template:Systems science](https://en.wikipedia.org/wiki/Template:Systems_science)
 - [Systems science](https://en.wikipedia.org/wiki/Systems_science)
@@ -33,6 +34,8 @@
 - [State observer](https://en.wikipedia.org/wiki/State_observer)
 - [Transition system](https://en.wikipedia.org/wiki/Transition_system)
 - [List of types of equilibrium](https://en.wikipedia.org/wiki/List_of_types_of_equilibrium) *the condition of a system in which all competing influences are balanced*
+- [Structured analysis and design technique (SADT)](https://en.wikipedia.org/wiki/Structured_analysis_and_design_technique)
+   - [Методология структурного анализа и проектирования, интегрирующая процесс моделирования, управление конфигурацией проекта, использование дополнительных языковых средств и руководство проектом со своим графическим языком](https://ru.wikipedia.org/wiki/SADT)
 
 # Interview
 
