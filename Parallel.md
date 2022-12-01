@@ -1,4 +1,5 @@
 - [Linda Language ("coordination language")](https://wiki.c2.com/?LindaLanguage)
+- [wiki.c2.com/?SynchronizationStrategies](https://wiki.c2.com/?SynchronizationStrategies)
 
 # Books
 
