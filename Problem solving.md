@@ -8,6 +8,9 @@
 
 - **[Java Challenges. 100+ Proven Tasks that Will Prepare You for Anything](https://www.oreilly.com/library/view/java-challenges-100/9781484273951/)** by *Michael Inden* - 800 pages
 - **[Python Challenges. 100 Proven Programming Tasks Designed to Prepare You for Anything](https://link.springer.com/book/10.1007/978-1-4842-7398-2)** by *Michael Inden* - 660 pages    
+- **How to Solve It** by mathematician *George Pólya*
+   - [Wikipedia](https://en.wikipedia.org/wiki/How_to_Solve_It)
+      - [The book contains a dictionary-style set of heuristics](https://en.wikipedia.org/wiki/How_to_Solve_It#Heuristics)
 
 # Wikipedia
 

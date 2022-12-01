@@ -17,7 +17,7 @@
 - [Category:Grammar frameworks](https://en.wikipedia.org/wiki/Category:Grammar_frameworks)
 - [Template:Formal semantics](https://en.wikipedia.org/wiki/Template:Formal_semantics)
 - [Metalanguage](https://en.wikipedia.org/wiki/Metalanguage)
-- [Chomsky hierarchy](https://en.wikipedia.org/wiki/Chomsky_hierarchy)
+- [Chomsky hierarchy](https://en.wikipedia.org/wiki/Chomsky_hierarchy) *is a containment hierarchy of classes of formal grammars*
 - [Template:Formal languages and grammars](https://en.wikipedia.org/wiki/Template:Formal_languages_and_grammars)
 - [Backus–Naur form](https://en.wikipedia.org/wiki/Backus%E2%80%93Naur_form)
 - [Generative grammar](https://en.wikipedia.org/wiki/Generative_grammar)
@@ -25,6 +25,7 @@
 - [Syntactic hierarchy](https://en.wikipedia.org/wiki/Syntactic_hierarchy)
 - [Category:Dependency grammar](https://en.wikipedia.org/wiki/Category:Dependency_grammar)
 - [Link grammar](https://en.wikipedia.org/wiki/Link_grammar)
+- [Универсальная грамматика](https://ru.wikipedia.org/wiki/%D0%A3%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0)
 
 # Books
 

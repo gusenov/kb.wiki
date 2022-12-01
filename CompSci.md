@@ -34,8 +34,12 @@
 - [Category:Job scheduling](https://en.wikipedia.org/wiki/Category:Job_scheduling)
 - [Batch processing](https://en.wikipedia.org/wiki/Batch_processing)
 - [Decomposition (computer science)](https://en.wikipedia.org/wiki/Decomposition_(computer_science)) (factoring)
-   - [Декомпозиция — Википедия](https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D0%B8%D1%8F)
+   - [Декомпозиция](https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D0%B8%D1%8F)
 - [Category:Decomposition methods](https://en.wikipedia.org/wiki/Category:Decomposition_methods)
+- [Model of computation](https://en.wikipedia.org/wiki/Model_of_computation) *describes how an output of a mathematical function is computed given an input*
+   - [Sequential models](https://en.wikipedia.org/wiki/Model_of_computation#Sequential_models)
+   - [Functional models](https://en.wikipedia.org/wiki/Model_of_computation#Functional_models)
+   - [Concurrent models](https://en.wikipedia.org/wiki/Model_of_computation#Concurrent_models)
 
 # Books
 

@@ -41,6 +41,7 @@
 - [Finite element method](https://en.wikipedia.org/wiki/Finite_element_method)
 - [Category:Finite element software](https://en.wikipedia.org/wiki/Category:Finite_element_software)
 - [RFEM](https://en.wikipedia.org/wiki/RFEM)
+- [Category:Decomposition methods](https://en.wikipedia.org/wiki/Category:Decomposition_methods)
 
 # Коллекции
 
@@ -167,6 +168,9 @@
 
 # Combinatorics
 
+- Wikipedia
+   - [Комбинаторика](https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0)
+   - [Комбинаторное мышление](https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%BE%D0%B5_%D0%BC%D1%8B%D1%88%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5)
 - **[Problem-Solving Methods in Combinatorics. An Approach to Olympiad Problems](https://link.springer.com/book/10.1007/978-3-0348-0597-1)** by *Pablo Soberón* - 174 pages
 
 # Mathematical logic

@@ -32,7 +32,9 @@
    - [Meta-models are closely related to ontologies. Both are often used to describe and analyze the relations between concepts.](https://en.wikipedia.org/wiki/Metamodeling#Relationship_to_ontologies)
 - [Semantic data model](https://en.wikipedia.org/wiki/Semantic_data_model)
 - [Information model](https://en.wikipedia.org/wiki/Information_model)
-- [Событийная цепочка процессов](https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9%D0%BD%D0%B0%D1%8F_%D1%86%D0%B5%D0%BF%D0%BE%D1%87%D0%BA%D0%B0_%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D0%BE%D0%B2)
+- [Event-driven process chain (EPC)](https://en.wikipedia.org/wiki/Event-driven_process_chain)
+   - [Событийная цепочка процессов](https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9%D0%BD%D0%B0%D1%8F_%D1%86%D0%B5%D0%BF%D0%BE%D1%87%D0%BA%D0%B0_%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D0%BE%D0%B2)
+- [Шаблон:EPC](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:EPC)
 - [Object model](https://en.wikipedia.org/wiki/Object_model)
 - [Mathematical model](https://en.wikipedia.org/wiki/Mathematical_model)
 - [Category:Building information modeling](https://en.wikipedia.org/wiki/Category:Building_information_modeling)
@@ -46,6 +48,8 @@
    - [Метаобъектное средство](https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%82%D0%B0%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BD%D0%BE%D0%B5_%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2%D0%BE)
 - [Integrated enterprise modeling](https://en.wikipedia.org/wiki/Integrated_enterprise_modeling)
 - [Z notation](https://en.wikipedia.org/wiki/Z_notation) *is a formal specification language used for describing and modelling computing systems.*
+- [IDEF](https://en.wikipedia.org/wiki/IDEF) *is a family of modeling languages in the field of systems and software engineering.*
+   - [для решения задач моделирования сложных систем, позволяют отображать и анализировать модели деятельности широкого спектра сложных систем в различных разрезах](https://ru.wikipedia.org/wiki/IDEF)
 
 # Eclipse
 

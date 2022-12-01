@@ -23,6 +23,9 @@
 - [Standard library](https://en.wikipedia.org/wiki/Standard_library)
 - [Timeline of programming languages](https://en.wikipedia.org/wiki/Timeline_of_programming_languages)
 - [Category:Formal languages](https://en.wikipedia.org/wiki/Category:Formal_languages)
+- [Semantics (computer science)](https://en.wikipedia.org/wiki/Semantics_(computer_science))
+   - [Семантика (программирование)](https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%BC%D0%B0%D0%BD%D1%82%D0%B8%D0%BA%D0%B0_(%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5))
+      - *может использоваться как для описания языка, определения свойств языка, так и для целей формальной верификации программ*
 
 # Books
 
