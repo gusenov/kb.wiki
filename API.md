@@ -11,6 +11,7 @@
 - **[Learn API Testing. Norms, Practices, and Guidelines for Building Effective Test Automation](https://link.springer.com/book/10.1007/978-1-4842-8142-0)** by *Jagdeep Jain* - 223 pages
 - [**API Testing and Development with Postman. A practical guide to creating, testing, and managing APIs for automated software testing**](https://www.packtpub.com/product/api-testing-and-development-with-postman/9781800569201) by *Dave Westerveld* - 340 pages
 - [**API Design Patterns**](https://www.manning.com/books/api-design-patterns) by *JJ Geewax* - 480 pages
+- **[Mastering Minimal APIs in ASP.NET Core. Build, test, and prototype web APIs quickly using .NET and C#](https://www.packtpub.com/product/mastering-minimal-apis-in-aspnet-core/9781803237824)** by *Andrea Tosato, Marco Minerva, Emanuele Bartolesi* - 240 pages
 
 # FastAPI
 
