@@ -38,6 +38,7 @@
 # Wikipedia
 
 - [Template:Software quality](https://en.wikipedia.org/wiki/Template:Software_quality)
+- [Category:Software quality](https://en.wikipedia.org/wiki/Category:Software_quality)
 - [Test double](https://en.wikipedia.org/wiki/Test_double)
 - [Fuzzing](https://en.wikipedia.org/wiki/Fuzzing)
 

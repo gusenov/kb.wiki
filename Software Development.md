@@ -20,6 +20,10 @@
    - [Метафора системы](https://ru.wikipedia.org/wiki/%D0%AD%D0%BA%D1%81%D1%82%D1%80%D0%B5%D0%BC%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5#%D0%9C%D0%B5%D1%82%D0%B0%D1%84%D0%BE%D1%80%D0%B0_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B)
 - [Freeze (software engineering)](https://en.wikipedia.org/wiki/Freeze_(software_engineering))
 - [Template:Software development process](https://en.wikipedia.org/wiki/Template:Software_development_process)
+- [Software metric](https://en.wikipedia.org/wiki/Software_metric)
+   - [Software measurements](https://en.wikipedia.org/wiki/Software_metric#Common_software_measurements)
+- [Software package metrics](https://en.wikipedia.org/wiki/Software_package_metrics)
+- [Category:Formal methods](https://en.wikipedia.org/wiki/Category:Formal_methods) *are mathematical approaches to software and hardware computer-based system development*
 
 # Agile
 
