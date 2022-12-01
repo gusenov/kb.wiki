@@ -1,4 +1,5 @@
 - [modeling-languages.com](https://modeling-languages.com/)
+   - [Text to UML and other "diagrams as code" tools](https://modeling-languages.com/text-uml-tools-complete-list/)
 
 # Books
 
