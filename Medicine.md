@@ -1,4 +1,6 @@
 - [Медач](https://medach.pro/)
+- [anatomystandard.com](https://www.anatomystandard.com/)
+   - [Twitter](https://twitter.com/AnatomyStandard)
 
 # Wikipedia
 

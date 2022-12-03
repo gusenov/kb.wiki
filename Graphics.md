@@ -130,6 +130,9 @@
 
 - [Golaem | human ex machina](https://golaem.com/)
    - [Golaem Crowd Documentation](https://golaem.com/content/doc/golaem-crowd-documentation/)
+- 80 LEVEL
+   - [Anatomy Standard: Useful Resource for Studying Human Body in 3D](https://80.lv/articles/anatomy-standard-useful-resource-for-studying-human-body-in-3d/)
+      - [Twitter](https://twitter.com/80Level/status/1598338633043513351)
 
 # Courses
 
