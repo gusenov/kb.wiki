@@ -46,3 +46,9 @@
 - RedMonk Top 20 Languages Over Time:
    - [January 2022](https://redmonk.com/rstephens/2022/03/28/top-20-jan-2022/)
    - [January 2021](https://redmonk.com/kfitzpatrick/2021/03/02/redmonk-top-20-languages-over-time-january-2021/)
+
+# Stack Exchange
+
+- Theoretical Computer Science Stack Exchange
+   - [reference request - Formal Semantics of Programming Languages](https://cstheory.stackexchange.com/questions/3670/formal-semantics-of-programming-languages)
+   - [reference request - Books on programming language semantics](https://cstheory.stackexchange.com/questions/3533/books-on-programming-language-semantics)

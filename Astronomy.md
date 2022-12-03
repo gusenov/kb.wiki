@@ -1,3 +1,6 @@
+- Software Engineering Stack Exchange
+   - [history - What is the Mars Curiosity Rover's software built in?](https://softwareengineering.stackexchange.com/questions/159637/what-is-the-mars-curiosity-rovers-software-built-in)
+
 # Wikipedia
 
 - [List of unsolved problems in astronomy](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_astronomy)

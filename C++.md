@@ -315,6 +315,10 @@
 - [Quick C++ Benchmarks](https://quick-bench.com/)
 - [C++ Insights](https://cppinsights.io/)
 
+# Stack Overflow
+
+- [Hidden Features of C++?](https://stackoverflow.com/questions/75538/hidden-features-of-c)
+
 # LOLZ
 
 - [C++ is notoriously hard to parse. Most people who try to do this properly end up taking apart a compiler.](https://stackoverflow.com/a/1445024/12847278)

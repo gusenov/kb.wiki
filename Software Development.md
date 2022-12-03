@@ -43,3 +43,10 @@
 
 - [Increment](https://increment.com/) *is a magazine about how teams build and operate software systems at scale.*
 
+# Stack Exchange
+
+- Theoretical Computer Science Stack Exchange
+   - [program verification - How to Create Mission Critical Software?](https://cstheory.stackexchange.com/questions/12579/how-to-create-mission-critical-software)
+- [Software Engineering Stack Exchange](https://softwareengineering.stackexchange.com/)
+   - [quality - Why isn't software as reliable as a car?](https://softwareengineering.stackexchange.com/questions/41050/why-isnt-software-as-reliable-as-a-car)
+   - [development process - Why can't the IT industry deliver large, faultless projects quickly as in other industries?](https://softwareengineering.stackexchange.com/questions/158640/why-cant-the-it-industry-deliver-large-faultless-projects-quickly-as-in-other)

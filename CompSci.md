@@ -62,7 +62,13 @@
 # Q&A
 
 - [Computer Science Stack Exchange](https://cs.stackexchange.com/)
+   - Questions
+      - ['program-correctness'](https://cs.stackexchange.com/questions/tagged/program-correctness)
+      - ['software-verification'](https://cs.stackexchange.com/questions/tagged/software-verification)
 - [Theoretical Computer Science Stack Exchange](https://cstheory.stackexchange.com/)
+   - Questions
+      - ['formal-methods'](https://cstheory.stackexchange.com/questions/tagged/formal-methods)
+      - ['program-verification'](https://cstheory.stackexchange.com/questions/tagged/program-verification)
 - [Computer Science Educators Stack Exchange](https://cseducators.stackexchange.com/)
 
 # Эдсгер Вайб Дейкстра (Edsger Wybe Dijkstra)
