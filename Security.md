@@ -1,3 +1,6 @@
+# Google
+
+- [Google Online Security Blog](https://security.googleblog.com/)
 - [Google Cloud Blog / Identity & Security](https://cloud.google.com/blog/products/identity-security/) How Google Cloud achieves confidentiality, data integrity, availability, non-repudiation and authentication of your data.
 
 # Books
