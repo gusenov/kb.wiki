@@ -1,4 +1,8 @@
 - [ProtoSchool - Interactive tutorials on decentralized web protocols](https://proto.school/)
+- [**Confidential Consortium Framework (CCF)** is an open-source framework for building highly available stateful services that leverage centralized compute for ease of use and performance, while providing decentralized trust](https://ccf.microsoft.com/)
+   - [Documentation](https://microsoft.github.io/CCF/main/)
+      - [Architecture](https://microsoft.github.io/CCF/main/architecture/index.html)
+         - [TLA+ Specification](https://microsoft.github.io/CCF/main/architecture/raft_tla.html)
 
 # Books
 

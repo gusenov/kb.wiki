@@ -1,3 +1,16 @@
+- Хабр
+   - Поиск
+      - [«[constraint programming]»](https://habr.com/ru/search/?target_type=posts&order=relevance&q=%5Bconstraint%20programming%5D)
+      - [«[программирование в ограничениях]»](https://habr.com/ru/search/?target_type=posts&order=relevance&q=%5B%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%B2%20%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F%D1%85%5D)
+   - [Задачи планирования и программирование в ограничениях](https://habr.com/ru/company/billing/blog/342550/)
+- ArtyomKaltovich
+   - [Constraint Programming in Python or How to Solve Traveling Salesman Problem just Describing it](https://dev.to/artyomkaltovich/constraint-programming-in-python-or-how-to-solve-traveling-salesman-problem-just-describing-it-32k1)
+      - [Хабр / Constraint Programming или как решить задачу коммивояжёра, просто описав её](https://habr.com/ru/post/537492/)
+   - [Zython (minizinc python-wrapper) after year of development](https://dev.to/artyomkaltovich/zython-minizinc-python-wrapper-after-year-of-development-1o71)
+      - [Хабр / Zython (python-wrapper для minizinc) после года разработки](https://habr.com/ru/post/649951/)
+- YouTube
+   - [An Introduction To Constraint Programming](https://www.youtube.com/watch?v=1FJy-ubE7UE) by *Jacob Allen*
+
 # Wikipedia
 
 - [Constraint programming (CP)](https://en.wikipedia.org/wiki/Constraint_programming) *is a paradigm for solving combinatorial problems that draws on a wide range of techniques from artificial intelligence, computer science, and operations research.*
@@ -7,6 +20,18 @@
 - [Satisfiability modulo theories](https://en.wikipedia.org/wiki/Satisfiability_modulo_theories) *generalizes the Boolean satisfiability problem (SAT) to more complex formulas involving real numbers, integers, and/or various data structures such as lists, arrays, bit vectors, and strings.*
    - *SMT solvers are tools which aim to solve the SMT problem for a practical subset of inputs.*
    - [Задача выполнимости формул в теориях](https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%B4%D0%B0%D1%87%D0%B0_%D0%B2%D1%8B%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8_%D1%84%D0%BE%D1%80%D0%BC%D1%83%D0%BB_%D0%B2_%D1%82%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%D1%85)
+
+# Operations research
+
+- [Google Developers](https://developers.google.com/)
+   - [OR-Tools](https://developers.google.com/optimization/) *is fast and portable software for combinatorial optimization.*
+      - *won gold in the [international constraint programming competition](https://www.minizinc.org/challenge.html)*
+      - [Google OR-Tools Reference](https://developers.google.com/optimization/reference/)
+
+# SAT
+
+- [SAT4J](https://sat4j.org/) *the boolean satisfaction and optimization library in Java*
+- [MiniSat](http://minisat.se/Main.html) *is a minimalistic, open-source SAT solver, developed to help researchers and developers alike to get started on SAT.*
 
 # [Emina Torlak](https://homes.cs.washington.edu/~emina/)
 
@@ -27,3 +52,8 @@
 - YouTube
    - [ACM SIGPLAN](https://www.youtube.com/@acmsigplan) / [Solver-Aided Programming for All](https://www.youtube.com/watch?v=P7ItR7WgnOk)
 - [SWITCH](https://www.switch.ch/) / [SWITCHtube](https://tube.switch.ch/) / [Solver-Aided Programming for All](https://tube.switch.ch/videos/166c6218)
+
+# Tools
+
+- [MiniZinc](https://www.minizinc.org/) *is a free and open-source constraint modeling language.*
+- [GECODE](https://www.gecode.org/) *is an open source C++ toolkit for developing constraint-based systems and applications.*

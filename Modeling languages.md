@@ -66,6 +66,12 @@
    - [Category:Model checking](https://en.wikipedia.org/wiki/Category:Model_checking)
    - [List of model checking tools](https://en.wikipedia.org/wiki/List_of_model_checking_tools)
    - [Kripke structure (model checking)](https://en.wikipedia.org/wiki/Kripke_structure_(model_checking)) *represent the behavior of a system.*
+- [How to use model checking to find serious errors in file systems](https://web.stanford.edu/~engler/osdi04-fisc.pdf) (It won the Best Paper Award.)
+- **Software Specification Methods** by *Henri Habrias (Editor), Marc Frappier (Editor)*
+   - some of the techniques covered: UML, Z, TLA+, SAZ, B, OMT, VHDL, Estelle, SDL and LOTOS
+- YouTube
+   - [Google TechTalks](https://www.youtube.com/@GoogleTechTalks) / [Symbolic Execution and Model Checking for Testing - YouTube](https://www.youtube.com/watch?v=azTVEwxN8zM)
+      - *This talk describes techniques that use model checking and symbolic execution for test input generation. Abstract state matching is used to avoid generation of redundant inputs. The techniques handle complex data structures, arrays, as well as multithreading, and generate optimized test suites that satisfy user-specified testing coverage criteria. The techniques are applicable to both (executable) models and to code, and can be used in black box or white box fashion. We have applied the techniques to generate test sequences for object-oriented code and to generate test vectors for NASA software.*
 
 ## Prism: a probabilistic symbolic model checker
 
@@ -77,5 +83,120 @@
 - Wikipedia
    - [TLA+](https://en.wikipedia.org/wiki/TLA%2B) *used for designing, modelling, documentation, and verification of programs, especially concurrent systems and distributed systems.*
    - [PlusCal - Wikipedia](https://en.wikipedia.org/wiki/PlusCal) *is better-suited when specifying sequential algorithms.*
+- [TLA+](https://lamport.azurewebsites.net/tla/tla.html) (Leslie Lamport)
+   - [The TLA Toolbox](http://lamport.azurewebsites.net/tla/toolbox.html)
+   - [Specifying Systems: The TLA+ Language and Tools for Hardware and Software Engineers](https://lamport.azurewebsites.net/tla/book.html)
+      - [InformIT](https://www.informit.com/store/specifying-systems-the-tla-plus-language-and-tools-9780321143068)
+         - [An Asynchronous Interface](https://www.informit.com/articles/article.aspx?p=29049)
+- Leslie Lamport
+   - [Microsoft Learn / Specifying Systems with TLA+](https://learn.microsoft.com/en-us/shows/specifying-systems-with-tla/)
+   - YouTube
+      - [Stanford Online](https://www.youtube.com/@stanfordonline) / [Programing Should Be More Than Coding](https://www.youtube.com/watch?v=6QsTfL-uXd8) by *Leslie Lamport*
+         - [Хабр / Программирование — больше, чем кодинг](https://habr.com/ru/company/jugru/blog/454898/)
+      - [A mirror of Leslie Lamport's TLA+ Videos on Youtube.](https://www.youtube.com/@tlavideocourse8540/)
+- [GitHub](https://github.com/tlaplus)
+   - [tlaplus/tlaplus: TLC is an explicit state model checker for specifications written in TLA+. The TLA+Toolbox is an IDE for TLA+.](https://github.com/tlaplus/tlaplus)
+      - Issues
+         - [Make state graph more readable by humans](https://github.com/tlaplus/tlaplus/issues/116)
+   - [tlaplus/Examples: A collection of TLA+ specifications of varying complexities](https://github.com/tlaplus/Examples)
+      - [Material to accompany the book "Specifying Concurrent Systems" by Leslie Lamport](https://github.com/tlaplus/Examples/tree/master/specifications/SpecifyingSystems)
+         - [how to use TLC to calculate and print the values of TLA+ expressions](https://github.com/tlaplus/Examples/blob/master/specifications/SpecifyingSystems/AsynchronousInterface/PrintValues.tla)
+- Hillel Wayne
+   - [Learn TLA+](https://learntla.com/)
+   - **Practical TLA+. Planning Driven Development** by [*Hillel Wayne*](https://www.hillelwayne.com/post/)
+      - [Google Группы / Practical TLA+ now out](https://groups.google.com/g/tlaplus/c/wzzaJrtvpTY/m/PH_S__CGCAAJ)
+   - [YouTube / Designing Distributed Systems with TLA+](https://www.youtube.com/watch?v=ATobswwFwQA)
+- [Apalache translates TLA+ into the logic supported by SMT solvers such as Microsoft Z3. Apalache can check inductive invariants (for fixed or bounded parameters) and check safety of bounded executions (bounded model checking).](https://apalache.informal.systems/)
+   - [Manual](https://apalache.informal.systems/docs/)
+      - [How to turn an implementation of binary search into a TLA+ specification](https://apalache.informal.systems/docs/tutorials/entry-tutorial.html)
+- [Quanta Magazine / Computing Expert Says Programmers Need More Math](https://www.quantamagazine.org/computing-expert-says-programmers-need-more-math-20220517)
+   - [Хабр / Как писать программы с математическим совершенством](https://habr.com/ru/company/first/blog/670538/)
+- [Oracle Blogs](https://blogs.oracle.com/) / [Oracle Cloud Infrastructure Blog](https://blogs.oracle.com/cloud-infrastructure/) / [Behind the Scenes](https://blogs.oracle.com/cloud-infrastructure/category/oci-behind-the-scenes): [Sleeping soundly with the help of TLA+](https://blogs.oracle.com/cloud-infrastructure/post/sleeping-soundly-with-the-help-of-tla)
+- [Alibaba Cloud Community / Formal Verification Tool TLA+: An Introduction from the Perspective of a Programmer](https://www.alibabacloud.com/blog/formal-verification-tool-tla%2B-an-introduction-from-the-perspective-of-a-programmer_598373)
+- [Хабр / Яндекс / Инженерный подход к разработке ПО. От теории к практике](https://habr.com/ru/company/yandex/blog/471012/)
+- [About model checking and how valuable this technique can be](https://exactly-once.github.io/posts/model-checking-exactly-once/)
+- Medium
+   - [Introduction to TLA+ Model Checking in the Command Line](https://medium.com/software-safety/introduction-to-tla-model-checking-in-the-command-line-c6871700a6a2) by Marianne Bellotti
+- Хабр
+   - Поиск
+   - [[TLA+]](https://habr.com/ru/search/?target_type=posts&order=relevance&q=%5BTLA%2B%5D)
+   - [Ловим кота с TLA+](https://habr.com/ru/company/waves/blog/462723/)
+- [Flowcharts as a Conversation: An Introduction to TLA+ for System Design](https://www.linkedin.com/pulse/flowcharts-conversation-introduction-tla-system-design-jeremy-wright) by *Jeremy Wright*
+   - [YouTube](https://www.youtube.com/watch?v=Bf4Czo_yCuM)
+- [Practical Tips on using TLA+ and P](https://www.mydistributed.systems/2022/06/some-practical-tips-on-using-tla-and-p.html)
+- [Current and Future Tools for Interactive TLA+](https://emptysqua.re/blog/interactive-tla-plus/)
+   - [YouTube / Interactive TLA+](https://www.youtube.com/watch?v=ZwuDcMT3nMg) by *Jesse Davis and Samyukta Lanka (MongoDB colleagues)*
+- YouTube
+   - [Code Sync](https://www.youtube.com/@CodeSync) / [A Beginner's Guide to TLA+ Exploring State Machines & Proving Correctness](https://www.youtube.com/watch?v=H7yBYoY7ILc) by *Jeff Weiss*
+   - [Verification and Visualization of a ConsensusAlgorithm using TLA+](https://www.youtube.com/watch?v=CVWiykx1NoA) by *Afonso das Neves Fernandes*
+- An Animation Module for TLA+ (William Schultz)
+   - [YouTube](https://www.youtube.com/watch?v=mLF220fPrP4)
+   - [Slide](https://easychair.org/smart-slide/slide/8V76#)
+   - [GitHub](https://github.com/will62794/tlaplus_animation) *A TLA+ module for animating TLC traces.*
+
+### Debug
+
+- [The New Stack / TLA+: The Best Debugger/ Optimizer You’ve Never Heard of](https://thenewstack.io/tla-the-best-debugger-optimizer-youve-never-heard-of/)
+- [YouTube / SREcon20 Americas - Weeks of Debugging Can Save You Hours of TLA+](https://www.youtube.com/watch?v=wjsI0lTSjIo)
+   - [lemmy/BlockingQueue: Tutorial "Weeks of debugging can save you hours of TLA+". Each git commit introduces a new concept => check the git history!](https://github.com/lemmy/BlockingQueue)
+   - [Hacker News / A walkthrough tutorial of TLA+ and its tools: analyzing a blocking queue](https://news.ycombinator.com/item?id=22496287)
+
+### Discuss
+
+- [discuss.tlapl.us](https://discuss.tlapl.us/)
+   - [Re: [tlaplus] Is there a way print state trace in tlc when running?](https://discuss.tlapl.us/msg03144.html)
+- [reddit.com/r/tlaplus](https://www.reddit.com/r/tlaplus/)
+- [Google Группы / tlaplus](https://groups.google.com/g/tlaplus)
+   - [How to visualize the state graph?](https://groups.google.com/g/tlaplus/c/1j_ljgJpbO0)
+- Stack Overflow
+   - [visualization - TLA+ How to visualize the state graph](https://stackoverflow.com/questions/52055716/tla-how-to-visualize-the-state-graph)
 
 ## Alloy Analyzer
+
+- [**Alloy** is an open source language and analyzer for software modeling. It has been used in a wide range of applications, from finding holes in security mechanisms to designing telephone switching networks.](http://alloytools.org/)
+   - [Здесь авторы Alloy перечисляют способы использования своего инструмента.](https://alloytools.org/citations/case-studies.html)
+- [Internet Archive: alloy.mit.edu/alloy](https://web.archive.org/web/20180128013104/http://alloy.mit.edu/alloy/)
+- [Software Abstractions. Logic, Language, and Analysis](http://alloytools.org/book.html) by *Daniel Jackson*
+- [GitHub](https://github.com/AlloyTools/)
+- ACM
+   - [Communications of the ACM / September 2019 / Alloy: A Language and Tool for Exploring Software Designs](https://cacm.acm.org/magazines/2019/9/238969-alloy/fulltext)
+      - [Vimeo](https://vimeo.com/359114132)
+   - [AlloyMC: Alloy meets model counting](https://dl.acm.org/doi/10.1145/3368089.3417938) *(Proceedings of the 28th ACM Joint Meeting on European Software Engineering Conference and Symposium on the Foundations of Software Engineering)*
+      - YouTube / [ACM SIGSOFT](https://www.youtube.com/@SIGSOFT) / [AlloyMC: Alloy Meets Model Counting (Teaser)](https://www.youtube.com/watch?v=BaWiZhh4TGw)
+- Peter Kriens (one of the five OSGi Fellows)
+   - [GitHub](https://github.com/pkriens)
+   - [Twitter](https://twitter.com/pkriens)
+   - [aQute](https://www.aqute.biz/) / [Articles](https://www.aqute.biz/posts)
+      - [Pragmatic Formal Specifications : Alloy](https://www.aqute.biz/2017/07/15/Alloy.html)
+      - [State Machines and Alloy](https://www.aqute.biz/2018/05/22/State-Machines-And-Alloy.html)
+- Hillel Wayne
+   - [GitHub](https://github.com/hwayne)
+   - [not the official Alloy documentation](https://alloy.readthedocs.io/en/latest/) *Эта документация намного лучше официальной.*
+      - [GitHub](https://github.com/hwayne/alloydocs)
+   - [Blog](https://www.hillelwayne.com/post/)
+      - [Formally Specifying a Package Manager](https://www.hillelwayne.com/post/nix/)
+         - [Хабр / Формальное описание менеджера пакетов](https://habr.com/ru/company/timeweb/blog/688708/)
+      - [Formally Specifying UIs](https://www.hillelwayne.com/post/formally-specifying-uis/)
+         - [Хабр / Применение формальных методов валидации моделей для UI](https://habr.com/ru/post/469379/)
+      - [Why Don't People Use Formal Methods?](https://www.hillelwayne.com/post/why-dont-people-use-formal-methods/)
+         - [Хабр / Почему люди не используют формальные методы?](https://habr.com/ru/post/437296/)
+- Jay Parlar
+   - ["Finding bugs without running or even looking at code"](https://www.youtube.com/watch?v=FvNRlE4E9QQ)
+   - [Alloy for TLA+ users](https://www.youtube.com/watch?v=tZywZc04lJg)
+- Michał Sitko
+   - YouTube / [A beginners guide to Alloy](https://www.youtube.com/playlist?list=PLBogxgC0FgFq8ntU93oe4NHQn3blumTbw)
+   - [Blog](https://msitko.pl/blog/)
+      - [A beginners step by step guide to Alloy](https://msitko.pl/blog/2020/05/24/guide-to-alloy.html)
+         - [Code snippet for Alloy tutorial: Basics](https://gist.github.com/note/66ff8c760e3d15ff658560f1873d5cb4)
+      - [Reasoning about Avro compatibility with Alloy](https://msitko.pl/blog/avro-compatibility-alloy.html)
+         - [Bicycle example initial code](https://gist.github.com/note/e2c79ab44d445faf3fc6f1977e4ce397)
+         - [Initial code for Einstein's Riddle](https://gist.github.com/note/6198d7d3e01fd8220cd683b1f4320d5d)
+- [Alloy, which is “a language for describing structures and a tool for exploring them”](https://avdi.codes/jessitron-avdi-learn-about-alloy/)
+   - [YouTube](https://www.youtube.com/watch?v=jnsT3lLcVF4)
+- YouTube / [CSAChannel IISc](https://www.youtube.com/@csachanneliisc5736) 
+   - [Alloy - A Tool for Relational Modelling - Stanly Samuel](https://www.youtube.com/watch?v=uGXr6k19pmY)
+   - [HANDS-ON: Alloy - A Language and Tool for Relational Modelling | Stanly Samuel](https://www.youtube.com/watch?v=pfqxqFV-_RE&ab_channel=CSAChannelIISc)
+   - [Modeling using Alloy](https://www.youtube.com/watch?v=lDpNiw3uplY)
+- [Alloy and an Adventure With Database Concurrency](https://typeable.io/blog/2021-03-05-alloy.html)
+   - [Хабр / Язык моделирования Alloy и приключения с параллельными запросами к базе данных](https://habr.com/ru/company/typeable/blog/546356/)
+- [Formalizing and Analyzing Feature models in Alloy](https://slideplayer.com/slide/6351419/) by *Jing Sun*

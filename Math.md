@@ -6,13 +6,6 @@
 - [Математические этюды](https://etudes.ru/)
 - [Cymath](https://www.cymath.com/)
 - [Думай как математик. Как решать любые проблемы быстрее и эффективнее](https://alpinabook.ru/catalog/book-dumay-kak-matematik/) (Барбара Оакли) - 288 стр.
-- [Wolfram](https://www.wolfram.com/)
-   - [MathWorld](https://mathworld.wolfram.com/)
-   - [Demonstrations Project](https://demonstrations.wolfram.com/)
-   - [Language](https://www.wolfram.com/language/)
-      - [Wolfram Language Tutorial: Fast Introduction for Programmers](https://www.wolfram.com/language/fast-introduction-for-programmers/en/)
-      - [An Elementary Introduction to the Wolfram Language by Stephen Wolfram](https://www.wolfram.com/language/elementary-introduction/)
-      - [Wolfram Language & System Documentation Center](https://reference.wolfram.com/language/)
 
 # for Programmers
 
@@ -172,10 +165,23 @@
    - [List of optimization software](https://en.wikipedia.org/wiki/List_of_optimization_software)
 - [**Mathematical Optimization and Economic Analysis**](https://link.springer.com/book/10.1007/978-0-387-89552-9) by *Mikulás Luptácik* - 294 pages
 
+## Discrete optimization
+
+- Coursera
+   - [Basic Modeling for Discrete Optimization](https://www.coursera.org/learn/basic-modeling)
+   - [Advanced Modeling for Discrete Optimization](https://www.coursera.org/learn/advanced-modeling)
+   - [Discrete Optimization](https://www.coursera.org/learn/discrete-optimization)
+- [Brilliant Math & Science Wiki / Discrete Optimization Modelling (with MiniZinc)](https://brilliant.org/wiki/discrete-optimization-modelling-with-minizinc/)
+
 ## Combinatorial optimization
 
 - Wikipedia
    - [Combinatorial optimization](https://en.wikipedia.org/wiki/Combinatorial_optimization)
+- [MIT OpenCourseWare / Mathematics / Combinatorial Optimization](https://ocw.mit.edu/courses/18-433-combinatorial-optimization-fall-2003/)
+- [Papers With Code](https://paperswithcode.com/) / [Combinatorial Optimization](https://paperswithcode.com/task/combinatorial-optimization)
+- [Brilliant Math & Science Wiki / Combinatorial Optimization](https://brilliant.org/wiki/combinatorial-optimization/)
+- YouTube
+   - [Solving Combinatorial Optimization Problems with Constraint Programming and OscaR](https://www.youtube.com/watch?v=opXBR00z_QM)
 
 # Game theory
 
@@ -200,7 +206,28 @@
    - [Automated theorem proving](https://en.wikipedia.org/wiki/Automated_theorem_proving)
    - [Category:Automated theorem proving](https://en.wikipedia.org/wiki/Category:Automated_theorem_proving)
 - GitHub
+   - [Z3 Theorem Prover](https://github.com/Z3Prover/)
    - [vprover/vampire: The Vampire Theorem Prover](https://github.com/vprover/vampire)
+- [Communications of the ACM / April 2014 / Formally Verified Mathematics](https://cacm.acm.org/magazines/2014/4/173219-formally-verified-mathematics/abstract)
+   - *one of the most significant advances in mathematical logic around the turn of the 20th century was the realization that ordinary mathematical arguments can be represented in formal axiomatic systems in such a way their correctness can be verified mechanically, at least in principle*
+
+# Software
+
+- IBM
+   - [Optimization Software](https://www.ibm.com/optimization-solver)
+- [Wolfram](https://www.wolfram.com/)
+   - [MathWorld](https://mathworld.wolfram.com/)
+   - [Demonstrations Project](https://demonstrations.wolfram.com/)
+   - [Language](https://www.wolfram.com/language/)
+      - [Wolfram Language Tutorial: Fast Introduction for Programmers](https://www.wolfram.com/language/fast-introduction-for-programmers/en/)
+      - [An Elementary Introduction to the Wolfram Language by Stephen Wolfram](https://www.wolfram.com/language/elementary-introduction/)
+      - [Wolfram Language & System Documentation Center](https://reference.wolfram.com/language/)
+- [MathWorks - Makers of MATLAB and Simulink](https://www.mathworks.com/)
+   - [Documentation](https://www.mathworks.com/help/)
+      - Applications
+         - [Mathematics and Optimization](https://www.mathworks.com/help/overview/mathematics-and-optimization.html)
+            - [Optimization Toolbox](https://www.mathworks.com/help/optim/)
+               - [Solver-Based Optimization Problem Setup](https://www.mathworks.com/help/optim/optimization-problem-setup-solver-based.html?s_tid=CRUX_lftnav)
 
 # Apps
 

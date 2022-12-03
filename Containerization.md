@@ -19,6 +19,8 @@
 - **[OpenShift for Developers. A Guide for Impatient Beginners](https://www.redhat.com/en/openshift-developers-free-ebook-red-hat-openshift)** by *Joshua Wood and Brian Tannous* - 148 pages
 - [**kubectl: CommandLine Kubernetes in a Nutshell. Deploy, manage, and debug container workloads using the Kubernetes CLI**](https://www.packtpub.com/product/kubectl-command-line-kubernetes-in-a-nutshell/9781800561878) by *Rimantas Mocevicius* - 136 pages
 - **[Kubernetes Application Developer. Develop Microservices and Design a Software Solution on the Cloud](https://link.springer.com/book/10.1007/978-1-4842-8032-4)** by *Prateek Khushalani* - 164 pages
+- Хабр
+   - [Kubernetes и моделирование на minizinc](https://habr.com/ru/post/578666/)
 
 # [Oracle](https://www.oracle.com/)
 

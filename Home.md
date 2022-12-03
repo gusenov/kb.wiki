@@ -17,7 +17,7 @@
          - [[Rust|Rust]] ([promising replacement for C and C++, particularly for systems-level programming, infrastructure projects, embedded software development](https://www.zdnet.com/article/programming-languages-its-time-to-stop-using-c-and-c-for-new-projects-says-microsoft-azure-cto/))
    - [[Java|Java]]
       - Groovy
-      - Scala
+      - [[Scala|Scala]]
       - [[Kotlin|Kotlin]] (считается преемником Java)
    - [[C#|C Sharp]]
    - [[Python|Python]]

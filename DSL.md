@@ -2,6 +2,7 @@
 - [MPS: The Domain-Specific Language Creator by JetBrains](https://www.jetbrains.com/mps/)
    - [GitHub](https://github.com/JetBrains/MPS)
 - [Eclipse Modeling Project](https://www.eclipse.org/modeling/)
+- [Embedded Domain Specific Language](http://wiki.c2.com/?EmbeddedDomainSpecificLanguage) *inherits the generic language constructs of its host language - sequencing, conditionals, iteration, functions, etc. - and adds domain-specific primitives that allow programmers to work at a much higher level of abstraction.*
 
 # Wikipedia
 
@@ -39,3 +40,7 @@
                      - [About Domain-Specific Languages](https://docs.microsoft.com/en-us/visualstudio/modeling/about-domain-specific-languages)
                      - [Overview of Domain-Specific Language Tools](https://docs.microsoft.com/en-us/visualstudio/modeling/overview-of-domain-specific-language-tools)
                - [Code Generation and T4 Text Templates](https://docs.microsoft.com/en-us/visualstudio/modeling/code-generation-and-t4-text-templates)
+
+# C++
+
+- [Boost.Proto](https://www.boost.org/doc/libs/release/libs/proto/) *Expression template library and compiler construction toolkit for domain-specific embedded languages.*

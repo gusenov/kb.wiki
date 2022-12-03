@@ -29,7 +29,6 @@
 - [List of JVM languages](https://en.wikipedia.org/wiki/List_of_JVM_languages)
 - [OSGi](https://en.wikipedia.org/wiki/OSGi) *describes a modular system and a service platform for the Java programming language that implements a complete and dynamic component model*
    - [Projects using OSGi](https://en.wikipedia.org/wiki/OSGi#Projects_using_OSGi)
-- [Java Modeling Language - Wikipedia](https://en.wikipedia.org/wiki/Java_Modeling_Language) *is a specification language for Java programs, using Hoare style pre- and postconditions and invariants, that follows the design by contract paradigm.*
 - [FindBugs](https://en.wikipedia.org/wiki/FindBugs) *is an open-source static code analyser which detects possible bugs in Java programs.*
 
 # Serialization
@@ -65,7 +64,25 @@
 - [GitHub](https://github.com/oracle/graal)
 - **[Supercharge Your Applications with GraalVM. Hands-on examples to optimize and extend your code using GraalVM's high performance and polyglot capabilities](https://www.packtpub.com/product/supercharge-your-applications-with-graalvm/9781800564909)** by *A B Vijay Kumar* - 360 pages
 
+# Java Modeling Language (JML)
+
+- [Wikipedia / Java Modeling Language](https://en.wikipedia.org/wiki/Java_Modeling_Language) *is a specification language for Java programs, using Hoare style pre- and postconditions and invariants, that follows the design by contract paradigm.*
+- [The Java Modeling Language (JML)](https://www.cs.ucf.edu/~leavens/JML/index.shtml) (*Gary T. Leavens*)
+   - *behavioral interface specification language that can be used to specify the behavior of Java modules*
+
 # Java Pathfinder (NASA)
 
 - Wikipedia
    - [Java Pathfinder](https://en.wikipedia.org/wiki/Java_Pathfinder) *is a system to verify executable Java bytecode programs.*
+- [O’Reilly / Short Cut / Checking Java Programs](https://www.oreilly.com/library/view/checking-java-programs/9780596510237/)
+   - [Dynamic Checking with NASA's Java PathFinder](https://www.oreilly.com/library/view/checking-java-programs/9780596510237/ar01s06.html)
+- [Google Группы / Java™ Pathfinder](https://groups.google.com/g/java-pathfinder)
+- [GitHub](https://github.com/javapathfinder)
+- YouTube
+   - [Java PathFinder: летим на Марс без багов и дедлоков.](https://www.youtube.com/watch?v=HqcUi5gEjzA) *Александр Филатов*
+- Medium
+   - [Introduction to Java Pathfinder](https://blog.devgenius.io/introduction-to-java-pathfinder-80828b53309a)
+
+# Test
+
+- [pholser/junit-quickcheck: Property-based testing, JUnit-style](https://github.com/pholser/junit-quickcheck)

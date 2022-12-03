@@ -220,6 +220,7 @@
 - [**Developing Turn-Based Multiplayer Games with GameMaker Studio 2 and NodeJS**](https://link.springer.com/book/10.1007/978-1-4842-3861-5#about) by *Yadu Rajiv* - 206 pages
 - [**Multiplayer Game Programming. Architecting Networked Games**](https://www.oreilly.com/library/view/multiplayer-game-programming/9780134034355/) by *Joshua Glazer, Sanjay Madhav* - 386 pages
 - [Amazon GameLift](https://aws.amazon.com/gamelift/) Enhance session-based multiplayer experiences with dedicated cloud servers
+- [PRISM-games](https://www.prismmodelchecker.org/games/) *is an extension of PRISM for the verification of probabilistic systems that can incorporate competitive or collaborative behaviour, modelled as stochastic multi-player games.*
 
 # Security
 

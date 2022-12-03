@@ -6,3 +6,7 @@
 # Books
 
 - **[Simulation with Python. Develop Simulation and Modeling in Natural Sciences, Engineering, and Social Sciences](https://link.springer.com/book/10.1007/978-1-4842-8185-7)** by *Rongpeng Li, Aiichiro Nakano* - 166 pages
+
+# Papers
+
+- [An Analysis of Solver-Based Simulation Tools](https://www.nist.gov/publications/analysis-solver-based-simulation-tools)
