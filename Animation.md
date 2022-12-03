@@ -90,6 +90,11 @@
                - [Windows Animation Tasks](https://learn.microsoft.com/en-us/windows/win32/uianimation/using-windows-animation)
                   - [Create Animation Variables](https://learn.microsoft.com/en-us/windows/win32/uianimation/create-animation-variables)
 
+# [Spine: 2D skeletal animation for games](http://esotericsoftware.com/)
+
+- GitHub
+   - [EsotericSoftware/spine-runtimes: 2D skeletal animation runtimes for Spine.](https://github.com/EsotericSoftware/spine-runtimes)
+
 # [Toon Boom Animation](https://www.toonboom.com/)
 
 - [Toon Boom Learn](https://learn.toonboom.com/)
