@@ -1,3 +1,5 @@
+- [VentureBeat / What is data orchestration? Definition, key stages, automation and best practices](https://venturebeat.com/data-infrastructure/data-orchestration-and-best-practices-everything-you-need-to-know/)
+
 # Wikipedia
 
 - [Category:Data synchronization](https://en.wikipedia.org/wiki/Category:Data_synchronization)
