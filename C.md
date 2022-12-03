@@ -17,3 +17,7 @@
 # Wikipedia
 
 - [C POSIX library](https://en.wikipedia.org/wiki/C_POSIX_library)
+- [Frama-C](https://en.wikipedia.org/wiki/Frama-C) *as a static analyzer, inspects programs without executing them*
+- [MISRA C](https://en.wikipedia.org/wiki/MISRA_C) *is a set of software development guidelines*
+   - There is also a set of guidelines for MISRA C++
+- [ANSI/ISO C Specification Language](https://en.wikipedia.org/wiki/ANSI/ISO_C_Specification_Language) *is a specification language for C programs, using Hoare style pre- and postconditions and invariants, that follows the design by contract paradigm.*

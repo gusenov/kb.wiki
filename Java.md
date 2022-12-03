@@ -27,6 +27,10 @@
 - [Template:Java Virtual Machine](https://en.wikipedia.org/wiki/Template:Java_Virtual_Machine)
 - [List of Java virtual machines](https://en.wikipedia.org/wiki/List_of_Java_virtual_machines)
 - [List of JVM languages](https://en.wikipedia.org/wiki/List_of_JVM_languages)
+- [OSGi](https://en.wikipedia.org/wiki/OSGi) *describes a modular system and a service platform for the Java programming language that implements a complete and dynamic component model*
+   - [Projects using OSGi](https://en.wikipedia.org/wiki/OSGi#Projects_using_OSGi)
+- [Java Modeling Language - Wikipedia](https://en.wikipedia.org/wiki/Java_Modeling_Language) *is a specification language for Java programs, using Hoare style pre- and postconditions and invariants, that follows the design by contract paradigm.*
+- [FindBugs](https://en.wikipedia.org/wiki/FindBugs) *is an open-source static code analyser which detects possible bugs in Java programs.*
 
 # Serialization
 
@@ -60,3 +64,8 @@
    - [Truffle Language Implementation Framework](https://www.graalvm.org/graalvm-as-a-platform/language-implementation-framework/) *The Truffle language implementation framework (Truffle) is an open source library for building tools and programming languages implementations as interpreters for self-modifying Abstract Syntax Trees.*
 - [GitHub](https://github.com/oracle/graal)
 - **[Supercharge Your Applications with GraalVM. Hands-on examples to optimize and extend your code using GraalVM's high performance and polyglot capabilities](https://www.packtpub.com/product/supercharge-your-applications-with-graalvm/9781800564909)** by *A B Vijay Kumar* - 360 pages
+
+# Java Pathfinder (NASA)
+
+- Wikipedia
+   - [Java Pathfinder](https://en.wikipedia.org/wiki/Java_Pathfinder) *is a system to verify executable Java bytecode programs.*

@@ -52,6 +52,7 @@
       - Visual Basic
          - Visual Basic .NET
    - [[Assembly language|Assembly]]
+   - [[Ada|Ada]]
 - [[Парадигмы программирования|Programming paradigms]]
 - [[Знания|Knowledge]]
 - [[Игры|Games]]

@@ -1,10 +1,6 @@
 - [modeling-languages.com](https://modeling-languages.com/)
    - [Text to UML and other "diagrams as code" tools](https://modeling-languages.com/text-uml-tools-complete-list/)
 
-# Books
-
-- **[Modeling Software with Finite State Machines. A Practical Approach](https://www.taylorfrancis.com/books/mono/10.1201/9781420013641/modeling-software-finite-state-machines-ferdinand-wagner)** by *Ferdinand Wagner* - 392 pages
-
 # Entity–relationship model (ER model)
 
 - Информационное моделирование в ERwin
@@ -39,10 +35,6 @@
 - [Object model](https://en.wikipedia.org/wiki/Object_model)
 - [Mathematical model](https://en.wikipedia.org/wiki/Mathematical_model)
 - [Category:Building information modeling](https://en.wikipedia.org/wiki/Category:Building_information_modeling)
-- [Category:Model checking](https://en.wikipedia.org/wiki/Category:Model_checking)
-- [Model checking](https://en.wikipedia.org/wiki/Model_checking)
-- [List of model checking tools](https://en.wikipedia.org/wiki/List_of_model_checking_tools)
-- [Kripke structure (model checking)](https://en.wikipedia.org/wiki/Kripke_structure_(model_checking))
 - [XML Metadata Interchange](https://en.wikipedia.org/wiki/XML_Metadata_Interchange)
 - [Meta-Object Facility](https://en.wikipedia.org/wiki/Meta-Object_Facility)
    - For defining metamodels, MOF plays exactly the role that EBNF plays for defining programming language grammars. MOF is a Domain Specific Language (DSL) used to define metamodels, just as EBNF is a DSL for defining grammars. Similarly to EBNF, MOF could be defined in MOF.
@@ -51,6 +43,9 @@
 - [Z notation](https://en.wikipedia.org/wiki/Z_notation) *is a formal specification language used for describing and modelling computing systems.*
 - [IDEF](https://en.wikipedia.org/wiki/IDEF) *is a family of modeling languages in the field of systems and software engineering.*
    - [для решения задач моделирования сложных систем, позволяют отображать и анализировать модели деятельности широкого спектра сложных систем в различных разрезах](https://ru.wikipedia.org/wiki/IDEF)
+- [Category:Scientific modelling](https://en.wikipedia.org/wiki/Category:Scientific_modelling)
+- [Systems Modeling Language (SysML)](https://en.wikipedia.org/wiki/Systems_Modeling_Language)
+- [Happy path](https://en.wikipedia.org/wiki/Happy_path) *is a default scenario featuring no exceptional or error conditions.*
 
 # Eclipse
 
@@ -62,3 +57,25 @@
 
 - Wikipedia
    - [Category:Enterprise modelling](https://en.wikipedia.org/wiki/Category:Enterprise_modelling)
+
+# Model checking
+
+- Wikipedia
+   - [Model checking](https://en.wikipedia.org/wiki/Model_checking) *is a method for checking whether a finite-state model of a system meets a given specification (also known as correctness).*
+       - [Tools](https://en.wikipedia.org/wiki/Model_checking#Tools)
+   - [Category:Model checking](https://en.wikipedia.org/wiki/Category:Model_checking)
+   - [List of model checking tools](https://en.wikipedia.org/wiki/List_of_model_checking_tools)
+   - [Kripke structure (model checking)](https://en.wikipedia.org/wiki/Kripke_structure_(model_checking)) *represent the behavior of a system.*
+
+## Prism: a probabilistic symbolic model checker
+
+- Wikipedia
+   - [PRISM model checker](https://en.wikipedia.org/wiki/PRISM_model_checker) *is a probabilistic model checker, a formal verification software tool for the modelling and analysis of systems that exhibit probabilistic behaviour.*
+
+## TLA+ model checker by Leslie Lamport
+
+- Wikipedia
+   - [TLA+](https://en.wikipedia.org/wiki/TLA%2B) *used for designing, modelling, documentation, and verification of programs, especially concurrent systems and distributed systems.*
+   - [PlusCal - Wikipedia](https://en.wikipedia.org/wiki/PlusCal) *is better-suited when specifying sequential algorithms.*
+
+## Alloy Analyzer

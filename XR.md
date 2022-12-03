@@ -3,3 +3,4 @@
 # Wikipedia
 
 - [Template:Augmented Reality and Virtual Reality](https://en.wikipedia.org/wiki/Template:Augmented_Reality_and_Virtual_Reality)
+- [Virtual artifact](https://en.wikipedia.org/wiki/Virtual_artifact)

@@ -6,6 +6,7 @@
 # Wikipedia
 
 - [Data integration](https://en.wikipedia.org/wiki/Data_integration)
+- [Information silos](https://en.wikipedia.org/wiki/Information_silo) *occur whenever a data system is incompatible or not integrated with other data systems.*
 
 # Courses
 

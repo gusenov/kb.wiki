@@ -36,6 +36,8 @@
 - [List of types of equilibrium](https://en.wikipedia.org/wiki/List_of_types_of_equilibrium) *the condition of a system in which all competing influences are balanced*
 - [Structured analysis and design technique (SADT)](https://en.wikipedia.org/wiki/Structured_analysis_and_design_technique)
    - [Методология структурного анализа и проектирования, интегрирующая процесс моделирования, управление конфигурацией проекта, использование дополнительных языковых средств и руководство проектом со своим графическим языком](https://ru.wikipedia.org/wiki/SADT)
+- [Orchestration (computing)](https://en.wikipedia.org/wiki/Orchestration_(computing)) *is the automated configuration, coordination, and management of computer systems and software.*
+   - [Оркестровка (ИТ)](https://ru.wikipedia.org/wiki/%D0%9E%D1%80%D0%BA%D0%B5%D1%81%D1%82%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_(%D0%98%D0%A2)) *автоматическое размещение, координация и управление сложными компьютерными системами и службами.*
 
 # Interview
 

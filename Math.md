@@ -118,6 +118,18 @@
 - Ю.В. Прохоров, Л.С. Пономаренко, Лекции по теории вероятностей и математической статистике
 - Гмурман В.Е. Теория вероятностей и математическая статистика
 
+## Statistics
+
+- [Template:Statistics](https://en.wikipedia.org/wiki/Template:Statistics)
+- [Шаблон:Среднее](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%A1%D1%80%D0%B5%D0%B4%D0%BD%D0%B5%D0%B5)
+- [Категория:Средние величины](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%A1%D1%80%D0%B5%D0%B4%D0%BD%D0%B8%D0%B5_%D0%B2%D0%B5%D0%BB%D0%B8%D1%87%D0%B8%D0%BD%D1%8B)
+- [Template:Quantitative forecasting methods](https://en.wikipedia.org/wiki/Template:Quantitative_forecasting_methods)
+- [Moving average](https://en.wikipedia.org/wiki/Moving_average) *is commonly used with time series data to smooth out short-term fluctuations and highlight longer-term trends or cycles.*
+   - [Скользящая средняя](https://ru.wikipedia.org/wiki/%D0%A1%D0%BA%D0%BE%D0%BB%D1%8C%D0%B7%D1%8F%D1%89%D0%B0%D1%8F_%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D1%8F%D1%8F) *обычно используются с данными временных рядов для сглаживания краткосрочных колебаний и выделения основных тенденций или циклов*
+- [Time series](https://en.wikipedia.org/wiki/Time_series)
+   - [Временной ряд](https://ru.wikipedia.org/wiki/%D0%92%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D0%B9_%D1%80%D1%8F%D0%B4)
+- [Категория:Анализ временных рядов](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%90%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7_%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D1%85_%D1%80%D1%8F%D0%B4%D0%BE%D0%B2)
+
 # Queueing theory
 
 - Wikipedia
@@ -155,8 +167,15 @@
 
 # Mathematical optimization
 
-- [List of optimization software](https://en.wikipedia.org/wiki/List_of_optimization_software)
+- Wikipedia
+   - [Template:Mathematical optimization software](https://en.wikipedia.org/wiki/Template:Mathematical_optimization_software)
+   - [List of optimization software](https://en.wikipedia.org/wiki/List_of_optimization_software)
 - [**Mathematical Optimization and Economic Analysis**](https://link.springer.com/book/10.1007/978-0-387-89552-9) by *Mikulás Luptácik* - 294 pages
+
+## Combinatorial optimization
+
+- Wikipedia
+   - [Combinatorial optimization](https://en.wikipedia.org/wiki/Combinatorial_optimization)
 
 # Game theory
 

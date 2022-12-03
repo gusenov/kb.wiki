@@ -40,6 +40,13 @@
    - [Sequential models](https://en.wikipedia.org/wiki/Model_of_computation#Sequential_models)
    - [Functional models](https://en.wikipedia.org/wiki/Model_of_computation#Functional_models)
    - [Concurrent models](https://en.wikipedia.org/wiki/Model_of_computation#Concurrent_models)
+- [Decision tree model](https://en.wikipedia.org/wiki/Decision_tree_model) *is the model of computation in which an algorithm is considered to be basically a decision tree, i.e., a sequence of queries or tests that are done adaptively, so the outcome of the previous tests can influence the test is performed next.*
+- [Turing completeness](https://en.wikipedia.org/wiki/Turing_completeness)
+- [Category:Computability theory](https://en.wikipedia.org/wiki/Category:Computability_theory)
+- [Category:Theory of computation](https://en.wikipedia.org/wiki/Category:Theory_of_computation)
+- [Halting problem](https://en.wikipedia.org/wiki/Halting_problem) *is the problem of determining, from a description of an arbitrary computer program and an input, whether the program will finish running, or continue to run forever.*
+- [Busy beaver game](https://en.wikipedia.org/wiki/Busy_beaver) *aims at finding a terminating program of a given size that produces the most output possible.*
+- [Computational complexity theory](https://en.wikipedia.org/wiki/Computational_complexity_theory) *focuses on classifying computational problems according to their resource usage, and relating these classes to each other.*
 
 # Books
 

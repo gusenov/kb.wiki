@@ -8,6 +8,10 @@
 - [Category:Graph drawing](https://en.wikipedia.org/wiki/Category:Graph_drawing)
 - [Граф-схема алгоритма](https://ru.wikipedia.org/wiki/%D0%93%D1%80%D0%B0%D1%84-%D1%81%D1%85%D0%B5%D0%BC%D0%B0_%D0%B0%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC%D0%B0)
 - [Template:Graph representations](https://en.wikipedia.org/wiki/Template:Graph_representations)
+- [Dependency graph](https://en.wikipedia.org/wiki/Dependency_graph)
+   - [Граф зависимостей](https://ru.wikipedia.org/wiki/%D0%93%D1%80%D0%B0%D1%84_%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B5%D0%B9)
+      - *по графу зависимостей определяется порядок вычислений*
+      - *Циклические зависимости в графе зависимостей приводят к ситуации, в которой нет доступного порядка вычислений, потому что ни один из объектов цикла не может считаться первым. Если циклических зависимостей нет, то мы имеем направленный ациклический граф, и порядок вычислений может быть определен с помощью топологической сортировки.*
 
 # Neo4j
 

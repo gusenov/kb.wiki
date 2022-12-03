@@ -224,6 +224,7 @@
 # Wikipedia
 
 - [Change data capture](https://en.wikipedia.org/wiki/Change_data_capture)
+- [Microsoft Sync Framework](https://en.wikipedia.org/wiki/Microsoft_Sync_Framework) *can be used to synchronize data across multiple data stores*
 
 # Stack Exchange
 

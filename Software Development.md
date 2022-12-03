@@ -24,6 +24,8 @@
    - [Software measurements](https://en.wikipedia.org/wiki/Software_metric#Common_software_measurements)
 - [Software package metrics](https://en.wikipedia.org/wiki/Software_package_metrics)
 - [Category:Formal methods](https://en.wikipedia.org/wiki/Category:Formal_methods) *are mathematical approaches to software and hardware computer-based system development*
+- [N-version programming](https://en.wikipedia.org/wiki/N-version_programming) *is a method or process in software engineering where multiple functionally equivalent programs are independently generated from the same initial specifications.*
+- [Artifact (software development)](https://en.wikipedia.org/wiki/Artifact_(software_development)) *is one of many kinds of tangible by-products produced during the development of software.*
 
 # Agile
 

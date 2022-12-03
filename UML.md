@@ -26,6 +26,8 @@
 - [List of Unified Modeling Language tools](https://en.wikipedia.org/wiki/List_of_Unified_Modeling_Language_tools)
 - [PlantUML](https://en.wikipedia.org/wiki/PlantUML)
 - [Template:UML](https://en.wikipedia.org/wiki/Template:UML)
+- [Artifact (UML)](https://en.wikipedia.org/wiki/Artifact_(UML))
+   - [Артефакт (UML)](https://ru.wikipedia.org/wiki/%D0%90%D1%80%D1%82%D0%B5%D1%84%D0%B0%D0%BA%D1%82_(UML))
 
 # IBM
 

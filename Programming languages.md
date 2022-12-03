@@ -26,6 +26,9 @@
 - [Semantics (computer science)](https://en.wikipedia.org/wiki/Semantics_(computer_science))
    - [Семантика (программирование)](https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%BC%D0%B0%D0%BD%D1%82%D0%B8%D0%BA%D0%B0_(%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5))
       - *может использоваться как для описания языка, определения свойств языка, так и для целей формальной верификации программ*
+- [Operational semantics](https://en.wikipedia.org/wiki/Operational_semantics) *is a category of formal programming language semantics in which certain desired properties of a program, such as correctness, safety or security, are verified by constructing proofs from logical statements about its execution and procedures, rather than by attaching mathematical meanings to its terms (denotational semantics).*
+   - [Structural operational semantics](https://en.wikipedia.org/wiki/Operational_semantics#Structural_operational_semantics)
+      - *The basic idea behind SOS is to define the behavior of a program in terms of the behavior of its parts, thus providing a structural, i.e., syntax-oriented and inductive, view on operational semantics.*
 
 # Books
 

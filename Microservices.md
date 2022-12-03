@@ -13,3 +13,9 @@
 - [freeCodeCamp.org](https://www.freecodecamp.org/)
    - [Microservices and Software System Design Course](https://www.freecodecamp.org/news/microservices-and-software-system-design-course/)
       - [YouTube](https://www.youtube.com/watch?v=hmkF77F9TLw)
+
+# Wikipedia
+
+- [Service choreography](https://en.wikipedia.org/wiki/Service_choreography) *is a form of service composition in which the interaction protocol between several partner services is defined from a global perspective.*
+   - "Dancers dance following a global scenario without a single point of control"
+   - [Хореография (ИТ)](https://ru.wikipedia.org/wiki/%D0%A5%D0%BE%D1%80%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F_(%D0%98%D0%A2)) *в информатике описывает последовательность и условия, при которых происходит обмен данными между двумя или более участниками для достижения какой-то полезной цели.*

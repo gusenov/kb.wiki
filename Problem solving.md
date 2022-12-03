@@ -16,3 +16,5 @@
 
 - [Category:Problem solving](https://en.wikipedia.org/wiki/Category:Problem_solving)
 - [Категория:Решение задач](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%A0%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B7%D0%B0%D0%B4%D0%B0%D1%87)
+- [Category:Mathematical problems](https://en.wikipedia.org/wiki/Category:Mathematical_problems)
+- [Category:Undecidable problems](https://en.wikipedia.org/wiki/Category:Undecidable_problems)

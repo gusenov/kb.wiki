@@ -17,3 +17,4 @@
 - [INI file](https://en.wikipedia.org/wiki/INI_file)
 - [Category:Lists of file formats](https://en.wikipedia.org/wiki/Category:Lists_of_file_formats)
 - [Category:Computer file formats](https://en.wikipedia.org/wiki/Category:Computer_file_formats)
+- [Ceph (software)](https://en.wikipedia.org/wiki/Ceph_(software)) *is an open-source software-defined storage platform that implements object storage on a single distributed computer cluster and provides 3-in-1 interfaces for object-, block- and file-level storage.*

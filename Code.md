@@ -10,6 +10,8 @@
 - [Coding conventions](https://en.wikipedia.org/wiki/Coding_conventions)
    - [List of coding standards](https://en.wikipedia.org/wiki/Coding_conventions#List_of_coding_standards)
 - [List of tools for static code analysis](https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis)
+- [Klocwork](https://en.wikipedia.org/wiki/Klocwork) *is used to identify security, safety and reliability issues in C, C++, C#, Java, JavaScript and Python code.*
+- [Coverity](https://en.wikipedia.org/wiki/Coverity) *is a static code analysis tool for C, C++, C#, Java, JavaScript, PHP, Python, .NET, ASP.NET, Objective-C, Go, JSP, Ruby, Swift, Fortran, Scala, VB.NET, iOS, and Typescript.*
 - [Indentation style](https://en.wikipedia.org/wiki/Indentation_style)
 - [Hungarian notation](https://en.wikipedia.org/wiki/Hungarian_notation)
 
