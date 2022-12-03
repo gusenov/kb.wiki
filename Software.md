@@ -23,6 +23,9 @@
 - [SourceForge](https://sourceforge.net/)
    - [Open Source Software](https://sourceforge.net/directory/)
    - [Business Software](https://sourceforge.net/software/)
+- Spotify
+   - [Open Source Projects](https://spotify.github.io/)
+   - [sources to the great Chromium Embedded Framework that is used by the Spotify Desktop client](https://www.spotify.com/opensource/)
 
 # Wikipedia
 
