@@ -29,6 +29,8 @@
 
 - [**Python Unit Test Automation. Automate, Organize, and Execute Unit Tests in Python**](https://link.springer.com/book/10.1007/978-1-4842-7854-3#about) by *Ashwin Pajankar* - 209 pages
 - [**Python Testing with pytest. Simple, Rapid, Effective, and Scalable**](https://pragprog.com/titles/bopytest2/python-testing-with-pytest-second-edition/) by *Brian Okken* - 272 pages
+- [Hypothesis](https://hypothesis.works/) *is a modern implementation of property based testing*
+   - [documentation](https://hypothesis.readthedocs.io/en/latest/)
 
 # Tkinter (Python's de-facto standard GUI)
 

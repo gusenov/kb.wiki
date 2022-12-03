@@ -1,0 +1,1 @@
+- [rantly-rb/rantly: Ruby Imperative Random Data Generator and Quickcheck](https://github.com/rantly-rb/rantly)

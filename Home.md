@@ -28,7 +28,7 @@
       - [[Octave|Octave]]
    - [[Objective-C|Objective-C]]
       - [[Swift|Swift]] (преемник Objective-C)
-   - Ruby
+   - [[Ruby|Ruby]]
    - [[PHP|PHP]]
    - SQL
       - PL/SQL
@@ -41,7 +41,7 @@
       - [[Racket|Racket]]
    - OCaml
       - F#
-   - Erlang
+   - [[Erlang|Erlang]]
    - Prolog
    - D
    - Perl

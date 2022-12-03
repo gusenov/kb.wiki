@@ -1,3 +1,5 @@
+- [QuickCheck: Automatic testing of Haskell programs](https://hackage.haskell.org/package/QuickCheck)
+
 # Books
 
 - [What I Wish I Knew When Learning Haskell](https://github.com/sdiehl/wiwinwlh)

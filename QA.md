@@ -59,11 +59,26 @@
 
 # Model-Based Testing
 
-- Wikipedia
-   - [Spec Explorer](https://en.wikipedia.org/wiki/Spec_Explorer) *is a Model-Based Testing tool from Microsoft.*
 - [Dharmalingam Ganesan](https://www.slideshare.net/dganesan11)
    - [Slideshare / Model-based Testing using Microsoft’s Spec Explorer Tool: A Case Study](https://www.slideshare.net/dganesan11/spec-explorer-slideshare-31953248) by *Dharma Ganesan*
    - Model-based testing of NASA systems
       - [NASA](https://www.nasa.gov/sites/default/files/03-04_model-based_testing_of_nasa_systems.pdf)
       - [Slideshare](https://www.slideshare.net/dganesan11/ivv-workshop-modelbasedtestingofnasasystems)
-- [Microsoft Learn / Archive / MSDN Magazine / Issues / 2013 / December / Model Based Testing - An Introduction to Model-Based Testing and Spec Explorer](https://learn.microsoft.com/en-us/archive/msdn-magazine/2013/december/model-based-testing-an-introduction-to-model-based-testing-and-spec-explorer)
+- Spec Explorer
+   - [Wikipedia / Spec Explorer](https://en.wikipedia.org/wiki/Spec_Explorer) *is a Model-Based Testing tool from Microsoft.*
+   - [Microsoft Research / Model-based Testing with SpecExplorer](https://www.microsoft.com/en-us/research/project/model-based-testing-with-specexplorer/)
+   - [Microsoft Learn / Archive / MSDN Magazine / Issues / 2013 / December / Model Based Testing - An Introduction to Model-Based Testing and Spec Explorer](https://learn.microsoft.com/en-us/archive/msdn-magazine/2013/december/model-based-testing-an-introduction-to-model-based-testing-and-spec-explorer)
+- YouTube
+   - [MBSE Execution](https://www.youtube.com/@MBSEExecution/) **SysML, UML, UAF modeling practice sharing
+      - [Model-Based Testing Using SysML](https://www.youtube.com/watch?v=bDIa9ooW4nI)
+   - [Agile Testing Alliance](https://www.youtube.com/@AgileTestingAlliance)
+      - [#SeleniumSummit21​ - "Model based testing – A step towards Automation of Everything"](https://www.youtube.com/watch?v=wpFp00Qg4l8) by *Vimmi Walia*
+
+# Property-Based Testing
+
+- [What is Property-Based Testing?](https://www.educative.io/answers/what-is-property-based-testing)
+   - You can use the term **Generative Testing** for Property-Based testing PBT. You don’t provide explicit model inputs with desired outputs, likewise with unit tests. As a substitute, you can characterize properties regarding code and utilize a generative-testing engine (for example, [QuickCheck](https://en.wikipedia.org/wiki/QuickCheck)) to create randomized inputs to guarantee the described properties are accurate.
+- [Increment / In praise of property-based testing](https://increment.com/testing/in-praise-of-property-based-testing/)
+   - *Example-based tests hinge on a single scenario.*
+   - *Property-based tests get to the root of software behavior across multiple parameters.*
+- [TechBeacon / How to make your code bulletproof with property testing](https://techbeacon.com/app-dev-testing/how-make-your-code-bulletproof-property-testing)
