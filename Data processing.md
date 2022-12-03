@@ -1,0 +1,1 @@
+- [Apache Beam](https://beam.apache.org/) *way to do batch and streaming data processing*
