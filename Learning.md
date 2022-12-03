@@ -7,6 +7,7 @@
    - [Профессиональная переподготовка](https://intuit.ru/studies/professional_retraining/)
 - [Coursera](https://ru.coursera.org/)
    - [Learning How to Learn: Powerful mental tools to help you master tough subjects](https://www.coursera.org/learn/learning-how-to-learn)
+   - [vc.ru / «Яндекс» добавил в «Браузер» автоматический переводов курсов с Coursera](https://vc.ru/education/552907-yandeks-dobavil-v-brauzer-avtomaticheskiy-perevodov-kursov-s-coursera)
 - [Khan Academy](https://www.khanacademy.org/)
    - [YouTube / KhanAcademyRussian](https://www.youtube.com/user/KhanAcademyRussian)
 - [Saylor Academy](https://learn.saylor.org/)
