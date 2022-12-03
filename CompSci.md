@@ -1,6 +1,8 @@
 - [Информатика-21. Научно-образовательный проект](https://informatika-21.ru/)
 - [ACM Digital Library](https://dl.acm.org/)
    - [Computing Classification System](https://dl.acm.org/ccs)
+- [Accidentally Turing-Complete](https://beza1e1.tuxen.de/articles/accidentally_turing_complete.html)
+
 - [Matt Might / Blog](https://matt.might.net/articles/)
    - [What every computer science major should know](https://matt.might.net/articles/what-cs-majors-should-know/)
       - [PDF](what-cs-majors-should-know.pdf)

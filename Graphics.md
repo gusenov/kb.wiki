@@ -112,6 +112,10 @@
    - [Physically Based Rendering in Filament](https://google.github.io/filament/Filament.md.html)
 - [Support for animations · Issue #458 · google/filament](https://github.com/google/filament/issues/458)
 
+## Ray Tracing
+
+- [phresnel/metatrace: metatrace is a C++ Compile Time, Whitted Style Ray Tracer, utilizing classic C++98/03 style metaprogramming. All the Ray Tracing is done during compilation.](https://github.com/phresnel/metatrace)
+
 # Q&A
 
 - [Computer Graphics Stack Exchange](https://computergraphics.stackexchange.com/)

@@ -113,7 +113,20 @@
 
 # Templates
 
+- [Boost.MPL](https://www.boost.org/doc/libs/release/libs/mpl/) *is a general-purpose, high-level C++ template metaprogramming framework of compile-time algorithms, sequences and metafunctions.*
 - [**Шаблоны C++. Справочник разработчика**]() by *Вандевурд, Дэвид, Джосаттис, Николаи М., Грегор, Дуглас.* - 848 страниц
+- [Test primality in C++: based on naive set theory, and it uses the C++ template mechanism](https://cs.brown.edu/~jhughes/trivia/prog.html)
+- Dr Dobb's / A Simple and Efficient FFT Implementation in C++
+   - [Part I](https://drdobbs.com/cpp/a-simple-and-efficient-fft-implementatio/199500857)
+   - [Part II](https://www.drdobbs.com/cpp/a-simple-and-efficient-fft-implementatio/199702312)
+- Turing
+   - [C++ template programming: Embedding the lambda-calculus to show Turing-completeness](https://matt.might.net/articles/c++-template-meta-programming-with-lambda-calculus/) by *Matt Might*
+   - [It is **provably** impossible to write a correct C++ parser which will complete compilation with either success or failure because the C++ template system is Turing complete. This means that code generation is based on a turing complete program. Code generation in C++ isn't based on a program description, but an actual turing complete program. As such, it is subject to the halting problem. Therefore, it is unknowable whether a compilation will complete, and unknowable if you are looking at a valid C++ program.](http://cpptruths.blogspot.com/2005/11/c-templates-are-turing-complete.html)
+   - Stack Overflow
+      - [C++ templates Turing-complete?](https://stackoverflow.com/questions/189172/c-templates-turing-complete)
+   - [How to actually build a Turing Machine with templates and constant expressions](http://victorkomarov.blogspot.com/2016/03/compile-time-turing-machine.html)
+      - [GitHub](https://github.com/fnz/CTTM)
+
 
 # Optimization
 
