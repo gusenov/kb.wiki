@@ -61,3 +61,8 @@
 
 - Wikipedia
    - [Spec Explorer](https://en.wikipedia.org/wiki/Spec_Explorer) *is a Model-Based Testing tool from Microsoft.*
+- [Dharmalingam Ganesan](https://www.slideshare.net/dganesan11)
+   - [Slideshare / Model-based Testing using Microsoft’s Spec Explorer Tool: A Case Study](https://www.slideshare.net/dganesan11/spec-explorer-slideshare-31953248) by *Dharma Ganesan*
+   - Model-based testing of NASA systems
+      - [NASA](https://www.nasa.gov/sites/default/files/03-04_model-based_testing_of_nasa_systems.pdf)
+      - [Slideshare](https://www.slideshare.net/dganesan11/ivv-workshop-modelbasedtestingofnasasystems)
