@@ -1,6 +1,7 @@
 - [Информатика-21. Научно-образовательный проект](https://informatika-21.ru/)
 - [ACM Digital Library](https://dl.acm.org/)
    - [Computing Classification System](https://dl.acm.org/ccs)
+- [Computer Systems Fundamentals](https://w3.cs.jmu.edu/kirkpams/OpenCSF/Books/csf/html/)
 - [Accidentally Turing-Complete](https://beza1e1.tuxen.de/articles/accidentally_turing_complete.html)
 
 - [Matt Might / Blog](https://matt.might.net/articles/)
