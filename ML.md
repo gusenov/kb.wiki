@@ -32,6 +32,7 @@
 
 # TensorFlow
 
+- [Neural Nets & Tensor Flow](https://www.aqute.biz/2018/01/17/TensorFlow.html) by *Peter Kriens*
 - [**Beginning Machine Learning in the Browser. Quick-start Guide to Gait Analysis with JavaScript and TensorFlow.js**](https://link.springer.com/book/10.1007/978-1-4842-6843-8#about) by *Nagender Kumar Suryadevara* - 182 pages
 - [**Convolutional Neural Networks with Swift for Tensorflow. Image Recognition and Dataset Categorization**](https://link.springer.com/book/10.1007/978-1-4842-6168-2#about) by *Brett Koonce* - 245 pages
 
