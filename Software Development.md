@@ -38,3 +38,8 @@
 
 - [The **Code-With Customer/Partner Engineering Playbook** by the Microsoft Commercial Software Engineering (CSE) team is a good guide to best engineering practices.](https://microsoft.github.io/code-with-engineering-playbook/)
    - [Engineering best practices](https://learn.microsoft.com/en-us/azure/architecture/serverless-quest/code-with)
+
+# Magazine
+
+- [Increment](https://increment.com/) *is a magazine about how teams build and operate software systems at scale.*
+
