@@ -5,6 +5,7 @@
    - [Quantum computer programming basics](https://www.sciencedaily.com/releases/2022/06/220614184103.htm)
    - [ACM Transactions on Quantum Computing / Quantum Algorithm Implementations for Beginners](https://dl.acm.org/doi/10.1145/3517340)
    - [Руководство в формате PDF на английском языке](https://dl.acm.org/doi/pdf/10.1145/3517340)
+- [Quantum Country](https://quantum.country/) by *[Michael Nielsen](https://michaelnielsen.org/)*
 
 # Books
 
