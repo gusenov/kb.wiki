@@ -15,6 +15,10 @@
 - [Indentation style](https://en.wikipedia.org/wiki/Indentation_style)
 - [Hungarian notation](https://en.wikipedia.org/wiki/Hungarian_notation)
 
+# Static code analysis
+
+- [Klocwork](https://www.perforce.com/products/klocwork) *static code analysis and SAST tool for C, C++, C#, Java, JavaScript, Python, and Kotlin identifies software security, quality, and reliability issues helping to enforce compliance with standards.*
+
 # Books
 
 - **Write Great Code** by *Randall Hyde*

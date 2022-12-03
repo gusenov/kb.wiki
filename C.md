@@ -21,3 +21,8 @@
 - [MISRA C](https://en.wikipedia.org/wiki/MISRA_C) *is a set of software development guidelines*
    - There is also a set of guidelines for MISRA C++
 - [ANSI/ISO C Specification Language](https://en.wikipedia.org/wiki/ANSI/ISO_C_Specification_Language) *is a specification language for C programs, using Hoare style pre- and postconditions and invariants, that follows the design by contract paradigm.*
+
+# Tools
+
+- [Krakatoa and Jessie: verification tools for Java and C programs](http://krakatoa.lri.fr/)
+- [**Astrée** is a static program analyzer aiming at proving the absence of Run Time Errors (RTE) in programs written in the C programming language.](https://www.astree.ens.fr/)
