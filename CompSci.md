@@ -4,10 +4,12 @@
 - [Computer Systems Fundamentals](https://w3.cs.jmu.edu/kirkpams/OpenCSF/Books/csf/html/)
 - [Accidentally Turing-Complete](https://beza1e1.tuxen.de/articles/accidentally_turing_complete.html)
 
+# Blogs
+
 - [Matt Might / Blog](https://matt.might.net/articles/)
    - [What every computer science major should know](https://matt.might.net/articles/what-cs-majors-should-know/)
       - [PDF](what-cs-majors-should-know.pdf)
-- [Computer Systems Fundamentals](https://w3.cs.jmu.edu/kirkpams/OpenCSF/Books/csf/html/)
+- [Adrian Colyer’s (voted one of the top 100 young innovators in the world in 2004 by MIT Technology Review) morning paper](https://blog.acolyer.org/)
 
 # Float
 
