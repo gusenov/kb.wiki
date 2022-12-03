@@ -14,3 +14,11 @@
 
 - [STG, an automatic test generation tool for reactive systems](https://web.archive.org/web/20191228221211/http://www.irisa.fr:80/prive/ployette/stg-doc/stg-web.html)
 
+# The Streamulus library, from Irit Katiel
+
+- [Twitter](https://twitter.com/streamulus)
+- [Blogger](http://streamulus.blogspot.com/)
+   - ["Spreadsheet programming" in C++](http://streamulus.blogspot.com/2012/08/spreadsheet-programming-in-c.html)
+- [GitHub](https://github.com/iritkatriel)
+   - [streamulus: A C++ DSEL for real-time event stream processing](https://github.com/iritkatriel/streamulus)
+   - [spreadsheet: c++ library for reactive programming. Based on streamulus.](https://github.com/iritkatriel/spreadsheet)
