@@ -90,3 +90,7 @@
 | EWD854, EWD1036 | [Dijkstra on analogies and anthropomorphism](http://lambda-the-ultimate.org/node/264) |
 | EWD936 | [On anthropomorphism in science](https://www.cs.utexas.edu/users/EWD/transcriptions/EWD09xx/EWD936.html) |
 | EWD1036 | [Почему нужно изгнать антропоморфную метафору из информатики](https://www.beroal.in.ua/article/dijkstra/ewd1036.html) |
+
+# Twitter
+
+- [@CompSciFact](https://twitter.com/CompSciFact)
