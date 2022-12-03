@@ -1,6 +1,7 @@
 - [Programiz / Learn DS & Algorithms](https://www.programiz.com/dsa)
 - [Big-O Cheat Sheet](https://www.bigocheatsheet.com/)
 - [Хендбуки Академии Яндекса / Основы алгоритмов](https://academy.yandex.ru/handbook/algorithms)
+- [A **certifying algorithm** is an algorithm that produces, with each output, a certiﬁcate or witness (easy-to-verify proof) that the particular output has not been compromised by a bug.](https://www.cs.colostate.edu/~rmm/cert11.pdf) by *McConnell, R.M. and Mehlhorn, K. and Naher, S. and Schweitzer, P.*
 
 # Wikipedia
 
