@@ -66,3 +66,4 @@
    - Model-based testing of NASA systems
       - [NASA](https://www.nasa.gov/sites/default/files/03-04_model-based_testing_of_nasa_systems.pdf)
       - [Slideshare](https://www.slideshare.net/dganesan11/ivv-workshop-modelbasedtestingofnasasystems)
+- [Microsoft Learn / Archive / MSDN Magazine / Issues / 2013 / December / Model Based Testing - An Introduction to Model-Based Testing and Spec Explorer](https://learn.microsoft.com/en-us/archive/msdn-magazine/2013/december/model-based-testing-an-introduction-to-model-based-testing-and-spec-explorer)
