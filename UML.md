@@ -20,6 +20,11 @@
 - [Введение в UML 2.0](http://bourabai.ru/dbt/uml/index.htm)
    - [UML. Руководство пользователя (Буч Г., Якобсон А., Рамбо Дж.)](http://bourabai.ru/dbt/uml/content.htm)
 
+# UML-RSDS
+
+- [UML-RSDS: A tool to support agile model-based development using UML](https://modeling-languages.com/uml-rsds-agile-model-based-development-uml/)
+- **[Agile Model-Based Development Using UML-RSDS](https://www.routledge.com/Agile-Model-Based-Development-Using-UML-RSDS/Lano/p/book/9780367782856)** by *Kevin Lano* - 385 pages
+
 # Wikipedia
 
 - [UML tool](https://en.wikipedia.org/wiki/UML_tool)
