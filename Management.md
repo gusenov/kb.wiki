@@ -7,3 +7,12 @@
 - [Категория:Управление в информационных технологиях](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%A3%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B2_%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D1%85_%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F%D1%85)
 - [Project management triangle](https://en.wikipedia.org/wiki/Project_management_triangle) *is a model of the constraints of project management.*
    - "Good, fast, cheap. Choose two." as stated in the Common Law of Business Balance (often expressed as "You get what you pay for.") which is attributed to John Ruskin but without any evidence and similar statements are often used to encapsulate the triangle's constraints concisely.
+
+# Books
+
+- **[AI and the Project Manager. How the Rise of Artificial Intelligence Will Change Your World](https://www.routledge.com/AI-and-the-Project-Manager-How-the-Rise-of-Artificial-Intelligence-Will/Taylor/p/book/9781032006574)** by *Peter Taylor* - 158 pages
+- **An Introduction to Management Science. Quantitative Approaches to Decision Making](https://www.cengage.uk/c/an-introduction-to-management-science-16e-camm-cochran-fry-ohlmann-anderson-sweeney-williams/9780357715468/)** by *Anderson, Sweeney, Williams, Camm, Cochran, Fry, Ohlmann*
+
+# Stack Exchange
+
+- [Project Management Stack Exchange](https://pm.stackexchange.com/)
