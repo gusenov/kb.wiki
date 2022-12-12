@@ -33,6 +33,7 @@
     - [Google Drive](https://developers.google.com/drive/)
   - [Analytics Academy](https://analytics.google.com/analytics/academy/)
   - [Google Play Academy](https://playacademy.exceedlms.com)
+  - [Google Research](https://research.google/)
 - Yandex
   - [Технологии Яндекса](https://yandex.ru/dev/)
   - [Академия Яндекса](https://academy.yandex.ru/)
