@@ -303,6 +303,13 @@
 
 # Interview Questions
 
+- [Antonio Gulli](https://www.amazon.com/Antonio-Gulli/e/B00IVUHQX0/) (Eng Director for the Office of the CTO)
+   - **[A Collection of Design Pattern Interview Questions Solved in C++](https://www.amazon.com/gp/product/B00KIEEZHM/)**
+   - **[A Collection of Dynamic Programming Interview Questions Solved in C++](https://www.amazon.com/gp/product/B00KIEESUQ/)**
+   - **[A Collection of Bit Programming Interview Questions solved in C++](https://www.amazon.com/gp/product/B00KIIDPUG/)**
+   - **[A Collection of Graph Programming Interview Questions Solved in C++ (Volume 2)](https://www.amazon.com/gp/product/B00VLP1BUQ/)**
+   - **[A collection of Tree Programming Interview Questions Solved in C++ (Volume 5)](https://www.amazon.com/gp/product/B00X8ADZ2Y/)**
+   - **[Special Edition Programming Interview Questions Solved in C++: Tree, Graph, Bit, Dynamic Programming, and Design Patterns (Special Collections on Programming)](https://www.amazon.com/gp/product/1519327544/)**
 - [Logicmojo](https://logicmojo.com/)
    - [Top 100 C++ Interview Questions](https://logicmojo.com/cpp-interview-question)
 - [Старые вопросы на экзамен по C++](http://neerc.ifmo.ru/wiki/index.php?title=Старые_вопросы_на_экзамен_по_C%2B%2B)
