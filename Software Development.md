@@ -29,6 +29,8 @@
 
 # Agile
 
+- **[Agile Management for Software Engineering. Applying the Theory of Constraints for Business Results](https://www.oreilly.com/library/view/agile-management-for/0131424602/)** by *David J. Anderson* - 352 pages
+
 ## Extreme Programming (XP)
 
 - [wiki.c2.com/?SystemMetaphor](https://wiki.c2.com/?SystemMetaphor)
