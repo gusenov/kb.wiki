@@ -3,6 +3,10 @@
    - Программы
       - [Инженерия программного обеспечения](https://intuit.ru/studies/higher_education/3406/info)
 
+# Books
+
+- **[Pro Freeware and Open Source Solutions for Business. Money-Saving Options for Small Enterprises](https://link.springer.com/book/10.1007/978-1-4842-1130-4)** by *Phillip Whitt* - 249 pages
+
 # License
 
 - [choosealicense.com](https://choosealicense.com/)
