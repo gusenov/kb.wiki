@@ -14,3 +14,4 @@
 - [Template:Strings](https://en.wikipedia.org/wiki/Template:Strings)
 - [Opaque data type](https://en.wikipedia.org/wiki/Opaque_data_type)
 - [Dynamization](https://en.wikipedia.org/wiki/Dynamization)
+- [Bloom filter](https://en.wikipedia.org/wiki/Bloom_filter) *is a space-efficient probabilistic data structure, that is used to test whether an element is a member of a set.*

@@ -35,6 +35,7 @@
 - [Fraps](https://en.wikipedia.org/wiki/Fraps)
 - [Шаблон:ATI](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:ATI)
 - [Template:3D software](https://en.wikipedia.org/wiki/Template:3D_software)
+   - [Шаблон:Программное обеспечение для трёхмерной графики и анимации](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%BD%D0%BE%D0%B5_%D0%BE%D0%B1%D0%B5%D1%81%D0%BF%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B4%D0%BB%D1%8F_%D1%82%D1%80%D1%91%D1%85%D0%BC%D0%B5%D1%80%D0%BD%D0%BE%D0%B9_%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA%D0%B8_%D0%B8_%D0%B0%D0%BD%D0%B8%D0%BC%D0%B0%D1%86%D0%B8%D0%B8)
 - [Template:Vector graphics markup languages](https://en.wikipedia.org/wiki/Template:Vector_graphics_markup_languages)
 - [Template:Image processing software](https://en.wikipedia.org/wiki/Template:Image_processing_software)
 - [Visual computing](https://en.wikipedia.org/wiki/Visual_computing) is a generic term for all computer science disciplines dealing with images and 3D models, such as computer graphics, image processing, visualization, computer vision, virtual and augmented reality and video processing.

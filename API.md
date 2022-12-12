@@ -24,6 +24,7 @@
 # Wikipedia
 
 - [OpenAPI Specification](https://en.wikipedia.org/wiki/OpenAPI_Specification)
+   - [OpenAPI (спецификация)](https://ru.wikipedia.org/wiki/OpenAPI_(%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F))
 - [RAML (software)](https://en.wikipedia.org/wiki/RAML_(software))
 - [Web Services Description Language](https://en.wikipedia.org/wiki/Web_Services_Description_Language)
 - [Interface description language](https://en.wikipedia.org/wiki/Interface_description_language)

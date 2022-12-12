@@ -12,6 +12,7 @@
 
 # Wikipedia
 
+- [All models are wrong](https://en.wikipedia.org/wiki/All_models_are_wrong)
 - [Category:Modeling languages](https://en.wikipedia.org/wiki/Category:Modeling_languages)
 - [Category:Software modeling language](https://en.wikipedia.org/wiki/Category:Software_modeling_language)
 - [Model-driven engineering](https://en.wikipedia.org/wiki/Model-driven_engineering)
@@ -46,6 +47,10 @@
 - [Category:Scientific modelling](https://en.wikipedia.org/wiki/Category:Scientific_modelling)
 - [Systems Modeling Language (SysML)](https://en.wikipedia.org/wiki/Systems_Modeling_Language)
 - [Happy path](https://en.wikipedia.org/wiki/Happy_path) *is a default scenario featuring no exceptional or error conditions.*
+- [Conceptual model](https://en.wikipedia.org/wiki/Conceptual_model)
+- [Blockmodel](https://en.wikipedia.org/wiki/Blockmodel)
+- [Statistical model](https://en.wikipedia.org/wiki/Statistical_model)
+- [Generative model](https://en.wikipedia.org/wiki/Generative_model)
 
 # Eclipse
 

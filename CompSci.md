@@ -45,6 +45,8 @@
    - [Sequential models](https://en.wikipedia.org/wiki/Model_of_computation#Sequential_models)
    - [Functional models](https://en.wikipedia.org/wiki/Model_of_computation#Functional_models)
    - [Concurrent models](https://en.wikipedia.org/wiki/Model_of_computation#Concurrent_models)
+- [Category:Models of computation](https://en.wikipedia.org/wiki/Category:Models_of_computation)
+- [Computational model](https://en.wikipedia.org/wiki/Computational_model)
 - [Decision tree model](https://en.wikipedia.org/wiki/Decision_tree_model) *is the model of computation in which an algorithm is considered to be basically a decision tree, i.e., a sequence of queries or tests that are done adaptively, so the outcome of the previous tests can influence the test is performed next.*
 - [Turing completeness](https://en.wikipedia.org/wiki/Turing_completeness)
 - [Category:Computability theory](https://en.wikipedia.org/wiki/Category:Computability_theory)
