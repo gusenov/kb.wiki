@@ -48,10 +48,18 @@
 
 - [Разработчикам](https://vk.com/dev/)
 - [Instagram Developer Documentation](https://www.instagram.com/developer/)
-- [Twitter Developer Platform | Use Cases, Tutorials, & Documentation](https://developer.twitter.com/en)
 - [Badoo Tech](https://tech.badoo.com/ru/)
 - [Telegram APIs](https://core.telegram.org/)
 - [LinkedIn / Developers](https://www.linkedin.com/developers/)
+
+## [Twitter](https://twitter.com/)
+
+- [Twitter Developer Platform | Use Cases, Tutorials, & Documentation](https://developer.twitter.com/en)
+- [Blog](https://blog.twitter.com/)
+   - [Engineering](https://blog.twitter.com/engineering/en_us)
+      - [Insights](https://blog.twitter.com/engineering/en_us/topics/insights) *Learn about our engineering process, experiments, and discoveries.*
+      - [Infrastructure](https://blog.twitter.com/engineering/en_us/topics/infrastructure) *Scaling the Twitter ecosystem.*
+      - [Open source](https://blog.twitter.com/engineering/en_us/topics/open-source) *Working with and contributing to the open source community.*
 
 # Code
 
