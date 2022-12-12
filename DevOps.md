@@ -2,6 +2,8 @@
 
 # Books
 
+- **[Model-Driven DevOps. Increasing agility and security in your physical network through DevOps](https://www.oreilly.com/library/view/model-driven-devops-increasing/9780137644711/)** by *Steven Carter and Jason King with Josh Lothian and Mike Younkers* - 192 pages
+   - [GitHub](https://github.com/model-driven-devops/mdd)
 - **[DevOps for the Desperate. A Hands-On Survival Guide](https://nostarch.com/devops-desperate)** by *Bradley Smith* - 176 p.
 - **[DevOps in Python. Infrastructure as Python](https://www.oreilly.com/library/view/devops-in-python/9781484244333/)** by *Moshe Zadka* - 185 pages
 - **[Consul: Up and Running. Service Mesh for Any Runtime or Cloud](https://www.oreilly.com/library/view/consul-up-and/9781098106133/)** by *Luke Kysow* - 260 pages

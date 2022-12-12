@@ -83,7 +83,7 @@
 - Wikipedia
    - [PRISM model checker](https://en.wikipedia.org/wiki/PRISM_model_checker) *is a probabilistic model checker, a formal verification software tool for the modelling and analysis of systems that exhibit probabilistic behaviour.*
 
-## TLA+ model checker by Leslie Lamport
+## TLA+ model checker by Leslie Lamport (winner of the 2013 Turing Award and the inventor of Paxos and LaTeX)
 
 - Wikipedia
    - [TLA+](https://en.wikipedia.org/wiki/TLA%2B) *used for designing, modelling, documentation, and verification of programs, especially concurrent systems and distributed systems.*
