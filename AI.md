@@ -17,11 +17,23 @@
 - [stability.ai](https://stability.ai/)
    - [Wikipedia](https://en.wikipedia.org/wiki/Stable_Diffusion)
    - [CompVis/stable-diffusion: A latent text-to-image diffusion model](https://github.com/CompVis/stable-diffusion)
+   - [Тинькофф Журнал](https://journal.tinkoff.ru/) / [Stable diffusion: как пользоваться нейросетью и что можно генерировать, примеры запросов](https://journal.tinkoff.ru/stable-diffusion/)
+   - Lensa
+      - TechCrunch / [Lensa AI, the app making ‘magic avatars,’ raises red flags for artists](https://techcrunch.com/2022/12/05/lensa-ai-app-store-magic-avatars-artists/)
+      - [Тинькофф Журнал](https://journal.tinkoff.ru/) / [Фоторедактор Lensa: как скачать и сделать аватарку в разных стилях](https://journal.tinkoff.ru/lensa-avatars/)
 - [Midjourney](https://www.midjourney.com/home/)
    - [Wikipedia](https://en.wikipedia.org/wiki/Midjourney)
+   - [Тинькофф Журнал](https://journal.tinkoff.ru/) / [Как обработать фото в Midjourney и сделать аватарку в любом стиле](https://journal.tinkoff.ru/midjourney-avatars/)
 - [DALL·E: Creating Images from Text](https://openai.com/blog/dall-e/)
    - [Wikipedia](https://en.wikipedia.org/wiki/DALL-E)
    - [Twitter / @weirddalle](https://twitter.com/weirddalle)
+- Different Dimension Me от Tencent (QQ)
+   -  [Тинькофф Журнал](https://journal.tinkoff.ru/) / [Нейросеть рисует аниме по фото: как сделать аватарку в Different Dimension Me](https://journal.tinkoff.ru/anime-avatars/)
+
+# Chat
+
+- [ChatGPT](https://chat.openai.com/)
+   - [Тинькофф Журнал](https://journal.tinkoff.ru/) / [Чат-бот ChatGPT: как пользоваться текстовой нейросетью от OpenAI и что она умеет](https://journal.tinkoff.ru/chatgpt/)
 
 # Conferences
 
