@@ -10,3 +10,11 @@
 # Papers
 
 - [An Analysis of Solver-Based Simulation Tools](https://www.nist.gov/publications/analysis-solver-based-simulation-tools)
+
+# NVIDIA
+
+- [NVIDIA Omniverse](https://www.nvidia.com/en-us/omniverse/) *is an extensible platform for virtual collaboration and real-time, physically accurate simulation.*
+   - [Documentation](https://docs.omniverse.nvidia.com/)
+      - [Extensions](https://docs.omniverse.nvidia.com/prod_extensions/prod_extensions/overview.html) *Extended capabilities for Omniverse Apps.*
+         - ANIMATION EXTENSIONS
+            - [Animation](https://docs.omniverse.nvidia.com/prod_extensions/prod_extensions/ext_animation.html)
