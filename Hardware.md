@@ -20,6 +20,12 @@
 # Wikipedia
 
 - [Template:Processor technologies](https://en.wikipedia.org/wiki/Template:Processor_technologies)
+   - [Шаблон:Технологии CPU](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%A2%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B8_CPU)
+- [Template:Computer processor power management technologies](https://en.wikipedia.org/wiki/Template:Computer_processor_power_management_technologies)
+- [Dynamic frequency scaling](https://en.wikipedia.org/wiki/Dynamic_frequency_scaling)
+   - [Дросселирование тактов](https://ru.wikipedia.org/wiki/%D0%94%D1%80%D0%BE%D1%81%D1%81%D0%B5%D0%BB%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_%D1%82%D0%B0%D0%BA%D1%82%D0%BE%D0%B2)
+- [Overclocking](https://en.wikipedia.org/wiki/Overclocking)
+- [Underclocking](https://en.wikipedia.org/wiki/Underclocking)
 - [List of HDL (hardware description languages) simulators](https://en.wikipedia.org/wiki/List_of_HDL_simulators)
 - [Multiplexer](https://en.wikipedia.org/wiki/Multiplexer)
 - [Template:Programmable logic](https://en.wikipedia.org/wiki/Template:Programmable_logic)

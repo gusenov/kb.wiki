@@ -48,6 +48,9 @@
 - [Category:Free software testing tools](https://en.wikipedia.org/wiki/Category:Free_software_testing_tools)
 - [High integrity software](https://en.wikipedia.org/wiki/High_integrity_software) *is software whose failure may cause serious damage*
 - [QuickCheck](https://en.wikipedia.org/wiki/QuickCheck) *is a software library, specifically a combinator library, originally written in the programming language Haskell, designed to assist in software testing by generating test cases for test suites – an approach known as property testing.*
+- [Given-When-Then](https://en.wikipedia.org/wiki/Given-When-Then) *is a semi-structured way to write down test cases.*
+- [Acceptance testing](https://en.wikipedia.org/wiki/Acceptance_testing) *is a test conducted to determine if the requirements of a specification or contract are met.*
+- [Acceptance test-driven development](https://en.wikipedia.org/wiki/Acceptance_test-driven_development) *is a development methodology based on communication between the business customers, the developers, and the testers.*
 
 # Test Doubles
 
