@@ -21,6 +21,7 @@
 - Amazon
    - [Amazon Developer Services](https://developer.amazon.com/)
    - [AWS Documentation](https://docs.aws.amazon.com/index.html)
+   - [Amazon Science](https://www.amazon.science/) *get a deep dive on innovation and invention at Amazon*
 - [Cloudflare Developers](https://developers.cloudflare.com/)
 
 # Search
