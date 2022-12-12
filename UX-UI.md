@@ -4,6 +4,7 @@
 
 # Books
 
+- **[Languages for Developing User Interfaces](https://www.routledge.com/Languages-for-Developing-User-Interfaces/Myers/p/book/9780367450403)** edited by *Brad A. Myers* - 480 pages
 - [**User-Driven Applications for Research and Science. Building Programs for Fields with Open Scenarios and Unpredictable User Actions**](https://link.springer.com/book/10.1007/978-1-4842-6488-1#about) by *Sergey Andreyev* - 527 pages
 
 # Figma
