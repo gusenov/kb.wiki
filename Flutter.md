@@ -1,4 +1,5 @@
 # Books
 
+- **[Taking Flutter to the Web. Learn how to build cross-platform UIs for web and mobile platforms using Flutter for Web](https://www.packtpub.com/product/taking-flutter-to-the-web/9781801817714)** by *Damodar Lohani* - 206 pages
 - **[Managing State in Flutter Pragmatically. Discover how to adopt the best state management approach for scaling your Flutter app](https://www.packtpub.com/product/managing-state-in-flutter-pragmatically/9781801070775)** by *Waleed Arshad* - 246 pages
 - **[Cross-Platform UIs with Flutter. Unlock the ability to create native multiplatform UIs using a single code base with Flutter 3](https://www.packtpub.com/product/cross-platform-uis-with-flutter/9781801810494)** by *Ryan Edge Alberto Miola* - 260 pages
