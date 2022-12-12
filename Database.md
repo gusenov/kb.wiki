@@ -33,3 +33,30 @@
 
 - Wikipedia
    - [Amazon Aurora](https://en.wikipedia.org/wiki/Amazon_Aurora)
+
+# Courses
+
+- [California State University, Long Beach](https://www.csulb.edu/)
+   - Department of Computer Engineering and Computer Science
+      - [Database Design with UML and SQL](https://web.csulb.edu/colleges/coe/cecs/dbdesign/)
+         - SQL technique
+            - [Views & indexes](https://web.csulb.edu/colleges/coe/cecs/dbdesign/dbdesign.php?page=sql/views.php)
+               - *An index is a data structure that the database uses to find records within a table more quickly. Indexes are built on one or more columns of a table; each index maintains a list of values within that field that are sorted in ascending or descending order. Rather than sorting records on the field or fields during query execution, the system can simply access the rows in order of the index.*
+               - *Queries versus insertion/update: It might seem as if you should create an index on every column or group of columns that will ever by used in an ORDER BY clause (for example: lastName, firstName). However, each index will have to be updated every time that a row is inserted or a value in that column is updated. Although index structures such as B or B+ trees allow this to happen very quickly, there still might be circumstances where too many indexes would detract from overall system performance.*
+- [Northeastern University - A University Like No Other](https://www.northeastern.edu/)
+   - [Khoury College of Computer Sciences](https://www.khoury.northeastern.edu/)
+      - [Courses](https://course.ccs.neu.edu/)
+         - CS3200 | Database Design
+            - Spring 2018
+               - [Section 3](https://course.ccs.neu.edu/cs3200sp18s3/)
+                  - [Applications of Indexing](https://course.ccs.neu.edu/cs3200sp18s3/ssl/lectures/lecture_16_inverted.pdf)
+                     - *Indexing*
+                        - *Backbone of search engines, databases, graphics/game engines, simulation software, …*
+
+# Oracle
+
+## Books
+
+- [Oracle Essentials: Oracle9i, Oracle8i and Oracle8](https://www.oreilly.com/library/view/oracle-essentials-oracle9i/0596001797/)
+   - [Data Structures](https://www.oreilly.com/library/view/oracle-essentials-oracle9i/0596001797/ch04.html)
+      - [Basic Data Structures](https://www.oreilly.com/library/view/oracle-essentials-oracle9i/0596001797/ch04s02.html)

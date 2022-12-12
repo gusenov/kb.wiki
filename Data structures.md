@@ -1,4 +1,5 @@
 - [Simplilearn / Data Structure Tutorial](https://www.simplilearn.com/tutorials/data-structure-tutorial)
+- [Quora / Which is the most amazing data structure?](https://www.quora.com/Which-is-the-most-amazing-data-structure)
 
 # Wikipedia
 
@@ -15,3 +16,10 @@
 - [Opaque data type](https://en.wikipedia.org/wiki/Opaque_data_type)
 - [Dynamization](https://en.wikipedia.org/wiki/Dynamization)
 - [Bloom filter](https://en.wikipedia.org/wiki/Bloom_filter) *is a space-efficient probabilistic data structure, that is used to test whether an element is a member of a set.*
+
+# Python
+
+- [Python.org](https://www.python.org/)
+   - [Documentation](https://docs.python.org/)
+      - [The Python Tutorial](https://docs.python.org/tutorial/)
+         - [Data Structures](https://docs.python.org/tutorial/datastructures.html)
