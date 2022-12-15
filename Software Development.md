@@ -5,6 +5,7 @@
 
 - [**Делай как в Google. Разработка программного обеспечения**](https://www.piter.com/product_by_id/248219750) by *Титус Винтерс, Том Маншрек, Хайрам Райт*
 - [**Software Development Pearls. Lessons from Fifty Years of Software Experience**](https://www.oreilly.com/library/view/software-development-pearls/9780137487806/) by *Karl Wiegers* - 336 pages
+- **[Lean Software Systems Engineering for Developers. Managing Requirements, Complexity, Teams, and Change Like a Champ](https://link.springer.com/book/10.1007/978-1-4842-6933-6)** by *Doug Durham, Chad Michel* - 197 pages
 
 # Wikipedia
 
