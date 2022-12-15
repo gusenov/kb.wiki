@@ -62,6 +62,13 @@
 - [**Computer Science Illuminated**](https://www.jblearning.com/catalog/productdetails/9781284155617) by *Nell Dale, PhD; John Lewis, PhD* - 745 pages
 - [Читаем Тьюринга (Чарлз Петцольд)](https://dmkpress.com/catalog/computer/software_development/978-5-97060-010-8/)
    - [рецензия на книгу](http://samag.ru/uart/more/217)
+- **[The Art of Modelling Computational Systems. A Journey from Logic and Concurrency to Security and Privacy](https://link.springer.com/book/10.1007/978-3-030-31175-9)** by *Mário S. Alvim, Kostas Chatzikokolakis, Carlos Olarte, Frank Valencia (Eds.)* - 461 pages
+   - Concurrency
+   - Logic and Constraint Programming
+   - Security and Privacy
+      - Approximate Model Counting, Sparse XOR Constraints and Minimum Distance
+         - *#SAT (aka model-counting) is the problem of counting the number of satisfying assignments of a given Boolean formula and is a #P-complete problem. Indeed, every NP Turing machine can be encoded as a formula whose satisfying assignments correspond to the accepting paths of the machine.*
+   - Models and Puzzles
 
 # YouTube
 
