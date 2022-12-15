@@ -215,6 +215,18 @@
 - [Communications of the ACM / April 2014 / Formally Verified Mathematics](https://cacm.acm.org/magazines/2014/4/173219-formally-verified-mathematics/abstract)
    - *one of the most significant advances in mathematical logic around the turn of the 20th century was the realization that ordinary mathematical arguments can be represented in formal axiomatic systems in such a way their correctness can be verified mechanically, at least in principle*
 
+# Numerical analysis
+
+## Rigorous computation
+
+- Wikipedia
+   - [Validated numerics, or rigorous computation, verified computation, reliable computation, numerical verification](https://en.wikipedia.org/wiki/Validated_numerics) *is numerics including mathematically strict error (rounding error, truncation error, discretization error) evaluation, and it is one field of numerical analysis.*
+   - [Interval arithmetic](https://en.wikipedia.org/wiki/Interval_arithmetic)
+      - [Интервальная арифметика](https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B2%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%B0%D1%80%D0%B8%D1%84%D0%BC%D0%B5%D1%82%D0%B8%D0%BA%D0%B0)
+- [Boost Interval Arithmetic Library](https://www.boost.org/doc/libs/release/libs/numeric/interval/doc/interval.htm) *Extends the usual arithmetic functions to mathematical intervals.*
+- [JuliaIntervals](https://juliaintervals.github.io/)
+   - *Interval arithmetic offers a mathematical framework to perform rigorous computations. This allows you to deal with numerical approximation errors or uncertainty in your model in a rigorous way.*
+
 # Software
 
 - IBM
