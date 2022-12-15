@@ -115,6 +115,10 @@
 
 ## Ray Tracing
 
+- [Ray Tracing in One Weekend Series](https://raytracing.github.io/) by *Peter Shirley*
+   - [in One Weekend](https://raytracing.github.io/books/RayTracingInOneWeekend.html)
+   - [The Next Week](https://raytracing.github.io/books/RayTracingTheNextWeek.html)
+   - [The Rest of Your Life](https://raytracing.github.io/books/RayTracingTheRestOfYourLife.html)
 - [phresnel/metatrace: metatrace is a C++ Compile Time, Whitted Style Ray Tracer, utilizing classic C++98/03 style metaprogramming. All the Ray Tracing is done during compilation.](https://github.com/phresnel/metatrace)
 
 # Q&A
