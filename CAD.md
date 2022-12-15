@@ -1,4 +1,6 @@
 - [**PROGRAMMING WITH OPENSCAD. A Beginner’s Guide to Coding 3D-Printable Objects**](https://nostarch.com/programmingopenscad) by *Justin Gohde and Marius Kintel* - 206 pages
+- [Shape Interrogation for Computer Aided Design and Manufacturing](https://web.mit.edu/hyperbook/Patrikalakis-Maekawa-Cho/mathe.html)
+   - *Shape interrogation is the process of extraction of information from a geometric model.*
 
 # Tools
 
