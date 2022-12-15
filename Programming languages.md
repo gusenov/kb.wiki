@@ -4,6 +4,7 @@
 - [Everything Isa](https://wiki.c2.com/?EverythingIsa)
 - [Larry Wall: 5 Programming Languages Everyone Should Know](https://www.youtube.com/watch?v=LR8fQiskYII)
 - [**Introducing Software Verification with Dafny Language. Proving Program Correctness**](https://link.springer.com/book/10.1007/978-1-4842-7978-6#about) by *Boro Sitnikovski* - 131 pages
+- [Val](https://www.val-lang.dev/) is a research programming language to explore the concepts of mutable value semantics and generic programming for high-level systems programming.
 
 # Wikipedia
 
