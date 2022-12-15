@@ -35,6 +35,15 @@
 - [SAT4J](https://sat4j.org/) *the boolean satisfaction and optimization library in Java*
 - [MiniSat](http://minisat.se/Main.html) *is a minimalistic, open-source SAT solver, developed to help researchers and developers alike to get started on SAT.*
 
+# #SAT solvers
+
+- [sharpSAT](https://sites.google.com/site/marcthurley/sharpsat) *is a program that solves the #SAT problem.*
+   - [GitHub](https://github.com/marcthurley/sharpSAT/)
+- [Cachet](https://henrykautz.com/Cachet/) *Model Counting using Component Caching and Clause Learning*
+- [relsat](https://github.com/roberto-bayardo/relsat) by [Roberto Bayardo](https://bayardo.org/)
+   - *propositional satisfiability solver*
+- [c2d](http://reasoning.cs.ucla.edu/c2d/) *is a system that compiles CNF into d-DNNF (deterministic, decomposable negation normal form). d-DNNF is a tractable logical form that allows operations such as model counting, clausal entailment, and model enumeration and minimization to be performed in linear time. d-DNNF is also a strict superset of OBDD and is strictly more succinct than OBDD.*
+
 # [Emina Torlak](https://homes.cs.washington.edu/~emina/)
 
 - [CSE507: Computer-Aided Reasoning for Software Engineering](https://courses.cs.washington.edu/courses/cse507/) *Covers theory, implementation, and applications of automated reasoning techniques, such as satisfiability solving, theorem proving, model checking, and abstract interpretation. Topics include concepts from mathematical logic and applications of automated reasoning to the design, construction, and analysis of software.*
