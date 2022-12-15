@@ -164,6 +164,9 @@
    - [Template:Mathematical optimization software](https://en.wikipedia.org/wiki/Template:Mathematical_optimization_software)
    - [List of optimization software](https://en.wikipedia.org/wiki/List_of_optimization_software)
 - [**Mathematical Optimization and Economic Analysis**](https://link.springer.com/book/10.1007/978-0-387-89552-9) by *Mikulás Luptácik* - 294 pages
+- **[Building and Solving Mathematical Programming Models. 50 Practical Examples](https://link.springer.com/book/10.1007/978-3-030-97626-2)** by *José Manuel García Sánchez* - 401 pages
+   - *The book presents the construction and resolution of 50 optimization problems, divided into five levels of difficulty, although assigning a level of difficulty is subjective in some cases. The first levels are dedicated toward problems oriented to learning the model construction methodology. The difficulty increases with the levels, up to the complex optimization environments presented in the last level. Despite this, understanding all the problems, including the last levels, is feasible after knowing the modeling methodology and progressing with analysis of the problems from the beginning.*
+- [Optimization Methods in Business Analytics](https://web.mit.edu/15.053/www/) by *James B. Orlin*
 
 ## Discrete optimization
 
