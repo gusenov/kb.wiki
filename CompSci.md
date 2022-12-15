@@ -54,6 +54,7 @@
 - [Halting problem](https://en.wikipedia.org/wiki/Halting_problem) *is the problem of determining, from a description of an arbitrary computer program and an input, whether the program will finish running, or continue to run forever.*
 - [Busy beaver game](https://en.wikipedia.org/wiki/Busy_beaver) *aims at finding a terminating program of a given size that produces the most output possible.*
 - [Computational complexity theory](https://en.wikipedia.org/wiki/Computational_complexity_theory) *focuses on classifying computational problems according to their resource usage, and relating these classes to each other.*
+- [λ-calculus](https://en.wikipedia.org/wiki/Lambda_calculus) *is a formal system in mathematical logic for expressing computation based on function abstraction and application using variable binding and substitution. It is a universal model of computation that can be used to simulate any Turing machine.*
 
 # Books
 

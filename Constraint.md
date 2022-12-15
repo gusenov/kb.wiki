@@ -20,6 +20,8 @@
 - [Satisfiability modulo theories](https://en.wikipedia.org/wiki/Satisfiability_modulo_theories) *generalizes the Boolean satisfiability problem (SAT) to more complex formulas involving real numbers, integers, and/or various data structures such as lists, arrays, bit vectors, and strings.*
    - *SMT solvers are tools which aim to solve the SMT problem for a practical subset of inputs.*
    - [Задача выполнимости формул в теориях](https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%B4%D0%B0%D1%87%D0%B0_%D0%B2%D1%8B%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8_%D1%84%D0%BE%D1%80%D0%BC%D1%83%D0%BB_%D0%B2_%D1%82%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%D1%85)
+- [#SAT (Sharp Satisfiability Problem)](https://en.wikipedia.org/wiki/Sharp-SAT) *is the problem of counting the number of interpretations that satisfies a given Boolean formula*
+   - *how many ways the variables of a given Boolean formula can be consistently replaced by the values TRUE or FALSE in such a way that the formula evaluates to TRUE*
 
 # Operations research
 

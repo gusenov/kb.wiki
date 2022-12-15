@@ -44,6 +44,12 @@
 - [Template:Mindmaps](https://en.wikipedia.org/wiki/Template:Mindmaps)
 - [Hierarchy](https://en.wikipedia.org/wiki/Hierarchy)
 - [Category:Knowledge representation languages](https://en.wikipedia.org/wiki/Category:Knowledge_representation_languages)
+- [Knowledge compilation](https://en.wikipedia.org/wiki/Knowledge_compilation)
+   - Classes of representations
+      - Some examples of diagram classes include OBDDs, FBDDs, and non-deterministic OBDDs, as well as MDD.
+      - Some examples of formula classes include [DNF](https://en.wikipedia.org/wiki/Disjunctive_normal_form) and [CNF](https://en.wikipedia.org/wiki/Conjunctive_normal_form).
+      - Examples of circuit classes include [NNF](https://en.wikipedia.org/wiki/Negation_normal_form), DNNF, d-DNNF, and SDD.
+- [Template:Computable knowledge](https://en.wikipedia.org/wiki/Template:Computable_knowledge)
 
 # Wiktionary
 
