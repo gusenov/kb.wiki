@@ -7,6 +7,7 @@
 - **[DevOps for the Desperate. A Hands-On Survival Guide](https://nostarch.com/devops-desperate)** by *Bradley Smith* - 176 p.
 - **[DevOps in Python. Infrastructure as Python](https://www.oreilly.com/library/view/devops-in-python/9781484244333/)** by *Moshe Zadka* - 185 pages
 - **[Consul: Up and Running. Service Mesh for Any Runtime or Cloud](https://www.oreilly.com/library/view/consul-up-and/9781098106133/)** by *Luke Kysow* - 260 pages
+- **[Introduction to Infrastructure as Code. A Brief Guide to the Future of DevOps](https://link.springer.com/book/10.1007/978-1-4842-8689-0)** by *Sneh Pandya, Riya Guha Thakurta* - 184 pages
 
 # Infrastructure as code (IaC)
 
