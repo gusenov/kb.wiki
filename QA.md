@@ -43,7 +43,7 @@
 - [Category:Software quality](https://en.wikipedia.org/wiki/Category:Software_quality)
 - [Test double](https://en.wikipedia.org/wiki/Test_double)
 - [Fuzzing](https://en.wikipedia.org/wiki/Fuzzing)
-- [System under test](https://en.wikipedia.org/wiki/System_under_test)
+- [System under test (SUT)](https://en.wikipedia.org/wiki/System_under_test) *refers to a system that is being tested for correct operation.*
 - [Category:Software testing tools](https://en.wikipedia.org/wiki/Category:Software_testing_tools)
 - [Category:Free software testing tools](https://en.wikipedia.org/wiki/Category:Free_software_testing_tools)
 - [High integrity software](https://en.wikipedia.org/wiki/High_integrity_software) *is software whose failure may cause serious damage*
@@ -76,6 +76,8 @@
       - [Model-Based Testing Using SysML](https://www.youtube.com/watch?v=bDIa9ooW4nI)
    - [Agile Testing Alliance](https://www.youtube.com/@AgileTestingAlliance)
       - [#SeleniumSummit21​ - "Model based testing – A step towards Automation of Everything"](https://www.youtube.com/watch?v=wpFp00Qg4l8) by *Vimmi Walia*
+- [GraphWalker](https://graphwalker.github.io/) *an open-source model-based testing tool*
+   - [Source code](https://github.com/GraphWalker/graphwalker-project)
 
 # Property-Based Testing
 
