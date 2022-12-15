@@ -110,6 +110,7 @@
 
 - Ю.В. Прохоров, Л.С. Пономаренко, Лекции по теории вероятностей и математической статистике
 - Гмурман В.Е. Теория вероятностей и математическая статистика
+- [Introduction to Probability, Statistics, and Random Processes](https://www.probabilitycourse.com/) by *Hossein Pishro-Nik*
 
 ## Statistics
 
