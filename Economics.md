@@ -9,3 +9,7 @@
 - [List of Nobel Memorial Prize laureates in Economics](https://en.wikipedia.org/wiki/List_of_Nobel_Memorial_Prize_laureates_in_Economics)
 - [Market economy](https://en.wikipedia.org/wiki/Market_economy)
 - [World Trade Organization](https://en.wikipedia.org/wiki/World_Trade_Organization)
+- [Category:Economics catchphrases](https://en.wikipedia.org/wiki/Category:Economics_catchphrases)
+- [Common law of business balance](https://en.wikipedia.org/wiki/Common_law_of_business_balance) *"you get what you pay for"*
+- [Business valuation](https://en.wikipedia.org/wiki/Business_valuation) *is a process and a set of procedures used to estimate the economic value of an owner's interest in a business.*
+- [Business value](https://en.wikipedia.org/wiki/Business_value) *is an informal term that includes all forms of value that determine the health and well-being of the firm in the long run.*
