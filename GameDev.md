@@ -564,6 +564,7 @@
 
 - [**Игромания** / Новости об играх, фильмах и сериалах, современных технологиях и киберспорте](https://www.igromania.ru/news/)
 - [Новости компьютерных и консольных игр **iXBT.games**](https://ixbt.games/news/)
+- Forbes / [Games](https://www.forbes.com/games/)
 
 # Monetization
 
@@ -655,3 +656,10 @@
 
 - [Software and hardware projects for fun from a guy who loves retro computing](https://internalregister.github.io/)
    - [Building a ‘Homebrew’ Video Game Console](https://internalregister.github.io/2019/03/14/Homebrew-Console.html)
+
+# People
+
+- [Forbes](https://www.forbes.com/?sh=2809ce282254)
+   - [Forbes 30 Under 30](https://www.forbes.com/30-under-30/)
+      - [2023](https://www.forbes.com/30-under-30/2023/)
+         - [Games](https://www.forbes.com/30-under-30/2023/games)
