@@ -65,3 +65,7 @@
    - [edX электронное образование - курсы от Harvard](https://play.google.com/store/apps/details?id=org.edx.mobile)
    - [Stepik: онлайн курсы](https://play.google.com/store/apps/details?id=org.stepic.droid)
    - [GeeksforGeeks - Learn To Code](https://play.google.com/store/apps/details?id=free.programming.programming)
+
+# Papers
+
+- [If you want to learn better, use self-explanation. Asking yourself to explain something you learned (“why does self-explanation work?”) improves over being just told how something works for all subjects. It highlights gaps & makes you integrate concepts.](https://link.springer.com/article/10.1007/s10648-018-9434-x)
