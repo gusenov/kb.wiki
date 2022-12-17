@@ -3,6 +3,9 @@
    - [Computing Classification System](https://dl.acm.org/ccs)
 - [Computer Systems Fundamentals](https://w3.cs.jmu.edu/kirkpams/OpenCSF/Books/csf/html/)
 - [Accidentally Turing-Complete](https://beza1e1.tuxen.de/articles/accidentally_turing_complete.html)
+- Gerald Jay Sussman (coauthor of the MIT computer science textbook “Structure and Interpretation of Computer Programs”)
+   - [We Really Don't Know How To Compute!](https://www.infoq.com/presentations/We-Really-Dont-Know-How-To-Compute/)
+      - [YouTube](https://www.youtube.com/watch?v=HB5TrK7A4pI)
 
 # Blogs
 
