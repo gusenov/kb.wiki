@@ -184,7 +184,7 @@
 - [Comparison of vector algebra and geometric algebra](https://en.wikipedia.org/wiki/Comparison_of_vector_algebra_and_geometric_algebra)
 - [Rigid Geometric Algebra](https://rigidgeometricalgebra.org/wiki/index.php?title=Main_Page)
 
-# Mathematical optimization
+# Mathematical optimization / mathematical programming
 
 - Wikipedia
    - [Template:Mathematical optimization software](https://en.wikipedia.org/wiki/Template:Mathematical_optimization_software)
@@ -193,6 +193,16 @@
 - **[Building and Solving Mathematical Programming Models. 50 Practical Examples](https://link.springer.com/book/10.1007/978-3-030-97626-2)** by *José Manuel García Sánchez* - 401 pages
    - *The book presents the construction and resolution of 50 optimization problems, divided into five levels of difficulty, although assigning a level of difficulty is subjective in some cases. The first levels are dedicated toward problems oriented to learning the model construction methodology. The difficulty increases with the levels, up to the complex optimization environments presented in the last level. Despite this, understanding all the problems, including the last levels, is feasible after knowing the modeling methodology and progressing with analysis of the problems from the beginning.*
 - [Optimization Methods in Business Analytics](https://web.mit.edu/15.053/www/) by *James B. Orlin*
+
+## Linear programming (LP) / linear optimization
+
+- Wikipedia
+   - [Linear programming](https://en.wikipedia.org/wiki/Linear_programming) *is a method to achieve the best outcome (such as maximum profit or lowest cost) in a [mathematical model](https://en.wikipedia.org/wiki/Mathematical_model) whose requirements are represented by linear relationships.*
+- GitHub
+   - Maxime Labonne
+      - [Articles](https://mlabonne.github.io/blog/)
+         - [Introduction to Constraint Programming in Python](https://mlabonne.github.io/blog/constraintprogramming/)
+      - [mlabonne/linear-programming-course: Hands-on course about linear programming and mathematical optimization.](https://github.com/mlabonne/Linear-Programming-Course)
 
 ## Discrete optimization
 
