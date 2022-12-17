@@ -1,0 +1,2 @@
+- [Clojure quotes](https://github.com/Azel4231/clojure-quotes/blob/master/generated.md)
+- [Changelog / Rich Hickey's (creator of Clojure) greatest hits](https://changelog.com/posts/rich-hickeys-greatest-hits)

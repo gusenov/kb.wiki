@@ -37,7 +37,7 @@
    - [[PowerShell|PowerShell]]
    - [[Haskell|Haskell]]
    - [[Lisp|Lisp]]
-      - Clojure
+      - [[Clojure|Clojure]]
       - [[Racket|Racket]]
    - OCaml
       - F#
