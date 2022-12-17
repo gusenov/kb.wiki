@@ -43,6 +43,8 @@
 - [freeCodeCamp.org](https://www.freecodecamp.org/)
    - [YouTube](https://www.youtube.com/@freecodecamp)
    - [Google Play](https://play.google.com/store/apps/details?id=org.freecodecamp)
+- [The Executable Books Project](https://executablebooks.org/en/latest/)  *an international collaboration to build open source tools that facilitate publishing computational narratives using the Jupyter ecosystem.*
+   - [Gallery of Jupyter Books](https://executablebooks.org/en/latest/gallery.html)
 
 # University
 
