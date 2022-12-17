@@ -17,6 +17,7 @@
    - [Сервис DALL-E Mini, первая версия нейросети от OpenAI: на любой текстовый запрос он выдаёт результат в виде коллажа из девяти изображений.](https://huggingface.co/spaces/dalle-mini/dalle-mini)
 - [Хендбуки Академии Яндекса / Учебник по машинному обучению](https://academy.yandex.ru/handbook/ml)
 - [Neural networks and deep learning](http://neuralnetworksanddeeplearning.com/index.html) by *[Michael Nielsen](https://michaelnielsen.org/)*
+- [How to write a neural network completely from scratch in C++ in a weekend](https://github.com/jeremyong/cpp_nn_in_a_weekend)
 
 # Wikipedia
 
@@ -38,6 +39,7 @@
 - [Neural Nets & Tensor Flow](https://www.aqute.biz/2018/01/17/TensorFlow.html) by *Peter Kriens*
 - [**Beginning Machine Learning in the Browser. Quick-start Guide to Gait Analysis with JavaScript and TensorFlow.js**](https://link.springer.com/book/10.1007/978-1-4842-6843-8#about) by *Nagender Kumar Suryadevara* - 182 pages
 - [**Convolutional Neural Networks with Swift for Tensorflow. Image Recognition and Dataset Categorization**](https://link.springer.com/book/10.1007/978-1-4842-6168-2#about) by *Brett Koonce* - 245 pages
+- [A free 7-hour course on TensorFlow 2.0](https://www.freecodecamp.org/news/massive-tensorflow-2-0-free-course/)
 
 # Cloud
 
@@ -62,3 +64,13 @@
 - **[Programming Collective Intelligence](https://www.oreilly.com/library/view/programming-collective-intelligence/9780596529321/)** by *Toby Segaran* - 362 pages
 - **[Machine Learning for Streaming Data with Python: Rapidly build practical online machine learning solutions using River and other top key frameworks](https://www.packtpub.com/product/machine-learning-for-streaming-data-with-python/9781803248363)** by *Joos Korstanje* - 258 pages
 - **[Practical Simulations for Machine Learning. Using Synthetic Data for AI](https://www.oreilly.com/library/view/practical-simulations-for/9781492089919/)** by *Paris and Mars Buttfield-Addison, Tim Nugent, and Jon Manning* - 331 pages
+
+# Deep Learning
+
+- [Dive into Deep Learning (book)](http://d2l.ai/) *provide a good balance of theory and hands-on code examples*
+- [Introduction to Deep Learning](https://sebastianraschka.com/blog/2021/dl-course.html)
+
+# Transformers
+
+- YouTube
+   - [Transformers from the Ground Up](https://www.youtube.com/watch?v=OGGhpLBeCuI&ab_channel=PyData) by *Sebastian Raschka*
