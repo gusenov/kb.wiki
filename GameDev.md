@@ -22,6 +22,8 @@
    - [How to make a simple entity-component-system in C++](https://www.david-colson.com/2020/02/09/making-a-simple-ecs.html)
 - [Toptal / Unity MVC Tutorial: How to Implement the Model-View-Controller Pattern for Game Development](https://www.toptal.com/unity-unity3d/unity-with-mvc-how-to-level-up-your-game-development)
 - **[Game Development Patterns and Best Practices](https://www.packtpub.com/product/game-development-patterns-and-best-practices/9781787127838)** by *John P. Doran , Matt Casanova* - 394 pages
+- [Game Modeling Database](https://wiki.c2.com/?GameModelingDatabase)
+   - For example, a game may maintain a data structure of game objects to support planning in the AI subsystem, but also needs to render the game objects to a graphical display device. What the graphical rendering engine expects as a data structure may be fundamentally different from what the AI subsystem expects -- which may be different yet again from how the overall gameplay logic expects to manipulate the objects. Use of [TranslatorPattern](https://wiki.c2.com/?TranslatorPattern) makes it possible to maintain the game objects in one data structure, whilst making it simultaneously appear to be data structures appropriate to gameplay logic, graphical rendering, and AI planning.
 
 # Game Loop
 
