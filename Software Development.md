@@ -12,7 +12,6 @@
 - [Category:Software development books](https://en.wikipedia.org/wiki/Category:Software_development_books)
 - [List of software development philosophies](https://en.wikipedia.org/wiki/List_of_software_development_philosophies)
 - [Category:Software project management](https://en.wikipedia.org/wiki/Category:Software_project_management)
-- [Category:Agile software development](https://en.wikipedia.org/wiki/Category:Agile_software_development)
 - [Category:Software development philosophies](https://en.wikipedia.org/wiki/Category:Software_development_philosophies)
 - [Planning poker](https://en.wikipedia.org/wiki/Planning_poker)
 - [Категория:Технологии организации программирования](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%A2%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B8_%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F)
@@ -28,13 +27,49 @@
 - [N-version programming](https://en.wikipedia.org/wiki/N-version_programming) *is a method or process in software engineering where multiple functionally equivalent programs are independently generated from the same initial specifications.*
 - [Artifact (software development)](https://en.wikipedia.org/wiki/Artifact_(software_development)) *is one of many kinds of tangible by-products produced during the development of software.*
 
+# Methodology
+
+- Самая простая методология
+   - [The ultimate software development methodology](https://web.archive.org/web/20120627074345/http://oppugn.us:80/posts/1300784321.html) by *Zed A. Shaw*
+      - Programming (just run this in a while loop until it's done)
+         - Write out a list to do
+         - Do some
+         - Test if that any good, and if not then go fix it
+      - [Вольный перевод статьи](https://factorized.tumblr.com/post/4180288873/programming-motherfucker)
+   - [Programming](http://programming-motherfucker.com/)
+      - [Become a Programmer](http://programming-motherfucker.com/become.html)
+      - [Пиши код!](https://web.archive.org/web/20131217034023/http://%D0%BF%D0%B8%D1%88%D0%B8-%D0%BA%D0%BE%D0%B4-%D0%B1%D0%BB%D1%8F%D1%82%D1%8C.%D1%80%D1%84/)
+
 # Agile
 
+- Wikipedia
+   - [Agile software development](https://en.wikipedia.org/wiki/Agile_software_development) practices include 
+      - requirements discovery and solutions improvement through the collaborative effort of self-organizing and cross-functional teams with their customer(s)/end user(s), 
+      - adaptive planning, 
+      - evolutionary development, 
+      - early delivery, 
+      - continual improvement, 
+      - and flexible responses to changes in 
+         - requirements, 
+         - capacity, 
+         - and understanding of the problems to be solved.
+   - [Category:Agile software development](https://en.wikipedia.org/wiki/Category:Agile_software_development)
 - **[Agile Management for Software Engineering. Applying the Theory of Constraints for Business Results](https://www.oreilly.com/library/view/agile-management-for/0131424602/)** by *David J. Anderson* - 352 pages
 - [Pluralsight / Refine User Stories and Acceptance Criteria with Agile](https://www.pluralsight.com/guides/refine-user-stories-and-acceptance-criteria-with-agile)
 
 ## Extreme Programming (XP)
 
+- Wikipedia
+   - [Extreme programming](https://en.wikipedia.org/wiki/Extreme_programming) *beneficial elements of traditional software engineering practices are taken to "extreme" levels*
+      - intended to improve software quality and responsiveness to changing customer requirements
+      - advocates frequent releases in short development cycles, intended to improve productivity and introduce checkpoints at which new customer requirements can be adopted
+      - programming in pairs (code can be reviewed *continuously*) or doing extensive code review
+      - unit testing of all code
+      - not programming features until they are actually needed (YAGNI)
+      - flat management structure
+      - code simplicity and clarity
+      - expecting changes in the customer's requirements as time passes and the problem is better understood
+      - frequent communication with the customer and among programmers
 - [wiki.c2.com/?SystemMetaphor](https://wiki.c2.com/?SystemMetaphor)
 - [DOU / Метафора системы: как повысить качество кода](https://dou.ua/lenta/articles/improving-code-2/)
 
