@@ -204,6 +204,10 @@
 - [The Piecewise Geometric Model index (PGM-index)](https://pgm.di.unipi.it/) *is a data structure that enables fast lookup, predecessor, range searches and updates in arrays of billions of items using orders of magnitude less space than traditional indexes while providing the same worst-case query time guarantees.*
    - [GitHub](https://github.com/gvinciguerra/PGM-index)
 
+## ALEX (Adaptive Learned indEX)
+
+- [microsoft/ALEX: A library for building an in-memory, Adaptive Learned indEX](https://github.com/microsoft/ALEX)  *A std::map-style replacement that uses ML to learn indexing patterns, implementing a data structure similar B+ tree that can 4x search speeds and 2000x memory savings. Supports add/remove/update.*
+
 
 
 
