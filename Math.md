@@ -6,6 +6,9 @@
 - [Математические этюды](https://etudes.ru/)
 - [Cymath](https://www.cymath.com/)
 - [Думай как математик. Как решать любые проблемы быстрее и эффективнее](https://alpinabook.ru/catalog/book-dumay-kak-matematik/) (Барбара Оакли) - 288 стр.
+- Steven Brunton (teaches math to engineers)
+   - [Twitter / @eigensteve](https://twitter.com/eigensteve)
+   - [YouTube](https://www.youtube.com/c/eigensteve)
 
 # for Programmers
 
@@ -88,6 +91,18 @@
    - [Category:Computational geometry](https://en.wikipedia.org/wiki/Category:Computational_geometry)
    - [Category:Geometric data structures](https://en.wikipedia.org/wiki/Category:Geometric_data_structures)
 
+## Differential geometry
+
+- Wikipedia
+   - [Differential geometry](https://en.wikipedia.org/wiki/Differential_geometry) *is a mathematical discipline that studies the geometry of smooth shapes and smooth spaces, otherwise known as smooth manifolds.*
+
+### Discrete differential geometry
+
+- Wikipedia
+   - [Discrete differential geometry](https://en.wikipedia.org/wiki/Discrete_differential_geometry) *is the study of discrete counterparts of notions in differential geometry. Instead of smooth curves and surfaces, there are polygons, meshes, and simplicial complexes. It is used in the study of computer graphics, geometry processing and topological combinatorics.*
+- [YouTube / Lecture videos for an intro course on Discrete Differential Geometry at Carnegie Mellon University (15-458)](https://www.youtube.com/playlist?list=PL9_jI1bdZmz0hIrNCMQW1YmZysAiIYSSS)
+- [Course notes on Discrete Differential Geometry, covering Laplace operators, parametric surfaces, discrete mappings, conformal geometry, and optimal transport](http://geometry.cs.cmu.edu/ddgshortcourse/)
+
 # Trigonometry
 
 - YouTube
@@ -143,6 +158,7 @@
 - Wikipedia
    - [Template:Linear algebra](https://en.wikipedia.org/wiki/Template:Linear_algebra)
 - [Devpractice Team. Линейная алгебра на Python](https://devpractice.ru/book-linalg-python/) - 114 страниц
+- [Immersive Math](http://immersivemath.com/ila/index.html)  *This is a nice interactive free textbook on linear algebra*
 
 ### Numerical linear algebra / applied linear algebra
 
@@ -150,6 +166,7 @@
 - Wikipedia
    - [Armadillo (C++ library)](https://en.wikipedia.org/wiki/Armadillo_(C%2B%2B_library))
    - [Eigen](https://ru.wikipedia.org/wiki/Eigen)
+- [Introduction to Applied Linear Algebra – Vectors, Matrices, and Least Squares](https://web.stanford.edu/~boyd/vmls/) *guides the reader through practical use-cases*
 
 ## Computer algebra / algebraic computation / symbolic computation
 
@@ -158,6 +175,13 @@
       - [Символьные вычисления](https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BC%D0%B2%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5_%D0%B2%D1%8B%D1%87%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F)
    - [Computer algebra system](https://en.wikipedia.org/wiki/Computer_algebra_system)
       - [Система компьютерной алгебры](https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0_%D0%BA%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80%D0%BD%D0%BE%D0%B9_%D0%B0%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D1%8B)
+
+## Geometric algebra / real Clifford algebra
+
+- Wikipedia
+   - [Geometric algebra](https://en.wikipedia.org/wiki/Geometric_algebra) *is an extension of elementary algebra to work with geometrical objects such as vectors.*
+- [Comparison of vector algebra and geometric algebra](https://en.wikipedia.org/wiki/Comparison_of_vector_algebra_and_geometric_algebra)
+- [Rigid Geometric Algebra](https://rigidgeometricalgebra.org/wiki/index.php?title=Main_Page)
 
 # Mathematical optimization
 
