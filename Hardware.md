@@ -1,4 +1,3 @@
-- [**Computer Architecture Tutorial Using an FPGA: ARM & Verilog Introductions**](https://github.com/robertdunne/FPGA-ARM) by *Robert Dunne* - 404 pages
 - [**ASIC Design and Synthesis. RTL Design Using Verilog**](https://link.springer.com/book/10.1007/978-981-33-4642-0#about) by *Vaibbhav Taraate* - 330 pages
 
 # Computer Organization
@@ -67,3 +66,9 @@
 
 - [Single-board computer](https://en.wikipedia.org/wiki/Single-board_computer)
 - [Raspberry Pi](https://en.wikipedia.org/wiki/Raspberry_Pi)
+
+# FPGA
+
+- [**Computer Architecture Tutorial Using an FPGA: ARM & Verilog Introductions**](https://github.com/robertdunne/FPGA-ARM) by *Robert Dunne* - 404 pages
+- GitHub
+   - [BrunoLevy/learn-fpga: Learning FPGA, yosys, nextpnr, and RISC-V](https://github.com/BrunoLevy/learn-fpga)

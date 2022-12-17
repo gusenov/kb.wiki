@@ -17,7 +17,12 @@
    - [Сервис DALL-E Mini, первая версия нейросети от OpenAI: на любой текстовый запрос он выдаёт результат в виде коллажа из девяти изображений.](https://huggingface.co/spaces/dalle-mini/dalle-mini)
 - [Хендбуки Академии Яндекса / Учебник по машинному обучению](https://academy.yandex.ru/handbook/ml)
 - [Neural networks and deep learning](http://neuralnetworksanddeeplearning.com/index.html) by *[Michael Nielsen](https://michaelnielsen.org/)*
+
+# GitHub
+
 - [How to write a neural network completely from scratch in C++ in a weekend](https://github.com/jeremyong/cpp_nn_in_a_weekend)
+- [dair-ai/ML-Course-Notes: Lecture notes on all topics related to machine learning, NLP, and AI.](https://github.com/dair-ai/ML-Course-Notes)`
+- [chiphuyen/machine-learning-systems-design: A booklet on machine learning systems design with exercises. NOT the repo for the book "Designing Machine Learning Systems"](https://github.com/chiphuyen/machine-learning-systems-design)
 
 # Wikipedia
 
