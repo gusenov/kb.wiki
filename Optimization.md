@@ -1,5 +1,6 @@
 - [Denis Bakhvalov | Performance explained easy](https://easyperf.net/)
 - [The Mature Optimization Handbook (Carlos Bueno, Facebook’s Performance team)](https://carlos.bueno.org/optimization/)
+- [Book: "Performance Analysis and Tuning on Modern CPUs"](https://book.easyperf.net/perf_book)
 
 # Wikipedia
 
