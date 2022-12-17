@@ -9,6 +9,7 @@
 
 # Books
 
+- [FREE introductory quantum computing textbook! The only prerequisite is trigonometry.](http://www.thomaswong.net/introduction-to-classical-and-quantum-computing-1e3p.pdf)
 - **[Q# Pocket Guide. Instant Help for Q# Developers](https://www.oreilly.com/library/view/q-pocket-guide/9781098108854/)** by *Mariia Mykhailova* - 205 pages
 - **[Essential Mathematics for Quantum Computing. A beginner's guide to just the math you need without needless complexities](https://www.packtpub.com/product/essential-mathematics-for-quantum-computing/9781801073141)** by *Leonard S. Woody III* - 252 pages
 - [**Quantum Computing Fundamentals: From Basic Linear Algebra to Quantum Programming**](https://www.pearson.com/us/higher-education/program/Easttom-II-Quantum-Computing-Fundamentals/PGM2891533.html) by *Dr. Chuck Easttom* - 384 pages
