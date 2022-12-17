@@ -8,7 +8,7 @@
    - YouTube
       - [Devoxx](https://youtu.be/x-xTDfyMZCI)
       - [InfoQ Brasil](https://youtu.be/BUrY6On1SxM)
-
+- [wiki.c2.com/?TranslatorPattern](https://wiki.c2.com/?TranslatorPattern)
 - [Programming Utilities Guide](https://docs.oracle.com/cd/E19504-01/802-5880/index.html)
    - [Lexical Analysis](https://docs.oracle.com/cd/E19504-01/802-5880/6i9k05dgg/index.html)
    - [yacc -- A Compiler Compiler](https://docs.oracle.com/cd/E19504-01/802-5880/6i9k05dgt/index.html)
