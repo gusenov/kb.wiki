@@ -56,6 +56,9 @@
 
 # Procedural Generation
 
+- Wikipedia
+   - [Procedural generation](https://en.wikipedia.org/wiki/Procedural_generation)
+   - [List of games using procedural generation](https://en.wikipedia.org/wiki/List_of_games_using_procedural_generation)
 - [Мне лень рисовать весь этот мир самому. Но зато мне не лень разработать алгоритмы и правила, по которым мой мир будет **генерироваться сам**! Единственный путь, по которому может пойти начинающий инди-разработчик - это путь генерации. Генерации всего! Всего, чего только можно сгенерировать.](https://dtf.ru/indie/921303-ochen-lenivyy-indyuk)
 - [**Procedural Content Generation for C++ Game Development**](https://www.packtpub.com/product/procedural-content-generation-for-c-game-development/9781785886713) by *Dale Green* - 304 pages
 - [An infinite, procedurally generated city, assembled out of blocks using the Wave Function Collapse algorithm](https://marian42.itch.io/wfc)

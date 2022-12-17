@@ -50,6 +50,7 @@
       - Some examples of formula classes include [DNF](https://en.wikipedia.org/wiki/Disjunctive_normal_form) and [CNF](https://en.wikipedia.org/wiki/Conjunctive_normal_form).
       - Examples of circuit classes include [NNF](https://en.wikipedia.org/wiki/Negation_normal_form), DNNF, d-DNNF, and SDD.
 - [Template:Computable knowledge](https://en.wikipedia.org/wiki/Template:Computable_knowledge)
+- [Comparison of documentation generators](https://en.wikipedia.org/wiki/Comparison_of_documentation_generators)
 
 # Wiktionary
 
