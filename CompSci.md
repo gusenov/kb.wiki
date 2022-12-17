@@ -17,6 +17,8 @@
    - [What Every Computer Scientist Should Know About Floating-Point Arithmetic](https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html#674) [PDF](https://docs.oracle.com/cd/E19957-01/800-7895/800-7895.pdf)
 - [In general, with floating point numbers, there is a problem with loss of precision when you do computations involving large numbers added to small numbers; the small numbers tend to get dropped and go toward zero. This is a general thing about computers, not just graphics (it is the price we pay for being able to pretend we can store real numbers in small amounts of memory).](http://the-witness.net/news/2022/02/a-shader-trick/)
 - [Let me first explain something about math on a computer. The memory space of a float or double value is limited, so some values cannot be represented. For example, 0.1 cannot be represented binary, and therefore is rounded when stored in a double. This itself is not dramatic, but the consequences are.](https://dewitters.com/dewitters-gameloop/)
+- [Visualizing floating point precision loss, or "why #gamedev stuff behaves badly far from the origin"](https://twitter.com/D_M_Gregory/status/1044008750162604032)
+- [How to store an arbitrary 22-bit payload into a NaN-value in floats](https://gist.github.com/Erkaman/9b8376000eee75761bbaa270b897cf7f)
 
 # Courses
 
