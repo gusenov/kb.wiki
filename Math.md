@@ -9,6 +9,7 @@
 - Steven Brunton (teaches math to engineers)
    - [Twitter / @eigensteve](https://twitter.com/eigensteve)
    - [YouTube](https://www.youtube.com/c/eigensteve)
+- [EnjoyMathematics](https://www.enjoymathematics.com/)
 
 # for Programmers
 
