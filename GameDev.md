@@ -451,6 +451,13 @@
 - **Game Design Deep Dive. Platformers** by *Joshua Bycer*
 - [Аус Хестов / Как сделать хороший платформер](http://aushestov.ru/%D0%BA%D0%B0%D0%BA-%D1%81%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C-%D1%85%D0%BE%D1%80%D0%BE%D1%88%D0%B8%D0%B9-%D0%BF%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D0%B5%D1%80/)
 
+## Jump
+
+- [История прыжков в видеоиграх](https://www.playground.ru/misc/news/istoriya_pryzhkov_v_videoigrah-93284)
+- DTF
+   - [Двойной прыжок не всегда двойной](https://dtf.ru/gamedev/1494507-dvoynoy-pryzhok-ne-vsegda-dvoynoy)
+- [Video Game Physicists Propose Existence of Theoretical Third Jump](https://hard-drive.net/video-game-physicists-propose-existence-of-theoretical-third-jump/)
+
 ## Story
 
 - [**Dynamic Story Scripting with the ink Scripting Language**](https://www.packtpub.com/product/dynamic-story-scripting-with-the-ink-scripting-language/9781801819329) by *Daniel Cox* - 272 pages
