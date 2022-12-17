@@ -135,6 +135,7 @@
 - [CG Channel](http://www.cgchannel.com/)
    - [physics](http://www.cgchannel.com/tag/physics/)
       - [Nvidia open-sources PhysX 5](http://www.cgchannel.com/2022/11/nvidia-open-sources-physx-5/)
+- [Minimal-dependency C++ implementation of Gilbert–Johnson–Keerthi (GJK) algorithm (classic technique for 2D & 3D narrow-phase collision detection between two convex polyhedrons)](https://github.com/melax/sandbox/blob/master/include/gjk.h) by Stan Melax (game physics wizard)
 
 # Audio
 
