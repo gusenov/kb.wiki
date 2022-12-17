@@ -1,0 +1,1 @@
+- [Cookbook for R](http://www.cookbook-r.com/)

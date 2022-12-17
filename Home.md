@@ -23,7 +23,7 @@
    - [[Python|Python]]
    - [[JavaScript|JavaScript]]
       - [[TypeScript|TypeScript]] (способен полностью заменить JavaScript)
-   - R
+   - [[R|R]]
    - MATLAB
       - [[Octave|Octave]]
    - [[Objective-C|Objective-C]]
