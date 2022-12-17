@@ -2,6 +2,8 @@
 - [**Hands-On Graph Analytics with Neo4j** by *Estelle Scifo*](https://www.packtpub.com/product/hands-on-graph-analytics-with-neo4j/9781839212611) - 510 pages
 - **Графы в программировании: обработка, визуализация и применение** | *Касьянов Виктор Николаевич, Евстигнеев Владимир Анатольевич* - 1104 страницы
 - [**Graph Databases**](https://www.oreilly.com/library/view/graph-databases-2nd/9781491930885/) by *Ian Robinson, Jim Webber, and Emil Eifrem* - 238 pages
+- [Viewing Matrices & Probability as Graphs](https://www.math3ma.com/blog/matrices-probability-graphs)
+   - *A nice fact I like: Every matrix corresponds to a graph, and so familiar things (e.g. matrix multiplication) have nice pictures! Another nice fact: joint probability distributions *also* correspond to graphs. They have telling pictures, too.*
 
 # Wikipedia
 
