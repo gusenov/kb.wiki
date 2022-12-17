@@ -2,6 +2,8 @@
 - [Образовательный проект А.Н.Варгина - физика студентам и школьникам](https://web.archive.org/web/20101103011608/http://www.vargin.mephi.ru/)
 - [HELICS (Hierarchical Engine for Large-scale Infrastructure Co-Simulation) documentation](https://docs.helics.org/en/latest/index.html)
    - *HELICS is an open-source cyber-physical-energy co-simulation framework for energy systems, with a strong tie to the electric power system.*
+- [The Feynman Lectures on Physics](https://www.feynmanlectures.caltech.edu/)
+- [Physics-based Deep Learning](https://physicsbaseddeeplearning.org/). *introduction to deep learning for physical systems*
 
 # Books
 
@@ -12,6 +14,7 @@
 - Применение методов теории информации в физике (Х.Хармут) - 344 с.
 - **Sequency Theory. Foundations and Applications** by *Henning F. Harmuth*
    - Теория секвентного анализа. Основы и применения (Х.Хармут)
+- [Topology in condensed matter: tying quantum knots](https://topocondmat.org/index.html)
 
 # Wikipedia
 
@@ -20,6 +23,7 @@
 - [List of unsolved problems in physics](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics)
    - [Нерешённые проблемы современной физики](https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D1%80%D0%B5%D1%88%D1%91%D0%BD%D0%BD%D1%8B%D0%B5_%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D1%8B_%D1%81%D0%BE%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D0%B9_%D1%84%D0%B8%D0%B7%D0%B8%D0%BA%D0%B8)
 - [List of Nobel laureates in Physics](https://en.wikipedia.org/wiki/List_of_Nobel_laureates_in_Physics)
+- [Condensed matter physics](https://en.wikipedia.org/wiki/Condensed_matter_physics) *is the field of physics that deals with the macroscopic and microscopic physical properties of matter, especially the solid and liquid phases which arise from electromagnetic forces between atoms.*
 
 # Mathematical physics
 
@@ -53,6 +57,8 @@
 
 # YouTube
 
+- [Ten Minute Physics](https://www.youtube.com/@tenminutephysics)  *basic concepts of physically based simulation*
+   - [Tutorials](https://matthias-research.github.io/pages/tenMinutePhysics/index.html)
 - [Физика от Побединского](https://www.youtube.com/user/PhysFromPobed)
 
 # Sandbox
