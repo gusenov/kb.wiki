@@ -24,6 +24,8 @@
 - [Google Open Source / Projects](https://opensource.google/projects)
    - [The Chromium Projects](https://www.chromium.org/chromium-projects/)
       - [Git repositories on chromium](https://chromium.googlesource.com/)
+- [Microsoft Open Source](https://opensource.microsoft.com/)
+   - [Projects](https://opensource.microsoft.com/projects/)
 - [SourceForge](https://sourceforge.net/)
    - [Open Source Software](https://sourceforge.net/directory/)
    - [Business Software](https://sourceforge.net/software/)
