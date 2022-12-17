@@ -18,6 +18,8 @@
 - [Khan Academy / Pixar in a Box](https://www.khanacademy.org/computing/pixar)
 - [Pixar Graphics Technologies](https://graphics.pixar.com/)
    - [Library](https://graphics.pixar.com/library/)
+- [Pixar's RenderMan](https://renderman.pixar.com/) *Advanced Technology from Pixar Animation Studios for Rendering VFX and Animation*
+   - [Learn](https://renderman.pixar.com/learn)
 - [The Science Behind Pixar](https://sciencebehindpixar.org/)
    - [Steps of Pixar's production pipeline](https://sciencebehindpixar.org/explore)
 - [API Design for C++](https://apibook.com/blog/author)
@@ -98,6 +100,12 @@
 
 - [**3D Graphics Rendering Cookbook. A comprehensive guide to exploring rendering algorithms in modern OpenGL and Vulkan**](https://www.packtpub.com/product/3d-graphics-rendering-cookbook/9781838986193) by *Sergey Kosarevsky, Viktor Latypov* - 670 pages
 - [**Real-Time 3D Rendering with DirectX® and HLSL. A Practical Guide to Graphics Programming**](https://www.informit.com/store/real-time-3d-rendering-with-directx-and-hlsl-a-practical-9780133570175) by *Paul Varcholik* - 592 pages
+- [Building a PS1 style retro 3D renderer](https://www.david-colson.com/2021/11/30/ps1-style-renderer.html)
+- How Unreal Renders a Frame
+   - [1](https://interplayoflight.wordpress.com/2017/10/25/how-unreal-renders-a-frame/)
+   - [2](https://interplayoflight.wordpress.com/2017/10/25/how-unreal-renders-a-frame-part-2/)
+   - [3](https://interplayoflight.wordpress.com/2017/10/25/how-unreal-renders-a-frame-part-3/)
+- [Real-Time Rendering Resources](https://www.realtimerendering.com/)
 
 ## Engines
 
@@ -120,6 +128,9 @@
    - [The Next Week](https://raytracing.github.io/books/RayTracingTheNextWeek.html)
    - [The Rest of Your Life](https://raytracing.github.io/books/RayTracingTheRestOfYourLife.html)
 - [phresnel/metatrace: metatrace is a C++ Compile Time, Whitted Style Ray Tracer, utilizing classic C++98/03 style metaprogramming. All the Ray Tracing is done during compilation.](https://github.com/phresnel/metatrace)
+- [NVIDIA Technical Blog](https://developer.nvidia.com/blog/)
+   - [Tips and Tricks: Ray Tracing Best Practices](https://developer.nvidia.com/blog/rtx-best-practices/)
+   - [Best Practices: Using NVIDIA RTX Ray Tracing (Updated)](https://developer.nvidia.com/blog/best-practices-using-nvidia-rtx-ray-tracing/)
 
 # Q&A
 
@@ -145,6 +156,11 @@
 
 # Courses
 
+- **Recordings of live online lectures for the Interactive Computer Graphics course, School of Computing, University of Utah** by *Cem Yuksel*
+   - [Fall 2020](https://www.youtube.com/playlist?list=PLplnkTzzqsZTfYh4UbhLGpI5kGd5oW_Hh)
+   - [Spring 2021](https://www.youtube.com/playlist?list=PLplnkTzzqsZS3R5DjmCQsqupu43oS9CFN)
+- [COMPUTER GRAPHICS (CMU 15-462/662)](http://15462.courses.cs.cmu.edu/)
+   - [YouTube / Lecture videos for the introductory Computer Graphics class at Carnegie Mellon University.](https://www.youtube.com/playlist?list=PL9_jI1bdZmz2emSh0UQ5iOdT2xRHFHL7E)
 - [Notes on the introduction to Visual Computing in the Master of Science in Informatics (Mosig) at Grenoble university](https://morpheo.inrialpes.fr/people/Boyer/Teaching/Mosig/)
 - [CG Master Academy - Online Courses in Art, Games & VFX](https://www.cgmasteracademy.com/)
 
