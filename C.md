@@ -26,3 +26,7 @@
 
 - [Krakatoa and Jessie: verification tools for Java and C programs](http://krakatoa.lri.fr/)
 - [**Astrée** is a static program analyzer aiming at proving the absence of Run Time Errors (RTE) in programs written in the C programming language.](https://www.astree.ens.fr/)
+
+# GitHub
+
+- [rui314/chibicc: A small C compiler](https://github.com/rui314/chibicc) *is the most readable compiler in the small C compiler category. One of the key points to achieve that is to avoid writing code that is too clever.*
