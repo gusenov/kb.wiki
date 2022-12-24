@@ -40,7 +40,7 @@
       - [Become a Programmer](http://programming-motherfucker.com/become.html)
       - [Пиши код!](https://web.archive.org/web/20131217034023/http://%D0%BF%D0%B8%D1%88%D0%B8-%D0%BA%D0%BE%D0%B4-%D0%B1%D0%BB%D1%8F%D1%82%D1%8C.%D1%80%D1%84/)
 
-# Agile
+## Agile
 
 - Wikipedia
    - [Agile software development](https://en.wikipedia.org/wiki/Agile_software_development) practices include 
@@ -56,8 +56,9 @@
    - [Category:Agile software development](https://en.wikipedia.org/wiki/Category:Agile_software_development)
 - **[Agile Management for Software Engineering. Applying the Theory of Constraints for Business Results](https://www.oreilly.com/library/view/agile-management-for/0131424602/)** by *David J. Anderson* - 352 pages
 - [Pluralsight / Refine User Stories and Acceptance Criteria with Agile](https://www.pluralsight.com/guides/refine-user-stories-and-acceptance-criteria-with-agile)
+- [Hatjitsu :: Online Scrum Planning Poker for Agile Projects](https://hatjitsu.toolforge.org/)
 
-## Extreme Programming (XP)
+### Extreme Programming (XP)
 
 - Wikipedia
    - [Extreme programming](https://en.wikipedia.org/wiki/Extreme_programming) *beneficial elements of traditional software engineering practices are taken to "extreme" levels*
