@@ -32,6 +32,19 @@
 - Different Dimension Me от Tencent (QQ)
    -  [Тинькофф Журнал](https://journal.tinkoff.ru/) / [Нейросеть рисует аниме по фото: как сделать аватарку в Different Dimension Me](https://journal.tinkoff.ru/anime-avatars/)
 
+# 3D
+
+- 3DiM (Google Research)
+   - GitHub / [Novel View Synthesis with Diffusion Models. 3D generation from a single image](https://3d-diffusion.github.io/)
+   - 80 level / [3DiM: Generating a 3D Model from a Single Image](https://80.lv/articles/3dim-generating-a-3d-model-from-a-single-image/)
+- Point-E: A System for Generating 3D Point Clouds from Complex Prompts (OpenAI)
+   - GitHub / [openai/point-e: Point cloud diffusion for 3D model synthesis](https://github.com/openai/point-e)
+   - TechCrunch / [OpenAI releases Point-E, an AI that generates 3D models](https://techcrunch.com/2022/12/20/openai-releases-point-e-an-ai-that-generates-3d-models/)
+- GET3D (NVIDIA)
+   - NVIDIA Blog / [NVIDIA AI Research Helps Populate Virtual Worlds With 3D Objects](https://blogs.nvidia.com/blog/2022/09/23/3d-generative-ai-research-virtual-worlds/)
+   - GitHub / [GET3D: A Generative Model of High Quality 3D Textured Shapes Learned from Images](https://nv-tlabs.github.io/GET3D/)
+   - YouTube / [Two Minute Papers](https://www.youtube.com/@TwoMinutePapers) / [NVIDIA’s New AI: Generating 3D Models!](https://www.youtube.com/watch?v=shy51E-MU8Y)
+
 # Chat
 
 - [ChatGPT](https://chat.openai.com/)
