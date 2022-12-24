@@ -111,3 +111,7 @@
 # Twitter
 
 - [@CompSciFact](https://twitter.com/CompSciFact)
+
+# Papers
+
+- [Exact Computation of the Number of Accepting Paths of an NTM (nondeterministic Turing machine)](https://link.springer.com/chapter/10.1007/978-3-319-74180-2_9) by *Subrahmanyam Kalyanasundaram Kenneth W. Regan*
