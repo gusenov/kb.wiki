@@ -8,6 +8,7 @@
 - **Automate the Boring Stuff with Python. Practical Programming for Total Beginners** by *Al Sweigart*
 - [**Essential SQLAlchemy**](https://www.oreilly.com/library/view/essential-sqlalchemy-2nd/9781491916544/) by *Jason Myers and Rick Copeland* - 206 pages
 - [**Math Adventures with Python. An Illustrated Guide to Exploring Math with Code**](https://nostarch.com/mathadventures) by *Peter Farrell* - 304 pages
+- **[Publishing Python Packages. TEST, SHARE, AND AUTOMATE YOUR PROJECTS](https://www.manning.com/books/publishing-python-packages)** by *DANE HILLARD* - 248 pages
 
 # Коллекции
 
