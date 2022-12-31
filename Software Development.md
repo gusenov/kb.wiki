@@ -26,6 +26,8 @@
 - [Category:Formal methods](https://en.wikipedia.org/wiki/Category:Formal_methods) *are mathematical approaches to software and hardware computer-based system development*
 - [N-version programming](https://en.wikipedia.org/wiki/N-version_programming) *is a method or process in software engineering where multiple functionally equivalent programs are independently generated from the same initial specifications.*
 - [Artifact (software development)](https://en.wikipedia.org/wiki/Artifact_(software_development)) *is one of many kinds of tangible by-products produced during the development of software.*
+- [No Silver Bullet](https://en.wikipedia.org/wiki/No_Silver_Bullet)
+   - [Серебряной пули нет](https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D1%80%D0%B5%D0%B1%D1%80%D1%8F%D0%BD%D0%BE%D0%B9_%D0%BF%D1%83%D0%BB%D0%B8_%D0%BD%D0%B5%D1%82)
 
 # Methodology
 

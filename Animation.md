@@ -18,6 +18,7 @@
 - [Adobe Animate](https://en.wikipedia.org/wiki/Adobe_Animate)
 - [Category:2D animation software](https://en.wikipedia.org/wiki/Category:2D_animation_software)
 - [Lottie (file format)](https://en.wikipedia.org/wiki/Lottie_(file_format))
+- [Twelve basic principles of animation](https://en.wikipedia.org/wiki/Twelve_basic_principles_of_animation)
 
 # Stack Exchange
 

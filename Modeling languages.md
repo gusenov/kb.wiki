@@ -52,6 +52,7 @@
 - [Statistical model](https://en.wikipedia.org/wiki/Statistical_model)
 - [Generative model](https://en.wikipedia.org/wiki/Generative_model)
 - [Aggregate](https://en.wikipedia.org/wiki/Aggregate) *collection of objects that are bound together by a root entity, otherwise known as an aggregate root. The aggregate root guarantees the consistency of changes being made within the aggregate by forbidding external objects from holding references to its members*
+- [C4 model](https://en.wikipedia.org/wiki/C4_model)  *is a lean graphical notation technique for modelling the architecture of software systems.*
 
 # Eclipse
 
