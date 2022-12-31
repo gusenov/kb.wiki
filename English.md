@@ -15,6 +15,8 @@
 - [WordReference.com](https://www.wordreference.com/)
    - [Word of the Day](https://daily.wordreference.com/)
 - [WordHippo: Thesaurus and Word Tools](https://www.wordhippo.com/)
+- [Oxford Languages](https://languages.oup.com/)
+   - [Word of the Year](https://languages.oup.com/word-of-the-year/)
 
 # YouTube
 
