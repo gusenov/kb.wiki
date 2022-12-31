@@ -33,6 +33,7 @@
    - 4 Metalinguistic Abstraction
    - 5 Computing with Register Machines
 - [**Anyone Can Code. The Art and Science of Logical Creativity **](https://www.routledge.com/Anyone-Can-Code-The-Art-and-Science-of-Logical-Creativity/Arya/p/book/9780367199692) by *Ali Arya* - 600 pages
+- **[Street Coder. THE RULES TO BREAK AND HOW TO BREAK THEM](https://www.manning.com/books/street-coder)** by *SEDAT KAPANOĞLU* - 272 pages
 
 # Courses
 
