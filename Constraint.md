@@ -11,6 +11,9 @@
 - YouTube
    - [An Introduction To Constraint Programming](https://www.youtube.com/watch?v=1FJy-ubE7UE) by *Jacob Allen*
 
+# Books
+
+- **[Constraint Programming Languages. Their Specification and Generation](https://books.google.kz/books/about/Constraint_Programming_Languages.html?id=eC0VAQAAIAAJ)** by *Wm Leler* - 202 pages
 
 # Courses
 
