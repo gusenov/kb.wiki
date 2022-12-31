@@ -87,3 +87,8 @@
    - *Example-based tests hinge on a single scenario.*
    - *Property-based tests get to the root of software behavior across multiple parameters.*
 - [TechBeacon / How to make your code bulletproof with property testing](https://techbeacon.com/app-dev-testing/how-make-your-code-bulletproof-property-testing)
+
+# Blogs
+
+- [QA evolution](https://qaevolution.ru/)
+   - [Виды тестирования ПО](https://qaevolution.ru/testirovanie-po/vidy-testirovaniya-po/)
