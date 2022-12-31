@@ -25,8 +25,10 @@
 - [Google Open Source / Projects](https://opensource.google/projects)
    - [The Chromium Projects](https://www.chromium.org/chromium-projects/)
       - [Git repositories on chromium](https://chromium.googlesource.com/)
-- [Microsoft Open Source](https://opensource.microsoft.com/)
-   - [Projects](https://opensource.microsoft.com/projects/)
+- Microsoft
+   - [Microsoft Open Source](https://opensource.microsoft.com/)
+      - [Projects](https://opensource.microsoft.com/projects/)
+   - [The Verge / Microsoft open-sources its Windows calculator on GitHub](https://www.theverge.com/2019/3/6/18253474/microsoft-windows-calculator-open-source-github)
 - [SourceForge](https://sourceforge.net/)
    - [Open Source Software](https://sourceforge.net/directory/)
    - [Business Software](https://sourceforge.net/software/)
