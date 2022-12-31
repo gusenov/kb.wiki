@@ -13,3 +13,4 @@
 # Intel
 
 - [Twitter / @IntelDevTools](https://twitter.com/IntelDevTools)
+- [Intel® Power Gadget](https://www.intel.com/content/www/us/en/developer/articles/tool/power-gadget.html)  *is a software-based power usage monitoring tool enabled for Intel® Core™ processors (from 2nd Generation up to 10th Generation Intel® Core™ processors).*
