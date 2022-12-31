@@ -1,5 +1,9 @@
 - [ForkLog / Что такое IPFS?](https://forklog.com/chto-takoe-ipfs/)
 
+# Books
+
+- [**File System Forensic Analysis**](https://flylib.com/books/en/2.48.1/) by *Brian Carrier*
+
 # Wikipedia
 
 - [WebDAV (Web Distributed Authoring and Versioning)](https://en.wikipedia.org/wiki/WebDAV)
