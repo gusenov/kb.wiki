@@ -103,6 +103,7 @@
 
 | EWD number | Title |
 | - | - |
+| EWD447 | [On the role of scientific thought](https://www.cs.utexas.edu/users/EWD/transcriptions/EWD04xx/EWD447.html) |
 | EWD498 | [How do we tell truths that might hurt?](https://www.cs.virginia.edu/~evans/cs655/readings/ewd498.html) |
 | EWD854, EWD1036 | [Dijkstra on analogies and anthropomorphism](http://lambda-the-ultimate.org/node/264) |
 | EWD936 | [On anthropomorphism in science](https://www.cs.utexas.edu/users/EWD/transcriptions/EWD09xx/EWD936.html) |
