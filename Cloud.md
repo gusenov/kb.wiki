@@ -56,6 +56,7 @@
 - Books
    - **[AWS for Non-Engineers](https://www.manning.com/books/aws-for-non-engineers)** by *HIROKO NISHIMURA* - 176 pages
    - [**Serverless Architectures on AWS**](https://www.manning.com/books/serverless-architectures-on-aws-second-edition) by *PETER SBARSKI, YAN CUI, AJAY NAIR* - 256 pages
+   - **[Developing on AWS with C#. A Comprehensive Guide on Using C# to Build Solutions on the AWS Platform](https://www.oreilly.com/library/view/developing-on-aws/9781492095866/)** by *Noah Gift and James Charlesworth* - 256 pages
 
 # Google
 
