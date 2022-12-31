@@ -13,6 +13,7 @@
 
 # Catalogs
 
+- [AlternativeTo - Crowdsourced software recommendations](https://alternativeto.net/)
 - [GNU packages](https://www.gnu.org/software/software.en.html)
 - Apache Projects List
    - [apache.org](http://www.apache.org/index.html#projects-list)
