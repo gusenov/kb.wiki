@@ -228,6 +228,12 @@
 - [More Modern CMake](https://hsf-training.github.io/hsf-training-cmake-webpage/)
 - [**CMake Cookbook** by *By Radovan Bast, Roberto Di Remigio*](https://www.packtpub.com/product/cmake-cookbook/9781788470711)
 
+## Linking
+
+- mold
+   - [GitHub](https://github.com/rui314/mold)
+   - [matt godbolt on Twitter: "Need an awesome, blazing-fast C++ linker? Look no further than @rui314's fantastic "mold" linker. It's SO fast, making edit/compile/test cycles so much more pleasant"](https://twitter.com/mattgodbolt/status/1592528818828627974)
+
 # Package
 
 - [vcpkg - Open source C/C++ dependency manager from Microsoft](https://vcpkg.io/en/index.html)
@@ -350,6 +356,10 @@
 # Stack Overflow
 
 - [Hidden Features of C++?](https://stackoverflow.com/questions/75538/hidden-features-of-c)
+
+# Twitter
+
+- [@mattgodbolt](https://twitter.com/mattgodbolt)
 
 # LOLZ
 
