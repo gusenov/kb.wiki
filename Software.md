@@ -39,6 +39,8 @@
 - Spotify
    - [Open Source Projects](https://spotify.github.io/)
    - [sources to the great Chromium Embedded Framework that is used by the Spotify Desktop client](https://www.spotify.com/opensource/)
+- Bloomberg
+   - [GitHub](https://github.com/bloomberg)
 
 # Wikipedia
 
