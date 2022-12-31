@@ -4,3 +4,10 @@
 - [Consensus (computer science)](https://en.wikipedia.org/wiki/Consensus_(computer_science))
 - [Round-robin (алгоритм)](https://ru.wikipedia.org/wiki/Round-robin_(%D0%B0%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC))
 - [Chord (peer-to-peer)](https://en.wikipedia.org/wiki/Chord_(peer-to-peer))  *is a protocol and algorithm for a peer-to-peer distributed hash table.*
+
+# Protocols
+
+## Chord
+
+- [Munin](https://munin.uit.no/)  *open research archive*
+   - [Verification of the Chord protocol with TLA+](https://munin.uit.no/bitstream/handle/10037/15613/thesis.pdf) by *Jørgen Aarmo Lund*
