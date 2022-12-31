@@ -316,6 +316,10 @@
                         - Index structure
                            - [11.5](https://www.ibm.com/docs/en/db2/11.5?topic=indexes-index-structure)
 
+# Books
+
+- **[INDEX DATA STRUCTURES IN OBJECT-ORIENTED DATABASES](https://link.springer.com/book/10.1007/978-1-4615-6213-9)** by *Thomas A. MUECK, Martin L. POLASCHEK* - 177 pages
+
 # Courses
 
 - [CS3 Data Structures & Algorithms](https://opendsa-server.cs.vt.edu/ODSA/Books/CS3/html/index.html)
