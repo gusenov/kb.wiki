@@ -42,6 +42,8 @@
    - [sources to the great Chromium Embedded Framework that is used by the Spotify Desktop client](https://www.spotify.com/opensource/)
 - Bloomberg
    - [GitHub](https://github.com/bloomberg)
+- [Spring](https://spring.io/)
+   - [Projects](https://spring.io/projects/)
 
 # Wikipedia
 
