@@ -18,6 +18,8 @@
 
 - [TheAlgorithms/Python: All Algorithms implemented in Python](https://github.com/TheAlgorithms/Python)
    - [the-algorithms.com](https://the-algorithms.com/)
+- [qiao/PathFinding.js: A comprehensive path-finding library for grid based games](https://github.com/qiao/PathFinding.js)
+   - [comes along with an online demo to show how the algorithms execute](https://qiao.github.io/PathFinding.js/visual/)
 
 # Apps
 
