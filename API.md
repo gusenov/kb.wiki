@@ -29,3 +29,7 @@
 - [Web Services Description Language](https://en.wikipedia.org/wiki/Web_Services_Description_Language)
 - [Interface description language](https://en.wikipedia.org/wiki/Interface_description_language)
 - [Remote procedure call](https://en.wikipedia.org/wiki/Remote_procedure_call)
+
+# REST
+
+- [Леонард Ричардсон предложил использовать модель уровней зрелости для проверки соответствия API архитектурному стилю REST](https://martinfowler.com/articles/richardsonMaturityModel.html)
