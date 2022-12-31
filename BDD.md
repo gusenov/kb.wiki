@@ -1,3 +1,5 @@
+- [Thoughtworks / Applying BDD acceptance criteria in user stories](https://www.thoughtworks.com/insights/blog/applying-bdd-acceptance-criteria-user-stories)
+
 # Wikipedia
 
 - [Behavior-driven development](https://en.wikipedia.org/wiki/Behavior-driven_development)

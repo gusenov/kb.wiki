@@ -1,5 +1,7 @@
 - [**The ReadME Project** is part of GitHub's ongoing effort to amplify the voices of the developer community.](https://github.com/readme)
 - [Карта сайта проекта RSDN](https://rsdn.org/toc/)
+- [DOU](https://dou.ua/)  *Developers Community*
+   - [Превращаем пожелания заказчика в Acceptance Criteria: 3 практики](https://dou.ua/lenta/articles/acceptance-criteria-three-practices/)
 
 # Books
 
