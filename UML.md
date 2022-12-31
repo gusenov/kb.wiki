@@ -19,6 +19,8 @@
    - [UML](http://etutorials.org/Programming/UML/)
 - [Введение в UML 2.0](http://bourabai.ru/dbt/uml/index.htm)
    - [UML. Руководство пользователя (Буч Г., Якобсон А., Рамбо Дж.)](http://bourabai.ru/dbt/uml/content.htm)
+- [openu.ru/Books/UML](https://openu.ru/Books/UML/)
+   - [N-ary association (n-арная ассоциация)](https://openu.ru/Books/UML/N-ary_association.asp)  *Ассоциация между тремя и более классами.*
 
 # UML-RSDS
 

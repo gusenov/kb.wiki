@@ -36,3 +36,4 @@
       - [Программирование и компьютерные науки](https://intellect.icu/category/programmirovanie-i-informatika)
          - [Качество и тестирование программного обеспечения](https://intellect.icu/category/quality-assurance-kachestvo-i-testirovanie)
             - [Типы и виды тестирования](https://intellect.icu/tipy-i-vidy-testirovaniya-urovni-testirovaniya-metody-testirovaniya-5187)
+- [openu.ru](https://openu.ru/)
