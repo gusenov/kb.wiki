@@ -67,3 +67,8 @@
 - [Garry's Mod](https://gmod.facepunch.com/)
    - [Garry's Mod Wiki](https://wiki.facepunch.com/gmod/)
    - [Wikipedia](https://en.wikipedia.org/wiki/Garry%27s_Mod)
+
+# Synchronization
+
+- ["Synchronization: From Simple to Complex" (Alexander Balanov, Natalia Janson, Dmitry Postnov, Olga Sosnovtseva)](https://books.google.kz/books?id=Fx_6pPCxXWAC)
+- [Quanta Magazine / Scientists Discover Exotic New Patterns of Synchronization](https://www.quantamagazine.org/physicists-discover-exotic-patterns-of-synchronization-20190404/)
