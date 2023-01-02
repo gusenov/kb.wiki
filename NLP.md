@@ -30,3 +30,10 @@
    - [Cloud Natural Language](https://cloud.google.com/natural-language/)
       - [Documentation](https://cloud.google.com/natural-language/docs/)
          - [Analyzing Syntax](https://cloud.google.com/natural-language/docs/analyzing-syntax)
+
+# Courses
+
+- [CS224n: Natural Language Processing with Deep Learning](https://web.stanford.edu/class/cs224n/)
+   - Winter 2019
+      - [YouTube](https://www.youtube.com/playlist?list=PLoROMvodv4rOhcuXMZkNm7j3fVwBBY42z)
+         - [Lecture 1 – Introduction and Word Vectors](https://www.youtube.com/watch?v=8rXD5-xhemo&list=PLoROMvodv4rOhcuXMZkNm7j3fVwBBY42z)
