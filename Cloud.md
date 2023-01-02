@@ -31,6 +31,7 @@
 - [AWS Toolkit for Visual Studio Code](https://aws.amazon.com/visualstudiocode/)
 - [Learn AWS with Training and Certification](https://aws.amazon.com/training/)
    - [Learning by Role or Solution](https://aws.amazon.com/training/learn-about/)
+- [AWS Skill Builder](https://explore.skillbuilder.aws/learn)  *Your learning center to build in-demand cloud skills*
 - TechCrunch
    - [AWS](https://techcrunch.com/tag/aws/)
 - Packt

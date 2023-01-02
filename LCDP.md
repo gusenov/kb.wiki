@@ -6,3 +6,7 @@
 # Microsoft
 
 - [microsoft/Power-Fx: Power Fx low-code programming language](https://github.com/microsoft/Power-Fx)
+
+# Amazon
+
+- [TechCrunch / AWS launches Application Composer, a low-code tool for building serverless apps](https://techcrunch.com/2022/12/01/aws-launches-application-composer-a-low-code-tool-for-building-serverless-apps/)
