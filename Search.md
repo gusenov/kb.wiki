@@ -1,3 +1,5 @@
+- [SEO is Dead, Long Live LLMO](https://jina.ai/news/seo-is-dead-long-live-llmo/)
+
 # Books
 
 - **[Neural Search – From Prototype to Production with Jina. Build deep learning–powered search systems that you can deploy and manage with ease ](https://www.packtpub.com/product/neural-search-from-prototype-to-production-with-jina/9781801816823)** by *Jina AI, Bo Wang, Cristian Mitroi, Feng Wang, Shubham Saboo, Susana Guzmán* - 188 pages

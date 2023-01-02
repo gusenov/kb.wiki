@@ -75,6 +75,10 @@
 
 - [Dive into Deep Learning (book)](http://d2l.ai/) *provide a good balance of theory and hands-on code examples*
 - [Introduction to Deep Learning](https://sebastianraschka.com/blog/2021/dl-course.html)
+- NVIDIA
+   - [NVIDIA Deep Learning Institute](https://courses.nvidia.com/courses/)
+   - [NVIDIA On-Demand](https://www.nvidia.com/en-us/on-demand/)  *Explore the extensive catalog of sessions, podcasts, demos, research posters and more.*
+      - [Introduction to Graph Neural Networks](https://www.nvidia.com/en-us/on-demand/session/gtcfall22-dlit41288/)
 
 # Transformers
 

@@ -52,6 +52,7 @@
 
 - [ChatGPT](https://chat.openai.com/)
    - [Тинькофф Журнал](https://journal.tinkoff.ru/) / [Чат-бот ChatGPT: как пользоваться текстовой нейросетью от OpenAI и что она умеет](https://journal.tinkoff.ru/chatgpt/)
+   - [McKinsey / Generative AI is here: How tools like ChatGPT could change your business](https://www.mckinsey.com/capabilities/quantumblack/our-insights/generative-ai-is-here-how-tools-like-chatgpt-could-change-your-business)
 
 # Conferences
 
