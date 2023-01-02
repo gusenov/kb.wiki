@@ -60,6 +60,7 @@
 - [Busy beaver game](https://en.wikipedia.org/wiki/Busy_beaver) *aims at finding a terminating program of a given size that produces the most output possible.*
 - [Computational complexity theory](https://en.wikipedia.org/wiki/Computational_complexity_theory) *focuses on classifying computational problems according to their resource usage, and relating these classes to each other.*
 - [λ-calculus](https://en.wikipedia.org/wiki/Lambda_calculus) *is a formal system in mathematical logic for expressing computation based on function abstraction and application using variable binding and substitution. It is a universal model of computation that can be used to simulate any Turing machine.*
+- [List of important publications in theoretical computer science](https://en.wikipedia.org/wiki/List_of_important_publications_in_theoretical_computer_science)
 
 # Books
 
