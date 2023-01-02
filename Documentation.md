@@ -37,6 +37,7 @@
   - [Analytics Academy](https://analytics.google.com/analytics/academy/)
   - [Google Play Academy](https://playacademy.exceedlms.com)
   - [Google Research](https://research.google/)
+  - [Google Dev Library | What will you build?](https://devlibrary.withgoogle.com/)
 - Yandex
   - [Технологии Яндекса](https://yandex.ru/dev/)
   - [Академия Яндекса](https://academy.yandex.ru/)
