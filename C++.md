@@ -203,6 +203,8 @@
 
 # Collections
 
+- [Codelivly / Chronological list of resources to learn C++ from complete beginner to advanced level](https://www.codelivly.com/resources-to-learn-cpp-from-complete-beginner-to-advanced-level/)
+   - [reddit](https://www.reddit.com/r/cpp/comments/100mglk/chronological_list_of_resources_to_learn_c_from/)
 - https://vk.com/c_plus_plus_programming_language
 
 # Build
