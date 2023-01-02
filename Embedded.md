@@ -6,3 +6,4 @@
 
 - [Category:Embedded systems](https://en.wikipedia.org/wiki/Category:Embedded_systems)
 - [Hardware-in-the-loop simulation](https://en.wikipedia.org/wiki/Hardware-in-the-loop_simulation)
+- [BusyBox](https://en.wikipedia.org/wiki/BusyBox)  *"The Swiss Army knife of Embedded Linux"*

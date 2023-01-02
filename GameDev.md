@@ -89,6 +89,11 @@
 - [github.com/Caerind/AwesomeCppGameDev](https://github.com/Caerind/AwesomeCppGameDev)
 - [PVS‑Studio / #GameDev](https://pvs-studio.com/en/blog/posts/?tag=GameDev)
 
+## Python
+
+- [Making Games with Python & Pygame](https://inventwithpython.com/pygame/)
+   - [Squirrel Eat Squirrel](https://inventwithpython.com/pygame/chapter8.html)
+
 ## JavaScript
 
 - **Making Games with JavaScript** by *Christopher Pitt*
@@ -169,6 +174,8 @@
 - [Dear ImGui — GUI-фреймворк на C++ с открытым исходным кодом, используемый при разработке многих игр и приложений, чаще всего при создании инструментов инструментов.](https://github.com/ocornut/imgui)
    - [Треды, где люди делятся UI](https://github.com/ocornut/imgui/labels/gallery)
 - **Game Interface Design** by *Brent Fox* - 212 pages
+- Wikipedia
+   - [CEGUI](https://en.wikipedia.org/wiki/CEGUI)  *designed for the needs of video games*
 
 # Game Engine
 
@@ -210,6 +217,7 @@
 
 - [Wikipedia / List of open-source video games](https://en.wikipedia.org/wiki/List_of_open-source_video_games)
 - [Simple web game in C++14 using SDL2 / Model View Controller / Meta State Machine / Dependency Injection / Range-V3 / Emscripten](https://github.com/modern-cpp-examples/match3)
+- [Форум LINUX.ORG.RU](https://www.linux.org.ru/forum/) / [Games](https://www.linux.org.ru/forum/games/) / [Классика на свободных движках](https://www.linux.org.ru/forum/games/11192801)
 
 # Multiplayer
 
@@ -291,8 +299,19 @@
 
 # Game engine
 
+- Mod DB / [Engines for Games](https://www.moddb.com/engines/)
+- LINUX.ORG.RU
+   - [Что движок должен уметь](https://www.linux.org.ru/forum/talks/7195431?cid=7195706)
+   - [Что требуется от игрового движка](https://www.linux.org.ru/forum/development/7043953)
+   - [Что должно быть в игровом движке](https://www.linux.org.ru/forum/games/4103399)
+   - [Примеры алгоритмов работы игрового движка](https://www.linux.org.ru/forum/development/8849824)
+   - [Большая часть игры - это не код, это контент. Самая главная часть контента - графика и ассеты. Модели, анимации, текстуры. Тексты](https://www.linux.org.ru/forum/talks/14074115?cid=14076297)
+
 ## [Unreal Engine](https://www.unrealengine.com/)
 
+- Wikipedia
+   - [Category:Unreal Engine games](https://en.wikipedia.org/wiki/Category:Unreal_Engine_games)
+   - [Epic Games Store](https://en.wikipedia.org/wiki/Epic_Games_Store)
 - [Epic Dev](https://dev.epicgames.com/en-US/home)
    - [Epic Developer Community](https://dev.epicgames.com/community/)
       - [Learning](https://dev.epicgames.com/community/learning)
@@ -305,6 +324,8 @@
 - [UE Casts](https://uecasts.com/)
    - [Unreal Engine 5 Introduction - Unreal Engine 5 Live Reload](https://uecasts.com/courses/unreal-engine-5-introduction/episodes/unreal-engine-5-live-reload)
 - [unrealcommunity.wiki](https://unrealcommunity.wiki/)
+- [Epic MegaGrants](https://www.unrealengine.com/en-US/megagrants)  *Apply For Funding to Enhance the UE Open Source Community*
+- [UE Marketplace - Store of UE Assets for Games and 3D Rendering](https://www.unrealengine.com/marketplace/en-US/store)
 
 ### 4
 
@@ -346,10 +367,18 @@
    - [The mobile gaming trends you need to know for 2022 and beyond](https://create.unity.com/mobile-gaming-trends-2022-e-book)
 - [Game Design & Development Certifications](https://unity.com/products/unity-certifications)
    - [Программы сертификации в области дизайна и разработки игр](https://unity.com/ru/products/unity-certifications)
+- [SRP (Scriptable Render Pipeline)](https://unity.com/srp)  *lets you tailor the rendering process to your target platform so you can optimize performance for specific hardware.*
+   - [HDRP (HIGH DEFINITION RENDER PIPELINE)](https://unity.com/srp/High-Definition-Render-Pipeline)  *provides advanced 3D real-time rendering technologies optimized for PC (Windows/Mac/Linux/VR) and high-end consoles (PlayStation 4/5, Xbox One, Xbox One Series X and S).*
+- [How Shader Graph can be applied to your 2D or 3D game](https://unity.com/features/shader-graph)
 
 ## Godot
 
+- [Открыты исходные тексты игрового движка Godot](http://www.opennet.ru/opennews/art.shtml?num=39053)
+- [Godot Docs](https://docs.godotengine.org/)
+   - [Scripting](https://docs.godotengine.org/en/stable/tutorials/scripting/index.html)
+      - [GDScript](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/index.html)  *is a high-level, dynamically typed programming language used to create content.*
 - [«Всё есть сцена»](https://twitter.com/TimSweeneyEpic/status/545695228922183681)
+- [Visual Shader Editor is back](https://godotengine.org/article/visual-shader-editor-back)  *(allows creating shaders using nodes and connections, instead of typing code)*
 
 ## Roblox
 
@@ -395,8 +424,20 @@
 - [Apple Developer Documentation / GameplayKit](https://developer.apple.com/documentation/gameplaykit)
    - [GameplayKit Programming Guide: About GameplayKit](https://developer.apple.com/library/archive/documentation/General/Conceptual/GameplayKit_Guide/index.html#//apple_ref/doc/uid/TP40015172)
 
-## SFML
+## [SDL (Simple DirectMedia Layer)](https://www.libsdl.org/)  *is a cross-platform development library designed to provide low level access to audio, keyboard, mouse, joystick, and graphics hardware via OpenGL and Direct3D.*
 
+- [Wikipedia](https://en.wikipedia.org/wiki/Simple_DirectMedia_Layer)
+- [GitHub](https://github.com/libsdl-org/SDL)
+- [SDL Language Bindings](https://www.libsdl.org/languages.php)
+
+### PySDL *(pure Python wrapper around the SDL2, SDL2_mixer, SDL2_image, SDL2_ttf, and SDL2_gfx libraries)*
+
+- [GitHub](https://github.com/py-sdl/)
+
+## [SFML (Simple and Fast Multimedia Library)](https://www.sfml-dev.org/)  *provides a simple interface to the various components of your PC, to ease the development of games and multimedia applications.*
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Simple_and_Fast_Multimedia_Library)
+- [GitHub](https://github.com/SFML/SFML)
 - [**SFML Essentials. A fast-paced, practical guide to building functionally enriched 2D games using the core concepts of SFML**](https://www.packtpub.com/product/sfml-essentials/9781784397326) by *Milcho G. Milchev* - 156 pages
 - [**C++ Game Development By Example. Learn to build games and graphics with SFML, OpenGL, and Vulkan using C++ programming**](https://www.packtpub.com/product/c-game-development-by-example/9781789535303) by *Siddharth Shekar* - 420 pages
 
@@ -413,10 +454,131 @@
 - [MonoGame.Extended: Extensions to make MonoGame more awesome](https://www.monogameextended.net/)
    - [GitHub](https://github.com/craftworkgames/MonoGame.Extended)
 
-# [Cocos Engine](https://www.cocos.com/en/)
+## [Cocos Engine](https://www.cocos.com/en/)
 
 - [Cocos Creator](https://www.cocos.com/en/creator) *is a content creation-focused, scripted, component-based and data-driven game development tool.*
 - [Cocos2dx](https://www.cocos.com/en/cocos2dx) *is the original choice for open-source game developers used by mobile phone, web, and PC game developers for over ten years.*
+
+## [Pygame](https://www.pygame.org/)  *is a set of Python modules designed for writing video games.*
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Pygame)
+- [GitHub](https://github.com/pygame/pygame/)
+
+## [jMonkeyEngine](https://jmonkeyengine.org/)  *(is a game engine for developing 3D games written in Java.)*
+
+- [Wikipedia](https://en.wikipedia.org/wiki/JMonkeyEngine)
+- [GitHub](https://github.com/jMonkeyEngine/jmonkeyengine)
+
+## [Unigine](https://unigine.com/)
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Unigine)
+- [Oil Rush](https://en.wikipedia.org/wiki/Oil_Rush)  *компьютерная игра в жанре стратегии в реальном времени, разработанная компанией UNIGINE Corp.*
+
+## Urho3D  *(free lightweight, cross-platform 2D and 3D game engine)*
+
+- [GitHub](https://github.com/urho3d/urho3d)
+
+## [Defold](https://defold.com/)  *(Cross platform game engine)*
+
+- [GitHub](https://github.com/defold)
+
+## Permafrost Engine *(OpenGL 3.3 Real Time Strategy game engine written in C)*
+
+- [GitHub](https://github.com/eduard-permyakov/permafrost-engine)
+
+## Xash3D  *(open-sourced alternative for all fans of Half-Life modding)*
+
+- [Mod DB / Xash3D Engine](https://www.moddb.com/engines/xash3d-engine)
+- [github.com/FWGS](https://github.com/FWGS)
+- [4PDA / Xash3D (совместимый с half-life движок)](https://4pda.to/forum/index.php?showtopic=650049)
+
+## [NeoAxis Engine](https://www.neoaxis.com/)  *(Real-Time 3D, 2D Development Platform)*
+
+## ClanLib  *is a cross platform C++ toolkit library with a primary focus on game creation.*
+
+- [Wikipedia](https://en.wikipedia.org/wiki/ClanLib)
+- [GitHub](https://github.com/sphair/ClanLib)
+
+## [Löve](https://love2d.org/) *(framework you can use to make 2D games in Lua)*
+
+- [Wikipedia](https://en.wikipedia.org/wiki/L%C3%B6ve_(game_engine))
+- [GitHub](https://github.com/love2d/love)
+
+## [INSTEAD](https://instead.hugeping.ru/) *(программа-интерпретатор для простых текстографических приключенческих игр)*
+
+- [Википедия](https://ru.wikipedia.org/wiki/INSTEAD)
+
+## [Stratagus](https://stratagus.com/) *(free and open-source cross-platform game engine used to build real-time strategy video games)*
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Stratagus)
+   - [Википедия](https://ru.wikipedia.org/wiki/Stratagus)
+
+## [PixelLight](https://www.pixellight.org/index_en.html) *(cross-platform 3D engine)*
+
+- [GitHub](https://github.com/PixelLightFoundation/pixellight)
+
+## id Tech 4  *(popularly known as the Doom 3 engine)*
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Id_Tech_4)
+- [id-Software/DOOM-3-BFG: Doom 3 BFG Edition](https://github.com/id-Software/DOOM-3-BFG)
+
+## DarkPlaces  *(форк известнейшего игрового движка Quake engine)*
+
+- [Википедия](https://ru.wikipedia.org/wiki/DarkPlaces)
+- [Steel Storm](https://en.wikipedia.org/wiki/Steel_Storm)  *(using the free software DarkPlaces engine)*
+
+## [Torque3D](https://torque3d.org/torque3d/)  *(C++ engine)*
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Torque_(game_engine))
+
+## Irrlicht Engine  *(open-source game engine written in C++)*
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Irrlicht_Engine)
+   - [Википедия](https://ru.wikipedia.org/wiki/Irrlicht_(%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%B4%D0%B2%D0%B8%D0%B6%D0%BE%D0%BA))
+
+## [Panda3D](https://www.panda3d.org/)  *(open-source, completely free-to-use engine for realtime 3D games, visualizations, simulations, experiments)*
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Panda3D)
+
+## Delta3D  *(open source software gaming/simulation engine API)*
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Delta3D)
+- [GitHub](https://github.com/delta3d/delta3d)
+
+## [Cafu Engine](https://www.cafu.de/)
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Cafu_Engine)
+- [Git repository](https://bitbucket.org/cafu/cafu)
+
+## Nebula Device
+
+- [Википедия](https://ru.wikipedia.org/wiki/Nebula_Device)
+
+## [ShiVa Engine](https://shiva-engine.com/)  *(Cross-platform Game Engine and IDE)*
+
+## [Dagon Engine](https://gecko0307.github.io/dagon/) *(Open Source 3D game development framework based on OpenGL 4.0 core profile and SDL2)*
+
+- [GitHub](https://github.com/gecko0307/dagon)
+
+## Rod *(cross-platform 2d and 3d game engine for Nim)*
+
+- [yglukhov/rod: Cross-platform game engine](https://github.com/yglukhov/rod)
+
+## [OpenMW](https://openmw.org/en/)
+
+- [Wikipedia](https://en.wikipedia.org/wiki/OpenMW)
+- [GitHub](https://github.com/OpenMW/openmw)
+
+## [Spring RTS Engine](https://springrts.com/)
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Spring_Engine)
+- [GitHub](https://github.com/spring/spring)
+
+## [FIFE (Flexible Isometric Free Engine)](http://www.fifengine.net/)  *(free, open-source cross-platform game engine)*
+
+- [GitHub](https://github.com/fifengine)
+- [Unknown Horizons!](https://unknown-horizons.org/)  *open source real-time economy simulation game with strategy elements in an isometric 2D engine*
+   - [GitHub](https://github.com/unknown-horizons/unknown-horizons)
 
 
 
@@ -454,6 +616,8 @@
    - **[Half-Life](https://www.routledge.com/Reverse-Design-Half-Life/Holleman/p/book/9781138323902)**
    - **[Final Fantasy VII](https://www.routledge.com/Reverse-Design-Final-Fantasy-VII/Holleman/p/book/9781138324107)** 
    - **[Diablo II](https://www.routledge.com/Reverse-Design-Diablo-II/Holleman/p/book/9781138323278)**
+- LINUX.ORG.RU
+   - [Хочу начать писать игру](https://www.linux.org.ru/forum/games/15694267)
 
 ## Platformers
 
@@ -470,6 +634,7 @@
 ## Story
 
 - [**Dynamic Story Scripting with the ink Scripting Language**](https://www.packtpub.com/product/dynamic-story-scripting-with-the-ink-scripting-language/9781801819329) by *Daniel Cox* - 272 pages
+- [Articy](https://www.articy.com/en/)  *The solution for interactive storytelling and game content management.*
 
 # Podcasts
 
@@ -668,3 +833,10 @@
    - [Forbes 30 Under 30](https://www.forbes.com/30-under-30/)
       - [2023](https://www.forbes.com/30-under-30/2023/)
          - [Games](https://www.forbes.com/30-under-30/2023/games)
+
+# Reversing
+
+- [reddit.com/r/REGames](https://www.reddit.com/r/REGames/)
+- GitHub
+   - [kovidomi/game-reversing: Beginner learning materials on how to reverse engineer video games](https://github.com/kovidomi/game-reversing)
+- LINIX.ORG.RU / [Реверсинг некоторых форматов игр](https://www.linux.org.ru/forum/development/12827151?cid=12827460)

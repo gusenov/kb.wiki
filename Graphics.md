@@ -44,6 +44,15 @@
 - [Screen space ambient occlusion](https://en.wikipedia.org/wiki/Screen_space_ambient_occlusion)
 - [Deferred shading](https://en.wikipedia.org/wiki/Deferred_shading)
 - [OpenGL Mathematics](https://ru.wikipedia.org/wiki/OpenGL_Mathematics)
+- [Двоичное разбиение пространства](https://ru.wikipedia.org/wiki/%D0%94%D0%B2%D0%BE%D0%B8%D1%87%D0%BD%D0%BE%D0%B5_%D1%80%D0%B0%D0%B7%D0%B1%D0%B8%D0%B5%D0%BD%D0%B8%D0%B5_%D0%BF%D1%80%D0%BE%D1%81%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%82%D0%B2%D0%B0)  *метод рекурсивного разбиения евклидова пространства в выпуклые множества и гиперплоскости. В результате объекты получают представление в виде структуры данных, называемой BSP-деревом.*
+- [GLScene](https://en.wikipedia.org/wiki/GLScene)  *is a free OpenGL-based library for Delphi, C++ and Free Pascal.*
+- [OpenSceneGraph](https://en.wikipedia.org/wiki/OpenSceneGraph)  *is an open-source 3D graphics application programming interface (library or framework), used by application developers in fields such as visual simulation, computer games, virtual reality, scientific visualization and modeling.*
+- [Ray casting](https://en.wikipedia.org/wiki/Ray_casting)  *is the methodological basis for 3D CAD/CAM solid modeling and image rendering.*
+- [Lightmap](https://en.wikipedia.org/wiki/Lightmap)  *is a data structure used in lightmapping, a form of surface caching in which the brightness of surfaces in a virtual scene is pre-calculated and stored in texture maps for later use.*
+- [2.5D](https://en.wikipedia.org/wiki/2.5D)
+- [Sprite (computer graphics)](https://en.wikipedia.org/wiki/Sprite_(computer_graphics))  *is a two-dimensional bitmap that is integrated into a larger scene, most often in a 2D video game.*
+- [OGRE (Object-Oriented Graphics Rendering Engine)](https://en.wikipedia.org/wiki/OGRE)  *is a scene-oriented, real-time, open-source, 3D rendering engine.*
+- [SpeedTree](https://en.wikipedia.org/wiki/SpeedTree)  *is a group of vegetation programming and modeling software products*
 
 # Scene
 

@@ -216,6 +216,7 @@
 
 - Wikipedia
    - [Combinatorial optimization](https://en.wikipedia.org/wiki/Combinatorial_optimization)
+   - [Travelling salesman problem](https://en.wikipedia.org/wiki/Travelling_salesman_problem)  *NP-hard problem in combinatorial optimization*
 - [MIT OpenCourseWare / Mathematics / Combinatorial Optimization](https://ocw.mit.edu/courses/18-433-combinatorial-optimization-fall-2003/)
 - [Papers With Code](https://paperswithcode.com/) / [Combinatorial Optimization](https://paperswithcode.com/task/combinatorial-optimization)
 - [Brilliant Math & Science Wiki / Combinatorial Optimization](https://brilliant.org/wiki/combinatorial-optimization/)

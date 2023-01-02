@@ -19,6 +19,7 @@
    - [Wikipedia](https://en.wikipedia.org/wiki/Universal_Paperclips)
 - World of Guns: Gun Disassembly
    - [Wikipedia](https://en.wikipedia.org/wiki/World_of_Guns:_Gun_Disassembly)
+- [Boss Fight Books * Great Books on Classic Video Games * Zelda WoW FF6](https://bossfightbooks.com/)
 
 # Wikipedia
 
@@ -46,3 +47,129 @@
 
 - Приложения в Google Play
    - [NVIDIA GeForce NOW](https://play.google.com/store/apps/details?id=com.nvidia.geforcenow)
+
+# Dreams
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Dreams_(video_game))
+
+# Blizzard
+
+## Warcraft III
+
+### Warsmash (альтернативный открытый игровой движок для игры Warcraft III)
+
+- *написан на языке программирования Java с использованием фреймворка для разработки игр libGDX*
+- [GitHub](https://github.com/Retera/WarsmashModEngine/)
+- [Хабр / Blizzard потребовала у разработчика удалить созданный им альтернативный движок для Warcraft III](https://habr.com/ru/news/t/675036/)
+
+## Diablo I
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Diablo_(video_game))
+   - [Википедия](https://ru.wikipedia.org/wiki/Diablo_(%D0%B8%D0%B3%D1%80%D0%B0))
+- reddit
+   - [Diablo devolved - magic behind the 1996 computer game](https://www.reddit.com/r/programming/comments/8s72jp/diablo_devolved_magic_behind_the_1996_computer/)
+- Hacker News
+   - [Diablo devolved – magic behind the 1996 computer game](https://news.ycombinator.com/item?id=17338886)
+- GitHub
+   - [diasurgical/devilution: Diablo devolved - magic behind the 1996 computer game](https://github.com/diasurgical/devilution)
+   - [diasurgical/devilutionX: Diablo build for modern operating systems](https://github.com/diasurgical/devilutionX)
+   - [wheybags/freeablo: Modern reimplementation of the Diablo 1 game engine](https://github.com/wheybags/freeablo)
+
+# id Software
+
+## Quake
+
+- [Linux Quake HOWTO](https://www.opennet.ru/docs/HOWTO/Quake-HOWTO.html)
+
+## Doom
+
+- Wikipedia
+   - [Doom (franchise)](https://en.wikipedia.org/wiki/Doom_(franchise))
+- [ZDoom](https://zdoom.org/index)
+   - [ZDoom/gzdoom: GZDoom is a feature centric port for all Doom engine games, based on ZDoom, adding an OpenGL renderer and powerful scripting capabilities](https://github.com/ZDoom/gzdoom)
+- [Skulltag](http://www.skulltag.com/)  *is a port for the original Doom and Doom II by id Software.*
+- Project Brutality
+   - [Mod DB](https://www.moddb.com/mods/project-brutality)
+   - [GitHub](https://github.com/pa1nki113r/Project_Brutality)
+
+# Arkane Studios
+
+## Arx Fatalis  *(action role-playing video game)*
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Arx_Fatalis)
+- [OpenNet / Открыты исходные тексты RPG-игры Arx Fatalis](http://opennet.ru/opennews/art.shtml?num=29280)
+- GitHub
+   - [arx/ArxLibertatis: Cross-platform port of Arx Fatalis, a first-person role-playing game](https://github.com/arx/ArxLibertatis)
+
+# GSC Game World
+
+- Wikipedia
+   - [Codename: Outbreak](https://en.wikipedia.org/wiki/Codename:_Outbreak)
+
+# [Tales of Maj'Eyal](https://te4.org/) *(open-source roguelike video game)*
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Tales_of_Maj%27Eyal)
+   - *awarded "ASCII Dreams Roguelike of the Year"*
+   - [Википедия](https://ru.wikipedia.org/wiki/Tales_of_Maj%E2%80%99Eyal)
+
+# Inscryption
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Inscryption) *(roguelike deck-building game)*
+   - [Википедия](https://ru.wikipedia.org/wiki/Inscryption)
+
+# [The Battle for Wesnoth](https://www.wesnoth.org/) *(open source, turn-based strategy game with a high fantasy theme)*
+
+- [Wikipedia](https://en.wikipedia.org/wiki/The_Battle_for_Wesnoth)
+- [GitHub](https://github.com/wesnoth/wesnoth)
+
+# Darklands
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Darklands_(video_game))
+   - [Википедия](https://ru.wikipedia.org/wiki/Darklands_(%D0%BA%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D0%B8%D0%B3%D1%80%D0%B0))
+      - *одна из «Лучших игр всех времён» по версии GameSpot*
+
+# Jagged Alliance 2
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Jagged_Alliance_2)
+   - [Википедия](https://ru.wikipedia.org/wiki/Jagged_Alliance_2)
+- [Jagged Alliance 2: Boss Fight Books #5](https://books.google.kz/books?id=nvuEDwAAQBAJ) by *Darius Kazemi*
+- [Jagged Alliance 2: A book about 1999 PC strategy game Jagged Alliance 2.](https://bossfightbooks.com/products/jagged-alliance-2-by-darius-kazemi) (Also on [Amazon](https://www.amazon.com/Jagged-Alliance-Boss-Fight-Books-ebook/dp/B00MQHVAOK/ref=sr_1_2?ie=UTF8&qid=undefined&sr=8-2).)
+- [dariusk/ja2: The source code for Jagged Alliance 2](https://github.com/dariusk/ja2)
+- [Polygon / Finding treasures in the code: Why the source code of classic games matters, even to non-coders](https://www.polygon.com/2014/3/17/5519536/finding-treasures-in-the-code-why-the-source-code-of-classic-games)
+
+# [Cube 2: Sauerbraten](http://sauerbraten.org/)
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Cube_2:_Sauerbraten)
+- [Cube Engine Games](http://cubeengine.com/index.php)
+- [kripken/BananaBread: BananaBread is a C++ 3D game engine that runs on the web using JavaScript+WebGL+HTML](https://github.com/kripken/BananaBread/)
+
+# Vangers *(racing role-playing video game)*
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Vangers)
+- [GitHub](https://github.com/KranX/Vangers)
+
+# Serious Sam  *(first-person shooters)*
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Serious_Sam)
+- OpenNet
+   - [Игровой движок Serious v1 переведён в разряд свободных продуктов](https://www.opennet.ru/opennews/art.shtml?num=44030)
+   - [Игровой движок Serious Sam Classic актуализирован для Linux](https://www.opennet.ru/opennews/art.shtml?num=57196)
+- LINUX.ORG.RU / [Игровой движок Serious Sam Classic портирован на Linux](https://www.linux.org.ru/news/games/16870341)
+   - *По мере развития игровой графики и железа сильно менялась архитектура игр, система взаимодействия графического API и кода движка. В старых api игра меняла кучу разных параметров выводила модель, потом снова меняла параметры, выводила следующую. В современных api игра заранее готовит все настройки пакетами. Да и выводит из нескольких потоков. По мере роста сложности контента менялся и общий подход к рендерингу, например вместо рендеринга сразу в фреймбуфер начали заполнять буфер, хранящий вместо RGB, индекс материала, вектор нормали + ещё всякое, чтоб сначала построить сложную геометрию и только потом обсчитывать тяжёлые шейдеры с кучей источников света, гарантированно выполняясь не больше раз чем реально пикселей на экране.*
+- GitHub
+   - [Croteam-official/Serious-Engine: An open source version of a game engine developed by Croteam for the classic Serious Sam games.](https://github.com/Croteam-official/Serious-Engine)
+   - [icculus/Serious-Engine: An open source version of a game engine developed by Croteam for the classic Serious Sam games.](https://github.com/icculus/Serious-Engine)
+   - [tx00100xt/SeriousSamClassic: Open source game engine version developed by Croteam for Serious Sam Classic (Windows, Linux, FreeBSD, Raspberry Pi 4). Based on https://github.com/Croteam-official/Serious-Engine and linux port https://github.com/icculus/Serious-Engine](https://github.com/tx00100xt/SeriousSamClassic)
+   - [tx00100xt/SeriousSamClassic-VK: Open source game engine version developed by Croteam for Serious Sam Classic with Vulkan support (Windows, Linux, FreeBSD, Raspberry Pi 4). Based on https://github.com/sultim-t/Serious-Engine-Vk and linux port https://github.com/icculus/Serious-Engine](https://github.com/tx00100xt/SeriousSamClassic-VK)
+
+# Age of Empires (AoE)  *(real-time strategy video game based on history)*
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Age_of_Empires_(video_game))
+
+# Baldur's Gate *(role-playing video games)*
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Baldur%27s_Gate)
+
+# Path of Exile  *(free-to-play action role-playing video game)*
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Path_of_Exile)

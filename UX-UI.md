@@ -18,3 +18,4 @@
 - [Cognitive dimensions of notations](https://en.wikipedia.org/wiki/Cognitive_dimensions_of_notations)
 - [Template:GUI widgets](https://en.wikipedia.org/wiki/Template:GUI_widgets)
 - [Template:GUI builders](https://en.wikipedia.org/wiki/Template:GUI_builders)
+- [CEGUI](https://en.wikipedia.org/wiki/CEGUI)  *is a graphical user interface (GUI) library for the programming language C++.*

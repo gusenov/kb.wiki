@@ -25,6 +25,10 @@
 - [List of Nobel laureates in Physics](https://en.wikipedia.org/wiki/List_of_Nobel_laureates_in_Physics)
 - [Condensed matter physics](https://en.wikipedia.org/wiki/Condensed_matter_physics) *is the field of physics that deals with the macroscopic and microscopic physical properties of matter, especially the solid and liquid phases which arise from electromagnetic forces between atoms.*
 - [Агрегатное состояние](https://ru.wikipedia.org/wiki/%D0%90%D0%B3%D1%80%D0%B5%D0%B3%D0%B0%D1%82%D0%BD%D0%BE%D0%B5_%D1%81%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D0%BD%D0%B8%D0%B5)
+- [Open Dynamics Engine (ODE)](https://en.wikipedia.org/wiki/Open_Dynamics_Engine)  *is a physics engine written in C/C++.*
+- [Bullet (software)](https://en.wikipedia.org/wiki/Bullet_(software))  *is a physics engine which simulates collision detection as well as soft and rigid body dynamics.*
+- [Havok (software)](https://en.wikipedia.org/wiki/Havok_(software))  *provides a physics engine component and related functions to video games.*
+- [Box2D](https://en.wikipedia.org/wiki/Box2D)  *is a free open source 2-dimensional physics simulator engine written in C++*
 
 # Mathematical physics
 

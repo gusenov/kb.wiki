@@ -6,6 +6,7 @@
 - [Template:Desktop environments and window managers for X11 and Wayland](https://en.wikipedia.org/wiki/Template:Desktop_environments_and_window_managers_for_X11_and_Wayland)
    - [Шаблон:Интерфейсы пользователя в Unix-подобных системах](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%98%D0%BD%D1%82%D0%B5%D1%80%D1%84%D0%B5%D0%B9%D1%81%D1%8B_%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8F_%D0%B2_Unix-%D0%BF%D0%BE%D0%B4%D0%BE%D0%B1%D0%BD%D1%8B%D1%85_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0%D1%85)
 - [Template:Linux distributions](https://en.wikipedia.org/wiki/Template:Linux_distributions)
+- [BusyBox](https://en.wikipedia.org/wiki/BusyBox)  *is a software suite that provides several Unix utilities in a single executable file.*
 
 # Q&A
 

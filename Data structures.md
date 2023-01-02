@@ -16,6 +16,7 @@
 - [Opaque data type](https://en.wikipedia.org/wiki/Opaque_data_type)
 - [Dynamization](https://en.wikipedia.org/wiki/Dynamization)
 - [Bloom filter](https://en.wikipedia.org/wiki/Bloom_filter) *is a space-efficient probabilistic data structure, that is used to test whether an element is a member of a set.*
+- [Octree](https://en.wikipedia.org/wiki/Octree)  *is a tree data structure in which each internal node has exactly eight children.*
 
 # Python
 
