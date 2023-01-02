@@ -266,6 +266,11 @@
 
 - IBM
    - [Optimization Software](https://www.ibm.com/optimization-solver)
+   - Minds of Modern Mathematics
+      - [IBM Research Blog / Free iPad App from IBM Reinvents Iconic '60s Era Exhibit on History of Mathematics](https://www.ibm.com/blogs/research/2012/04/free-ipad-app-from-ibm-reinvents-iconic-60s-era-exhibit-on-history-of-mathematics/)
+      - [WIRED / New IBM App Presents Nearly 1,000 Years of Math History](https://www.wired.com/2012/04/new-ibm-app-presents-nearly-1000-years-of-math-history/)
+         - *The app is based on an original, 50-foot-long "Men of Modern Mathematics" installation created in 1964 by Charles and Ray Eames.*
+         - *you can always visit the large-scale timeline on display at the New York Hall of Science in Queens, NY and The Museum of Science in Boston, MA*
 - [Wolfram](https://www.wolfram.com/)
    - [MathWorld](https://mathworld.wolfram.com/)
    - [Demonstrations Project](https://demonstrations.wolfram.com/)
@@ -299,3 +304,19 @@
 - [reddit / math / Best program for creating educational math animations?](https://www.reddit.com/r/math/comments/34gove/best_program_for_creating_educational_math/)
 - [Towards Data Science / How to Create Mathematical Animations like 3Blue1Brown Using Python](https://towardsdatascience.com/how-to-create-mathematical-animations-like-3blue1brown-using-python-f571fb9da3d1)
 - [Creating math animations in Python with Manim](https://gilberttanner.com/blog/creating-math-animations-in-python-with-manim/)
+
+# Journal
+
+- [Convergence](https://www.maa.org/press/periodicals/convergence)  *MAA's online peer-reviewed journal where history, mathematics, and teaching meet*
+   - [Index to Mathematical Treasures](https://www.maa.org/press/periodicals/convergence/index-to-mathematical-treasures)
+   - [Mathematical Treasure: IBM’s Men of Modern Mathematics Poster](https://www.maa.org/press/periodicals/convergence/mathematical-treasure-ibm-s-men-of-modern-mathematics-poster)
+
+
+# Exhibition
+
+- Mathematica: A World of Numbers... and Beyond
+   - [Wikipedia](https://en.wikipedia.org/wiki/Mathematica:_A_World_of_Numbers..._and_Beyond)
+   - Eames Office (design team)
+      - [Men of Modern Mathematics](https://www.eamesoffice.com/the-work/men-of-modern-mathematics/)  *The Eames Office produced the 12-foot timeline for IBM, who, for decades, distributed the teaching tool to schools across the nation.*
+      - [Vintage Men of Modern Mathematics](https://www.eamesoffice.com/product/vintage-men-of-modern-mathematics/)  *A 1960s timeline of the math that shapes our world.*
+   - [Charles Eames Graphic Time Line on the History of Mathematicians -- Prepared For IBM](https://www.raremaps.com/gallery/detail/63350) (Barry Lawrence Ruderman Antique Maps Inc.)

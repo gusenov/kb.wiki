@@ -11,8 +11,10 @@
    - [1С-Битрикс Разработчикам](https://dev.1c-bitrix.ru/)
 - [Tech At Bloomberg](https://techatbloomberg.com/)
 
-# IBM
+# [IBM](https://www.ibm.com/)
 
+- [Valuable resources on IBM's history](https://www.ibm.com/ibm/history/)
+   - [IBM100](https://www.ibm.com/ibm/history/ibm100/us/en/)
 - [IBM Developer](https://developer.ibm.com/)
    - [Tutorials](https://developer.ibm.com/tutorials/)
 - [IBM Redbooks](https://www.redbooks.ibm.com/)

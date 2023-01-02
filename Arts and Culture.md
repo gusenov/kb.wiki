@@ -5,6 +5,9 @@
 - [Institute of Network Cultures](https://networkcultures.org/)
 - [**NeMe** focuses on contemporary theories and their intersection with the arts](https://www.neme.org/)
 - [**State Machines** investigates the new relationships between states, citizens and the stateless made possible by emerging technologies](http://www.statemachines.eu/)
+- [Eames Office](https://www.eamesoffice.com/)  *The Eameses are among the most important American designers of the 20th century, best known for their groundbreaking contributions to architecture, furniture design, industrial design and manufacturing, and the photographic arts.*
+   - Complete Works
+      - [Films](https://www.eamesoffice.com/works/films/)
 - **COMPOSITION of OUTDOOR PAINTING** by *EDGAR A. PAYNE*
 - DTF
    - [15 типов композиции для художников](https://dtf.ru/gamedev/734651-15-tipov-kompozicii-dlya-hudozhnikov)
