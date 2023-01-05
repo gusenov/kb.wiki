@@ -24,3 +24,13 @@
    - [Documentation](https://docs.python.org/)
       - [The Python Tutorial](https://docs.python.org/tutorial/)
          - [Data Structures](https://docs.python.org/tutorial/datastructures.html)
+
+# Octree
+
+- The Infinite Loop
+   - Advanced Octrees
+      - [preliminaries, insertion strategies and maximum tree depth](https://geidav.wordpress.com/2014/07/18/advanced-octrees-1-preliminaries-insertion-strategies-and-max-tree-depth/)
+         - *An Octree is a recursive, axis-aligned, spatial partitioning data structure commonly used in computer graphics to optimize collision detection, nearest neighbor search, frustum culling and more.*
+      - [node representations](https://geidav.wordpress.com/2014/08/18/advanced-octrees-2-node-representations/)
+      - [non-static Octrees](https://geidav.wordpress.com/2014/11/18/advanced-octrees-3-non-static-octrees/)
+      - [finding neighbor nodes](https://geidav.wordpress.com/2017/12/02/advanced-octrees-4-finding-neighbor-nodes/)
