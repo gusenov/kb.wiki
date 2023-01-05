@@ -280,6 +280,10 @@
 - Хабр
    - Теги:
       - [data-oriented design](https://habr.com/ru/search/?q=%5Bdata-oriented%20design%5D)
+- Our Machinery
+   - [Data Structures Part 1: Bulk Data](https://web.archive.org/web/20220517145529/https://ourmachinery.com/post/data-structures-part-1-bulk-data/)
+   - [Data Structures Part 2: Indices](https://web.archive.org/web/20220314011542/https://ourmachinery.com/post/data-structures-part-2-indices/)
+   - [Data Structures Part 3: Arrays of arrays](https://web.archive.org/web/20220517134710/https://ourmachinery.com/post/data-structures-part-3-arrays-of-arrays/)  *talks a bit about how it's a good idea to structure your data in this way*
 
 # SBC
 
