@@ -54,7 +54,9 @@
 - [Instagram Developer Documentation](https://www.instagram.com/developer/)
 - [Badoo Tech](https://tech.badoo.com/ru/)
 - [Telegram APIs](https://core.telegram.org/)
-- [LinkedIn / Developers](https://www.linkedin.com/developers/)
+- LinkedIn
+   - [LinkedIn Developer Solutions](https://www.linkedin.com/developers/)
+   - [LinkedIn Engineering](https://engineering.linkedin.com/)
 
 ## [Twitter](https://twitter.com/)
 
