@@ -34,6 +34,7 @@
 - [DALL·E: Creating Images from Text](https://openai.com/blog/dall-e/)
    - [Wikipedia](https://en.wikipedia.org/wiki/DALL-E)
    - [Twitter / @weirddalle](https://twitter.com/weirddalle)
+- [Muse: Text-To-Image Generation via Masked Generative Transformers](https://muse-model.github.io/) (Google)
 - Different Dimension Me от Tencent (QQ)
    -  [Тинькофф Журнал](https://journal.tinkoff.ru/) / [Нейросеть рисует аниме по фото: как сделать аватарку в Different Dimension Me](https://journal.tinkoff.ru/anime-avatars/)
 
