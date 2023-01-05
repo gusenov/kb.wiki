@@ -20,6 +20,7 @@
 - World of Guns: Gun Disassembly
    - [Wikipedia](https://en.wikipedia.org/wiki/World_of_Guns:_Gun_Disassembly)
 - [Boss Fight Books * Great Books on Classic Video Games * Zelda WoW FF6](https://bossfightbooks.com/)
+- [Каталог старых игр на Old-Games.RU](https://www.old-games.ru/catalog/)
 
 # Wikipedia
 
@@ -173,3 +174,7 @@
 # Path of Exile  *(free-to-play action role-playing video game)*
 
 - [Wikipedia](https://en.wikipedia.org/wiki/Path_of_Exile)
+
+# DOS
+
+- [DOS.Zone](https://dos.zone/)  *collection of DOS Games to play online*
