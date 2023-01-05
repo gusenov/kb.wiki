@@ -840,3 +840,7 @@
 - GitHub
    - [kovidomi/game-reversing: Beginner learning materials on how to reverse engineer video games](https://github.com/kovidomi/game-reversing)
 - LINIX.ORG.RU / [Реверсинг некоторых форматов игр](https://www.linux.org.ru/forum/development/12827151?cid=12827460)
+
+# Profiling
+
+- [Riot Games Technology / Profiling: Measurement and Analysis](https://technology.riotgames.com/news/profiling-measurement-and-analysis)  *what’s happening in larger scale projects, especially really large high performance stuff*

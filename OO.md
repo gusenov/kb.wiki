@@ -1,4 +1,5 @@
 - [Oo Is Anthropomorphic](https://wiki.c2.com/?OoIsAnthropomorphic)
+- [Pitfalls of Object Oriented Programming](https://drive.google.com/file/d/1SbmKU0Ev9UjyIpNMOQu7aEMhZBifZkw6/view?pli=1)
 
 # Wikipedia
 
