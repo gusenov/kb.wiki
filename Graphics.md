@@ -53,6 +53,9 @@
 - [Sprite (computer graphics)](https://en.wikipedia.org/wiki/Sprite_(computer_graphics))  *is a two-dimensional bitmap that is integrated into a larger scene, most often in a 2D video game.*
 - [OGRE (Object-Oriented Graphics Rendering Engine)](https://en.wikipedia.org/wiki/OGRE)  *is a scene-oriented, real-time, open-source, 3D rendering engine.*
 - [SpeedTree](https://en.wikipedia.org/wiki/SpeedTree)  *is a group of vegetation programming and modeling software products*
+- [Path tracing](https://en.wikipedia.org/wiki/Path_tracing)
+- [Space partitioning](https://en.wikipedia.org/wiki/Space_partitioning)  *is the process of dividing a space (usually a Euclidean space) into two or more disjoint subsets.*
+- [Binary space partitioning](https://en.wikipedia.org/wiki/Binary_space_partitioning)  *is a method for space partitioning which recursively subdivides a Euclidean space into two convex sets by using hyperplanes as partitions.*
 
 # Scene
 

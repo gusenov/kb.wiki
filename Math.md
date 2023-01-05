@@ -39,6 +39,7 @@
 - [Category:Finite element software](https://en.wikipedia.org/wiki/Category:Finite_element_software)
 - [RFEM](https://en.wikipedia.org/wiki/RFEM)
 - [Category:Decomposition methods](https://en.wikipedia.org/wiki/Category:Decomposition_methods)
+- [Partition of a set](https://en.wikipedia.org/wiki/Partition_of_a_set)
 
 # Коллекции
 

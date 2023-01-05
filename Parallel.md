@@ -13,3 +13,6 @@
 - [Load balancing (computing)](https://en.wikipedia.org/wiki/Load_balancing_(computing))
 - [π-calculus](https://en.wikipedia.org/wiki/%CE%A0-calculus) *is a process calculus. The π-calculus allows channel names to be communicated along the channels themselves, and in this way it is able to describe concurrent computations whose network configuration may change during the computation.*
 - [Concurrency control](https://en.wikipedia.org/wiki/Concurrency_control) *ensures that correct results for concurrent operations are generated, while getting those results as quickly as possible.*
+- [AoS and SoA](https://en.wikipedia.org/wiki/AoS_and_SoA)  *refer to contrasting ways to arrange a sequence of records in memory, with regard to interleaving, and are of interest in SIMD and SIMT programming.*
+- [Vectorization](https://en.wikipedia.org/wiki/Vectorization)
+- [Array programming](https://en.wikipedia.org/wiki/Array_programming)  *a style of computer programming where operations are applied to whole arrays instead of individual elements*
