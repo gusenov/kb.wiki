@@ -1,3 +1,5 @@
+- [Jina AI: MLOps for Multimodal AI, Neural Search, Generative AI, Creative AI](https://jina.ai/)
+
 # Wikipedia
 
 - [Category:Applications of artificial intelligence](https://en.wikipedia.org/wiki/Category:Applications_of_artificial_intelligence)
