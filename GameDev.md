@@ -285,6 +285,8 @@
    - [Data Structures Part 1: Bulk Data](https://web.archive.org/web/20220517145529/https://ourmachinery.com/post/data-structures-part-1-bulk-data/)
    - [Data Structures Part 2: Indices](https://web.archive.org/web/20220314011542/https://ourmachinery.com/post/data-structures-part-2-indices/)
    - [Data Structures Part 3: Arrays of arrays](https://web.archive.org/web/20220517134710/https://ourmachinery.com/post/data-structures-part-3-arrays-of-arrays/)  *talks a bit about how it's a good idea to structure your data in this way*
+- [BSVino/JaiPrimer: A description of Jonathan Blow's programming language, Jai](https://github.com/BSVino/JaiPrimer/)
+   - [a programming language with a feature that allows the programmer to declare an array of structs, but specify that it will be implemented as a struct of arrays](https://github.com/BSVino/JaiPrimer/blob/master/JaiPrimer.md#data-oriented-structures)
 
 # SBC
 
