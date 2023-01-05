@@ -1,6 +1,7 @@
 - [Denis Bakhvalov | Performance explained easy](https://easyperf.net/)
+   - [Book: "Performance Analysis and Tuning on Modern CPUs"](https://book.easyperf.net/perf_book)
 - [The Mature Optimization Handbook (Carlos Bueno, Facebook’s Performance team)](https://carlos.bueno.org/optimization/)
-- [Book: "Performance Analysis and Tuning on Modern CPUs"](https://book.easyperf.net/perf_book)
+- [wiki.c2.com/?PrematureOptimization](https://wiki.c2.com/?PrematureOptimization)
 
 # Wikipedia
 
@@ -14,3 +15,7 @@
 
 - [Twitter / @IntelDevTools](https://twitter.com/IntelDevTools)
 - [Intel® Power Gadget](https://www.intel.com/content/www/us/en/developer/articles/tool/power-gadget.html)  *is a software-based power usage monitoring tool enabled for Intel® Core™ processors (from 2nd Generation up to 10th Generation Intel® Core™ processors).*
+
+# Quotes
+
+- *"Programmers waste enormous amounts of time thinking about, or worrying about, the speed of noncritical parts of their programs, and these attempts at efficiency actually have a strong negative impact when debugging and maintenance are considered. We should forget about small efficiencies, say about 97% of the time: premature optimization is the root of all evil. Yet we should not pass up our opportunities in that critical 3%." (Donald Knuth)* 
