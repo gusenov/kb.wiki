@@ -20,6 +20,8 @@
 - Entity–component–system (ECS)
    - [About C++, skypjack/EnTT, gaming and everything in between](https://skypjack.github.io/)
    - [How to make a simple entity-component-system in C++](https://www.david-colson.com/2020/02/09/making-a-simple-ecs.html)
+   - [entity-systems.wikidot.com](http://entity-systems.wikidot.com/)
+   - [Artemis Entity System Framework](https://gamadu.com/artemis/)
 - [Toptal / Unity MVC Tutorial: How to Implement the Model-View-Controller Pattern for Game Development](https://www.toptal.com/unity-unity3d/unity-with-mvc-how-to-level-up-your-game-development)
 - **[Game Development Patterns and Best Practices](https://www.packtpub.com/product/game-development-patterns-and-best-practices/9781787127838)** by *John P. Doran , Matt Casanova* - 394 pages
 - [Game Modeling Database](https://wiki.c2.com/?GameModelingDatabase)

@@ -175,6 +175,11 @@
 
 - [Wikipedia](https://en.wikipedia.org/wiki/Path_of_Exile)
 
+# Kravall
+
+- [GitHub](https://github.com/autious/kravall)
+- [*look at a few engines that apply these ideas, e.g. the Kravall game engine or the Artemis Entity System Framework, which Kravall was based on*](https://www.reddit.com/r/programming/comments/dmwoy2/comment/f55hvsd/?utm_source=share&utm_medium=web2x&context=3)
+
 # DOS
 
 - [DOS.Zone](https://dos.zone/)  *collection of DOS Games to play online*
