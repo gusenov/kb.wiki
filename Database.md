@@ -1,4 +1,5 @@
 - [Индексирование в базах данных](http://bourabai.ru/dbt/dbms/001.htm)
+- [wiki.c2.com/?TableOrientedProgramming](https://wiki.c2.com/?TableOrientedProgramming)
 
 # Wikipedia
 
