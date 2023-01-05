@@ -118,6 +118,8 @@
    - [2](https://interplayoflight.wordpress.com/2017/10/25/how-unreal-renders-a-frame-part-2/)
    - [3](https://interplayoflight.wordpress.com/2017/10/25/how-unreal-renders-a-frame-part-3/)
 - [Real-Time Rendering Resources](https://www.realtimerendering.com/)
+- GitHub
+   - [ssloy/tinyrenderer: A brief computer graphics / rendering course](https://github.com/ssloy/tinyrenderer)
 
 ## Engines
 
