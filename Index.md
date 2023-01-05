@@ -189,6 +189,11 @@
 
 #### AVL trees
 
+### Star-tree
+
+- [LinkedIn Engineering / Star-tree index: Powering fast aggregations on Pinot](https://engineering.linkedin.com/blog/2019/06/star-tree-index--powering-fast-aggregations-on-pinot)
+- YouTube / [CMU Database Group](https://www.youtube.com/@CMUDatabaseGroup) / [Star-Tree Index: Space-Time Trade Off in OLAP (Kishore Gopalakrishna, Apache Pinot)](https://www.youtube.com/watch?v=bwO0HSXguFA)
+
 ## Skip list
 
 - Twitter / [Reducing search indexing latency to one second](https://blog.twitter.com/engineering/en_us/topics/infrastructure/2020/reducing-search-indexing-latency-to-one-second) by *Nico Tonozzi and Dumitru Daniliuc*
