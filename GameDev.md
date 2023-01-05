@@ -113,6 +113,9 @@
    - [Twitter / Anders Elfgren / How and why we have started to use CastleDB to input data](https://twitter.com/Srekel/status/1169558893288218625)
       - [Google Презентации / Writing and validating your data with CastleDB](https://docs.google.com/presentation/d/1lTuBClARPKM-E_cgCDZs76ItLbdKeCKs8oUcx600ltU/edit#slide=id.g607a77a2a1_0_6)
 - [GameDeveloper.com / Relational Database Guidelines For MMOGs](https://www.gamedeveloper.com/programming/relational-database-guidelines-for-mmogs)  *handling game state persistence, account management, billing, and even game logic*
+- reddit
+   - [How are Databases used in games?](https://www.reddit.com/r/gamedev/comments/28td8c/how_are_databases_used_in_games/)
+   - [Real-time relational database for game data (non-multiplayer)?](https://www.reddit.com/r/gamedev/comments/7itfqc/realtime_relational_database_for_game_data/)
 
 # Hot Reloading
 
@@ -287,6 +290,57 @@
    - [Data Structures Part 3: Arrays of arrays](https://web.archive.org/web/20220517134710/https://ourmachinery.com/post/data-structures-part-3-arrays-of-arrays/)  *talks a bit about how it's a good idea to structure your data in this way*
 - [BSVino/JaiPrimer: A description of Jonathan Blow's programming language, Jai](https://github.com/BSVino/JaiPrimer/)
    - [a programming language with a feature that allows the programmer to declare an array of structs, but specify that it will be implemented as a struct of arrays](https://github.com/BSVino/JaiPrimer/blob/master/JaiPrimer.md#data-oriented-structures)
+- reddit
+   - [Is structuring game data like a database a good idea?](https://www.reddit.com/r/gamedev/comments/dmknbd/is_structuring_game_data_like_a_database_a_good/)
+      - Data Oriented Design
+         - [it is possible to structure an entire game as an in-memory database](http://www.dataorienteddesign.com/dodmain/node11.html)
+         - *"table oriented design": object impedance mismatch (which occurs when building OOP apps on top of relational databases) can be solved by designing the app around the database as closely as possible, in other words embracing relational models and completely kicking OOP to the wayside*
+         - *think of a structure of arrays like it's a table with fields*
+         - *instead of implementing databases with SQL, I can implement them with structs containing C++ std::vectors (or any type of dynamically allocated array)*
+         - *code (pure functions) operates on these arrays*
+         - *program can be turned into a flat pipeline (of pure data transformations) with an obvious dataflow, simplifying optimization, design and debugging*
+         - *Because the data is stored in arrays (vectorized), utilizing SIMD instructions, applying loop optimizations (like loop nest optimizations), improving cache usage, reducing memory usage (by recycling and minimizing allocated arrays), utilizing CPU cores (data and task parallelism) all become trivial to add to the program.*
+         - *actual design of the data can be done with regular relational modelling tools (ER diagrams, normalization, etc.)*
+         - *structuring games via relational modelling is like an entity component system but with the entities being implicitly defined rather than being explicitly defined*
+      - *when I mean database, I mean [structure of arrays](https://en.wikipedia.org/wiki/AoS_and_SoA#Structure_of_arrays) where the arrays are like columns and the structs are like tables*
+      - *moving from an [Array of Structs](https://en.wikipedia.org/wiki/AoS_and_SoA#Array_of_structures) style to a more [Struct of Arrays](https://en.wikipedia.org/wiki/AoS_and_SoA#Structure_of_arrays) style of organising data*
+      - *think about your access patterns. Does it make sense to chuck everything into a big-ass array? Maybe, but maybe not.*
+      - *What about if you need to only access objects in the player's immediate area? Why bother running AI, scripting, and rendering for stuff all the way across the map that the player can't see or interact with? In this case, maybe partition the map into "chunks", each one composed of an array of only the data that chunk needs. Then only update/render the chunks in a given radius of the player.*
+      - *think about the data you need, and consider how to organize it in a way that gets it through the transforms needed as fast as possible*
+      - *computer memory literally just one "big-ass array" of bytes*
+         - NO
+            - *quick Google search into cache hierarchies will show you it's a lot more complicated than just a big array of bytes*
+            - *memory, at the level of the hardware, is more complex than just a long line of byte-sized cells, and although, as you say, there are various abstractions over that*
+            - *caching is far more about accelerating reads than writes*
+            - *caches are small and rely on data being accessed from sequential memory locations, and if your data isn't accessed from sequential locations, you gain no benefit from caches at all. So regardless how seamless the user-facing memory model is, laying data out in one order vs. another — while totally equivalent in the model — can be the difference between the cache working for you or not at all.*
+            - *Virtual memory is a whole other topic and set of performance considerations, and has far more to do with the total RAM your software uses (vs. how much physical RAM the machine it's running on has).*
+            - *If you mean how the data is stored on your hard drive, then no, it hasn't been one huge array for quite a while now, physically speaking. From a logical perspective yes, memory is a huge array, files are arrays of bytes, etc.*
+         - YES
+            - *Even if a computer has a very complicated memory model, the instruction set architecture and the operating system almost always present an interface to the memory as if the memory were a flat array of bytes. And every complicated memory model that I've discussed is basically about taking a large array of bytes and partitioning it into smaller slices/subarrays.*
+            - *Caching happens transparently to the end user. If I write to an integer in memory, then the integer (4 bytes) and the surrounding 60 bytes (for a 64 byte cache line) are loaded into a cache line. In other words, the cache is trying to anticipate all data accesses (temporal and spatial cache locality). Whether I'm using any of the other bytes it loads or not is irrelevant. If I don't set my data to be contiguous in memory, then I'm not guaranteed to be fully utilizing the cache lines. It's as if the cache lines are like little arrays that multiplex slices of the larger array (memory).*
+            - *virtual memory addressing is another example of an abstraction that makes memory more complicated. And yet again, it's the operating system that transparently takes care of calculating base and offset registers for each and every process, ensuring that no two processes can overlap in memory. The end user doesn't even need to know that it exists. It's as if the operating system splits the memory (full address space, which is like an array) into smaller sub arrays/slices, where reading and writing from the sub arrays/slices is "bounds checked" to make sure that the data accesses of one processes' owned virtual address space (which is basically a slice/sub array) does not trample on any others. That's "memory safety" in a nutshell.*
+            - *page tables are similar to the above concept, except that the memory is divided into equally sized and aligned subarrays/slices of the larger array (memory), which are called "pages". Then each process gets a base and an offset not of bytes, but of pages.*
+            - *memory is not an array of bytes... it's an array of bytes that is treated like many smaller arrays of bytes. And each process only gets one.*
+      - *Data Oriented Design is more than just "pack it all into arrays". It's a way of viewing your application from the perspective of data transformations over time, rather than from the objects/messages method of Object Oriented Design, or the provability/mutations method of Functional Programming.*
+      - *it all comes down to taking the data from one state to another. And yes, oftentimes a struct of arrays format with all necessary data packed together and coherent is the best way of doing that transformation.*
+      - *you still need ways to sort data, do searches on it, compress/decompress it, serialize it, decode/encode it. And doing all of that in an O(n) or worse way can be a nightmare for performance.*
+      - *chunking and sharding are common mechanisms for speeding up data access when there are vast datasets (think Terabytes) and massive concurrent access (think thousands or even millions of request per-second).*
+      - *added complexity from the actual graphics-engine side, performance considerations and horribly designed (from a Software Architecture point of view) game frameworks push game devs away from thinking about game data as a whole (i.e. a data structure) and from keeping it apart from non-data elements.*
+      - *many data structures and algorithms can be designed (read: flattened) to utilize arrays*
+         - *It is possible to take a binary tree (implemented using pointers and heap allocations) and flatten it so that all of the nodes are in an array, for example: [0,1,2] could be interpreted as node 0 having child nodes 1 and 2. Binary searching, an algorithm, can be done on data in binary trees and arrays (because of the previous sentence).*
+         - *Hashmaps can be implemented with linked lists or dynamically allocated arrays. A perfect hashing function can have it's entire range (possible outputs) mapped into an array that is the perfect size. No allocations outside of the first ever need to be done. For a leetcode question that I did, the most optimized solution to a problem that used a hash map for a less optimized solution, was an array that was treated like a hashmap with a perfect hashing function. I think it was the longest unique substring problem, which uses a sliding door and an array that's just big enough to store 256 chars or something.*
+         - *And for other types of graph traversal problems, adjacency lists and adjacency matrices can all be implemented with arrays.*
+      - *inserting into arrays is very slow (because it requires copying and pasting the entire array to a different hole in memory). So I can definitely see the strengths of heap allocation based data structures (like graphs) for data that is more dynamic than it is static. And then array based data structures are better for data that is more static than dynamic. And when I say dynamic, I mean that the size isn't known, or the data needs to be shifted around or moved a lot, as opposed to being transformed in place.*
+      - *if I use data structures that are not contiguous, then the cache will contain a lot of unused data. But many of the data structures that I've mentioned can be made to be contiguous.*
+      - *SoA approach*
+         - *pack the cache with only the data relevant at the time*
+         - *If you need to update positions before doing collisions, and handle collisions before rendering, it makes sense to encapsulate only the necessary data from each step into their own arrays.*
+      - *If I don't vectorize my data, how can I take advantage of SIMD?*
+      - *Unity heavily uses object composition (i.e. make a health class and instantiate it in the zombie class, player class, dog class and whatever else has health, as opposed to making an inheritance hierarchy in which zombies, players and dogs all instead inherit from the Health class.)*
+   - [Is structuring game data like a database a good idea?](https://www.reddit.com/r/programming/comments/dmwoy2/is_structuring_game_data_like_a_database_a_good/)
+      - *OOP in games, especially heavy OOP often gets a bad rep in games.*
+      - *You could check Unity's DOTS initiative if you want to see examples of data oriented design in a high-level C# subset*
+
 
 # SBC
 
