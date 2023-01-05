@@ -146,6 +146,10 @@
    - [Tips and Tricks: Ray Tracing Best Practices](https://developer.nvidia.com/blog/rtx-best-practices/)
    - [Best Practices: Using NVIDIA RTX Ray Tracing (Updated)](https://developer.nvidia.com/blog/best-practices-using-nvidia-rtx-ray-tracing/)
 
+## Path tracing
+
+- GitHub
+   - [mattgodbolt/pt-three-ways: Path tracing, done three ways](https://github.com/mattgodbolt/pt-three-ways)
 
 # Octree
 
