@@ -112,6 +112,7 @@
    - [ncannasse/castle: A structured database with a local web service to edit it](https://github.com/ncannasse/castle)
    - [Twitter / Anders Elfgren / How and why we have started to use CastleDB to input data](https://twitter.com/Srekel/status/1169558893288218625)
       - [Google Презентации / Writing and validating your data with CastleDB](https://docs.google.com/presentation/d/1lTuBClARPKM-E_cgCDZs76ItLbdKeCKs8oUcx600ltU/edit#slide=id.g607a77a2a1_0_6)
+- [GameDeveloper.com / Relational Database Guidelines For MMOGs](https://www.gamedeveloper.com/programming/relational-database-guidelines-for-mmogs)  *handling game state persistence, account management, billing, and even game logic*
 
 # Hot Reloading
 
