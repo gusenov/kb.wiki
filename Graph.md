@@ -42,3 +42,7 @@
 # Online
 
 - [rsms.me/graphviz](https://rsms.me/graphviz/)
+
+# ML
+
+- [Hugging Face](https://huggingface.co/) / [Introduction to Graph Machine Learning](https://huggingface.co/blog/intro-graphml)
