@@ -106,6 +106,13 @@
    - [Game Description Language](https://en.wikipedia.org/wiki/Game_Description_Language)
 - [ggp.stanford.edu/ggp/notes/gdl.html](http://ggp.stanford.edu/ggp/notes/gdl.html)
 
+# Databases
+
+- [CastleDB - The structured static database](http://castledb.org/)
+   - [ncannasse/castle: A structured database with a local web service to edit it](https://github.com/ncannasse/castle)
+   - [Twitter / Anders Elfgren / How and why we have started to use CastleDB to input data](https://twitter.com/Srekel/status/1169558893288218625)
+      - [Google Презентации / Writing and validating your data with CastleDB](https://docs.google.com/presentation/d/1lTuBClARPKM-E_cgCDZs76ItLbdKeCKs8oUcx600ltU/edit#slide=id.g607a77a2a1_0_6)
+
 # Hot Reloading
 
 - [Hot Reloading C++ Code (or How I Learned to Stop Worrying and Loathe the Linker) – JonCodesThings](https://joncodesthings.net/2019/02/23/hot-reloading-c-code-or-how-i-learned-to-stop-worrying-and-loath-the-linker/)
