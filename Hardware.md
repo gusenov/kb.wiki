@@ -11,6 +11,7 @@
 
 - **Full Explanation of Central Processing Unit (CPU)** by *DAYONG LI*
 - vk.com/comp_proc
+- [*Процесс производства чипов вкратце выглядит так. Сначала выращивается кремниевый кристалл, его потом режут на пластины, затем полируют до идеального блеска и наносят интегральную схему методом фотолитографии. И в конце уже тестируют, нарезают и запрессовывают в корпус.*](https://focus.ua/digital/544174-luchshiy-processor-rossii-okazalsya-slabee-i-huzhe-samogo-deshevogo-chipa-qualcomm)
 
 # Memory
 
