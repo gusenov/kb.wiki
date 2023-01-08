@@ -58,6 +58,7 @@
 
 - Wikipedia
    - [Model-based systems engineering](https://en.wikipedia.org/wiki/Model-based_systems_engineering)
+- [YouTube / MBSE iNsights](https://www.youtube.com/@brianMoberley)
 - [G2.com / Systems Engineering & MBSE Tools](https://www.g2.com/categories/systems-engineering-and-mbse)
 
 # Eclipse
