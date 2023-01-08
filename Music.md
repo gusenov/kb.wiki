@@ -6,3 +6,4 @@
 # Wikipedia
 
 - [Pure Data](https://en.wikipedia.org/wiki/Pure_Data)
+- [Template:Pop music](https://en.wikipedia.org/wiki/Template:Pop_music)

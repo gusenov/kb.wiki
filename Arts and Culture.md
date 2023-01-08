@@ -17,6 +17,9 @@
 
 # Character
 
+- Wikipedia
+   - [Stock character](https://en.wikipedia.org/wiki/Stock_character)  *character archetype*
+   - [Template:Stock characters](https://en.wikipedia.org/wiki/Template:Stock_characters)
 - [Udemy / Free Character Design Tutorial - Create Your Own Character in Blender](https://www.udemy.com/course/create-your-own-character/?persist_locale=&locale=en_US)
 
 # Q&A
@@ -39,6 +42,13 @@
    - Артефакты в программировании — вспомогательные (как правило, созданные в процессе исполнения программного обеспечения) элементы продукта, так или иначе входящие в его состав.
 - [Steampunk](https://en.wikipedia.org/wiki/Steampunk)
    - [Стимпанк](https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D0%B8%D0%BC%D0%BF%D0%B0%D0%BD%D0%BA)
+- [Popular culture](https://en.wikipedia.org/wiki/Popular_culture)
+   - [Массовая культура](https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%81%D1%81%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0)
+- [Category:Popular culture](https://en.wikipedia.org/wiki/Category:Popular_culture)
+- [Category:Popular culture by country](https://en.wikipedia.org/wiki/Category:Popular_culture_by_country)
+- [Japanese popular culture](https://en.wikipedia.org/wiki/Japanese_popular_culture)
+   - [Японская поп-культура](https://ru.wikipedia.org/wiki/%D0%AF%D0%BF%D0%BE%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%BE%D0%BF-%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0)
+- [Pop icon](https://en.wikipedia.org/wiki/Pop_icon)
 
 # Wiktionary
 
