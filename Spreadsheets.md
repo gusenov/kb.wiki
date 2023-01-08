@@ -1,0 +1,1 @@
+- [VentureBeat / Google Sheets adds ML](https://venturebeat.com/ai/top-5-stories-of-the-week-ml-meets-google-sheets-aws-eyes-trends-dangers-of-chatgpt-and-more/)
