@@ -54,6 +54,10 @@
 - [Aggregate](https://en.wikipedia.org/wiki/Aggregate) *collection of objects that are bound together by a root entity, otherwise known as an aggregate root. The aggregate root guarantees the consistency of changes being made within the aggregate by forbidding external objects from holding references to its members*
 - [C4 model](https://en.wikipedia.org/wiki/C4_model)  *is a lean graphical notation technique for modelling the architecture of software systems.*
 
+# MBSE
+
+- Wikipedia
+   - [Model-based systems engineering](https://en.wikipedia.org/wiki/Model-based_systems_engineering)
 # Eclipse
 
 - [**The Eclipse Modeling Project** focuses on the evolution and promotion of model-based development technologies within the Eclipse community by providing a unified set of modeling frameworks, tooling, and standards implementations.](https://projects.eclipse.org/projects/modeling)
