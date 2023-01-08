@@ -58,6 +58,8 @@
 
 - Wikipedia
    - [Model-based systems engineering](https://en.wikipedia.org/wiki/Model-based_systems_engineering)
+- [G2.com / Systems Engineering & MBSE Tools](https://www.g2.com/categories/systems-engineering-and-mbse)
+
 # Eclipse
 
 - [**The Eclipse Modeling Project** focuses on the evolution and promotion of model-based development technologies within the Eclipse community by providing a unified set of modeling frameworks, tooling, and standards implementations.](https://projects.eclipse.org/projects/modeling)

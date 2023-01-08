@@ -14,6 +14,7 @@
 # Catalogs
 
 - [AlternativeTo - Crowdsourced software recommendations](https://alternativeto.net/)
+- [G2.com](https://www.g2.com/) *Business Software and Services Reviews*
 - [GNU packages](https://www.gnu.org/software/software.en.html)
 - Apache Projects List
    - [apache.org](http://www.apache.org/index.html#projects-list)
