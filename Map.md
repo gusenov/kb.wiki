@@ -1,4 +1,5 @@
 - [Barry Lawrence Ruderman Antique Maps Inc.](https://www.raremaps.com/)
+- [Ancient Earth globe](https://dinosaurpictures.org/ancient-earth#240)
 
 # Wikipedia
 
