@@ -54,3 +54,7 @@
 
 - [artifact](https://en.wiktionary.org/wiki/artifact)
    - [артефакт](https://ru.wiktionary.org/wiki/%D0%B0%D1%80%D1%82%D0%B5%D1%84%D0%B0%D0%BA%D1%82)
+
+# Software
+
+- [Hackaday / Chataigne: An Open-Source Swiss Army Knife](https://hackaday.com/2023/01/06/chataigne-an-open-source-swiss-army-knife/)  *glue between various software tools and hardware interfaces, enabling complex control of the application using simple building blocks*
