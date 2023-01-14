@@ -5,8 +5,46 @@
 - [Trending repositories on GitHub](https://github.com/trending)
 - [Stack Overflow Insights](https://insights.stackoverflow.com/survey)
 - [TechCrunch – Startup and Technology News](https://techcrunch.com/)
-- LinkedIn
-   - [MIT Technology Review](https://www.linkedin.com/company/mit-technology-review/) / [What's Next in Tech](https://www.linkedin.com/newsletters/what-s-next-in-tech-6998292087490101249/) Your weekly dose of what’s up in emerging technology.
+
+# [MIT Technology Review](https://www.technologyreview.com/)
+
+- [LinkedIn]](https://www.linkedin.com/company/mit-technology-review/)
+   - [What's Next in Tech](https://www.linkedin.com/newsletters/what-s-next-in-tech-6998292087490101249/) Your weekly dose of what’s up in emerging technology.
+- 10 Breakthrough Technologies
+   - [2001](https://wp.technologyreview.com/wp-content/uploads/2021/02/MIT-Technology-Review-2001-TR10.pdf)
+   - 2002
+   - [2003](https://www.technologyreview.com/10-breakthrough-technologies/2003/)
+   - [2004](https://www.technologyreview.com/10-breakthrough-technologies/2004/)
+   - [2005](https://www.technologyreview.com/10-breakthrough-technologies/2005/)
+   - [2006](https://www.technologyreview.com/10-breakthrough-technologies/2006/)
+   - 2007
+   - [2008](https://www.technologyreview.com/10-breakthrough-technologies/2008/)
+   - [2009](https://www.technologyreview.com/10-breakthrough-technologies/2009/)
+   - [2010](https://www.technologyreview.com/10-breakthrough-technologies/2010/)
+   - [2011](https://www.technologyreview.com/10-breakthrough-technologies/2011/)
+   - [2012](https://www.technologyreview.com/10-breakthrough-technologies/2012/)
+   - [2013](https://www.technologyreview.com/10-breakthrough-technologies/2013/)
+   - [2014](https://www.technologyreview.com/10-breakthrough-technologies/2014/)
+   - [2015](https://www.technologyreview.com/10-breakthrough-technologies/2015/)
+   - [2016](https://www.technologyreview.com/10-breakthrough-technologies/2016/)
+   - [2017](https://www.technologyreview.com/10-breakthrough-technologies/2017/)
+   - [2018](https://www.technologyreview.com/10-breakthrough-technologies/2018/)
+   - [2019](https://www.technologyreview.com/10-breakthrough-technologies/2019/)
+   - [2020](https://www.technologyreview.com/10-breakthrough-technologies/2020/)
+   - [2021](https://www.technologyreview.com/2021/02/24/1014369/10-breakthrough-technologies-2021/)
+   - [2022](https://www.technologyreview.com/2022/02/23/1045416/10-breakthrough-technologies-2022/)
+   - [2023](https://www.technologyreview.com/2023/01/09/1066394/10-breakthrough-technologies-2023/)
+      - [CRISPR for high cholesterol](https://www.technologyreview.com/2023/01/09/1064857/crispr-high-cholesterol-10-breakthrough-technologies-2023/)
+      - [AI that makes images](https://www.technologyreview.com/2023/01/09/1064864/image-making-ai-10-breakthrough-technologies-2023/)
+      - [A chip design that changes everything](https://www.technologyreview.com/2023/01/09/1064876/riscv-computer-chips-10-breakthough-technologies-2023/)
+      - [Mass-market military drones](https://www.technologyreview.com/2023/01/09/1064892/mass-market-military-drones-tb2-10-breakthrough-technologies-2023/)
+      - [Abortion pills via telemedicine](https://www.technologyreview.com/2023/01/09/1064871/abortion-pills-telemedicine-10-breakthrough-technologies-2023/)
+      - [Organs on demand](https://www.technologyreview.com/2023/01/09/1064867/engineered-organs-10-breakthrough-technologies-2023/)
+      - [The inevitable EV](https://www.technologyreview.com/2023/01/09/1064889/the-inevitable-ev-10-breakthrough-technologies-2023/)
+      - [James Webb Space Telescope](https://www.technologyreview.com/2023/01/09/1064854/james-webb-space-telescope-10-breakthrough-technologies-2023/)
+      - [Ancient DNA analysis](https://www.technologyreview.com/2023/01/09/1064883/ancient-dna-analysis-10-breakthrough-technologies-2023/)
+      - [Battery recycling](https://www.technologyreview.com/2023/01/09/1064886/battery-recycling-10-breakthrough-technologies-2023/)
+      - [Коммерсантъ / Hi-Tech / Массовые беспилотники и открытая архитектура чипов](https://www.kommersant.ru/doc/5759819)
 
 # Conferences
 
