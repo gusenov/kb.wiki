@@ -4,6 +4,7 @@
    - *HELICS is an open-source cyber-physical-energy co-simulation framework for energy systems, with a strong tie to the electric power system.*
 - [The Feynman Lectures on Physics](https://www.feynmanlectures.caltech.edu/)
 - [Physics-based Deep Learning](https://physicsbaseddeeplearning.org/). *introduction to deep learning for physical systems*
+- [Observer-dependent Models](https://www.researchgate.net/publication/346955430_Observer-dependent_Models) by [Bradly ALICEA](https://www.researchgate.net/profile/Bradly-Alicea)
 
 # Books
 
