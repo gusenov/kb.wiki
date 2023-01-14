@@ -56,9 +56,21 @@
 
 # Blizzard
 
-## Warcraft III
+- [Wikipedia / List of Blizzard Entertainment games](https://en.wikipedia.org/wiki/List_of_Blizzard_Entertainment_games)
 
-### Warsmash (альтернативный открытый игровой движок для игры Warcraft III)
+## Warcraft
+
+- [Википедия / Вселенная Warcraft](https://ru.wikipedia.org/wiki/%D0%92%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_Warcraft)
+
+### Warcraft III
+
+#### [Dota 2](https://www.dota2.com/home)
+
+- [Wikipedia / Dota 2](https://en.wikipedia.org/wiki/Dota_2)
+   - *The game is a sequel to Defense of the Ancients (DotA), a community-created mod for Blizzard Entertainment's Warcraft III: Reign of Chaos.*
+- [Quora / What's Dota 2's technology stack?](https://www.quora.com/Whats-Dota-2s-technology-stack)
+
+#### Warsmash (альтернативный открытый игровой движок для игры Warcraft III)
 
 - *написан на языке программирования Java с использованием фреймворка для разработки игр libGDX*
 - [GitHub](https://github.com/Retera/WarsmashModEngine/)

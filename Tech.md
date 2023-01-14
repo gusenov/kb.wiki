@@ -247,3 +247,39 @@
    - 2022
       - [US](https://www2.deloitte.com/us/en/insights/focus/tech-trends.html)
          - [Deloitte’s 13th annual Tech Trends report](https://www2.deloitte.com/content/dam/insights/articles/US164706_Tech-trends-2022/DI_Tech-trends-2022.pdf)
+
+# Tech Stacks
+
+- Wikipedia
+   - [Solution stack](https://en.wikipedia.org/wiki/Solution_stack)  *is a set of software subsystems or components needed to create a complete platform such that no additional software is needed to support applications.*
+- [MongoDB / What Is A Technology Stack? Tech Stacks Explained](https://www.mongodb.com/basics/technology-stack)
+- [StackShare / Popular Tech Stacks](https://stackshare.io/stacks)  *The open source tools and SaaS behind popular tech companies*
+- [Meta](https://www.meta.com/)  *VR Headsets, Smart Displays & AR Glasses*
+   - [Help Center](https://www.meta.com/help/)
+      - [Ray-Ban Stories](https://www.meta.com/help/ray-ban-stories/)
+         - [Legal and privacy information](https://www.meta.com/help/ray-ban-stories/articles/legal-and-privacy-information/)
+            - [Third-Party Notices](https://www.meta.com/help/ray-ban-stories/articles/legal-and-privacy-information/third-party-notices/)
+               - [Facebook View for iOS](https://www.meta.com/help/ray-ban-stories/articles/legal-and-privacy-information/third-party-notices-ios/)
+               - [Facebook View for Android](https://www.meta.com/help/ray-ban-stories/articles/legal-and-privacy-information/third-party-notices-android/)
+               - [Ray-Ban Stories](https://www.meta.com/help/ray-ban-stories/articles/legal-and-privacy-information/third-party-notices-mcu/)
+- LinkedIn
+   - [Quora / What is LinkedIn's technology stack?](https://www.quora.com/What-is-LinkedIns-technology-stack)
+- [Spotify](https://spotify.com/)
+   - [Spotify for Developers](https://developer.spotify.com/)
+      - [Third Party Licenses](https://developer.spotify.com/legal/third-party-licenses/)
+- Wikipedia
+   - [Quora / What is Wikipedia's technology stack?](https://www.quora.com/What-is-Wikipedias-technology-stack)
+   - [highscalability.com/wikimedia-architecture](http://highscalability.com/wikimedia-architecture) (2007)
+   - [StackShare / Wikipedia](https://stackshare.io/wikipedia/wikipedia)
+- Medium
+   - [Quora / What is Medium's technology stack?](https://www.quora.com/What-is-Mediums-technology-stack)
+- Quora
+   - [Quora / What is Quora’s tech stack?](https://www.quora.com/What-is-Quora%E2%80%99s-tech-stack)
+- Pinterest
+   - [Quora / What is the technology stack behind Pinterest?](https://www.quora.com/What-is-the-technology-stack-behind-Pinterest-1)
+- Udacity
+   - [Quora / What is Udacity's technology stack?](https://www.quora.com/What-is-Udacitys-technology-stack)
+- Uber
+   - [Quora / What technology does Uber use? What do their engineers work with?](https://www.quora.com/What-technology-does-Uber-use-What-do-their-engineers-work-with)
+- Etsy
+   - [Quora / What is Etsy's technology stack?](https://www.quora.com/What-is-Etsys-technology-stack)
