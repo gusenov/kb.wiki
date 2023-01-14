@@ -9,6 +9,8 @@
 # GitHub
 
 - [LeeCampbell/RxCookbook: Collection of recipes and snippets helping you create useful Rx code](https://github.com/LeeCampbell/RxCookbook)
+- [mgp/effective-rxjava: Effective RxJava](https://github.com/mgp/effective-rxjava)  *collection of items, each specifying one general rule, to help you write RxJava code more effectively*
+   - [Understand ```Observable``` and observer chains](https://github.com/mgp/effective-rxjava/blob/master/items/understand-observable-and-observer-chains.md)
 
 # Tools
 
