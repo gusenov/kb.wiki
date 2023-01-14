@@ -48,3 +48,8 @@
    - **[System Design Interview: An Insider’s Guide](https://bytebytego.com/)** by *Alex Xu*
    - [Twitter / @alexxubyte](https://twitter.com/alexxubyte)
 - **[A collection of System Design Interview Questions](https://www.amazon.com/gp/product/B01IL2W45W/)** by *[Antonio Gulli](https://www.amazon.com/Antonio-Gulli/e/B00IVUHQX0/)* (Eng Director for the Office of the CTO)
+
+# Courses
+
+- [OTUS / Курс «Системный аналитик. Basic»](https://otus.ru/lessons/system_analyst_basic/)
+- YouTube / [freeCodeCamp.org](https://www.youtube.com/@freecodecamp) / [System Design for Beginners Course](https://www.youtube.com/watch?v=m8Icp_Cid5o)
