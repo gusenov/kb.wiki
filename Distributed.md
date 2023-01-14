@@ -4,6 +4,7 @@
 - [Consensus (computer science)](https://en.wikipedia.org/wiki/Consensus_(computer_science))
 - [Round-robin (алгоритм)](https://ru.wikipedia.org/wiki/Round-robin_(%D0%B0%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC))
 - [Chord (peer-to-peer)](https://en.wikipedia.org/wiki/Chord_(peer-to-peer))  *is a protocol and algorithm for a peer-to-peer distributed hash table.*
+- [Distributed ledger technology (DLT)](https://en.wikipedia.org/wiki/Distributed_ledger)  *is the consensus of replicated, shared, and synchronized digital data that is geographically spread (distributed) across many sites, countries, or institutions.*
 
 # Protocols
 

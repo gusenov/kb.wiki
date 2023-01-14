@@ -12,6 +12,8 @@
 - [Web Application Messaging Protocol](https://en.wikipedia.org/wiki/Web_Application_Messaging_Protocol)
 - [Publish–subscribe pattern](https://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern)
 - [Category:Message-oriented middleware](https://en.wikipedia.org/wiki/Category:Message-oriented_middleware)
+- [Jakarta Messaging API (formerly Java Message Service or JMS API)](https://en.wikipedia.org/wiki/Jakarta_Messaging)  *is a Java application programming interface (API) for message-oriented middleware.*
+   - [Provider_implementations](https://en.wikipedia.org/wiki/Jakarta_Messaging#Provider_implementations)
 
 # GitHub
 
