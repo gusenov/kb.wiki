@@ -22,3 +22,31 @@
 - [Cut, copy, and paste](https://en.wikipedia.org/wiki/Cut,_copy,_and_paste)
 - [Human–computer interaction (HCI)](https://en.wikipedia.org/wiki/Human%E2%80%93computer_interaction)
 
+# HIG
+
+- Wikipedia
+   - [Human interface guidelines (HIG)](https://en.wikipedia.org/wiki/Human_interface_guidelines)
+      - [Examples](https://en.wikipedia.org/wiki/Human_interface_guidelines#Examples)
+- [Apple Developer](https://developer.apple.com/)
+   - [Design](https://developer.apple.com/design/)  *Learn how to design great apps and games that integrate seamlessly with Apple platforms.*
+      - [Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/)
+         - Patterns
+            - [Undo and redo](https://developer.apple.com/design/human-interface-guidelines/patterns/undo-and-redo)
+
+# Undo and redo
+
+- Хабр
+   - Поиск
+      - [«[undo]»](https://habr.com/ru/search/?target_type=posts&order=relevance&q=%5Bundo%5D)
+   - [Undo и Redo — анализ и реализации](https://habr.com/ru/post/306398/)
+   - [Реализация Undo/Redo модели для сложного документа](https://habr.com/ru/post/313654/)
+
+# Courses
+
+- Purdue University
+   - Elmore Family School of Electrical and Computer Engineering
+      - [ECE 69500 - Human-Computer Interaction](https://engineering.purdue.edu/hci)
+         - [Spring 2016](https://engineering.purdue.edu/hci/16sp/)
+- [Brad A. Myers](https://www.cs.cmu.edu/~bam/)
+   - [Courses](https://www.cs.cmu.edu/~bam/#courses)
+- [CSE340: Interaction Programming](https://courses.cs.washington.edu/courses/cse340/)  *Covers key topics and programming paradigms for interactive systems, such as event handling; graphical layout, design, and widgets; undo; accessibility; and context awareness.*
