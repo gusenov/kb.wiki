@@ -26,6 +26,7 @@
    - [the-algorithms.com](https://the-algorithms.com/)
 - [qiao/PathFinding.js: A comprehensive path-finding library for grid based games](https://github.com/qiao/PathFinding.js)
    - [comes along with an online demo to show how the algorithms execute](https://qiao.github.io/PathFinding.js/visual/)
+- [roberto-bayardo/google-extremal-sets](https://github.com/roberto-bayardo/google-extremal-sets)  *three algorithms for finding all maximal itemsets within a given collection of itemsets*
 
 # Apps
 
