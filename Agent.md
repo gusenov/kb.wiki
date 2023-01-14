@@ -6,3 +6,10 @@
 # Books
 
 - **[Synchronization and Control of Multiagent Systems](https://www.taylorfrancis.com/books/mono/10.1201/b10334/synchronization-control-multiagent-systems-dong-sun)** by *Dong Sun* - 200 pages
+
+# Courses
+
+- [Agent Based Modeling of Complex Adaptive Systems (Basic)](https://ocw.tudelft.nl/courses/agent-based-modeling-of-complex-adaptive-systems-basic/)
+   - [Course materials](https://ocw.tudelft.nl/courses/agent-based-modeling-of-complex-adaptive-systems-basic/?view=course-materials)
+      - [Lectures](https://ocw.tudelft.nl/courses/agent-based-modeling-of-complex-adaptive-systems-basic/?view=lectures)
+         - [Observer Dependence](https://ocw.tudelft.nl/course-lectures/observer-dependence/)
