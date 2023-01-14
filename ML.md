@@ -84,3 +84,7 @@
 
 - YouTube
    - [Transformers from the Ground Up](https://www.youtube.com/watch?v=OGGhpLBeCuI&ab_channel=PyData) by *Sebastian Raschka*
+
+# Courses
+
+- [A list of publicly-accessible courses from CMU, ranging from machine learning to computer systems to CS theory](https://fanpu.io/cmu-online/) by [Fan Pu Zeng](https://twitter.com/FanPu_Zeng/status/1613024292756946945)
