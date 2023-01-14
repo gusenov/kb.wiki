@@ -4,6 +4,8 @@
 - [Google Ventures](https://www.gv.com/)
 - [vc.ru / «Вы проиграете, если станете как они»: советы основателя Todoist по конкуренции с Google, Microsoft и Apple](https://vc.ru/life/145283-vy-proigraete-esli-stanete-kak-oni-sovety-osnovatelya-todoist-po-konkurencii-s-google-microsoft-i-apple)
 - [vc.ru / Директор по продукту Spotify: «Наше преимущество в том, что мы работаем только над одним продуктом»](https://vc.ru/story/147467-direktor-po-produktu-spotify-nashe-preimushchestvo-v-tom-chto-my-rabotaem-tolko-nad-odnim-produktom)
+- [Эссе Пола Грэма на русском](https://www.ivankapcov.ru/paulgraham/)
+   - [Хабр / Все эссе Пола Грэма на русском](https://habr.com/ru/post/709412/)
 
 # Side Hustle
 
