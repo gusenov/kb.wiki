@@ -5,6 +5,11 @@
 
 - [Template:Desktop environments and window managers for X11 and Wayland](https://en.wikipedia.org/wiki/Template:Desktop_environments_and_window_managers_for_X11_and_Wayland)
    - [Шаблон:Интерфейсы пользователя в Unix-подобных системах](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%98%D0%BD%D1%82%D0%B5%D1%80%D1%84%D0%B5%D0%B9%D1%81%D1%8B_%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8F_%D0%B2_Unix-%D0%BF%D0%BE%D0%B4%D0%BE%D0%B1%D0%BD%D1%8B%D1%85_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0%D1%85)
+- [Tiling window manager](https://en.wikipedia.org/wiki/Tiling_window_manager)
+- [i3 (window manager)](https://en.wikipedia.org/wiki/I3_(window_manager))  *is a tiling window manager designed for X11, inspired by wmii and written in C.*
+- [Terminal multiplexer](https://en.wikipedia.org/wiki/Terminal_multiplexer)  *is a software application that can be used to multiplex several separate pseudoterminal-based login sessions inside a single terminal display, terminal emulator window, PC/workstation system console, or remote login session, or to detach and reattach sessions from a terminal.*
+   - [Implementations](https://en.wikipedia.org/wiki/Terminal_multiplexer#Implementations)
+- [tmux](https://en.wikipedia.org/wiki/Tmux)  *is an open-source terminal multiplexer for Unix-like operating systems.*
 - [Template:Linux distributions](https://en.wikipedia.org/wiki/Template:Linux_distributions)
 - [BusyBox](https://en.wikipedia.org/wiki/BusyBox)  *is a software suite that provides several Unix utilities in a single executable file.*
 

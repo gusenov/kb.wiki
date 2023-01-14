@@ -2,6 +2,9 @@
 
 - [Template:Decision theory](https://en.wikipedia.org/wiki/Template:Decision_theory)
 - [Decision matrix](https://en.wikipedia.org/wiki/Decision_matrix)  *is a list of values in rows and columns that allows an analyst to systematically identify, analyze, and rate the performance of relationships between sets of values and information.*
+- [Strategic planning](https://en.wikipedia.org/wiki/Strategic_planning)  *is an organization's process of defining its strategy or direction, and making decisions on allocating its resources to attain strategic goals.*
+- [Template:Strategic planning tools](https://en.wikipedia.org/wiki/Template:Strategic_planning_tools)
+- [Template:Group creativity techniques](https://en.wikipedia.org/wiki/Template:Group_creativity_techniques)
 
 # Books
 
