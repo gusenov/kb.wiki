@@ -55,6 +55,7 @@
                   - [Applications of Indexing](https://course.ccs.neu.edu/cs3200sp18s3/ssl/lectures/lecture_16_inverted.pdf)
                      - *Indexing*
                         - *Backbone of search engines, databases, graphics/game engines, simulation software, …*
+- [Computer Science 831: Knowledge Discovery in Databases](http://www2.cs.uregina.ca/~dbd/cs831/index.html)
 
 # Oracle
 
