@@ -1,0 +1,2 @@
+- DTF
+   - [Как сидячая работа чуть было не сделала меня инвалидом](https://dtf.ru/life/1086889-kak-sidyachaya-rabota-chut-bylo-ne-sdelala-menya-invalidom)
