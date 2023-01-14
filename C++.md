@@ -264,6 +264,7 @@
    - [MattPD/cpplinks · Memory - Profiling](https://github.com/MattPD/cpplinks/blob/master/performance.tools.md#memory---profiling)
    - [koute/bytehound: A memory profiler for Linux.](https://github.com/koute/bytehound)
 - [В отчете АНБ США говорится о том, что злоумышленники все чаще и чаще начинают использовать уязвимости, связанные с управлением памятью, так как что C и C++ не обеспечивают должный уровень безопасности при работе с ней.](https://www.securitylab.ru/news/534754.php) [PDF](https://media.defense.gov/2022/Nov/10/2003112742/-1/-1/0/CSI_SOFTWARE_MEMORY_SAFETY.PDF)
+- [Have you ever wondered why people bother writing custom allocators?](https://web.archive.org/web/20210228205423/https://slembcke.github.io/2020/10/12/CustomAllocators.html) by [Scott Lembcke](https://twitter.com/slembcke)
 
 # Serialization
 
