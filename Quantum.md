@@ -20,6 +20,8 @@
 # Q&A
 
 - [Quantum Computing Stack Exchange](https://quantumcomputing.stackexchange.com/)
+- Quora
+   - [According to quantum mechanics, is reality observer dependent or observer independent?](https://www.quora.com/According-to-quantum-mechanics-is-reality-observer-dependent-or-observer-independent)
 
 # Race
 
