@@ -237,3 +237,8 @@
 # Books
 
 - [Data Synchronization: Patterns, Tools, & Techniques](https://www.datasyncbook.com/)
+
+# GitHub
+
+- [winstongubantes/MatchaSync: A plugin library for offline data sync, provides an SDK library for both Client & Server](https://github.com/winstongubantes/MatchaSync)
+   - [Documentation](https://winstongubantes.github.io/MatchaSync/)
