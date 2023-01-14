@@ -13,3 +13,4 @@
 # Thread (network protocol)  *is an IPv6-based, low-power mesh networking technology for Internet of things (IoT) products.*
 
 - [Wikipedia](https://en.wikipedia.org/wiki/Thread_(network_protocol))
+- [openthread/openthread: OpenThread released by Google is an open-source implementation of the Thread networking protocol](https://github.com/openthread/openthread)
