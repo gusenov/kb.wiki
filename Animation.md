@@ -3,6 +3,7 @@
 - [DTF / Microsoft опубликовала в открытом доступе исходный код 3D Movie Maker (1995)](https://dtf.ru/life/1185852-microsoft-opublikovala-v-otkrytom-dostupe-ishodnyy-kod-3d-movie-maker-ob-etom-poprosili-v-tvittere)
    - [microsoft/Microsoft-3D-Movie-Maker](https://github.com/microsoft/Microsoft-3D-Movie-Maker)
 - [Understanding Linear Interpolation in UI Animation](https://www.freecodecamp.org/news/understanding-linear-interpolation-in-ui-animations-74701eb9957c/)
+- [12 principles (Gif)](https://twitter.com/KaiokenBlast/status/1314967191717117958)
 
 # Solutions
 
