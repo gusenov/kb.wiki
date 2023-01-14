@@ -4,6 +4,11 @@
 - [A **certifying algorithm** is an algorithm that produces, with each output, a certiﬁcate or witness (easy-to-verify proof) that the particular output has not been compromised by a bug.](https://www.cs.colostate.edu/~rmm/cert11.pdf) by *McConnell, R.M. and Mehlhorn, K. and Naher, S. and Schweitzer, P.*
 - [Dictionary of Algorithms and Data Structures](https://xlinux.nist.gov/dads/)
 - [EnjoyAlgorithms](https://www.enjoyalgorithms.com/)
+- [VisuAlgo](https://visualgo.net/en)  *visualising data structures and algorithms through animation*
+   - [Graph Traversal (Depth/Breadth First Search)](https://visualgo.net/en/dfsbfs)
+- [algoanim.ide.sk](http://algoanim.ide.sk/)  *Algorithm Animations and Visualizations*
+- [algorithm-visualizer.org](https://algorithm-visualizer.org/)
+- [toptal.com / Sorting Algorithms Animations](https://www.toptal.com/developers/sorting-algorithms)
 
 # Wikipedia
 
