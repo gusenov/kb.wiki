@@ -1,3 +1,4 @@
+- [LeechCraft](https://leechcraft.org/)  *is a free open source cross-platform modular live environment.*
    - [Wikipedia](https://ru.wikipedia.org/wiki/LeechCraft)  
       - *свободная кроссплатформенная модульная рабочая среда, включающая в себя браузер, IM-клиент, аудиоплеер, клиент для чтения лент новостей, BitTorrent-клиент и другие модули.*
 
