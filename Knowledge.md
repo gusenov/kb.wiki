@@ -3,6 +3,8 @@
    - [Developers spend most of their time figuring the system out](https://lepiter.io/feenk/developers-spend-most-of-their-time-figuri-9q25taswlbzjc5rsufndeu0py/)
    - [Glamorous Toolkit is a knowledge management system](https://gtoolkit.com/)
 - [DokuWiki](https://www.dokuwiki.org/dokuwiki)
+- Хабр / цикл статей по рассмотрению проблемы управления знаниями в Obsidian
+   - [Часть 1. Управление знаниями в Obsidian. Обработка информации. Рабочий процесс. Источники информации. Работа с заметками](https://habr.com/ru/post/710508/)
 
 # Wikipedia
 
@@ -10,6 +12,7 @@
    - [Comparison of note-taking software](https://en.wikipedia.org/wiki/Comparison_of_note-taking_software)
    - [List of concept- and mind-mapping software](https://en.wikipedia.org/wiki/List_of_concept-_and_mind-mapping_software#Free_and_open-source)
    - [Comparison of wiki software](https://en.wikipedia.org/wiki/Comparison_of_wiki_software)
+   - [Obsidian (software)](https://en.wikipedia.org/wiki/Obsidian_(software))  *is a knowledge base and note-taking software that operates on Markdown files.*
 - [Ontology (information science)](https://en.wikipedia.org/wiki/Ontology_(information_science))
 - [Ontology components](https://en.wikipedia.org/wiki/Ontology_components)
 - [Substance](https://en.wikipedia.org/wiki/Substance)
