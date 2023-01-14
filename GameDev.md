@@ -823,6 +823,7 @@
       - [Top games + source code from Gamedev.js Jam 2022](https://github.blog/2022-05-31-top-games-source-code-from-gamedev-js-jam-2022/)
 - [SOSCSRPG – Scott's Open-Source C# Role-Playing Game](https://soscsrpg.com/)
    - [GitHub](https://github.com/SOSCSRPG/SOSCSRPG)
+- [Phoenix Code Editor / HTML-игры](https://github.com/phcode-dev/phoenix/tree/main/src/assets/sample-projects/explore)
 
 # 3D
 
@@ -850,6 +851,13 @@
    - [List of Amazon Luna games](https://en.wikipedia.org/wiki/List_of_Amazon_Luna_games)
 - [Microsoft Azure for Game Development](https://azure.microsoft.com/en-us/solutions/gaming/)
 - [How-To Geek / Cloud Gaming](https://www.howtogeek.com/category/cloud-gaming/)
+
+## [Google Stadia](https://stadia.google.com/) (cloud gaming service)
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Google_Stadia)
+- CDC File Transfer (it's a way for syncing and streaming files from Windows to Linux)
+   - [GamingOnLinux / Google open sourced CDC File Transfer from the ashes of Stadia](https://www.gamingonlinux.com/2023/01/google-open-sourced-cdc-file-transfer-from-the-ashes-of-stadia/)
+   - [google/cdc-file-transfer: Tools for synching and streaming files from Windows to Linux](https://github.com/google/cdc-file-transfer)
 
 # Intel
 

@@ -76,6 +76,9 @@
    - [diasurgical/devilution: Diablo devolved - magic behind the 1996 computer game](https://github.com/diasurgical/devilution)
    - [diasurgical/devilutionX: Diablo build for modern operating systems](https://github.com/diasurgical/devilutionX)
    - [wheybags/freeablo: Modern reimplementation of the Diablo 1 game engine](https://github.com/wheybags/freeablo)
+- Хабр
+   - [26 лет игре Diablo](https://habr.com/ru/company/timeweb/blog/707958/)
+      - *Он задумал квест-«бродилку» с серьезной боевой составляющей и пошаговой механикой. Основная идея Дэвида заключалась в том, что геймер должен иметь возможность влиться в игровой процесс практически сразу, без длительной предварительной подготовки, просто выбрав тип своего персонажа — «воин», «маг», «разбойник» и т.д. При этом такие классы, по задумке разработчика, не должны ограничивать игрока в применении игровой тактики, доступных видах атак или защиты — они просто предоставляют ему немного разные возможности при прохождении заданий.*
 
 # id Software
 
@@ -184,3 +187,13 @@
 # DOS
 
 - [DOS.Zone](https://dos.zone/)  *collection of DOS Games to play online*
+
+# [0 A.D.](https://play0ad.com/) (2010)  *free and open-source real-time strategy video game*
+
+- [Wikipedia](https://en.wikipedia.org/wiki/0_A.D._(video_game))
+
+# Duelyst (2016)  *free-to-play digital collectible card game and turn-based strategy hybrid*
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Duelyst)
+- [PC Gamer / Duelyst source code is now free for everyone, 'no strings attached'](https://www.pcgamer.com/duelyst-source-code-is-now-free-for-everyone-no-strings-attached/)
+- [GitHub](https://github.com/open-duelyst/duelyst)
