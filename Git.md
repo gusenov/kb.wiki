@@ -1,6 +1,9 @@
 - [Git](https://git-scm.com/)
    - [Documentation](https://git-scm.com/doc)
       - [Reference](https://git-scm.com/docs)
+         - Branching and Merging
+            - [mergetool](https://git-scm.com/docs/git-mergetool)  *Run merge conflict resolution tools to resolve merge conflicts*
+            - [worktree](https://git-scm.com/docs/git-worktree)  *Manage multiple working trees*
 - [Atlassian / Learn Git - Tutorials, Workflows and Commands](https://www.atlassian.com/git)
    - [ATLASSIAN / Познакомьтесь с Git — обучающие материалы, процессы и команды](https://www.atlassian.com/ru/git)
    - [Git Tutorials and Training](https://www.atlassian.com/git/tutorials)
