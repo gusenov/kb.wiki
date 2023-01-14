@@ -13,6 +13,8 @@
          - [What Are Docker Image Layers?](https://www.howtogeek.com/devops/what-are-docker-image-layers/)
 - **[A Complete Guide to Docker for Operations and Development. Test-Prep for the Docker Certified Associate (DCA) Exam](https://link.springer.com/book/10.1007/978-1-4842-8117-8)** by *Engy Fouda* - 201 pages
 - **[Practical Docker with Python. Build, Release, and Distribute Your Python App with Docker](https://link.springer.com/book/10.1007/978-1-4842-7815-4)** by *Sathyajith Bhat* - 239 pages
+- [Хекслет / «Docker: Основы»](https://ru.hexlet.io/courses/docker-basics)
+   - [Docker Compose](https://ru.hexlet.io/courses/docker-basics/lessons/docker-compose/theory_unit)  *позволяет управлять набором контейнеров, каждый из которых представляет собой один сервис проекта.*
 
 # Kubernetes
 
