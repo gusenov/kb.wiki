@@ -66,6 +66,7 @@
 
 #### [Dota 2](https://www.dota2.com/home)
 
+- [Dota 2 Heroes](https://www.dota2.com/heroes)  *From magical tacticians to fierce brutes and cunning rogues, Dota 2's hero pool is massive and limitlessly diverse. Unleash incredible abilities and devastating ultimates on your way to victory.*
 - [Wikipedia / Dota 2](https://en.wikipedia.org/wiki/Dota_2)
    - *The game is a sequel to Defense of the Ancients (DotA), a community-created mod for Blizzard Entertainment's Warcraft III: Reign of Chaos.*
 - [Quora / What's Dota 2's technology stack?](https://www.quora.com/Whats-Dota-2s-technology-stack)
