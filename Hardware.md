@@ -12,6 +12,10 @@
 - **Full Explanation of Central Processing Unit (CPU)** by *DAYONG LI*
 - vk.com/comp_proc
 - [*Процесс производства чипов вкратце выглядит так. Сначала выращивается кремниевый кристалл, его потом режут на пластины, затем полируют до идеального блеска и наносят интегральную схему методом фотолитографии. И в конце уже тестируют, нарезают и запрессовывают в корпус.*](https://focus.ua/digital/544174-luchshiy-processor-rossii-okazalsya-slabee-i-huzhe-samogo-deshevogo-chipa-qualcomm)
+- [Know how to code and want to take a step down into the world of CPUs? How to design a basic RISCV core:](https://twitter.com/diodesign/status/1332507524403056641)
+   - [Slides](https://web.archive.org/web/20201205024355/https://6004.mit.edu/web/_static/silvina-test/resources/fa19/L14.pdf)
+   - [Lecture](https://www.youtube.com/watch?v=c23MThWhXMw&ab_channel=SilvinaHanonoWachman) by [Silvina Hanono Wachman](https://www.youtube.com/@silvinahanonowachman3310)
+   - [Full course materials](https://web.archive.org/web/20210127002454/https://6004.mit.edu/web/fall20/resources/sp20)
 
 # Memory
 
