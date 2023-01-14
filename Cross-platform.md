@@ -1,3 +1,6 @@
+   - [Wikipedia](https://ru.wikipedia.org/wiki/LeechCraft)  
+      - *свободная кроссплатформенная модульная рабочая среда, включающая в себя браузер, IM-клиент, аудиоплеер, клиент для чтения лент новостей, BitTorrent-клиент и другие модули.*
+
 # Wikipedia
 
 - [Category:Cross-platform software](https://en.wikipedia.org/wiki/Category:Cross-platform_software)

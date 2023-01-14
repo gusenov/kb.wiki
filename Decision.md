@@ -1,3 +1,8 @@
+# Wikipedia
+
+- [Template:Decision theory](https://en.wikipedia.org/wiki/Template:Decision_theory)
+- [Decision matrix](https://en.wikipedia.org/wiki/Decision_matrix)  *is a list of values in rows and columns that allows an analyst to systematically identify, analyze, and rate the performance of relationships between sets of values and information.*
+
 # Books
 
 - **[Building Decision Support Systems using MiniZinc](https://link.springer.com/book/10.1007/978-3-030-41732-1)** by *Mark Wallace* - 224 pages

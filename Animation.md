@@ -20,6 +20,7 @@
 - [Lottie (file format)](https://en.wikipedia.org/wiki/Lottie_(file_format))
 - [Twelve basic principles of animation](https://en.wikipedia.org/wiki/Twelve_basic_principles_of_animation)
 - [Ragdoll physics](https://en.wikipedia.org/wiki/Ragdoll_physics)  *is a type of procedural animation used by physics engines, which is often used as a replacement for traditional static death animations in video games and animated films.*
+- [Live2D](https://en.wikipedia.org/wiki/Live2D)  *can be used to generate real-time 2D animations, usually anime-style characters, using layered, continuous parts based on an illustration, without the need of frame-by-frame animation or a 3D model.*
 
 # Stack Exchange
 

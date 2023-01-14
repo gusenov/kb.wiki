@@ -1,3 +1,8 @@
+# Wikipedia
+
+- [Chromium Embedded Framework](https://en.wikipedia.org/wiki/Chromium_Embedded_Framework)  *is an open-source software framework for embedding a Chromium web browser within another application.*
+- [Sciter](https://ru.wikipedia.org/wiki/Sciter)  *встраиваемый браузерный движок*
+
 # [Chrome](https://www.google.com/chrome/)
 
 - [Chrome Developers](https://developer.chrome.com/)

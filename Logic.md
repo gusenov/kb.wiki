@@ -1,5 +1,7 @@
 # Wikipedia
 
+- [Exclusive or](https://en.wikipedia.org/wiki/Exclusive_or)
+   - [Исключающее «или»](https://ru.wikipedia.org/wiki/%D0%98%D1%81%D0%BA%D0%BB%D1%8E%D1%87%D0%B0%D1%8E%D1%89%D0%B5%D0%B5_%C2%AB%D0%B8%D0%BB%D0%B8%C2%BB)
 - [Template:Mathematical logic](https://en.wikipedia.org/wiki/Template:Mathematical_logic)
 - [Computation tree logic (CTL)](https://en.wikipedia.org/wiki/Computation_tree_logic) *is used in formal verification of software or hardware artifacts, typically by software applications known as model checkers, which determine if a given artifact possesses safety or liveness properties.*
 - [Template:Non-classical logic](https://en.wikipedia.org/wiki/Template:Non-classical_logic)

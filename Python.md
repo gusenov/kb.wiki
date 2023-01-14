@@ -4,6 +4,10 @@
 - [Хендбуки Академии Яндекса / Основы Python](https://academy.yandex.ru/handbook/python)
 - [Invent with Python](https://inventwithpython.com/)
 
+# Wikipedia
+
+- [Jinja (template engine)](https://en.wikipedia.org/wiki/Jinja_(template_engine))  *is a web template engine for the Python programming language.*
+
 # Books
 
 - **Automate the Boring Stuff with Python. Practical Programming for Total Beginners** by *Al Sweigart*

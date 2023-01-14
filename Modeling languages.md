@@ -13,6 +13,12 @@
 # Wikipedia
 
 - [All models are wrong](https://en.wikipedia.org/wiki/All_models_are_wrong)
+- [Map–territory relation](https://en.wikipedia.org/wiki/Map%E2%80%93territory_relation)  *is the relationship between an object and a representation of that object*
+   - "the map is not the territory"
+   - "the word is not the thing"
+   - "the model is not the data"
+   - "all models are wrong"
+   - "the menu is not the meal"
 - [Category:Modeling languages](https://en.wikipedia.org/wiki/Category:Modeling_languages)
 - [Category:Software modeling language](https://en.wikipedia.org/wiki/Category:Software_modeling_language)
 - [Model-driven engineering](https://en.wikipedia.org/wiki/Model-driven_engineering)
@@ -53,6 +59,7 @@
 - [Generative model](https://en.wikipedia.org/wiki/Generative_model)
 - [Aggregate](https://en.wikipedia.org/wiki/Aggregate) *collection of objects that are bound together by a root entity, otherwise known as an aggregate root. The aggregate root guarantees the consistency of changes being made within the aggregate by forbidding external objects from holding references to its members*
 - [C4 model](https://en.wikipedia.org/wiki/C4_model)  *is a lean graphical notation technique for modelling the architecture of software systems.*
+- [Complexity](https://en.wikipedia.org/wiki/Complexity)  *characterises the behaviour of a system or model whose components interact in multiple ways and follow local rules, leading to nonlinearity, randomness, collective dynamics, hierarchy, and emergence.*
 
 # MBSE
 

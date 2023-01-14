@@ -38,6 +38,9 @@
    - [Методология структурного анализа и проектирования, интегрирующая процесс моделирования, управление конфигурацией проекта, использование дополнительных языковых средств и руководство проектом со своим графическим языком](https://ru.wikipedia.org/wiki/SADT)
 - [Orchestration (computing)](https://en.wikipedia.org/wiki/Orchestration_(computing)) *is the automated configuration, coordination, and management of computer systems and software.*
    - [Оркестровка (ИТ)](https://ru.wikipedia.org/wiki/%D0%9E%D1%80%D0%BA%D0%B5%D1%81%D1%82%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_(%D0%98%D0%A2)) *автоматическое размещение, координация и управление сложными компьютерными системами и службами.*
+- [Internal model (motor control)](https://en.wikipedia.org/wiki/Internal_model_(motor_control))  *is a process that simulates the response of the system in order to estimate the outcome of a system disturbance.*
+- [Waterbed theory](https://en.wikipedia.org/wiki/Waterbed_theory)  *some systems, such as human and computer languages, contain a minimum amount of complexity, and that attempting to "push down" the complexity of such a system in one place will invariably cause complexity to "pop up" elsewhere*
+- [Good regulator](https://en.wikipedia.org/wiki/Good_regulator) *"every good regulator of a system must be a model of that system"*
 
 # Interview
 

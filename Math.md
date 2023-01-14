@@ -40,6 +40,8 @@
 - [RFEM](https://en.wikipedia.org/wiki/RFEM)
 - [Category:Decomposition methods](https://en.wikipedia.org/wiki/Category:Decomposition_methods)
 - [Partition of a set](https://en.wikipedia.org/wiki/Partition_of_a_set)
+- [Power set](https://en.wikipedia.org/wiki/Power_set)
+- [Cardinality](https://en.wikipedia.org/wiki/Cardinality)  *of a set is a measure of the number of elements of the set.*
 
 # Коллекции
 

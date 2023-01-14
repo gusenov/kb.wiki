@@ -19,3 +19,6 @@
 - [Template:GUI widgets](https://en.wikipedia.org/wiki/Template:GUI_widgets)
 - [Template:GUI builders](https://en.wikipedia.org/wiki/Template:GUI_builders)
 - [CEGUI](https://en.wikipedia.org/wiki/CEGUI)  *is a graphical user interface (GUI) library for the programming language C++.*
+- [Cut, copy, and paste](https://en.wikipedia.org/wiki/Cut,_copy,_and_paste)
+- [Human–computer interaction (HCI)](https://en.wikipedia.org/wiki/Human%E2%80%93computer_interaction)
+

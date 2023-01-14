@@ -29,6 +29,7 @@
 - [Bullet (software)](https://en.wikipedia.org/wiki/Bullet_(software))  *is a physics engine which simulates collision detection as well as soft and rigid body dynamics.*
 - [Havok (software)](https://en.wikipedia.org/wiki/Havok_(software))  *provides a physics engine component and related functions to video games.*
 - [Box2D](https://en.wikipedia.org/wiki/Box2D)  *is a free open source 2-dimensional physics simulator engine written in C++*
+- [Degrees of freedom (physics and chemistry)](https://en.wikipedia.org/wiki/Degrees_of_freedom_(physics_and_chemistry))  *is an independent physical parameter in the formal description of the state of a physical system.*
 
 # Mathematical physics
 

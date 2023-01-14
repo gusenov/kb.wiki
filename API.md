@@ -29,6 +29,8 @@
 - [Web Services Description Language](https://en.wikipedia.org/wiki/Web_Services_Description_Language)
 - [Interface description language](https://en.wikipedia.org/wiki/Interface_description_language)
 - [Remote procedure call](https://en.wikipedia.org/wiki/Remote_procedure_call)
+- [Open Data Protocol (OData)](https://en.wikipedia.org/wiki/Open_Data_Protocol)  *is an open protocol that allows the creation and consumption of queryable and interoperable REST APIs in a simple and standard way.*
+   - [позволяет выполнять операции с ресурсами, используя в качестве запросов HTTP-команды, и получать ответы в форматах XML или JSON](https://ru.wikipedia.org/wiki/Open_Data_Protocol)
 
 # REST
 

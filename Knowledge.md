@@ -40,8 +40,11 @@
 - [Sitemaps](https://en.wikipedia.org/wiki/Sitemaps)
 - [Moodle](https://en.wikipedia.org/wiki/Moodle)
 - [Ontology language](https://en.wikipedia.org/wiki/Ontology_language)
+- [Mereology](https://en.wikipedia.org/wiki/Mereology) *is the study of parts and the wholes they form.*
 - [Номинация](https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D0%BC%D0%B8%D0%BD%D0%B0%D1%86%D0%B8%D1%8F) *процесс наименования*
-- [Template:Mindmaps](https://en.wikipedia.org/wiki/Template:Mindmaps)
+- [Mind map](https://en.wikipedia.org/wiki/Mind_map)
+   - [Диаграмма связей](https://ru.wikipedia.org/wiki/%D0%94%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0_%D1%81%D0%B2%D1%8F%D0%B7%D0%B5%D0%B9)
+- [Template:Mindmaps](https://en.wikipedia.org/wiki/Template:Mindmaps)  *Argument mapping, concept mapping, and mind mapping software*
 - [Hierarchy](https://en.wikipedia.org/wiki/Hierarchy)
 - [Category:Knowledge representation languages](https://en.wikipedia.org/wiki/Category:Knowledge_representation_languages)
 - [Knowledge compilation](https://en.wikipedia.org/wiki/Knowledge_compilation)

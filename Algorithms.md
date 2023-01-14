@@ -13,6 +13,7 @@
 - [Topological sorting](https://en.wikipedia.org/wiki/Topological_sorting)
    - [Топологическая сортировка](https://ru.wikipedia.org/wiki/%D0%A2%D0%BE%D0%BF%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D0%BE%D1%80%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0)
 - [Property testing](https://en.wikipedia.org/wiki/Property_testing) *is an algorithm whose query complexity to its input is much smaller than the instance size of the problem.*
+- [Space complexity](https://en.wikipedia.org/wiki/Space_complexity)  *of an algorithm or a computer program is the amount of memory space required to solve an instance of the computational problem as a function of characteristics of the input.*
 
 # GitHub
 

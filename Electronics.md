@@ -9,6 +9,8 @@
 - [Output impedance](https://en.wikipedia.org/wiki/Output_impedance)
    - [Внутреннее сопротивление](https://ru.wikipedia.org/wiki/%D0%92%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B5%D0%B5_%D1%81%D0%BE%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5)
 - [Impedance matching](https://en.wikipedia.org/wiki/Impedance_matching)
+- [Printed circuit board (PCB)](https://en.wikipedia.org/wiki/Printed_circuit_board)  *is a medium used in electrical and electronic engineering to connect electronic components to one another in a controlled manner.*
+- [EasyEDA](https://en.wikipedia.org/wiki/EasyEDA)  *is a web-based EDA tool suite that enables hardware engineers to design, simulate, share - publicly and privately - and discuss schematics, simulations and printed circuit boards.*
 
 # Raspberry Pi
 
