@@ -1,5 +1,6 @@
 - [The Scoop: Netflix’s historic introduction of levels for software engineers - The Pragmatic Engineer](https://blog.pragmaticengineer.com/netflix-levels/)
 - [Google Summer of Code](https://summerofcode.withgoogle.com/)  *is a global, online program focused on bringing new contributors into open source software development.*
+- [vc.ru / Как подготовиться к собеседованию на английском?](https://vc.ru/u/1098662-agilefluent/385811-kak-podgotovitsya-k-sobesedovaniyu-na-angliyskom)
 
 # Wikipedia
 

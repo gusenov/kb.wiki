@@ -2,6 +2,8 @@
    - [GamesBeat News](https://venturebeat.com/category/games/)
 - [Премиальные инструменты самовыражения будут ведущей бизнес-моделью… Этот рынок на десятки, если не сотни миллиардов долларов.](https://vc.ru/social/151392-mezhdu-facebook-i-telegram-vypuskniki-y-combinator-iz-rossii-sdelali-messendzher-openland-i-rasskazali-zachem-on-nuzhen)
 - [Google Ventures](https://www.gv.com/)
+- [vc.ru / «Вы проиграете, если станете как они»: советы основателя Todoist по конкуренции с Google, Microsoft и Apple](https://vc.ru/life/145283-vy-proigraete-esli-stanete-kak-oni-sovety-osnovatelya-todoist-po-konkurencii-s-google-microsoft-i-apple)
+- [vc.ru / Директор по продукту Spotify: «Наше преимущество в том, что мы работаем только над одним продуктом»](https://vc.ru/story/147467-direktor-po-produktu-spotify-nashe-preimushchestvo-v-tom-chto-my-rabotaem-tolko-nad-odnim-produktom)
 
 # Side Hustle
 
