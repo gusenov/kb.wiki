@@ -58,15 +58,6 @@
 
 - [**Clash** is a functional hardware description language that borrows both its syntax and semantics from the functional programming language Haskell.](https://clash-lang.org/)
 
-# SFF
-
-- [Small form factor (desktop and motherboard)](https://en.wikipedia.org/wiki/Small_form_factor_(desktop_and_motherboard))
-- [Mini PC](https://en.wikipedia.org/wiki/Nettop)
-- [Mac Studio](https://en.wikipedia.org/wiki/Mac_Studio)
-- [Mac Mini](https://en.wikipedia.org/wiki/Mac_Mini)
-- [Intel NUC](https://en.wikipedia.org/wiki/Next_Unit_of_Computing)
-- [Asus VivoMini](https://en.wikipedia.org/wiki/Asus_Vivo#VivoMini)
-
 # SBC
 
 - [Single-board computer](https://en.wikipedia.org/wiki/Single-board_computer)
