@@ -21,6 +21,7 @@
 # Images
 
 - [Что такое генеративная графика](https://academy.yandex.ru/journal/chto-takoe-generativnaya-grafika)
+- [vc.ru / В Twitter собирают самые «упоротые» картинки, сгенерированные нейросетью](https://vc.ru/flood/445832-v-twitter-sobirayut-samye-uporotye-kartinki-sgenerirovannye-neyrosetyu)
 - [stability.ai](https://stability.ai/)
    - [Wikipedia](https://en.wikipedia.org/wiki/Stable_Diffusion)
    - [CompVis/stable-diffusion: A latent text-to-image diffusion model](https://github.com/CompVis/stable-diffusion)
@@ -50,12 +51,26 @@
    - NVIDIA Blog / [NVIDIA AI Research Helps Populate Virtual Worlds With 3D Objects](https://blogs.nvidia.com/blog/2022/09/23/3d-generative-ai-research-virtual-worlds/)
    - GitHub / [GET3D: A Generative Model of High Quality 3D Textured Shapes Learned from Images](https://nv-tlabs.github.io/GET3D/)
    - YouTube / [Two Minute Papers](https://www.youtube.com/@TwoMinutePapers) / [NVIDIA’s New AI: Generating 3D Models!](https://www.youtube.com/watch?v=shy51E-MU8Y)
+- NGP Instant NeRF (NVIDIA)
+   - NeRF - neural radiance fields
+   - NGP - Neural Graphics Primitives
+   - [NVIDIA Technical Blog / Getting Started with NVIDIA Instant NeRFs](https://developer.nvidia.com/blog/getting-started-with-nvidia-instant-nerfs/)
+   - [GitHub](https://github.com/NVlabs/instant-ngp)
+   - DTF
+      - [Нейросеть NVIDIA для превращения снимков в 3D-объекты позволяет «заглянуть в зазеркалье»](https://dtf.ru/hard/1156359-neyroset-nvidia-dlya-prevrashcheniya-snimkov-v-3d-obekty-pozvolyaet-zaglyanut-v-zazerkale)
+      - [Инженеры показали возможности нейросети NVIDIA Instant NeRF, которую называют «Полароидом будущего»](https://dtf.ru/hard/1272237-inzhenery-pokazali-vozmozhnosti-neyroseti-nvidia-instant-nerf-kotoruyu-nazyvayut-polaroidom-budushchego)
 
 # Chat
 
 - [ChatGPT](https://chat.openai.com/)
    - [Тинькофф Журнал](https://journal.tinkoff.ru/) / [Чат-бот ChatGPT: как пользоваться текстовой нейросетью от OpenAI и что она умеет](https://journal.tinkoff.ru/chatgpt/)
    - [McKinsey / Generative AI is here: How tools like ChatGPT could change your business](https://www.mckinsey.com/capabilities/quantumblack/our-insights/generative-ai-is-here-how-tools-like-chatgpt-could-change-your-business)
+   - [Wolfram|Alpha as the Way to Bring Computational Knowledge Superpowers to ChatGPT](https://writings.stephenwolfram.com/2023/01/wolframalpha-as-the-way-to-bring-computational-knowledge-superpowers-to-chatgpt/)
+
+# Audio
+
+- [VALL-E](https://valle-demo.github.io/)  *Neural Codec Language Models are Zero-Shot Text to Speech Synthesizers*
+   - [IXBT.COM / Искусственный интеллект Microsoft VALL-E может имитировать любой человеческий голос, послушав оригинал всего три секунды](https://www.ixbt.com/news/2023/01/10/microsoft-vall-e.html)
 
 # Games
 
