@@ -11,3 +11,9 @@
 
 - [Munin](https://munin.uit.no/)  *open research archive*
    - [Verification of the Chord protocol with TLA+](https://munin.uit.no/bitstream/handle/10037/15613/thesis.pdf) by *Jørgen Aarmo Lund*
+
+# Courses
+
+- [Distributed Systems](https://www.composablesystems.org/15-440/)
+   - [fa2020](https://www.composablesystems.org/15-440/fa2020/)
+   - [fa2022](https://www.composablesystems.org/15-440/fa2022/)
