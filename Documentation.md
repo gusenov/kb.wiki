@@ -10,6 +10,7 @@
 - 1С
    - [1С-Битрикс Разработчикам](https://dev.1c-bitrix.ru/)
 - [Tech At Bloomberg](https://techatbloomberg.com/)
+- [Etsy Engineering | Code as Craft](https://www.etsy.com/codeascraft)
 
 # [IBM](https://www.ibm.com/)
 
