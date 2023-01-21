@@ -69,7 +69,7 @@
 - **[Programming Collective Intelligence](https://www.oreilly.com/library/view/programming-collective-intelligence/9780596529321/)** by *Toby Segaran* - 362 pages
 - **[Machine Learning for Streaming Data with Python: Rapidly build practical online machine learning solutions using River and other top key frameworks](https://www.packtpub.com/product/machine-learning-for-streaming-data-with-python/9781803248363)** by *Joos Korstanje* - 258 pages
 - **[Practical Simulations for Machine Learning. Using Synthetic Data for AI](https://www.oreilly.com/library/view/practical-simulations-for/9781492089919/)** by *Paris and Mars Buttfield-Addison, Tim Nugent, and Jon Manning* - 331 pages
-- [Pattern Recognition and Machine Learning](https://www.microsoft.com/en-us/research/people/cmbishop/prml-book/) by *Christopher Bishop*
+- ["Pattern Recognition and Machine Learning"](https://www.microsoft.com/en-us/research/people/cmbishop/prml-book/) by [@ChrisBishopMSFT](https://twitter.com/ChrisBishopMSFT)
 
 # Deep Learning
 
