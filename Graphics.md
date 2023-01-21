@@ -214,3 +214,9 @@
 
 - [Хабр / Модель камеры](https://habr.com/ru/post/709378/)
 - [Kooima's Generalized Projection Formulation](https://github.com/mrdoob/three.js/pull/21825)
+
+# Papers
+
+- [Permutation Coding for Vertex-Blend Attribute Compression](https://momentsingraphics.de/I3D2022.html)  *paper+code*
+   - Game engines commonly restrict animations to use 4 bones per vertex. Storing more weights and indices just makes the vertex buffer too big.
+   - you can compress 8 weights+indices into 48 bits or 13 into 64 bits.
