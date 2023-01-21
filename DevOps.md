@@ -19,6 +19,11 @@
    - [Introduction – Continuous Integration / Continuous Development (CI/CD)](https://hsf-training.github.io/hsf-training-cicd-basics-webpage/)
    - [Introduction – Continuous Integration / Continuous Development (CI/CD) - Github Edition](https://hsf-training.github.io/hsf-training-cicd-github/)
    - [Introduction – Continuous Integration / Continuous Development (CI/CD)](https://hsf-training.github.io/hsf-training-cicd/)
+- [LambdaTest Learning Hub](https://www.lambdatest.com/learning-hub/)
+   - [CI/CD](https://www.lambdatest.com/learning-hub/)
+      - [CI/CD Tools Comparison: A Comprehensive Guide With Examples](https://www.lambdatest.com/learning-hub/cicd)
+         - [38 Best CI/CD Tools For 2022](https://www.lambdatest.com/blog/best-ci-cd-tools/)
+            - [Хабр / 38 лучших CI/CD-инструментов в 2022 году](https://habr.com/ru/company/southbridge/blog/706646/)
 
 # Collections
 
