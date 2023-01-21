@@ -1,4 +1,7 @@
+# Books
+
 - [**Electronics for Beginners. A Practical Introduction to Schematics, Circuits, and Microcontrollers**](https://www.oreilly.com/library/view/electronics-for-beginners/9781484259795/) by *Jonathan Bartlett* - 530 pages
+- [Basic concepts: Principles of Semiconductor Devices, B. Van Zeghbroeck, 2011](https://web.archive.org/web/20200118013148/http://ecee.colorado.edu/~bart/book/book/contents.htm)  *"This text provides the link between the physics of semiconductors and the design of electronic circuits. (...)"*
 
 # Wikipedia
 
