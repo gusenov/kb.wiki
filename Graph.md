@@ -47,3 +47,8 @@
 # ML
 
 - [Hugging Face](https://huggingface.co/) / [Introduction to Graph Machine Learning](https://huggingface.co/blog/intro-graphml)
+- Towards Data Science
+   - [Temporal Graph Learning (TGL)](https://towardsdatascience.com/temporal-graph-learning-in-2023-d28d1640dbf2) by *Shenyang(Andy) Huang*
+      - *aims to extract, learn and predict from*
+      - *real world networks such as social, traffic and citation networks often evolve over time*
+   - [TensorFlow-GNN: An End-To-End Guide For Graph Neural Networks](https://towardsdatascience.com/tensorflow-gnn-an-end-to-end-guide-for-graph-neural-networks-a66bfd237c8c) by *Michael Malin*
