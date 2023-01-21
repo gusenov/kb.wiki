@@ -1,1 +1,4 @@
 - [luminousmen / #asynchrony](https://luminousmen.com/?tag=asynchrony)
+- [Callback Hell](http://callbackhell.com/)
+   - [GitHub](https://github.com/maxogden/callback-hell)
+   - [Ад обратных вызовов](http://callbackhell.ru/)
