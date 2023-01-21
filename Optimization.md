@@ -12,6 +12,19 @@
 - [Category:Cache (computing)](https://en.wikipedia.org/wiki/Category:Cache_(computing))
 - [False sharing](https://en.wikipedia.org/wiki/False_sharing)  *is a performance-degrading usage pattern that can arise in systems with distributed, coherent caches at the size of the smallest resource block managed by the caching mechanism.*
 
+# Mechanical Sympathy
+
+- Martin Thompson
+  - [mechanical-sympathy.blogspot.com](https://mechanical-sympathy.blogspot.com/)
+     - [Why Mechanical Sympathy?](https://mechanical-sympathy.blogspot.com/2011/07/why-mechanical-sympathy.html)
+     - [False Sharing](https://mechanical-sympathy.blogspot.com/2011/07/false-sharing.html)
+  - [Build Stuff 2013](https://www.infoq.com/build-stuff-2013/)
+     - [Mechanical Sympathy](https://www.infoq.com/presentations/mechanical-sympathy/)
+- [Google Группы / mechanical-sympathy](https://groups.google.com/g/mechanical-sympathy/)
+- [bugzmanov/mechanical_sympathy: Curated list of resources dedicated to hardware and low level design](https://github.com/bugzmanov/mechanical_sympathy)
+- YouTube
+   - [How Fast is Your Computer? | DESIGNING FOR HIGH PERFORMANCE (Mechanical Sympathy)](https://www.youtube.com/watch?v=0reMVgn6kRo)
+
 # Intel
 
 - [Twitter / @IntelDevTools](https://twitter.com/IntelDevTools)
