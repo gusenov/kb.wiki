@@ -66,6 +66,9 @@
    - [Тинькофф Журнал](https://journal.tinkoff.ru/) / [Чат-бот ChatGPT: как пользоваться текстовой нейросетью от OpenAI и что она умеет](https://journal.tinkoff.ru/chatgpt/)
    - [McKinsey / Generative AI is here: How tools like ChatGPT could change your business](https://www.mckinsey.com/capabilities/quantumblack/our-insights/generative-ai-is-here-how-tools-like-chatgpt-could-change-your-business)
    - [Wolfram|Alpha as the Way to Bring Computational Knowledge Superpowers to ChatGPT](https://writings.stephenwolfram.com/2023/01/wolframalpha-as-the-way-to-bring-computational-knowledge-superpowers-to-chatgpt/)
+   - [Awesome ChatGPT Prompts](https://prompts.chat/)  *This repo includes ChatGPT prompt curation to use ChatGPT better*
+      - [GitHub](https://github.com/f/awesome-chatgpt-prompts)
+      - [vc.ru / 120+ запросов к нейросети ChatGPT, чтобы ознакомиться с ее возможностями и просто весело провести время](https://vc.ru/begovatovd/585460-120-zaprosov-k-neyroseti-chatgpt-chtoby-oznakomitsya-s-ee-vozmozhnostyami-i-prosto-veselo-provesti-vremya)
 
 # Audio
 
