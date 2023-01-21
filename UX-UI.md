@@ -1,6 +1,8 @@
 - [User Experience Stack Exchange](https://ux.stackexchange.com/)
    - [Grammar for describing UI design](https://ux.stackexchange.com/questions/74262/grammar-for-describing-ui-design)
 - [Tool to bring formal specification to UI designers](https://sketch.systems/)
+- [Origami Studio](https://origami.design/)  *is a free design tool created by Facebook and available for Mac. It allows designers to rapidly build and share interactive interfaces.*
+   - [facebookarchive/origami](https://github.com/facebookarchive/origami)  *A Quartz Composer framework that enables interactive design prototyping without programming.*
 
 # Books
 
