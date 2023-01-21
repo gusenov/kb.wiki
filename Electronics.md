@@ -11,6 +11,8 @@
 - [Impedance matching](https://en.wikipedia.org/wiki/Impedance_matching)
 - [Printed circuit board (PCB)](https://en.wikipedia.org/wiki/Printed_circuit_board)  *is a medium used in electrical and electronic engineering to connect electronic components to one another in a controlled manner.*
 - [EasyEDA](https://en.wikipedia.org/wiki/EasyEDA)  *is a web-based EDA tool suite that enables hardware engineers to design, simulate, share - publicly and privately - and discuss schematics, simulations and printed circuit boards.*
+- [System on a chip (SoC)](https://en.wikipedia.org/wiki/System_on_a_chip)  *is an integrated circuit that integrates most or all components of a computer or other electronic system.*
+- [Integrated circuit](https://en.wikipedia.org/wiki/Integrated_circuit)  *is a set of electronic circuits on one small flat piece (or "chip") of semiconductor material, usually silicon.*
 
 # Raspberry Pi
 

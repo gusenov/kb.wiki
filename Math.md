@@ -42,6 +42,8 @@
 - [Partition of a set](https://en.wikipedia.org/wiki/Partition_of_a_set)
 - [Power set](https://en.wikipedia.org/wiki/Power_set)
 - [Cardinality](https://en.wikipedia.org/wiki/Cardinality)  *of a set is a measure of the number of elements of the set.*
+- [Mathematical structure](https://en.wikipedia.org/wiki/Mathematical_structure)  *is a set endowed with some additional features on the set (e.g. an operation, relation, metric, or topology).*
+   - [Математическая структура](https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0)
 
 # Коллекции
 

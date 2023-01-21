@@ -41,6 +41,13 @@
 - [Internal model (motor control)](https://en.wikipedia.org/wiki/Internal_model_(motor_control))  *is a process that simulates the response of the system in order to estimate the outcome of a system disturbance.*
 - [Waterbed theory](https://en.wikipedia.org/wiki/Waterbed_theory)  *some systems, such as human and computer languages, contain a minimum amount of complexity, and that attempting to "push down" the complexity of such a system in one place will invariably cause complexity to "pop up" elsewhere*
 - [Good regulator](https://en.wikipedia.org/wiki/Good_regulator) *"every good regulator of a system must be a model of that system"*
+- [Sign system](https://en.wikipedia.org/wiki/Sign_system)  *is a key concept in semiotics and is used to refer to any system of signs and relations between signs.*
+   - *The term language is frequently used as a synonym for a sign-system.*
+   - *Traffic signs, art, and fashion are all examples of sign systems.*
+   - [Знаковая система (семиотика)](https://ru.wikipedia.org/wiki/%D0%97%D0%BD%D0%B0%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0_(%D1%81%D0%B5%D0%BC%D0%B8%D0%BE%D1%82%D0%B8%D0%BA%D0%B0))
+      - *Другим примером знаковой системы является [метаязык](https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%82%D0%B0%D1%8F%D0%B7%D1%8B%D0%BA) — язык для описания языков.*
+      - *В математике знаковой системе соответствует понятие [математической структуры](https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0).*
+
 
 # Interview
 

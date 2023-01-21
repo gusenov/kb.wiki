@@ -11,6 +11,7 @@
 - [Template:File sharing](https://en.wikipedia.org/wiki/Template:File_sharing)
 - [Template:File systems](https://en.wikipedia.org/wiki/Template:File_systems)
 - [List of file systems](https://en.wikipedia.org/wiki/List_of_file_systems)
+- [Comparison of file systems](https://en.wikipedia.org/wiki/Comparison_of_file_systems)
 - [file URI scheme](https://en.wikipedia.org/wiki/File_URI_scheme)
    - [File (схема URI)](https://ru.wikipedia.org/wiki/File_(%D1%81%D1%85%D0%B5%D0%BC%D0%B0_URI))
 - [Append-only](https://en.wikipedia.org/wiki/Append-only)
@@ -22,3 +23,6 @@
 - [Category:Lists of file formats](https://en.wikipedia.org/wiki/Category:Lists_of_file_formats)
 - [Category:Computer file formats](https://en.wikipedia.org/wiki/Category:Computer_file_formats)
 - [Ceph (software)](https://en.wikipedia.org/wiki/Ceph_(software)) *is an open-source software-defined storage platform that implements object storage on a single distributed computer cluster and provides 3-in-1 interfaces for object-, block- and file-level storage.*
+- [File manager](https://en.wikipedia.org/wiki/File_manager)
+- [Comparison of file managers](https://en.wikipedia.org/wiki/Comparison_of_file_managers)
+- [Template:File managers](https://en.wikipedia.org/wiki/Template:File_managers)

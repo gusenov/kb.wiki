@@ -9,6 +9,7 @@
    - "Good, fast, cheap. Choose two." as stated in the Common Law of Business Balance (often expressed as "You get what you pay for.") which is attributed to John Ruskin but without any evidence and similar statements are often used to encapsulate the triangle's constraints concisely.
 - [Project management](https://en.wikipedia.org/wiki/Project_management)
    - [Project complexity](https://en.wikipedia.org/wiki/Project_management#Project_complexity)  *is the property of a project which makes it difficult to understand, foresee, and keep under control its overall behavior, even when given reasonably complete information about the project system.*
+- [Comparison of issue-tracking systems](https://en.wikipedia.org/wiki/Comparison_of_issue-tracking_systems)
 
 # Books
 

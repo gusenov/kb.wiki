@@ -10,6 +10,7 @@
 - [Category:Software optimization](https://en.wikipedia.org/wiki/Category:Software_optimization)
 - [CPU cache](https://en.wikipedia.org/wiki/CPU_cache)
 - [Category:Cache (computing)](https://en.wikipedia.org/wiki/Category:Cache_(computing))
+- [False sharing](https://en.wikipedia.org/wiki/False_sharing)  *is a performance-degrading usage pattern that can arise in systems with distributed, coherent caches at the size of the smallest resource block managed by the caching mechanism.*
 
 # Intel
 
