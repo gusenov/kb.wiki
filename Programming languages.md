@@ -53,3 +53,5 @@
 - Theoretical Computer Science Stack Exchange
    - [reference request - Formal Semantics of Programming Languages](https://cstheory.stackexchange.com/questions/3670/formal-semantics-of-programming-languages)
    - [reference request - Books on programming language semantics](https://cstheory.stackexchange.com/questions/3533/books-on-programming-language-semantics)
+- Stack Overflow
+   - [java - How to deal with history-sensitivity?](https://stackoverflow.com/questions/47572524/how-to-deal-with-history-sensitivity)
