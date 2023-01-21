@@ -1,3 +1,5 @@
+- [Behind the scenes of minimal APIs](https://andrewlock.net/series/behind-the-scenes-of-minimal-apis/) (.NET)
+
 # Naming conventions
 
 - [Google Cloud](https://cloud.google.com/)
