@@ -17,6 +17,13 @@
 - [System on a chip (SoC)](https://en.wikipedia.org/wiki/System_on_a_chip)  *is an integrated circuit that integrates most or all components of a computer or other electronic system.*
 - [Integrated circuit](https://en.wikipedia.org/wiki/Integrated_circuit)  *is a set of electronic circuits on one small flat piece (or "chip") of semiconductor material, usually silicon.*
 
+# Courses
+
+- Computer Laboratory, University of Cambridge
+   - [Course pages 2015–16](https://www.cl.cam.ac.uk/teaching/1516/)
+      - [System-on-Chip Design](https://www.cl.cam.ac.uk/teaching/1516/SysOnChip/)
+         - [Basic concepts: In this lecture notes is presented some SoC design and modelling techniques with emphasis on power consumption and partition of functionality between hardware and software.](https://www.cl.cam.ac.uk/teaching/1516/SysOnChip/materials.d/socdam-notes01.pdf)
+
 # Raspberry Pi
 
 - **[Raspberry Pi Pico DIY Workshop. Build exciting projects in home automation, personal health, gardening, and citizen science](https://www.packtpub.com/product/raspberry-pi-pico-diy-workshop/9781801814812)** by *Sai Yamanoor, Srihari Yamanoor* - 376 pages
