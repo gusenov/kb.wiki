@@ -886,6 +886,22 @@
 - [Indie Cup](https://indiecup.net/)
 - [itch.io / Game jams](https://itch.io/jams)
    - [GitHub](https://github.itch.io/)
+- [Game Off](https://gameoff.github.com/)  *is an annual game jam celebrating open source created by Lee Reilly in 2012 and sponsored by GitHub.*
+   - [Wikipedia](https://en.wikipedia.org/wiki/Game_Off)
+   - The GitHub Blog
+      - Tags
+         - [game-off](https://github.blog/tag/game-off/)
+      - [Game Off 2022 winners](https://github.blog/2023-01-13-game-off-2022-winners/)
+      - [Top-rated entries from Game Off 2021](https://github.blog/2022-01-13-top-entries-from-game-off-2021/)
+      - [Highlights from Game Off 2020](https://github.blog/2020-12-23-highlights-from-game-off-2020/)
+      - [13 ghoulish games to play, hack and slash this weekend](https://github.blog/2020-10-30-13-ghoulish-games-to-play-hack-and-slash-this-weekend/)
+      - [Game Off 2019 Winners](https://github.blog/2020-01-14-game-off-2019-winners/)
+      - [Game Off 2017 winners](https://github.blog/2017-12-22-game-off-2017-winners/)
+      - [Game Off IV Highlights](https://github.blog/2016-12-13-game-off-iv-highlights/)
+      - [Game Off III - Everyone's a Winner](https://github.blog/2015-04-21-game-off-iii-everyone-s-a-winner/)
+      - [GitHub Game Off II Winners](https://github.blog/2014-01-06-github-game-off-ii-winners/)
+      - [GitHub Game Off Winners](https://github.blog/2012-12-18-github-game-off-winners/)
+   - [Top five Godot games and source code from Game Off 2022](https://dev.to/github/top-five-godot-games-and-source-code-from-game-off-2022-3690)
 
 # News
 
