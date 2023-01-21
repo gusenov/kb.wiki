@@ -5,6 +5,8 @@
 - [Round-robin (алгоритм)](https://ru.wikipedia.org/wiki/Round-robin_(%D0%B0%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC))
 - [Chord (peer-to-peer)](https://en.wikipedia.org/wiki/Chord_(peer-to-peer))  *is a protocol and algorithm for a peer-to-peer distributed hash table.*
 - [Distributed ledger technology (DLT)](https://en.wikipedia.org/wiki/Distributed_ledger)  *is the consensus of replicated, shared, and synchronized digital data that is geographically spread (distributed) across many sites, countries, or institutions.*
+- [Petri net](https://en.wikipedia.org/wiki/Petri_net)  *is one of several mathematical modeling languages for the description of distributed systems. It is a class of discrete event dynamic system.*
+- [Vector addition system](https://en.wikipedia.org/wiki/Vector_addition_system)  *is one of several mathematical modeling languages for the description of distributed systems.*
 
 # Protocols
 

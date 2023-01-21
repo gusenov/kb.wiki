@@ -5,3 +5,4 @@
 
 - [Complex event processing](https://en.wikipedia.org/wiki/Complex_event_processing)
    - *The goal of complex event processing is to identify meaningful events (such as opportunities or threats) in real-time situations and respond to them as quickly as possible.*
+- [Discrete event dynamic system](https://en.wikipedia.org/wiki/Discrete_event_dynamic_system)  *is a discrete-state, event-driven system of which the state evolution depends entirely on the occurrence of asynchronous discrete events over time.*

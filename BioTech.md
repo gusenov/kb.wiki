@@ -7,6 +7,7 @@
 - [Чувство кворума](https://ru.wikipedia.org/wiki/%D0%A7%D1%83%D0%B2%D1%81%D1%82%D0%B2%D0%BE_%D0%BA%D0%B2%D0%BE%D1%80%D1%83%D0%BC%D0%B0)
 - [Cladogram](https://en.wikipedia.org/wiki/Cladogram)  *is a diagram used in cladistics to show relations among organisms.*
 - [Adaptive system](https://en.wikipedia.org/wiki/Adaptive_system)  *is a set of interacting or interdependent entities, real or abstract, forming an integrated whole that together are able to respond to environmental changes or changes in the interacting parts, in a way analogous to either continuous physiological homeostasis or evolutionary adaptation in biology.*
+- [Bioinformatics workflow management system](https://en.wikipedia.org/wiki/Bioinformatics_workflow_management_system)  *is a specialized form of workflow management system designed specifically to compose and execute a series of computational or data manipulation steps, or a workflow, that relate to bioinformatics.*
 
 # Q&A
 

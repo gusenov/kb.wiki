@@ -9,6 +9,7 @@
 - [DeepMind](https://en.wikipedia.org/wiki/DeepMind)
    - [AlphaCode](https://en.wikipedia.org/wiki/DeepMind#AlphaCode) *AI-powered coding engine that creates computer programs*
 - [LaMDA (Language Model for Dialogue Applications)](https://en.wikipedia.org/wiki/LaMDA)  *is a family of conversational neural language models developed by Google.*
+- [AI winter](https://en.wikipedia.org/wiki/AI_winter)  *is a period of reduced funding and interest in artificial intelligence research.*
 
 # AI pair programming tool
 

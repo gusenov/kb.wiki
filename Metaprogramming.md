@@ -42,6 +42,7 @@
    - [Self-modifying code](https://en.wikipedia.org/wiki/Self-modifying_code)
       - [Самомодифицирующийся код](https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BC%D0%BE%D0%BC%D0%BE%D0%B4%D0%B8%D1%84%D0%B8%D1%86%D0%B8%D1%80%D1%83%D1%8E%D1%89%D0%B8%D0%B9%D1%81%D1%8F_%D0%BA%D0%BE%D0%B4)
    - [eval](https://en.wikipedia.org/wiki/Eval)
+   - [Self-relocation program](https://en.wikipedia.org/wiki/Self-relocation)  *is a program that relocates its own address-dependent instructions and data when run, and is therefore capable of being loaded into memory at any address.*
 
 # Self-replicating programs
 
