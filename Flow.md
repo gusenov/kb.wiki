@@ -20,3 +20,10 @@
 # GitHub
 
 - [cross-platform/dspatch: The Refreshingly Simple Cross-Platform C++ Dataflow / Pipelining / Stream Processing / Reactive Programming Framework](https://github.com/cross-platform/dspatch)
+
+# Stack Exchange
+
+- Stack Overflow
+   - [Dataflow Programming Languages](https://stackoverflow.com/questions/461796/dataflow-programming-languages)
+   - [c++ - Dataflow Programming - Patterns and Frameworks](https://stackoverflow.com/questions/71979/dataflow-programming-patterns-and-frameworks)
+   - [clojure - Has anyone used dataflow programming in a real project with a mainstream language?](https://stackoverflow.com/questions/4565995/has-anyone-used-dataflow-programming-in-a-real-project-with-a-mainstream-languag)
