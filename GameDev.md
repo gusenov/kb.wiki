@@ -376,7 +376,94 @@
    - [Что должно быть в игровом движке](https://www.linux.org.ru/forum/games/4103399)
    - [Примеры алгоритмов работы игрового движка](https://www.linux.org.ru/forum/development/8849824)
    - [Большая часть игры - это не код, это контент. Самая главная часть контента - графика и ассеты. Модели, анимации, текстуры. Тексты](https://www.linux.org.ru/forum/talks/14074115?cid=14076297)
-
+- [Godot for AA/AAA game development - What's missing?](https://godotengine.org/article/whats-missing-in-godot-for-aaa/)
+   - **Rendering**
+      - compatibility backend
+         - based on OpenGL ES 3.0 / OpenGL 3.3 / WebGL 2.0 and is intended to run on very old PC hardware as well as most older (still working) mobile phones
+      - modern backend
+         - implemented in drivers such as Vulkan, Direct3D 12
+         - can implement rendering methods, such as forward clustered, mobile, and more in the future (such as deferred clustered, cinematic, etc.)
+      - using data oriented algorithms to process the culling of objects and both secondary command buffers and automatic batching to efficiently submit the draw primitives
+      - material options and advanced visual effects (including circle DOF (Depth of Field), volumetric fog, AMD FSR, etc.)
+      - advanced global illumination techniques such as lightmapping (including SH (Spherical Harmonics) lightmapping), Voxel GI (which is fully real-time) and SDFGI (Signed-Distance Field Global Illumination) (which is a single click, open world GI solution)
+      - Screen space GI can be used to enhance the realism even more.
+   - **Low level rendering access**
+      - there is no architecture that can be considered a one size fits all solution
+      - *cater to solving the most common use cases, and leave the door open for users to solve the less common on their own*
+      - low level access to all the rendering server structures
+      - creating custom renderers or plugging custom code during the rendering steps, which is very useful for custom rendering techniques or post processes
+   - **Physics**
+      - soft bodies and cylinder shape support
+      - multiple threads
+      - ability to bind custom physics engines at runtime
+         - integrate other engines such as PhysX, Jolt, or Box2D if needed
+   - **Scripting**
+      - lambdas
+      - first class functions/signals
+      - useful built-in data types such as integer vectors
+   - **Visual scripting**
+      - visual scripting really shines when combined together with the premade behaviors
+      - Without a significant amount of high level behaviors available, visual scripting is cumbersome to use as it requires a lot of work to achieve simple things by itself.
+   - **Core engine**
+      - optimized, especially in the memory and data-oriented areas
+   - **Extension**
+      - add features to it practically in any language and without recompiling the engine
+      - modules
+      - pluggable, dynamic add-ons
+      - modular game engine
+      - achieve results by combining what is there
+   - **Editor**
+   - **UI system**
+   - **Multiplayer**
+   - **Navigation**
+   - **Audio**
+   - **Animation**
+   - **Streaming**
+      - The traditional way to make games longer since the beginning of times is to divide them in stages. As soon as one stage is completed, it is unloaded while the new one is loaded.
+      - Increasingly, game design has been moving from “individual stages” to “open” or “continuous” worlds where the boundaries between levels disappear.
+      - This is handled nowadays by a type of technology called “streaming”. It means that assets are pulled from disk on demand (loaded only at the time they are needed), rather than as a part of a larger stage. The most common types of streaming are:
+         - Texture streaming: All textures are loaded in a tiny size by default. As textures get closer to the camera, higher resolution versions (or mip-maps) are streamed from disk. Textures which haven’t been used for some frames are freed instead. At any given time, the textures loaded (and their detail) closely reflect the place the player is in.
+         - Mesh streaming: Models are loaded as low detail (few vertices). As they gradually approach the camera, higher resolution versions are streamed from disk. Models that were not used (displayed) for a while are often just freed and will be loaded again when needed.
+            - The most complex is mesh streaming, which generally needs to be implemented together with a GPU culling strategy to ensure that very large amounts of models can be drawn at no CPU cost.
+         - Animation streaming: Modern games have long cinematics, which require a lot of animation data. Loading those animations requires a lot of memory and loading them takes a lot of time. To avoid this, animations are streamed by generally keeping the first second or two in memory and then new sections are loaded on demand as the animation plays.
+         - Audio streaming: Similar to animation streaming, it requires storing the first second or two of audio and then streaming the rest directly from disk.
+      - most important feature missing for managing large scenes or open worlds
+      - There is also a risk of running out of memory if too many assets are loaded in parallel instead of streaming them.
+   - **Scene job system**
+      - servers (rendering, physics, navigation, etc.)
+      - Servers are also now multithreaded
+      - asset loading can now be done multithreaded (using multiple threads to load multiple assets)
+      - scene system (which uses those servers)
+      - Scene nodes are mostly intended to carry complex high level behaviors (such as animation trees, kinematic characters, IK, skeletons, etc.)
+   - **Swarms**
+      - Scenes, as mentioned before, are designed for complex high level behaviors in the hundreds of instances. 
+      - Still, sometimes, some games require larger amounts of instances but less complex behaviors instead. This is needed for some types of game mechanics such as: 
+         - Projectiles (bullet hell for example).
+         - Units in some types of strategy games with thousands of entitites roaming across a map.
+         - Cars/people in city simulators, where thousands appear all across the city.
+         - Sandbox style simulations.
+         - Complex custom particles that run on CPU.
+         - Flocks, swarms, mobs, debris, etc.
+      - swarm system that takes care of the rendering and physics in large amounts of those objects and the user only has to fill in the code logic
+   - **Large team VCS support**
+      - friendly to version control
+      - integration with the filesystem dock
+      - real-time refresh of assets if they were modified externally (and checked out)
+      - Support for permissions and file locking: Git does not support this out of the box, but Git LFS and Perforce do. This feature is essential for large teams to avoid conflicts and keep files protected from unintended modifications (e.g. a team member modifying code or a scene they don’t own by mistake).
+   - **Commercial asset store**
+      - medium-sized studios still rely on significant amounts of assets and pre-made functionality
+   - **Game specific templates and behaviors**
+      - provide a great set of building blocks that can be used and combined to create more specialized game functions and tools
+      - high level and ready to use components and behaviors
+      - player controller
+      - environment controller
+      - tools to manage the game pacing and flow
+   - **Specialized artist UIs**
+      - The difference is not so much in features supported. In fact, the feature set is fairly similar! The main actual difference is in how they are presented to the user.
+      - entirely dedicated and isolated interfaces for each of these tasks (materials, cinematic timeline, VFX, animation, etc.)
+      - Sure, they are monolithic and hence less flexible, but for a large team with high amounts of specialization, an artist does not need to understand as much in-depth how the engine works in order to produce content with it.
+      - provide simpler and more monolithic interfaces for artists to be able to do their job without requiring significant time investment in learning the technology
+   
 ## [Unreal Engine](https://www.unrealengine.com/)
 
 - Wikipedia
