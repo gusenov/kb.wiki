@@ -89,3 +89,7 @@
 # Courses
 
 - [A list of publicly-accessible courses from CMU, ranging from machine learning to computer systems to CS theory](https://fanpu.io/cmu-online/) by [Fan Pu Zeng](https://twitter.com/FanPu_Zeng/status/1613024292756946945)
+
+# Papers
+
+- [Could an FFT be used to speed up a CNN. Yep, there’s already literature on that](https://arxiv.org/abs/1312.5851)
