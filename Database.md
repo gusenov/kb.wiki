@@ -1,5 +1,6 @@
 - [Индексирование в базах данных](http://bourabai.ru/dbt/dbms/001.htm)
 - [wiki.c2.com/?TableOrientedProgramming](https://wiki.c2.com/?TableOrientedProgramming)
+- [Behind the scenes: Optimizing high-throughput applications by reducing resource leaks and tuning database connections](https://blogs.oracle.com/cloud-infrastructure/post/bts-optimizing-high-throughput-applications)
 
 # Wikipedia
 
