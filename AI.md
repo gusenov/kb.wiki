@@ -33,6 +33,8 @@
 - [Midjourney](https://www.midjourney.com/home/)
    - [Wikipedia](https://en.wikipedia.org/wiki/Midjourney)
    - [Тинькофф Журнал](https://journal.tinkoff.ru/) / [Как обработать фото в Midjourney и сделать аватарку в любом стиле](https://journal.tinkoff.ru/midjourney-avatars/)
+   - Пикабу
+      - [Полное руководство по визуальному стилю в нейросети Midjourney](https://pikabu.ru/story/polnoe_rukovodstvo_po_vizualnomu_stilyu_v_neyroseti_midjourney_9851425)
 - [DALL·E: Creating Images from Text](https://openai.com/blog/dall-e/)
    - [Wikipedia](https://en.wikipedia.org/wiki/DALL-E)
    - [Twitter / @weirddalle](https://twitter.com/weirddalle)
