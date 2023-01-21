@@ -1,3 +1,7 @@
+- [MIT OpenCourseWare](https://ocw.mit.edu/courses)
+   - “Structure and Interpretation of Computer Programs.” (SICP)  *At MIT, rule base programing is implemented in a version of LISP call SCHEME.*
+      - [Spring 2005](https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/)
+
 # Wikipedia
 
 - [Model Development Language (MDL)](https://en.wikipedia.org/wiki/MDL_(programming_language)) *is a programming language, a descendant of the language Lisp.*

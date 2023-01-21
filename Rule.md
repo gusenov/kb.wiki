@@ -22,3 +22,16 @@
 # Books
 
 - [Jess in Action: Rule-Based Systems in Java](https://www.oreilly.com/library/view/jess-in-action/9781930110892/)
+
+# Q&A
+
+- [Quora / What is the difference between Rule-based programming and object-oriented programming? Which is a more modern programming paradigm?](https://www.quora.com/What-is-the-difference-between-Rule-based-programming-and-object-oriented-programming-Which-is-a-more-modern-programming-paradigm)
+   - *Both are valid ways to model a process.*
+   - *Rule-based programming*
+      - *In case of rule based programming, we model a system as a set of constraints that the system should satisfy. Language runtime tries to create a process satisfying those constraints.*
+      - *Rule based programming is also know was “Logic programming” is used in AI programming.*
+      - *In Europe, Prolog is the dominate programming language for “Logic” or rule-based programming.*
+      - *Logic Programming is to 1. define “truth” and 2. “logic equation that query the truth”. A general purpose equation solver “solves for values” (there may be more than one solution) for that equation.*
+   - *object-oriented programming*
+      - *In object oriented programming, a system appears as a cascade of message passes. A message is passed to the object representing the language runtime to start the process.*
+      - *O-O uses 1. Creation of “objects” that have indefinite life times. and 2. Messages sent to objects for actions.*

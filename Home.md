@@ -42,9 +42,9 @@
    - OCaml
       - F#
    - [[Erlang|Erlang]]
-   - Prolog
+   - [[Prolog|Prolog]]
    - D
-   - Perl
+   - [[Perl|Perl]]
    - [[Pascal|Pascal]]
       - Object Pascal
          - [[Delphi|Delphi]]
