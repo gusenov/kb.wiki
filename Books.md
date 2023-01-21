@@ -1,5 +1,6 @@
 - [Всенаука / Бесплатные книги](https://vsenauka.ru/knigi/besplatnyie-knigi.html)
 - [AlternativeTo / News & Books Apps](https://alternativeto.net/category/books--news/)
+- [Книжный клуб «Элементов»: лучшие научно-популярные новинки](https://elementy.ru/bookclub/)
 
 # Сервисы для чтения книг
 
