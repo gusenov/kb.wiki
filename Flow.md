@@ -1,3 +1,6 @@
+- [Paul Morrison](https://github.com/jpaulm)  *inventor/discoverer of Flow-Based Programming (FBP)*
+   - [General web site on Flow-Based Programming](https://jpaulm.github.io/fbp/)  *Everything flows*
+   - [jpaulm/fbp: Flow-Based Programming (backbone repository)](https://github.com/jpaulm/fbp)
 - [wiki.c2.com/?FlowBasedProgramming](https://wiki.c2.com/?FlowBasedProgramming)
 - [The state of Flow-based Programming - A system brought to life](https://blog.kodigy.com/post/state-of-flow-based-programming/)
    - [Hacker News](https://news.ycombinator.com/item?id=32635336)
