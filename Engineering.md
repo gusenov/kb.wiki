@@ -10,6 +10,8 @@
 
 - [**Software Engineering for Absolute Beginners. Your Guide to Creating Software Products**](https://link.springer.com/book/10.1007/978-1-4842-6622-9#about) by *Nico Loubser* - 334 pages
 - [**Software Engineering: A Practitioner's Approach**](https://www.mheducation.com/highered/product/software-engineering-practitioner-s-approach-pressman-maxim/M9781259872976.html) by *Roger Pressman and Bruce Maxim* - 704 pages
+- [Challenges in Building Fault-Tolerant Flight Control System for a Civil Aircraft](http://www.iaeng.org/IJCS/issues_v35/issue_4/IJCS_35_4_07.pdf) by M. Sghairi, A. de Bonneval, Y. Crouzet, J.-J. Aubert and P. Brot
+   - FAULT TOLERANCE TECHNIQUES ON FCS
 
 ## SWEBOK
 
