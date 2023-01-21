@@ -11,6 +11,8 @@
    - [Twitter](https://twitter.com/fuzzingbook)
    - [Fuzzing with Generators](https://www.fuzzingbook.org/html/GeneratorGrammarFuzzer.html)
 - [**Learning Test-Driven Development. A Polyglot Guide to Writing Uncluttered Code**](https://www.oreilly.com/library/view/learning-test-driven-development/9781098106461/) by *Saleem Siddiqui* - 280 pages
+- [100-Year QA-Textbook](https://mentorpiece.education/textbook/)  *Manual Testing QA Course for beginners*
+   - [Хабр / Зачем появился бесплатный интерактивный «100-years QA-textbook» на 500+ страниц для обучающихся тестированию](https://habr.com/ru/post/710324/)
 
 # Taxonomy
 
