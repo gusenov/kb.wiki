@@ -11,6 +11,8 @@
 - [CPU cache](https://en.wikipedia.org/wiki/CPU_cache)
 - [Category:Cache (computing)](https://en.wikipedia.org/wiki/Category:Cache_(computing))
 - [False sharing](https://en.wikipedia.org/wiki/False_sharing)  *is a performance-degrading usage pattern that can arise in systems with distributed, coherent caches at the size of the smallest resource block managed by the caching mechanism.*
+- [Locality of reference (principle of locality)](https://en.wikipedia.org/wiki/Locality_of_reference)  *is the tendency of a processor to access the same set of memory locations repetitively over a short period of time.*
+   - *Locality is a type of predictable behavior that occurs in computer systems. Systems that exhibit strong locality of reference are great candidates for performance optimization through the use of techniques such as the [caching](https://en.wikipedia.org/wiki/CPU_cache), [prefetching](https://en.wikipedia.org/wiki/Prefetch_instruction) for memory and advanced [branch predictors](https://en.wikipedia.org/wiki/Branch_predictor) at the [pipelining](https://en.wikipedia.org/wiki/Pipeline_(computing)) stage of a processor core.*
 
 # Mechanical Sympathy
 

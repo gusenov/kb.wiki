@@ -16,3 +16,4 @@
 - [AoS and SoA](https://en.wikipedia.org/wiki/AoS_and_SoA)  *refer to contrasting ways to arrange a sequence of records in memory, with regard to interleaving, and are of interest in SIMD and SIMT programming.*
 - [Vectorization](https://en.wikipedia.org/wiki/Vectorization)
 - [Array programming](https://en.wikipedia.org/wiki/Array_programming)  *a style of computer programming where operations are applied to whole arrays instead of individual elements*
+- [Instruction-level parallelism (ILP)](https://en.wikipedia.org/wiki/Instruction-level_parallelism)  *is the parallel or simultaneous execution of a sequence of instructions in a computer program.*

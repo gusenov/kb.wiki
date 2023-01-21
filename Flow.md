@@ -16,6 +16,13 @@
 - [Apache Flink](https://en.wikipedia.org/wiki/Apache_Flink)  *executes arbitrary dataflow programs in a data-parallel and pipelined (hence task parallel) manner.*
 - [Yet Another Workflow Language (YAWL)](https://en.wikipedia.org/wiki/YAWL)  *is a workflow language based on workflow patterns.*
 - [Workflow pattern](https://en.wikipedia.org/wiki/Workflow_pattern)  *is a specialized form of design pattern as defined in the area of software engineering or business process engineering.*
+- [Data dependency](https://en.wikipedia.org/wiki/Data_dependency)  *is a situation in which a program statement (instruction) refers to the data of a preceding statement.*
+   - *A Flow dependency, also known as a data dependency or true dependency or read-after-write (RAW), occurs when an instruction depends on the result of a previous instruction: also known as name dependency*
+   - [Зависимость данных](https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C_%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85)
+- [Dependence analysis](https://en.wikipedia.org/wiki/Dependence_analysis)  *produces execution-order constraints between statements/instructions.*
+   - *there are two classes of dependencies--control dependencies and data dependencies*
+   - *Dependence analysis determines whether it is safe to reorder or parallelize statements.*
+- [Node-RED](https://en.wikipedia.org/wiki/Node-RED)  *is a flow-based development tool for visual programming developed originally by IBM for wiring together hardware devices, APIs and online services as part of the Internet of Things.*
 
 # GitHub
 

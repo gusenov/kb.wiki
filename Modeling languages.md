@@ -65,6 +65,7 @@
 - [Vector addition system](https://en.wikipedia.org/wiki/Vector_addition_system)  *is one of several mathematical modeling languages for the description of distributed systems.*
 - [Business process modeling (BPM)](https://en.wikipedia.org/wiki/Business_process_modeling)  *in business process management and systems engineering is the activity of representing processes of an enterprise, so that the current business processes may be analyzed, improved, and automated.*
 - [Business Process Model and Notation (BPMN)](https://en.wikipedia.org/wiki/Business_Process_Model_and_Notation)  *is a graphical representation for specifying business processes in a business process model.*
+- [Sensitivity analysis](https://en.wikipedia.org/wiki/Sensitivity_analysis)  *is the study of how the uncertainty in the output of a mathematical model or system (numerical or otherwise) can be divided and allocated to different sources of uncertainty in its inputs.*
 
 # MBSE
 
