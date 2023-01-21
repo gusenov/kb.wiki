@@ -1,4 +1,4 @@
-- [Arzamas.academy — проект, посвященный истории культуры](https://arzamas.academy/)
+- [Arzamas.academy](https://arzamas.academy/)  *проект, посвященный истории культуры*
 - [**Aksioma** - Institute for Contemporary Art Ljubljana](https://aksioma.org/)
 - [**Drugo more** (The Other Sea) is a non profit organisation that produces, promotes, researches and disseminates culture](http://drugo-more.hr/en/)
 - [**Furtherfield** is London’s longest running (de)centre for art and technology](https://www.furtherfield.org/)
@@ -14,6 +14,31 @@
 - DTF
    - [15 типов композиции для художников](https://dtf.ru/gamedev/734651-15-tipov-kompozicii-dlya-hudozhnikov)
    - [Дизайн интерьера: чек-лист и пайплайн от известного концепт-художника Feng Zhu](https://dtf.ru/gamedev/883129-dizayn-interera-chek-list-i-payplayn-ot-izvestnogo-koncept-hudozhnika-feng-zhu)
+- [JSTOR](https://www.jstor.org/)  *Explore the world’s knowledge, cultures, and ideas*
+   - [The Function of Art in the Community](https://www.jstor.org/stable/20633232)
+- [concepture.club / «Теории»: Познание, коммуникация, компенсация. Какими функциями обладает искусство?](http://concepture.club/post/obrazovanie/raznoe-funkcii-iskusstva)  *зачем художник создает произведение, а общество его воспринимает?*
+   - *Преобразующая функция*
+      - *первая функция связана с преобразованием реальности в процессе создания или рецепции художественного произведения*
+      - *оно призвано показывать человеку идеал, к которому должен быть приведен окружающий мир со всеми его наличными несовершенствами*
+   - *Компенсаторная функция*
+      - *примирять его с действительностью*
+      - *античное искусство основывалось на такой категории, как катарсис*
+   - *Познавательная функция*
+      - *Через искусство постигается конкретно-чувственное содержание жизни*
+   - *Коммуникативная функция*
+      - *искусство рассматривается как семиотическая система, а потому оно позволяет обмениваться смыслами и приходить к пониманию. Как и любой язык, любое искусство имеет свой код, свои правила «прочтения». Восприятие произведения обязательно предполагает обратную связь, в литературе, например, оно осуществляется в рамках схемы автор – текст – читатель. Здесь жизненный опыт автора и реципиента сталкиваются друг с другом, реализуя и обогащая содержание произведения.*
+      - *Искусство способно приводить к единству отчужденных друг от друга людей и целые народы. Понимание искусства другого народа всегда было мостом между разными культурами, путем к мирному диалогу и сотрудничеству.*
+- [Множественность целей искусства (полифункциональность)](https://paintingart.ru/tolkingart/opinion/191-target-of-art.html) (Ю.Б. Борев)
+   - [Компенсаторная функция](https://paintingart.ru/tolkingart/opinion/191-target-of-art.html?showall=&start=2)
+      - *призвано иллюзорно восстанавливать в сфере духа гармонию, утраченную в реальности*
+      - *уводит в мир грез и своей гармонией влияет на внутреннюю гармонию личности, способствуя сохранению и восстановлению психического равновесия*
+- [Понятие компенсаторной функции](https://wiki.fenix.help/psyhologiya/kompensatornaya-funktsiya)
+   - *функция культуры, цель которой заключается в возмещении труднодостижимого или утраченного, а также в уравновешивании дисбаланса*
+   - *культурные компоненты:*
+      - *религия;*
+      - *искусство (музыка, театр, живопись, литература, танец и т.д.).*
+- [Теории и практики](https://theoryandpractice.ru/)
+   - [Архивные номера «Художественного журнала»: боль в эпоху анестезии](https://theoryandpractice.ru/posts/8378-pain)
 
 # Character
 
@@ -58,3 +83,17 @@
 # Software
 
 - [Hackaday / Chataigne: An Open-Source Swiss Army Knife](https://hackaday.com/2023/01/06/chataigne-an-open-source-swiss-army-knife/)  *glue between various software tools and hardware interfaces, enabling complex control of the application using simple building blocks*
+
+# Papers
+
+- [Does art reduce pain and stress? A registered report protocol of investigating autonomic and endocrine markers of music, visual art, and multimodal aesthetic experience](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9009611/)
+- [Cathartic-Compensatory Role of an Artwork](https://philpapers.org/rec/SZYCRO)  *the problem of catharsis and its role in arts*
+
+# Журналы
+
+- [Современные наукоемкие технологии](https://top-technologies.ru/ru)
+   - История искусства
+      - [ИСКУССТВО И ОБРЯД](https://top-technologies.ru/ru/article/view?id=23995)
+         - *Между субъективным и объективным не пролегает непроходимая пропасть: они, в конце концов, лишь два аспекта одного отношения к бытию.*
+         - *Магическая теория происхождения искусства выводит его из магического обряда.*
+         - *искусство есть продукт человеческой свободы, средство свободного самовыражения человека*
