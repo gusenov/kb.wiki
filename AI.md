@@ -81,6 +81,12 @@
 - [VALL-E](https://valle-demo.github.io/)  *Neural Codec Language Models are Zero-Shot Text to Speech Synthesizers*
    - [IXBT.COM / Искусственный интеллект Microsoft VALL-E может имитировать любой человеческий голос, послушав оригинал всего три секунды](https://www.ixbt.com/news/2023/01/10/microsoft-vall-e.html)
 
+# Smell
+
+- Osmo (Google Research)
+   - [Osmo.ai](https://osmo.ai/)  *Vision and hearing have been digitized — but not smell — our oldest and deepest sense.*
+   - [ИИ может рассказать, как пахнет определенный объект, зная только его структуру молекул.](https://hi-tech.mail.ru/news/61611-google-sozdala-neyroset-nyuhach-ona-opredelyaet-zapahi/)
+
 # Games
 
 - [ForkLog / Город засыпает, просыпаются нейросети: 20 бесплатных ИИ-игр](https://forklog.com/exclusive/ai/gorod-zasypaet-prosypayutsya-nejroseti-20-besplatnyh-igr-s-ii)
