@@ -62,3 +62,10 @@
 
 - Google Play
    - [Wifi Analyzer](https://play.google.com/store/apps/details?id=com.farproc.wifi.analyzer)
+
+# Top
+
+- [SimilarWeb / Most Visited Websites](https://www.similarweb.com/top-websites/)
+- Visual Capitalist / The Top 50 Most Visited Websites in the World
+   - [January 24, 2023](https://www.visualcapitalist.com/top-50-most-visited-websites/)
+   - [January 27, 2021](https://www.visualcapitalist.com/the-50-most-visited-websites-in-the-world/)
