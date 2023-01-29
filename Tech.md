@@ -277,6 +277,7 @@
    - [Quora / What is Quora’s tech stack?](https://www.quora.com/What-is-Quora%E2%80%99s-tech-stack)
    - YouTube
       - [Code With Akky](https://www.youtube.com/@CodeWithAkky) / [Quora Clone](https://www.youtube.com/playlist?list=PLjMANImCvBolnCykdQtBd1Lj-bdoH6XOa)
+   - [Udemy / Building A Quora Clone With No-Code Using Bubble](https://www.udemy.com/course/building-a-quora-clone-with-no-code-using-bubble/)
 - Pinterest
    - [Quora / What is the technology stack behind Pinterest?](https://www.quora.com/What-is-the-technology-stack-behind-Pinterest-1)
 - Udacity
