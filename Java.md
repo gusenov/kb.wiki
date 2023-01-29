@@ -10,6 +10,10 @@
 - [Язык программирования Java. Основы](http://it.kgsu.ru/JA_OS/)
 - [Apache Tapestry](https://tapestry.apache.org/) *A component-oriented framework for creating highly scalable web applications in Java.*
 
+# Coding Conventions
+
+- [spring-io/spring-javaformat](https://github.com/spring-io/spring-javaformat)  *A set of plugins that can be applied to any Java project to provide a consistent “Spring” style.*
+
 # Books
 
 - **[Java 17 Quick Syntax Reference. A Pocket Guide to the Java SE Language, APIs, and Library](https://link.springer.com/book/10.1007/978-1-4842-7371-5)** by *Mikael Olsson* - 131 pages
