@@ -62,6 +62,9 @@
    - DTF
       - [Нейросеть NVIDIA для превращения снимков в 3D-объекты позволяет «заглянуть в зазеркалье»](https://dtf.ru/hard/1156359-neyroset-nvidia-dlya-prevrashcheniya-snimkov-v-3d-obekty-pozvolyaet-zaglyanut-v-zazerkale)
       - [Инженеры показали возможности нейросети NVIDIA Instant NeRF, которую называют «Полароидом будущего»](https://dtf.ru/hard/1272237-inzhenery-pokazali-vozmozhnosti-neyroseti-nvidia-instant-nerf-kotoruyu-nazyvayut-polaroidom-budushchego)
+- 3D Avatar Diffusion (Microsoft)
+   - [Microsoft | 3D Avatar Diffusion](https://3d-avatar-diffusion.microsoft.com/)  *A Generative Model for Sculpting 3D Digital Avatars*
+      - [Research Paper](https://arxiv.org/abs/2212.06135)
 
 # Chat
 
