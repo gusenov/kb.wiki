@@ -104,3 +104,8 @@
 # Коллекции
 
 - https://vk.com/knowledge_engineering
+
+# RDF
+
+- [Apache Jena](https://jena.apache.org/)  *A free and open source Java framework for building [Semantic Web](https://www.w3.org/standards/semanticweb/) and [Linked Data](https://www.w3.org/standards/semanticweb/data) applications.*
+- [dotNetRDF](https://dotnetrdf.org/)  *An Open Source .NET Library for RDF*
