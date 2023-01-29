@@ -81,6 +81,11 @@
 
 - [Introducing Markdown and Pandoc](https://www.apress.com/gp/book/9781484251485)
 
+# Markdown
+
+- [WriteFreely](https://writefreely.org/)  *An open source platform for building a writing space on the web.*
+   - [GitHub](https://github.com/writefreely/writefreely)  *A clean, Markdown-based publishing platform made for writers. Write together and build a community.*
+
 # LaTeX
 
 - [**LaTeX Beginner's Guide**](https://www.packtpub.com/product/latex-beginner-s-guide/9781847199867) by *Stefan Kottwitz* - 336 pages
