@@ -537,6 +537,10 @@
 - [«Всё есть сцена»](https://twitter.com/TimSweeneyEpic/status/545695228922183681)
 - [Visual Shader Editor is back](https://godotengine.org/article/visual-shader-editor-back)  *(allows creating shaders using nodes and connections, instead of typing code)*
 
+## [The Mirror](https://www.themirror.space/)
+
+- [REST API for every object in world](https://youtu.be/hXPaH3ptZrQ?t=434)
+
 ## Roblox
 
 - **Coding Roblox Games Made Easy. The ultimate guide to creating games with Roblox Studio and Lua programming** by *Zander Brumbaugh*
