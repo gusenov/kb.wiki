@@ -3,6 +3,10 @@
 - [3ДНьюс / 20 старых ОС, которые можно запустить в браузере](https://3dnews.ru/1067826/20-starih-os-online)
 - [A Journey in Creating an Operating System Kernel: The 539kernel Book](https://539kernel.com/) by *Mohammed Q. Hussain*
 
+# Books
+
+- [Operating Systems: Three Easy Pieces](https://pages.cs.wisc.edu/~remzi/OSTEP/) by *[Remzi H. Arpaci-Dusseau](https://pages.cs.wisc.edu/~remzi/) and [Andrea C. Arpaci-Dusseau](https://pages.cs.wisc.edu/~dusseau/) (University of Wisconsin-Madison)*
+
 # Linux
 
 - **Red Hat Certified Engineer (RHCE) Study Guide. Ansible Automation for the Red Hat Enterprise Linux 8 Exam (EX294)** by *Andrew Mallett*
