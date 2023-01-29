@@ -285,6 +285,9 @@
    - [Quora / What technology does Uber use? What do their engineers work with?](https://www.quora.com/What-technology-does-Uber-use-What-do-their-engineers-work-with)
 - Etsy
    - [Quora / What is Etsy's technology stack?](https://www.quora.com/What-is-Etsys-technology-stack)
+- ChatGPT
+   - [freeCodeCamp.org / ChatGPT Clone](https://www.freecodecamp.org/news/chatgpt-react-course/)  *OpenAI API and React Tutorial*
+      - [YouTube](https://www.youtube.com/watch?v=98bGwOYoEGg)
 - Gmail
    - YouTube
       - [Code With Akky](https://www.youtube.com/@CodeWithAkky) / [Gmail clone (full stack)](https://www.youtube.com/playlist?list=PLjMANImCvBonK3JCgFTCYRXCDKcwrrm9b)

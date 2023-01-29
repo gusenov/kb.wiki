@@ -159,6 +159,9 @@
 
 # Algebra
 
+- [freeCodeCamp.org / Free College Algebra Course (with Python Code!)](https://www.freecodecamp.org/news/college-algebra-course-with-python-code/)
+   - [YouTube](https://www.youtube.com/watch?v=i7vOAcUo5iA)
+
 ## Linear algebra
 
 - Wikipedia
