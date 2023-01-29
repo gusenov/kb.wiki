@@ -1,3 +1,5 @@
+- [В современном подходе изготовления полупроводников обычно используют метод осаждения из газовой фазы — атомы оседают на пластине кремния и превращаются в 2D-структуры.](https://4pda.to/2023/01/21/408830/v_mit_pridumali_poluprovodnik_narushayuschij_zakon_mura/)
+
 # Books
 
 - [**Electronics for Beginners. A Practical Introduction to Schematics, Circuits, and Microcontrollers**](https://www.oreilly.com/library/view/electronics-for-beginners/9781484259795/) by *Jonathan Bartlett* - 530 pages
