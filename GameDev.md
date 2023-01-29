@@ -175,6 +175,11 @@
    - [DSP Motion. *Draw* sounds for your games and animations](https://twitter.com/tsugistudio/status/1544225968013066241)
    - [DTF / DSP Motion позволяет рисовать звуковые эффекты для ваших анимаций](https://dtf.ru/s/gamedevnews/185268-dsp-motion-pozvolyaet-risovat-zvukovye-effekty-dlya-vashih-animaciy)
 
+# Visual
+
+- DTF
+   - [Эффекты для игр](https://dtf.ru/gamedev/1582863-ya-u-mamy-veefykser)  *с чего начать?*
+
 # AI
 
 - [**Beginning Game AI with Unity. Programming Artificial Intelligence with C#**](https://link.springer.com/book/10.1007/978-1-4842-6355-6#about) by *Sebastiano M. Cossu* - 143 pages
