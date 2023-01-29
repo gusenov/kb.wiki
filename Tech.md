@@ -275,6 +275,8 @@
    - [Quora / What is Medium's technology stack?](https://www.quora.com/What-is-Mediums-technology-stack)
 - Quora
    - [Quora / What is Quora’s tech stack?](https://www.quora.com/What-is-Quora%E2%80%99s-tech-stack)
+   - YouTube
+      - [Code With Akky](https://www.youtube.com/@CodeWithAkky) / [Quora Clone](https://www.youtube.com/playlist?list=PLjMANImCvBolnCykdQtBd1Lj-bdoH6XOa)
 - Pinterest
    - [Quora / What is the technology stack behind Pinterest?](https://www.quora.com/What-is-the-technology-stack-behind-Pinterest-1)
 - Udacity
@@ -283,3 +285,9 @@
    - [Quora / What technology does Uber use? What do their engineers work with?](https://www.quora.com/What-technology-does-Uber-use-What-do-their-engineers-work-with)
 - Etsy
    - [Quora / What is Etsy's technology stack?](https://www.quora.com/What-is-Etsys-technology-stack)
+- Gmail
+   - YouTube
+      - [Code With Akky](https://www.youtube.com/@CodeWithAkky) / [Gmail clone (full stack)](https://www.youtube.com/playlist?list=PLjMANImCvBonK3JCgFTCYRXCDKcwrrm9b)
+- StackOverflow
+   - YouTube
+      - [Code With Akky](https://www.youtube.com/@CodeWithAkky) / [StackOverflow Clone in MERN](https://www.youtube.com/playlist?list=PLjMANImCvBokQpQn7h4utyJxN_u3k2NJW)
