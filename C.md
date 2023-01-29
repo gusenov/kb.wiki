@@ -2,6 +2,7 @@
 - [cdecl: C gibberish ↔ English](https://cdecl.org/)
 - [C Programming Boot Camp](https://gribblelab.org/teaching/CBootCamp/)
 - [opensource.apple.com/source/Libc](https://opensource.apple.com/source/Libc/)
+- [Bounded Flexible Arrays in C](https://people.kernel.org/kees/bounded-flexible-arrays-in-c)  *How to modernize C arrays for greater memory safety: a case-study in refactoring the Linux kernel and a look to the future*
 
 # Books
 
