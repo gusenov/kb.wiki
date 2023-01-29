@@ -3,8 +3,10 @@
    - [Developers spend most of their time figuring the system out](https://lepiter.io/feenk/developers-spend-most-of-their-time-figuri-9q25taswlbzjc5rsufndeu0py/)
    - [Glamorous Toolkit is a knowledge management system](https://gtoolkit.com/)
 - [DokuWiki](https://www.dokuwiki.org/dokuwiki)
-- Хабр / цикл статей по рассмотрению проблемы управления знаниями в Obsidian
-   - [Часть 1. Управление знаниями в Obsidian. Обработка информации. Рабочий процесс. Источники информации. Работа с заметками](https://habr.com/ru/post/710508/)
+- Хабр
+   - Цикл статей по рассмотрению проблемы управления знаниями в Obsidian
+      - [Часть 1. Управление знаниями в Obsidian. Обработка информации. Рабочий процесс. Источники информации. Работа с заметками](https://habr.com/ru/post/710508/)
+   - [Как писать конспекты на компьютере быстрее, чем от руки, при помощи VS Code](https://habr.com/ru/post/711830/)
 
 # Wikipedia
 
@@ -89,6 +91,11 @@
 # LaTeX
 
 - [**LaTeX Beginner's Guide**](https://www.packtpub.com/product/latex-beginner-s-guide/9781847199867) by *Stefan Kottwitz* - 336 pages
+- [Karthinks / LaTeX Input for Impatient Scholars](https://karthinks.com/software/latex-input-for-impatient-scholars/)
+- Gilles Castel
+   - [How I'm able to take notes in mathematics lectures using LaTeX and Vim](https://web.archive.org/web/20230122210211/https://castel.dev/post/lecture-notes-1/)
+   - [How I draw figures for my mathematical lecture notes using Inkscape](https://web.archive.org/web/20230122210246/https://castel.dev/post/lecture-notes-2/)
+   - [How I manage my LaTeX lecture notes](https://web.archive.org/web/20230122210305/https://castel.dev/post/lecture-notes-3/)
 
 # Ontology
 
