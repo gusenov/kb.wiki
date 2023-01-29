@@ -7,3 +7,5 @@
 - [Пакет GDAL/OGR считается важным проектом в Open Source, а также и в коммерческих кругах ГИС в связи с широким распространением и обширным набором функциональности. По словам одного из руководителей OSGeo Ховарда Батлера «Я представляю себе GDAL аналогом glibc/glibc++ в сфере программного обеспечения ГИС. Эта библиотека открыта, предоставляет базовую функциональность. Я не могу понять, как можно сделать что-либо без неё.»](https://ru.wikipedia.org/wiki/GDAL)
 - [PostGIS](https://ru.wikipedia.org/wiki/PostGIS)
 - [Navigation system](https://en.wikipedia.org/wiki/Navigation_system)
+- [Spatial thinking](https://en.wikipedia.org/wiki/Spatial_thinking)
+- [Spatial ability or visuo-spatial ability](https://en.wikipedia.org/wiki/Spatial_ability)  *is the capacity to understand, reason, and remember the visual and spatial relations among objects or space.*

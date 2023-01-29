@@ -1,3 +1,12 @@
+# Wikipedia
+
+- [ActivityPub](https://en.wikipedia.org/wiki/ActivityPub)  *is an open, decentralized social networking protocol*
+   - [Notable implementations](https://en.wikipedia.org/wiki/ActivityPub#Notable_implementations)
+- [Mastodon (social network)](https://en.wikipedia.org/wiki/Mastodon_(social_network))  *is free and open-source software for running self-hosted social networking services.*
+- [GNU social](https://en.wikipedia.org/wiki/GNU_social)  *is a free and open source software microblogging server written in PHP that implements the OStatus standard for interoperation between installations.*
+- [OStatus](https://en.wikipedia.org/wiki/OStatus)  *is an open standard for federated microblogging, allowing users on one website to send and receive status updates with users on another website.*
+- [Microblogging](https://en.wikipedia.org/wiki/Microblogging)  *is a form of blogging using short posts without titles*
+
 # Twitter
 
 - Reuters

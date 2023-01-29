@@ -5,6 +5,7 @@
 
 # Wikipedia
 
+- [Semiconductor](https://en.wikipedia.org/wiki/Semiconductor)  *is a material which has an electrical conductivity value falling between that of a conductor, such as copper, and an insulator, such as glass.*
 - [Electronic oscillator](https://en.wikipedia.org/wiki/Electronic_oscillator)
    - [Генератор сигналов](https://ru.wikipedia.org/wiki/%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80_%D1%81%D0%B8%D0%B3%D0%BD%D0%B0%D0%BB%D0%BE%D0%B2)
 - [Input impedance](https://en.wikipedia.org/wiki/Input_impedance)

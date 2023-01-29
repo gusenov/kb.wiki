@@ -34,6 +34,10 @@
 - [Concept map](https://en.wikipedia.org/wiki/Concept_map)
 - [Semantic triple](https://en.wikipedia.org/wiki/Semantic_triple)
 - [Resource Description Framework](https://en.wikipedia.org/wiki/Resource_Description_Framework)
+   - *designed as a data model for metadata*
+   - *used as a general method for description and exchange of graph data*
+   - [Applications](https://en.wikipedia.org/wiki/Resource_Description_Framework#Applications)
+   - *RDF is a directed graph composed of triple statements. An RDF graph statement is represented by: 1) a node for the subject, 2) an arc that goes from a subject to an object for the predicate, and 3) a node for the object. Each of the three parts of the statement can be identified by a URI. An object can also be a literal value. This simple, flexible data model has a lot of expressive power to represent complex situations, relationships, and other things of interest, while also being appropriately abstract.*
 - [Content format](https://en.wikipedia.org/wiki/Content_format)
 - [Chrestomathy](https://en.wikipedia.org/wiki/Chrestomathy)
 - [Category:Anthologies](https://en.wikipedia.org/wiki/Category:Anthologies)
