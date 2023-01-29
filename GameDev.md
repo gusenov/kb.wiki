@@ -69,6 +69,11 @@
 - Game Development Stack Exchange
    - [random - What is the difference between “dynamic generation” and “procedural generation”?](https://gamedev.stackexchange.com/questions/105685/what-is-the-difference-between-dynamic-generation-and-procedural-generation)
 
+# Generative AI
+
+- [WIRED / Generative AI Won’t Revolutionize Game Development Just Yet](https://www.wired.com/story/generative-ai-video-game-development/)
+- [Andreessen Horowitz / The Generative AI Revolution in Games](https://a16z.com/2022/11/17/the-generative-ai-revolution-in-games/)
+
 # Languages
 
 ## Rust
