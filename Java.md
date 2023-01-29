@@ -40,6 +40,14 @@
 
 - [Зачем использовать SerialVersionUID внутри Serializable класса в Java](https://javarush.ru/groups/posts/1034-zachem-ispoljhzovatjh-serialversionuid-vnutri-serializable-klassa-v-java)
 
+# Persistence
+
+- [Apache DB project](https://db.apache.org/)  *open-source database solutions*
+   - [Apache JDO](https://db.apache.org/jdo/)  *object persistence technology*
+      - *Java Data Objects (JDO) is a standard way to access persistent data in databases, using plain old Java objects (POJO) to represent persistent data. The approach separates data manipulation (done by accessing Java data members in the Java domain objects) from database manipulation (done by calling the JDO interface methods). This separation of concerns leads to a high degree of independence of the Java view of data from the database view of the data.*
+      - API Usage
+         - [Object States](https://db.apache.org/jdo/state_transition.html)
+
 # Conferences
 
 - [JPoint](https://jpoint.ru/)
