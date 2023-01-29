@@ -13,3 +13,7 @@
 # Command-Line
 
 - **[Powerful Command-Line Applications in Go. Build Fast and Maintainable Tools](https://pragprog.com/titles/rggo/powerful-command-line-applications-in-go/)** by *Ricardo Gerardi* - 508 pages
+
+# GitHub
+
+- [uber-go/fx: A dependency injection based application framework for Go.](https://github.com/uber-go/fx)
