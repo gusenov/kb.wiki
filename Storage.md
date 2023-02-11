@@ -1,0 +1,12 @@
+# SSD
+
+- Coding for SSDs
+   - [Part 1: Introduction and Table of Contents](https://codecapsule.com/2014/02/12/coding-for-ssds-part-1-introduction-and-table-of-contents/)
+      - [Hacker News](https://news.ycombinator.com/item?id=9431571)
+         - *The fact that we can do parallel reads from an SSD does give more flexibility to DB developers.*
+   - [Part 2: Architecture of an SSD and Benchmarking](https://codecapsule.com/2014/02/12/coding-for-ssds-part-2-architecture-of-an-ssd-and-benchmarking/)
+   - [Part 3: Pages, Blocks, and the Flash Translation Layer](https://codecapsule.com/2014/02/12/coding-for-ssds-part-3-pages-blocks-and-the-flash-translation-layer/)
+   - [Part 4: Advanced Functionalities and Internal Parallelism](https://codecapsule.com/2014/02/12/coding-for-ssds-part-4-advanced-functionalities-and-internal-parallelism/)
+   - [Part 5: Access Patterns and System Optimizations](https://codecapsule.com/2014/02/12/coding-for-ssds-part-5-access-patterns-and-system-optimizations/)
+   - [Part 6: A Summary – What every programmer should know about solid-state drives](https://codecapsule.com/2014/02/12/coding-for-ssds-part-6-a-summary-what-every-programmer-should-know-about-solid-state-drives/)
+   

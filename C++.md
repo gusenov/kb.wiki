@@ -17,7 +17,6 @@
       - [Offline archive](https://en.cppreference.com/w/Cppreference:Archives)
          - [An unofficial fork that is updated more frequently](https://github.com/PeterFeicht/cppreference-doc)
    - [cplusplus.com - The C++ Resources Network](http://cplusplus.com/)
-- [More C++ Idioms](https://en.wikibooks.org/wiki/More_C%2B%2B_Idioms)
 - [nextptr.com](https://www.nextptr.com/)
 - [CppCon 2017 / “10 Things Junior C++ Devs Don't Get”](https://youtu.be/dSSIXKe6iXE)
 - [Bjarne Stroustrup](https://www.stroustrup.com/)
@@ -114,6 +113,12 @@
 - [**Clean C++20. Sustainable Software Development Patterns and Best Practices**](https://link.springer.com/book/10.1007/978-1-4842-5949-8#about) by *Stephan Roth* - 491 pages
 - [**Design Patterns in Modern C++20. Reusable Approaches for Object-Oriented Software Design**](https://link.springer.com/book/10.1007/978-1-4842-7295-4#about) by *Dmitri Nesteruk* - 386 pages
 - [**Modern C++ Programming Cookbook. Master C++ core language and standard library features, with over 100 recipes, updated to C++20**](https://www.packtpub.com/product/modern-c-programming-cookbook-second-edition/9781800208988) by *Marius Bancila* - 750 pages
+
+# Idioms
+
+- [More C++ Idioms](https://en.wikibooks.org/wiki/More_C%2B%2B_Idioms)
+- RAII
+   - [Fluent C++ / To RAII or Not to RAII?](https://www.fluentcpp.com/2018/02/13/to-raii-or-not-to-raii/)
 
 # Concurrency
 

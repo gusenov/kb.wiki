@@ -1,6 +1,8 @@
 - **Linux Containers and Virtualization. A Kernel Perspective** by *Shashank Mohan Jain*
 - [**Firecracker** is an open source virtualization technology that is purpose-built for creating and managing secure, multi-tenant container and function-based services](https://firecracker-microvm.github.io/)
 - vk.com/understanding_virtualization
+- YouTube
+   - [Write Your Own Emulator for Your Own CPU - Using a Raspberry Pi Pico](https://www.youtube.com/watch?v=R6KBHeJ-RDs) by *[Gary Explains](https://www.youtube.com/@GaryExplains)*
 
 # Wikipedia
 

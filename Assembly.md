@@ -1,3 +1,8 @@
+- YouTube
+   - [4. Assembly Language & Computer Architecture](https://www.youtube.com/watch?v=L1ung0wil9Y) by *[MIT OpenCourseWare](https://www.youtube.com/@mitocw)*
+   - [Write Your Own Assembler for Your Own CPU](https://www.youtube.com/watch?v=5ImTvOyvH2w) by *[Gary Explains](https://www.youtube.com/@GaryExplains)*
+   - [The BEST Board to Learn RISC-V Assembly](https://www.youtube.com/watch?v=n8g_XKSSqRo) by *[Low Level Learning](https://www.youtube.com/@LowLevelLearning)*
+
 # Books
 
 - **[Learn to Program with Assembly. Foundational Learning for New Programmers](https://link.springer.com/book/10.1007/978-1-4842-7437-8)** by *Jonathan Bartlett* - 328 pages

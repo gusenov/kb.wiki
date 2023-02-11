@@ -204,6 +204,7 @@
    - [Intel® Graphics Performance Analyzers](https://www.intel.com/content/www/us/en/developer/tools/graphics-performance-analyzers/overview.html)  *Improve your game's performance by quickly identifying problem areas.*
       - [Graphics Frame Analyzer](https://www.intel.com/content/www/us/en/developer/tools/graphics-performance-analyzers/graphics-frame-analyzer.html)  *Improve your game's performance by quickly identifying problem areas.*
          - [Closer look at the features of this component, including working with single and multiple frames, exploring the metrics viewer, and inspecting a draw call](https://www.intel.com/content/www/us/en/developer/videos/an-in-depth-look-at-graphics-frame-analyzer.html)
+- [Graphics Research Samples](https://www.intel.com/content/www/us/en/developer/topic-technology/graphics-research/samples.html)
 
 # Books
 

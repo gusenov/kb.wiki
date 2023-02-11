@@ -1,4 +1,6 @@
 - [**ASIC Design and Synthesis. RTL Design Using Verilog**](https://link.springer.com/book/10.1007/978-981-33-4642-0#about) by *Vaibbhav Taraate* - 330 pages
+- YouTube
+   - [Explaining Desktop PC Hardware](https://www.youtube.com/watch?v=nTtdEYRh8WI) by *[ExplainingComputers](https://www.youtube.com/@ExplainingComputers)*
 
 # Computer Organization
 
@@ -16,10 +18,29 @@
    - [Slides](https://web.archive.org/web/20201205024355/https://6004.mit.edu/web/_static/silvina-test/resources/fa19/L14.pdf)
    - [Lecture](https://www.youtube.com/watch?v=c23MThWhXMw&ab_channel=SilvinaHanonoWachman) by [Silvina Hanono Wachman](https://www.youtube.com/@silvinahanonowachman3310)
    - [Full course materials](https://web.archive.org/web/20210127002454/https://6004.mit.edu/web/fall20/resources/sp20)
+- YouTube
+   - [ExplainingComputers](https://www.youtube.com/@ExplainingComputers)
+      - [Explaining RISC-V: An x86 & ARM Alternative](https://www.youtube.com/watch?v=Ps0JFsyX2fU)
+   - [Jim Keller: Arm vs x86 vs RISC-V - Does it Matter?](https://www.youtube.com/watch?v=yTMRGERZrQE)
+   - [Design Your Own CPU Instruction Set](https://www.youtube.com/watch?v=wjHlvQfo5uI) by *[Gary Explains](https://www.youtube.com/@GaryExplains)*
+   - [Все успехи и провалы AMD. История конкуренции, развития продукции и людей.](https://www.youtube.com/watch?v=YRvGX_Wziqw)
+- [RISC-V: стандарт, изменивший мир микропроцессоров](https://www.osp.ru/os/2020/02/13055471)
 
 # Memory
 
 - [RAM Anatomy Poster](https://twitter.com/konradkokosa/status/1479149178341240834)
+- **how memory and software interact** by *Ulrich Drepper*
+   - [What every programmer should know about memory, Part 1](https://lwn.net/Articles/250967/) 
+   - [Memory part 2: CPU caches](https://lwn.net/Articles/252125/)
+   - [Memory part 3: Virtual Memory](https://lwn.net/Articles/253361/)
+   - [Memory part 4: NUMA support](https://lwn.net/Articles/254445/)
+   - [Memory part 5: What programmers can do](https://lwn.net/Articles/255364/)
+   - [Memory part 6: More things programmers can do](https://lwn.net/Articles/256433/)
+   - [Memory part 7: Memory performance tools](https://lwn.net/Articles/257209/)
+   - [Memory part 8: Future technologies](https://lwn.net/Articles/258154/)
+   - [Memory part 9: Appendices and bibliography](https://lwn.net/Articles/258188/)
+- YouTube
+   - [What is Virtual Memory? MMU, Page Tables, and more!](https://www.youtube.com/watch?v=4e18yybPo1E) by *[Gary Explains](https://www.youtube.com/@GaryExplains)*
 
 # Wikipedia
 

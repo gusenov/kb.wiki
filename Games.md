@@ -22,6 +22,24 @@
 - [Boss Fight Books * Great Books on Classic Video Games * Zelda WoW FF6](https://bossfightbooks.com/)
 - [Каталог старых игр на Old-Games.RU](https://www.old-games.ru/catalog/)
 
+# Genres
+
+- Wikipedia
+   - [Template:Video game genre](https://en.wikipedia.org/wiki/Template:Video_game_genre)
+
+## RPG (role-playing game)
+
+- Wikipedia
+   - [Role-playing game](https://en.wikipedia.org/wiki/Role-playing_game)  *is a game in which players assume the roles of characters in a fictional setting.*
+
+### Roguelike
+
+- Wikipedia
+   - [Roguelike](https://en.wikipedia.org/wiki/Roguelike)  *traditionally characterized by a dungeon crawl through procedurally generated levels, turn-based gameplay, grid-based movement, and permanent death of the player character.*
+      - [рогалик](https://ru.wikipedia.org/wiki/Roguelike)  *генерируемые случайным образом уровни, пошаговость и необратимость смерти персонажа*
+- YouTube
+   - [Что такое РОГАЛИКИ и почему они популярны?](https://www.youtube.com/watch?v=zLu6VJcIzrw) by *[xDlate](https://www.youtube.com/@Xdlate)*
+
 # Wikipedia
 
 - [Category:Video games](https://en.wikipedia.org/wiki/Category:Video_games)

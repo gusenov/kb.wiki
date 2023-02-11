@@ -4,6 +4,8 @@
    - [Left-Right: A Concurrency Control Technique with Wait-Free Population Oblivious Reads](http://concurrencyfreaks.blogspot.com/2013/12/left-right-concurrency-control.html) by *Pedro Ramalhete (Cisco Systems), Andreia Correia*
       - [paper](http://sourceforge.net/projects/ccfreaks/files/papers/LeftRight/leftright-extended.pdf)
 - [Modeling Condition Variables using Formal Methods](https://people.kernel.org/joelfernandes/modeling-condition-variables-using-formal-methods)  *introduction to condition variable usage using TLA+ / PlusCal to formally model it: A parent and child process waiting on each other.*
+- YouTube
+   - [Intrinsic Functions - Vector Processing Extensions](https://www.youtube.com/watch?v=x9Scb5Mku1g) by *[javidx9](https://www.youtube.com/@javidx9)*
 
 # Books
 

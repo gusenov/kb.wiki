@@ -15,6 +15,7 @@
 - **[Practical Docker with Python. Build, Release, and Distribute Your Python App with Docker](https://link.springer.com/book/10.1007/978-1-4842-7815-4)** by *Sathyajith Bhat* - 239 pages
 - [Хекслет / «Docker: Основы»](https://ru.hexlet.io/courses/docker-basics)
    - [Docker Compose](https://ru.hexlet.io/courses/docker-basics/lessons/docker-compose/theory_unit)  *позволяет управлять набором контейнеров, каждый из которых представляет собой один сервис проекта.*
+- [Основы Docker. Большой практический выпуск](https://www.youtube.com/watch?v=QF4ZF857m44) by *[Артем Матяшов](https://www.youtube.com/@matyashov)*
 
 # Kubernetes
 
@@ -23,6 +24,9 @@
 - **[Kubernetes Application Developer. Develop Microservices and Design a Software Solution on the Cloud](https://link.springer.com/book/10.1007/978-1-4842-8032-4)** by *Prateek Khushalani* - 164 pages
 - Хабр
    - [Kubernetes и моделирование на minizinc](https://habr.com/ru/post/578666/)
+- GitHub
+   - [techiescamp/kubernetes-learning-path](https://github.com/techiescamp/kubernetes-learning-path)  *A roadmap to learn Kubernetes from scratch (Beginner to Advanced level)*
+      - [Changelog.com](https://changelog.com/news/a-roadmap-to-learn-kubernetes-from-scratch-qMnN)
 
 # [Oracle](https://www.oracle.com/)
 

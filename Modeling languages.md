@@ -66,6 +66,8 @@
 - [Business process modeling (BPM)](https://en.wikipedia.org/wiki/Business_process_modeling)  *in business process management and systems engineering is the activity of representing processes of an enterprise, so that the current business processes may be analyzed, improved, and automated.*
 - [Business Process Model and Notation (BPMN)](https://en.wikipedia.org/wiki/Business_Process_Model_and_Notation)  *is a graphical representation for specifying business processes in a business process model.*
 - [Sensitivity analysis](https://en.wikipedia.org/wiki/Sensitivity_analysis)  *is the study of how the uncertainty in the output of a mathematical model or system (numerical or otherwise) can be divided and allocated to different sources of uncertainty in its inputs.*
+- [Service-oriented modeling](https://en.wikipedia.org/wiki/Service-oriented_modeling)  *includes a modeling language that can be employed by both the "problem domain organization" (the business), and "solution domain organization" (the information technology department)*
+- [SoaML](https://en.wikipedia.org/wiki/SoaML)  *describing a UML profile and metamodel for the modeling and design of services within a service-oriented architecture.*
 
 # MBSE
 

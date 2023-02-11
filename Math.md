@@ -44,6 +44,7 @@
 - [Cardinality](https://en.wikipedia.org/wiki/Cardinality)  *of a set is a measure of the number of elements of the set.*
 - [Mathematical structure](https://en.wikipedia.org/wiki/Mathematical_structure)  *is a set endowed with some additional features on the set (e.g. an operation, relation, metric, or topology).*
    - [Математическая структура](https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0)
+- [Voronoi diagram](https://en.wikipedia.org/wiki/Voronoi_diagram)  *is a partition of a plane into regions close to each of a given set of objects.*
 
 # Коллекции
 
@@ -90,6 +91,9 @@
 - [Геометрия ПРОСТО.](https://www.youtube.com/channel/UCqFPTca-Ph64osKOiZfkylQ)
 
 # Geometry
+
+- Wikipedia
+   - [Barycentric coordinate system](https://en.wikipedia.org/wiki/Barycentric_coordinate_system)  *location of a point is specified by reference to a simplex (a triangle for points in a plane, a tetrahedron for points in three-dimensional space, etc.)*
 
 ## Computational geometry
 

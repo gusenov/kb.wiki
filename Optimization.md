@@ -2,6 +2,7 @@
    - [Book: "Performance Analysis and Tuning on Modern CPUs"](https://book.easyperf.net/perf_book)
 - [The Mature Optimization Handbook (Carlos Bueno, Facebook’s Performance team)](https://carlos.bueno.org/optimization/)
 - [wiki.c2.com/?PrematureOptimization](https://wiki.c2.com/?PrematureOptimization)
+- [Software optimization resources](https://www.agner.org/optimize/)
 
 # Wikipedia
 
@@ -13,6 +14,7 @@
 - [False sharing](https://en.wikipedia.org/wiki/False_sharing)  *is a performance-degrading usage pattern that can arise in systems with distributed, coherent caches at the size of the smallest resource block managed by the caching mechanism.*
 - [Locality of reference (principle of locality)](https://en.wikipedia.org/wiki/Locality_of_reference)  *is the tendency of a processor to access the same set of memory locations repetitively over a short period of time.*
    - *Locality is a type of predictable behavior that occurs in computer systems. Systems that exhibit strong locality of reference are great candidates for performance optimization through the use of techniques such as the [caching](https://en.wikipedia.org/wiki/CPU_cache), [prefetching](https://en.wikipedia.org/wiki/Prefetch_instruction) for memory and advanced [branch predictors](https://en.wikipedia.org/wiki/Branch_predictor) at the [pipelining](https://en.wikipedia.org/wiki/Pipeline_(computing)) stage of a processor core.*
+- [Распараллеливание программ](https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D1%81%D0%BF%D0%B0%D1%80%D0%B0%D0%BB%D0%BB%D0%B5%D0%BB%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC)
 
 # Mechanical Sympathy
 
@@ -35,3 +37,18 @@
 # Quotes
 
 - *"Programmers waste enormous amounts of time thinking about, or worrying about, the speed of noncritical parts of their programs, and these attempts at efficiency actually have a strong negative impact when debugging and maintenance are considered. We should forget about small efficiencies, say about 97% of the time: premature optimization is the root of all evil. Yet we should not pass up our opportunities in that critical 3%." (Donald Knuth)* 
+
+# Courses
+
+- [MIT OpenCourseWare](https://ocw.mit.edu/)
+   - Performance Engineering of Software Systems
+      - [Fall 2018](https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/)
+
+# I/O
+
+- [jrtechs.net: Multi Threaded File IO](https://jrtechs.net/programming/multi-threaded-file-io)
+   - **multiple threads don’t increase file throughput**
+      - HHD can only read one file at a time. Adding more CPU cores into the mix would actually slow down the file ingest because the HHD would have to take turns between reading fragments of different files. The seek speed of the HHD would heavily degrade the performance.
+   - **using the same number of threads as your computer has is the most efficient way to read in files**
+      - using more threads will decrease the idle time of the HHD.
+      - If you use more threads than your CPU has, you will obviously suffer performance wise because the threads will be idle while they wait for each other to finish.

@@ -52,6 +52,7 @@
    - [Динамический DNS](https://ru.wikipedia.org/wiki/%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_DNS)
 - [List of managed DNS providers](https://en.wikipedia.org/wiki/List_of_managed_DNS_providers)
 - [Comparison of DNS server software](https://en.wikipedia.org/wiki/Comparison_of_DNS_server_software)
+- [Round-trip delay](https://en.wikipedia.org/wiki/Round-trip_delay)  *is the amount of time it takes for a signal to be sent plus the amount of time it takes for acknowledgement of that signal having been received.*
 
 # Mobile networks
 

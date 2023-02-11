@@ -76,12 +76,16 @@
 
 # Languages
 
+- [A collection of videos on programming and scripting languages relevant to game development](https://www.youtube.com/playlist?list=PLS9MbmO_ssyCzjONn8v796nUGRXMX389H) by *[Gamefromscratch](https://www.youtube.com/@gamefromscratch)*
+
 ## Rust
 
 - **[Hands-on Rust. Effective Learning through 2D Game Development and Play](https://pragprog.com/titles/hwrust/hands-on-rust/)** by *Herbert Wolverson* - 342 pages
 - **[Game Development with Rust and WebAssembly. Learn how to run Rust on the web while building a game](https://www.packtpub.com/product/game-development-with-rust-and-webassembly/9781801070973)** by *Eric Smith* - 476 pages
 - [Bevy - A data-driven game engine built in Rust](https://bevyengine.org/)
    - [Learn](https://bevyengine.org/learn/)
+- [Are we game yet?](https://arewegameyet.rs/)
+   - [GitHub](https://github.com/rust-gamedev/arewegameyet)
 
 ## C++
 
@@ -141,6 +145,7 @@
 - [Freya Holmér](https://acegikmo.com/)
    - [YouTube](https://www.youtube.com/acegikmo)
       - [Math for Game Devs [2022]](https://www.youtube.com/playlist?list=PLImQaTpSAdsArRFFj8bIfqMk2X7Vlf3XF)
+- [3D Math Primer for Graphics and Game Development](https://gamemath.com/book/)
 
 # Physics
 
@@ -179,6 +184,8 @@
 - DSP Motion
    - [DSP Motion. *Draw* sounds for your games and animations](https://twitter.com/tsugistudio/status/1544225968013066241)
    - [DTF / DSP Motion позволяет рисовать звуковые эффекты для ваших анимаций](https://dtf.ru/s/gamedevnews/185268-dsp-motion-pozvolyaet-risovat-zvukovye-effekty-dlya-vashih-animaciy)
+- DTF
+   - [Как быстро, легко и бесплатно создать музыку для своей игры](https://dtf.ru/gamedev/246888-kak-bystro-legko-i-besplatno-sozdat-muzyku-dlya-svoey-igry)
 
 # Visual
 
@@ -269,6 +276,8 @@
 - **Game hacking. Developing Autonomous Bots for Online Games** by *Nick Cano*
 - [**Practical Video Game Bots. Automating Game Processes using C++, Python, and AutoIt**](https://www.springerprofessional.de/en/practical-video-game-bots/16061922) by *Ilya Shpigor* - 343 pages
    - [**Боты для компьютерных игр**](https://leanpub.com/video-game-bots/read) by *Илья Шпигорь*
+- GitHub
+   - [dsasmblr/game-hacking](https://github.com/dsasmblr/game-hacking)  *Tutorials, tools, and more as related to reverse engineering video games.*
 
 # Data-Oriented Design
 
@@ -546,6 +555,8 @@
       - [GDScript](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/index.html)  *is a high-level, dynamically typed programming language used to create content.*
 - [«Всё есть сцена»](https://twitter.com/TimSweeneyEpic/status/545695228922183681)
 - [Visual Shader Editor is back](https://godotengine.org/article/visual-shader-editor-back)  *(allows creating shaders using nodes and connections, instead of typing code)*
+- [an open-source app to learn @godotengine's GDScript programming language right in your browser.](https://gdquest.github.io/learn-gdscript/)
+- [Godot Editor (Beta) arrives to the Play Store](https://godotengine.org/article/android_godot_editor_play_store_beta_release/)
 
 ## [The Mirror](https://www.themirror.space/)
 
@@ -773,7 +784,12 @@
    - [Создание фейкового ИИ для прыжков на платформы — краткий гайд](https://dtf.ru/gamedev/1011558-sozdanie-feykovogo-ii-dlya-pryzhkov-na-platformy-kratkiy-gayd)
       - [пост на Reddit](https://www.reddit.com/r/gamedev/comments/inls08/some_folks_asked_how_to_do_this_so_heres_a/)
 - YouTube
+   - [Cyberstars - Как создать игру](https://www.youtube.com/@cyberstars-5839)
+      - [Как делают игры | Все этапы создания игр - подробно](https://www.youtube.com/watch?v=ZVYpRti_7pM)
    - [XYZ / Как делают инди-игры: The Friends of Ringo Ishikawa и Arrest of a stone Buddha. Интервью с Yeo](https://youtu.be/iUK82r0mtEU)
+   - [Как красиво упаковать игру? АБ тесты оформления мобильных игр](https://www.youtube.com/watch?v=x9xBD42LDiY) by *[Евгений Гришаков](https://www.youtube.com/@Grishakof)*
+   - [GDC](https://www.youtube.com/@Gdconf)
+      - [It's About Time: System Design for Mobile Free-to-Play](https://www.youtube.com/watch?v=tSyt0alpoyg)
 - **Game Balance** by *Ian Schreiber and Brenda Romero*
 - Wikipedia
    - [Category:Video game terminology](https://en.wikipedia.org/wiki/Category:Video_game_terminology)
@@ -789,6 +805,11 @@
    - **[Diablo II](https://www.routledge.com/Reverse-Design-Diablo-II/Holleman/p/book/9781138323278)**
 - LINUX.ORG.RU
    - [Хочу начать писать игру](https://www.linux.org.ru/forum/games/15694267)
+- [CoreMission.net](https://coremission.net/)  *Разработка игр, коллективный бэкстейдж-проект об играх и геймдеве*
+   - [Как придумать идею для необычной компьютерной игры](https://coremission.net/gamedev/kak-pridumat-igeyu-igry/)
+   - [Как создать игру самостоятельно? С чего начать? Как планировать?](https://coremission.net/gamedev/kak-sozdat-igru/)
+   - [Шаблон диздока для инди-разработчика](https://coremission.net/gamedev/gdd-dlya-indie/)
+   - [Поведение врагов в 2D играх. Конструктор разработчика](https://coremission.net/gamedev/povedenie-vragov-v-2d-igrah/)
 
 ## Platformers
 
@@ -811,7 +832,9 @@
 
 - [Как Делают Игры](https://kdicast.com/)
    - [YouTube](https://www.youtube.com/channel/UCEkOWo6CbP_Dbwoym-E3Drw)
-      - [Как финансируют игры](https://www.youtube.com/watch?v=CsEeDilgMOQ)
+      - [#338. Как финансируют игры](https://www.youtube.com/watch?v=CsEeDilgMOQ)
+      - [#366. Лучше С++ хуже нет](https://www.youtube.com/watch?v=pIUymOJtE-E)
+- [The House of the Dev](https://thehouseofthedev.com/podcast/ru/)  *подкаст и сообщество для разработчиков игр, которым нужна помощь любого толка — от консультаций до финансирования и внимания прессы.*
 
 # Коллекции
 
@@ -1039,3 +1062,8 @@
 # Profiling
 
 - [Riot Games Technology / Profiling: Measurement and Analysis](https://technology.riotgames.com/news/profiling-measurement-and-analysis)  *what’s happening in larger scale projects, especially really large high performance stuff*
+
+# Consoles
+
+- YouTube
+   - [Xbox Game Development Explained](https://www.youtube.com/watch?v=NglZrJHm1Y0) by *[Ask Gamedev](https://www.youtube.com/@AskGamedev)*
