@@ -34,6 +34,8 @@
 - [Transformer (machine learning model)](https://en.wikipedia.org/wiki/Transformer_(machine_learning_model))
    - [Трансформер (модель машинного обучения)](https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%BE%D1%80%D0%BC%D0%B5%D1%80_(%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C_%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F))
       - Трансформеры используются в Яндекс.Переводчике, Яндекс.Новостях, Google Переводчике, [GPT-3](https://en.wikipedia.org/wiki/GPT-3).
+- [One-shot learning](https://en.wikipedia.org/wiki/One-shot_learning)
+- [Multimodal learning](https://en.wikipedia.org/wiki/Multimodal_learning)
 
 # Math
 
