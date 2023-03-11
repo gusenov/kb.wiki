@@ -226,6 +226,11 @@
    - [List of game engine recreations](https://en.wikipedia.org/wiki/List_of_game_engine_recreations)
    - [Template:Video game engines](https://en.wikipedia.org/wiki/Template:Video_game_engines)
       - [Шаблон:Игровые движки](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%98%D0%B3%D1%80%D0%BE%D0%B2%D1%8B%D0%B5_%D0%B4%D0%B2%D0%B8%D0%B6%D0%BA%D0%B8)
+- [gcup.ru](https://gcup.ru/)  *Всё о создании игр*
+   - [Конструкторы игр](https://gcup.ru/load/gamemakers/12)
+   - [Игровые движки](https://gcup.ru/load/engines/14)
+   - [Библиотеки разработки игр](https://gcup.ru/load/gamedev_lib/21)
+   - [Утилиты](https://gcup.ru/load/utilities/4)
 
 # Job System
 
