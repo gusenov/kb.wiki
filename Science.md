@@ -2,6 +2,7 @@
    - [YouTube](https://www.youtube.com/user/postnauka)
 - [New Scientist](https://www.newscientist.com/)
 - [DTF / Научпоп](https://dtf.ru/science)
+- [Газета.Ru / Новости науки и техники](https://www.gazeta.ru/science/)
 
 # Patents
 
