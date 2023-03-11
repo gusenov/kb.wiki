@@ -75,6 +75,8 @@
    - [Model-based systems engineering](https://en.wikipedia.org/wiki/Model-based_systems_engineering)
 - [YouTube / MBSE iNsights](https://www.youtube.com/@brianMoberley)
 - [G2.com / Systems Engineering & MBSE Tools](https://www.g2.com/categories/systems-engineering-and-mbse)
+- **[Agile Model-Based Systems Engineering Cookbook. Improve system development by applying proven recipes for effective agile systems engineering](https://www.packtpub.com/product/agile-model-based-systems-engineering-cookbook-second-edition/9781803235820)** by *Dr. Bruce Powel Douglass, Ph.D.* - 600 pages
+   - *For the most part, this book is about systems modeling with SysML, but doing it in an Agile way.*
 
 # Eclipse
 
