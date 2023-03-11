@@ -96,6 +96,8 @@
    - [How I'm able to take notes in mathematics lectures using LaTeX and Vim](https://web.archive.org/web/20230122210211/https://castel.dev/post/lecture-notes-1/)
    - [How I draw figures for my mathematical lecture notes using Inkscape](https://web.archive.org/web/20230122210246/https://castel.dev/post/lecture-notes-2/)
    - [How I manage my LaTeX lecture notes](https://web.archive.org/web/20230122210305/https://castel.dev/post/lecture-notes-3/)
+- YouTube
+   - freeCodeCamp.org / [LaTeX – Full Tutorial for Beginners](https://www.youtube.com/watch?v=ydOTMQC7np0)
 
 # Ontology
 
