@@ -1,3 +1,5 @@
+- [программа "Верьте мне, я доктор!"](https://www.bbc.co.uk/programmes/b04j9gny)
+- [Тинькофф Журнал](https://journal.tinkoff.ru/) / [Медицина и здоровье](https://journal.tinkoff.ru/flows/health/)
 - DTF
    - [Как сидячая работа чуть было не сделала меня инвалидом](https://dtf.ru/life/1086889-kak-sidyachaya-rabota-chut-bylo-ne-sdelala-menya-invalidom)
 - YouTube

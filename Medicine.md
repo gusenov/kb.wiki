@@ -29,10 +29,20 @@
 - [Template:Pharmaceutical and biotechnology industry in the United Kingdom](https://en.wikipedia.org/wiki/Template:Pharmaceutical_and_biotechnology_industry_in_the_United_Kingdom)
 - [Drug design](https://en.wikipedia.org/wiki/Drug_design)  *often referred to as rational drug design or simply rational design, is the inventive process of finding new medications based on the knowledge of a biological target.*
 
+# Herbs
+
+- [British Herbal Medicine Association](https://bhma.info/)
+- [British Herbal Pharmacopoeia](https://www.amazon.com/British-Herbal-Pharmacopoeia-Medicine-Association/dp/0903032104) by [British Herbal Medicine Association](https://www.amazon.com/s?i=stripbooks&rh=p_27%3ABritish+Herbal+Medicine+Association&s=relevancerank&text=British+Herbal+Medicine+Association&ref=dp_byline_sr_book_1) - 212 pages
+- British Herbal Compendium
+   - [Volume 1](https://bhma.info/product/british-herbal-compendium-volume-1/)
+   - [Volume 2](https://bhma.info/product/british-herbal-compendium-volume-2/)
+
 # Drugs
 
 - [U.S. Food and Drug Administration](https://www.fda.gov/)
    - [Food](https://www.fda.gov/food)
       - [Dietary Supplements](https://www.fda.gov/food/dietary-supplements)
+- [British Pharmacopoeia](https://www.pharmacopoeia.com/)
 - [grls.rosminzdrav.ru](https://grls.rosminzdrav.ru/Default.aspx)  *Государственный реестр лекарственных средств*
 - [Indicator.ru / Чем нас лечат](https://indicator.ru/label/chem-nas-lechat)  *обзоры самых продаваемых, согласно статистике, лекарств*
+- [Справочник Видаль «Лекарственные препараты в России»](https://www.vidal.ru/)
