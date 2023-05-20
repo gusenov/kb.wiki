@@ -30,6 +30,7 @@
 - [Havok (software)](https://en.wikipedia.org/wiki/Havok_(software))  *provides a physics engine component and related functions to video games.*
 - [Box2D](https://en.wikipedia.org/wiki/Box2D)  *is a free open source 2-dimensional physics simulator engine written in C++*
 - [Degrees of freedom (physics and chemistry)](https://en.wikipedia.org/wiki/Degrees_of_freedom_(physics_and_chemistry))  *is an independent physical parameter in the formal description of the state of a physical system.*
+- [Configuration space (physics)](https://en.wikipedia.org/wiki/Configuration_space_(physics))  *In classical mechanics, the parameters that define the configuration of a system are called generalized coordinates, and the space defined by these coordinates is called the configuration space of the physical system.*
 
 # Mathematical physics
 

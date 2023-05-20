@@ -21,6 +21,13 @@
 - [DICOM](https://en.wikipedia.org/wiki/DICOM)  *is the standard for the communication and management of medical imaging information and related data.*
 - [GDCM](https://en.wikipedia.org/wiki/GDCM)  *is a cross-platform library written in C++ for DICOM medical files.*
 - [Патогенез](https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%82%D0%BE%D0%B3%D0%B5%D0%BD%D0%B5%D0%B7)  *механизм возникновения и развития заболеваний и отдельных их проявлений.*
+- [Medicinal fungi](https://en.wikipedia.org/wiki/Medicinal_fungi)  *are fungi that contain metabolites or can be induced to produce metabolites through biotechnology to develop prescription drugs.*
+- [Pharmacopoeia - Wikipedia](https://en.wikipedia.org/wiki/Pharmacopoeia)  *is a book containing directions for the identification of compound medicines, and published by the authority of a government or a medical or pharmaceutical society.*
+   - [List of national and supranational pharmacopoeias](https://en.wikipedia.org/wiki/Pharmacopoeia#List_of_national_and_supranational_pharmacopoeias)
+   - [Фармакопея](https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D1%80%D0%BC%D0%B0%D0%BA%D0%BE%D0%BF%D0%B5%D1%8F)  *собрание нормативных документов (фармакопейных статей), регламентирующих требования к качеству лекарственных средств.*
+- [British Pharmacopoeia](https://en.wikipedia.org/wiki/British_Pharmacopoeia)  *It is an annually published collection of quality standards for medicinal substances in the UK, which is used by individuals and organisations involved in pharmaceutical research, development, manufacture and testing.*
+- [Template:Pharmaceutical and biotechnology industry in the United Kingdom](https://en.wikipedia.org/wiki/Template:Pharmaceutical_and_biotechnology_industry_in_the_United_Kingdom)
+- [Drug design](https://en.wikipedia.org/wiki/Drug_design)  *often referred to as rational drug design or simply rational design, is the inventive process of finding new medications based on the knowledge of a biological target.*
 
 # Drugs
 

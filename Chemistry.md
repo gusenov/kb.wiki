@@ -13,6 +13,10 @@
 - [Category:Chemical formulas](https://en.wikipedia.org/wiki/Category:Chemical_formulas)
 - [Chemical structure](https://en.wikipedia.org/wiki/Chemical_structure)
 - [Category:Chemical structures](https://en.wikipedia.org/wiki/Category:Chemical_structures)
+- [Category:Computational chemistry](https://en.wikipedia.org/wiki/Category:Computational_chemistry)
+- [Cheminformatics](https://en.wikipedia.org/wiki/Cheminformatics)  *refers to use of physical chemistry theory with computer and information science techniques—so called "in silico" techniques—in application to a range of descriptive and prescriptive problems in the field of chemistry, including in its applications to biology and related molecular fields.*
+- [Category:Chemistry software](https://en.wikipedia.org/wiki/Category:Chemistry_software)
+- [List of quantum chemistry and solid-state physics software](https://en.wikipedia.org/wiki/List_of_quantum_chemistry_and_solid-state_physics_software)
 
 # Books
 
