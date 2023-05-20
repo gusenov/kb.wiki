@@ -1,8 +1,8 @@
+# Hello, World!
+
 # Syntax
 
 # Coding Conventions
-
-# Standard library
 
 # Data Structures and Algorithms (DSA)
 
@@ -11,5 +11,7 @@
 # Design Patterns
 
 # Test-Driven Development (TDD)
+
+# Standard library
 
 # Command-Line
