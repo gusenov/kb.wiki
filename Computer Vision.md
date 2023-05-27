@@ -1,3 +1,7 @@
+# Wikipedia
+
+- [Region Based Convolutional Neural Networks (R-CNN)](https://en.wikipedia.org/wiki/Region_Based_Convolutional_Neural_Networks)  *are a family of machine learning models for computer vision and specifically object detection.*
+
 # Courses
 
 - [Deep Learning for Computer Vision](https://www.youtube.com/playlist?list=PL5-TkQAfAZFbzxjBHtzdVCWE0Zbhomg7r) by [*Justin Johnson*](https://twitter.com/jcjohnss)

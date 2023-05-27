@@ -53,6 +53,23 @@
 - [List of managed DNS providers](https://en.wikipedia.org/wiki/List_of_managed_DNS_providers)
 - [Comparison of DNS server software](https://en.wikipedia.org/wiki/Comparison_of_DNS_server_software)
 - [Round-trip delay](https://en.wikipedia.org/wiki/Round-trip_delay)  *is the amount of time it takes for a signal to be sent plus the amount of time it takes for acknowledgement of that signal having been received.*
+- [Routing](https://en.wikipedia.org/wiki/Routing)
+   - [Delivery schemes](https://en.wikipedia.org/wiki/Routing#Delivery_schemes)
+   - [Маршрутизация](https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F)
+- [Measuring network throughput](https://en.wikipedia.org/wiki/Measuring_network_throughput)
+- [Network throughput](https://en.wikipedia.org/wiki/Network_throughput)
+- [Traffic generation model](https://en.wikipedia.org/wiki/Traffic_generation_model)
+- [Network traffic measurement](https://en.wikipedia.org/wiki/Network_traffic_measurement)
+- [Network traffic simulation](https://en.wikipedia.org/wiki/Network_traffic_simulation)
+- [Network emulation](https://en.wikipedia.org/wiki/Network_emulation)
+- [Network congestion](https://en.wikipedia.org/wiki/Network_congestion)
+- [Network scheduler](https://en.wikipedia.org/wiki/Network_scheduler)
+- [Скорость передачи данных](https://ru.wikipedia.org/wiki/%D0%A1%D0%BA%D0%BE%D1%80%D0%BE%D1%81%D1%82%D1%8C_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%B0%D1%87%D0%B8_%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85)
+- [Bit rate](https://en.wikipedia.org/wiki/Bit_rate)  *is the number of bits that are conveyed or processed per unit of time.*
+   - [Битрейт](https://ru.wikipedia.org/wiki/%D0%91%D0%B8%D1%82%D1%80%D0%B5%D0%B9%D1%82)  *количество бит, используемых для передачи/обработки данных в единицу времени. Битрейт принято использовать при измерении эффективной скорости передачи потока данных по каналу, то есть минимального размера канала, который сможет пропустить этот поток без задержек.*
+- [Adaptive bitrate streaming](https://en.wikipedia.org/wiki/Adaptive_bitrate_streaming)
+- [Network simulation](https://en.wikipedia.org/wiki/Network_simulation)  *is a technique whereby a software program replicates the behavior of a real network.*
+   - [List of network simulators](https://en.wikipedia.org/wiki/Network_simulation#List_of_network_simulators)
 
 # Mobile networks
 

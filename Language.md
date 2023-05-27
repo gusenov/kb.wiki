@@ -27,6 +27,16 @@
 - [Link grammar](https://en.wikipedia.org/wiki/Link_grammar)
 - [Универсальная грамматика](https://ru.wikipedia.org/wiki/%D0%A3%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0)
 - [Text corpus](https://en.wikipedia.org/wiki/Text_corpus)  *is a language resource consisting of a large and structured set of texts*
+- [Philosophy of language](https://en.wikipedia.org/wiki/Philosophy_of_language)  *investigates the nature of language and the relations between language, language users, and the world.*
+- [Template:Philosophy of language](https://en.wikipedia.org/wiki/Template:Philosophy_of_language)
+- [Lexicon](https://en.wikipedia.org/wiki/Lexicon)  *is the vocabulary of a language or branch of knowledge (such as nautical or medical).*
+- [Lexicography](https://en.wikipedia.org/wiki/Lexicography)  *is the study of lexicons, and is divided into two separate academic disciplines.*
+- [Template:Lexicography](https://en.wikipedia.org/wiki/Template:Lexicography)
+- [Glossary](https://en.wikipedia.org/wiki/Glossary)  *is an alphabetical list of terms in a particular domain of knowledge with the definitions for those terms.*
+- [Grammaticalization](https://en.wikipedia.org/wiki/Grammaticalization)  *is a process of language change by which words representing objects and actions (i.e. nouns and verbs) become grammatical markers (such as affixes or prepositions).*
+- [Lexical semantics](https://en.wikipedia.org/wiki/Lexical_semantics)  *is the study of word meanings.*
+- [Morphology (linguistics)](https://en.wikipedia.org/wiki/Morphology_(linguistics))  *is the study of words, how they are formed, and their relationship to other words in the same language.*
+- [Morphological pattern](https://en.wikipedia.org/wiki/Morphological_pattern)  *is a set of associations and/or operations that build the various forms of a lexeme, possibly by inflection, agglutination, compounding or derivation.*
 
 # Books
 

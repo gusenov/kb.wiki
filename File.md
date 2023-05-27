@@ -26,3 +26,4 @@
 - [File manager](https://en.wikipedia.org/wiki/File_manager)
 - [Comparison of file managers](https://en.wikipedia.org/wiki/Comparison_of_file_managers)
 - [Template:File managers](https://en.wikipedia.org/wiki/Template:File_managers)
+- [Open file format](https://en.wikipedia.org/wiki/Open_file_format)  *can be used and implemented by anyone*

@@ -128,6 +128,8 @@
 
 # Templates
 
+- Wikipedia
+   - [Expression templates](https://en.wikipedia.org/wiki/Expression_templates)  *are a C++ template metaprogramming technique that builds structures representing a computation at compile time, where expressions are evaluated only as needed to produce efficient code for the entire computation.*
 - [Boost.MPL](https://www.boost.org/doc/libs/release/libs/mpl/) *is a general-purpose, high-level C++ template metaprogramming framework of compile-time algorithms, sequences and metafunctions.*
 - [**Шаблоны C++. Справочник разработчика**]() by *Вандевурд, Дэвид, Джосаттис, Николаи М., Грегор, Дуглас.* - 848 страниц
 - [Test primality in C++: based on naive set theory, and it uses the C++ template mechanism](https://cs.brown.edu/~jhughes/trivia/prog.html)

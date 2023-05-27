@@ -1,0 +1,24 @@
+# Wikipedia
+
+- Software
+   - [Molecular design software](https://en.wikipedia.org/wiki/Molecular_design_software)  *notable software for molecular modeling, that provides special support for developing molecular models de novo.*
+   - [Category:Molecular modelling software](https://en.wikipedia.org/wiki/Category:Molecular_modelling_software)
+   - [List of software for Monte Carlo molecular modeling](https://en.wikipedia.org/wiki/List_of_software_for_Monte_Carlo_molecular_modeling)  *computer programs that use Monte Carlo methods for molecular modeling.*
+   - [Category:Monte Carlo molecular modelling software](https://en.wikipedia.org/wiki/Category:Monte_Carlo_molecular_modelling_software)
+   - [Comparison of software for molecular mechanics modeling](https://en.wikipedia.org/wiki/Comparison_of_software_for_molecular_mechanics_modeling)
+   - [Comparison of force-field implementations](https://en.wikipedia.org/wiki/Comparison_of_force-field_implementations)  *notable computer programs implementing molecular mechanics force fields.*
+- [List of molecular graphics systems](https://en.wikipedia.org/wiki/List_of_molecular_graphics_systems)  *notable software systems that are used for visualizing macromolecules*
+- [Molecular graphics](https://en.wikipedia.org/wiki/Molecular_graphics)  *is the discipline and philosophy of studying molecules and their properties through graphical representation.*
+- [Template:Molecular visualization](https://en.wikipedia.org/wiki/Template:Molecular_visualization)
+- [Template:Biomolecular structure](https://en.wikipedia.org/wiki/Template:Biomolecular_structure)
+- [Molecular geometry](https://en.wikipedia.org/wiki/Molecular_geometry)  *is the three-dimensional arrangement of the atoms that constitute a molecule.*
+- [Template:Molecular geometries](https://en.wikipedia.org/wiki/Template:Molecular_geometries)
+- [Molecular engineering](https://en.wikipedia.org/wiki/Molecular_engineering)  *is an emerging field of study concerned with the design and testing of molecular properties, behavior and interactions in order to assemble better materials, systems, and processes for specific functions.*
+- [Molecular mechanics](https://en.wikipedia.org/wiki/Molecular_mechanics)  *uses classical mechanics to model molecular systems.*
+   - [Software packages](https://en.wikipedia.org/wiki/Molecular_mechanics#Software_packages)
+- [Molecular modelling](https://en.wikipedia.org/wiki/Molecular_modelling)  *encompasses all methods, theoretical and computational, used to model or mimic the behaviour of molecules.*
+- [Category:Molecular modelling - Wikipedia](https://en.wikipedia.org/wiki/Category:Molecular_modelling)
+- [Molecular modeling on GPUs](https://en.wikipedia.org/wiki/Molecular_modeling_on_GPUs)  *is the technique of using a graphics processing unit (GPU) for molecular simulations.*
+- [Molecular model](https://en.wikipedia.org/wiki/Molecular_model)  *is a physical model of an atomistic system that represents molecules and their processes.*
+- [Molecular dynamics](https://en.wikipedia.org/wiki/Molecular_dynamics)  *is a computer simulation method for analyzing the physical movements of atoms and molecules.*
+   - [Метод классической молекулярной динамики](https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4_%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B9_%D0%BC%D0%BE%D0%BB%D0%B5%D0%BA%D1%83%D0%BB%D1%8F%D1%80%D0%BD%D0%BE%D0%B9_%D0%B4%D0%B8%D0%BD%D0%B0%D0%BC%D0%B8%D0%BA%D0%B8)  *позволяет с использованием современных ЭВМ рассматривать системы, состоящие из нескольких миллионов атомов на временах порядка нескольких пикосекунд. Применение других подходов (тяжело-атомные, крупно-зернистые (coarse-grained) модели) позволяет увеличить шаг интегрирования и тем самым увеличить доступное для наблюдения время до порядка микросекунд.*

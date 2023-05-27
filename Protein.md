@@ -1,0 +1,21 @@
+# Wikipedia
+
+- [Protein structure prediction](https://en.wikipedia.org/wiki/Protein_structure_prediction)  *is the inference of the three-dimensional structure of a protein from its amino acid sequence—that is, the prediction of its secondary and tertiary structure from primary structure.*
+- [Ribbon diagram](https://en.wikipedia.org/wiki/Ribbon_diagram)  *also known as Richardson diagrams, are 3D schematic representations of protein structure and are one of the most common methods of protein depiction used today.*
+- [Gene prediction](https://en.wikipedia.org/wiki/Gene_prediction)  *or gene finding refers to the process of identifying the regions of genomic DNA that encode genes.*
+- [Pseudogene (database)](https://en.wikipedia.org/wiki/Pseudogene_(database))  *is a database of pseudogenes annotations compiled from various sources.*
+- [Protein structure](https://en.wikipedia.org/wiki/Protein_structure)  *is the three-dimensional arrangement of atoms in an amino acid-chain molecule.*
+- [De novo protein structure prediction](https://en.wikipedia.org/wiki/De_novo_protein_structure_prediction)  *refers to an algorithmic process by which protein tertiary structure is predicted from its amino acid primary sequence.*
+- [Protein–protein interaction prediction](https://en.wikipedia.org/wiki/Protein%E2%80%93protein_interaction_prediction)  *is a field combining bioinformatics and structural biology in an attempt to identify and catalog physical interactions between pairs or groups of proteins.*
+- [Protein function prediction](https://en.wikipedia.org/wiki/Protein_function_prediction)  *methods are techniques that bioinformatics researchers use to assign biological or biochemical roles to proteins.*
+- [List of protein structure prediction software](https://en.wikipedia.org/wiki/List_of_protein_structure_prediction_software)  *tools in protein structure prediction, including homology modeling, protein threading, ab initio methods, secondary structure prediction, and transmembrane helix and signal peptide prediction.*
+- [Template:Protein structural analysis](https://en.wikipedia.org/wiki/Template:Protein_structural_analysis)
+- [Template:Protein methods](https://en.wikipedia.org/wiki/Template:Protein_methods)
+- [Protein fragment library](https://en.wikipedia.org/wiki/Protein_fragment_library)
+- [List of protein secondary structure prediction programs](https://en.wikipedia.org/wiki/List_of_protein_secondary_structure_prediction_programs)
+- [Homology modeling](https://en.wikipedia.org/wiki/Homology_modeling)  *also known as comparative modeling of protein, refers to constructing an atomic-resolution model of the "target" protein from its amino acid sequence and an experimental three-dimensional structure of a related homologous protein (the "template").*
+- [Structure atlas of human genome (SAHG)](https://en.wikipedia.org/wiki/Structure_atlas_of_human_genome)  *is a database of protein-structure-prediction.*
+- [Protein design](https://en.wikipedia.org/wiki/Protein_design)  *is the rational design of new protein molecules to design novel activity, behavior, or purpose, and to advance basic understanding of protein function.*
+- [Non-coding RNA](https://en.wikipedia.org/wiki/Non-coding_RNA)  *is a functional RNA molecule that is not translated into a protein.*
+- [Sequence alignment](https://en.wikipedia.org/wiki/Sequence_alignment)  *is a way of arranging the sequences of DNA, RNA, or protein to identify regions of similarity that may be a consequence of functional, structural, or evolutionary relationships between the sequences.*
+- [Multiple sequence alignment (MSA)](https://en.wikipedia.org/wiki/Multiple_sequence_alignment)  *may refer to the process or the result of sequence alignment of three or more biological sequences, generally protein, DNA, or RNA.*

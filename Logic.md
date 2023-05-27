@@ -9,6 +9,7 @@
 - [Linear temporal logic](https://en.wikipedia.org/wiki/Linear_temporal_logic) *is a modal temporal logic with modalities referring to time.*
 - [Kripke semantics](https://en.wikipedia.org/wiki/Kripke_semantics) *is a formal semantics for non-classical logic systems*
 - [First-order logic](https://en.wikipedia.org/wiki/First-order_logic) *uses quantified variables over non-logical objects, and allows the use of sentences that contain variables, so that rather than propositions such as "Socrates is a man", one can have expressions in the form "there exists x such that x is Socrates and x is a man", where "there exists" is a quantifier, while x is a variable.*
+- [Superposition calculus](https://en.wikipedia.org/wiki/Superposition_calculus)  *is a calculus for reasoning in equational first-order logic.*
 - [Hoare logic](https://en.wikipedia.org/wiki/Hoare_logic) *is a formal system with a set of logical rules for reasoning rigorously about the correctness of computer programs.*
    - [Hoare triple](https://en.wikipedia.org/wiki/Hoare_logic#Hoare_triple) *describes how the execution of a piece of code changes the state of the computation*
 - [Категория:Логические ошибки](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%9B%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5_%D0%BE%D1%88%D0%B8%D0%B1%D0%BA%D0%B8)
@@ -25,3 +26,5 @@
 - [Binary decision diagram (BDD) or branching program](https://en.wikipedia.org/wiki/Binary_decision_diagram) *is a data structure that is used to represent a Boolean function. On a more abstract level, BDDs can be considered as a compressed representation of sets or relations. Unlike other compressed representations, operations are performed directly on the compressed representation, i.e. without decompression.*
    - Similar data structures include [negation normal form (NNF)](https://en.wikipedia.org/wiki/Negation_normal_form), [Zhegalkin polynomials](https://en.wikipedia.org/wiki/Zhegalkin_polynomial), and [propositional directed acyclic graphs (PDAG)](https://en.wikipedia.org/wiki/Propositional_directed_acyclic_graph).
    - *In popular usage, the term BDD almost always refers to Reduced Ordered Binary Decision Diagram (ROBDD in the literature, used when the ordering and reduction aspects need to be emphasized). The advantage of an ROBDD is that it is canonical (unique) for a particular function and variable order. This property makes it useful in functional equivalence checking and other operations like functional technology mapping.*
+- [Metalogic](https://en.wikipedia.org/wiki/Metalogic)  *is the study of the metatheory of logic.*
+- [Template:Metalogic](https://en.wikipedia.org/wiki/Template:Metalogic)

@@ -11,6 +11,8 @@
 
 - [Category:Virtual assistants](https://en.wikipedia.org/wiki/Category:Virtual_assistants)
 - [Generative Pre-trained Transformer 3 (GPT-3)](https://en.wikipedia.org/wiki/GPT-3)
+- [Computational lexicology](https://en.wikipedia.org/wiki/Computational_lexicology)  *is a branch of computational linguistics, which is concerned with the use of computers in the study of lexicon.*
+- [Lexical Markup Framework](https://en.wikipedia.org/wiki/Lexical_Markup_Framework)  *standard for natural language processing (NLP) and machine-readable dictionary (MRD) lexicons.*
 
 # Books
 

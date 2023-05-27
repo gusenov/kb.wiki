@@ -5,6 +5,7 @@
 - [Strategic planning](https://en.wikipedia.org/wiki/Strategic_planning)  *is an organization's process of defining its strategy or direction, and making decisions on allocating its resources to attain strategic goals.*
 - [Template:Strategic planning tools](https://en.wikipedia.org/wiki/Template:Strategic_planning_tools)
 - [Template:Group creativity techniques](https://en.wikipedia.org/wiki/Template:Group_creativity_techniques)
+- [Design structure matrix (DSM)](https://en.wikipedia.org/wiki/Design_structure_matrix)  *is a simple, compact and visual representation of a system or project in the form of a square matrix.*
 
 # Books
 

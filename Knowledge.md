@@ -10,6 +10,9 @@
 
 # Wikipedia
 
+- [Wikipedia:Database download](https://en.wikipedia.org/wiki/Wikipedia:Database_download)
+- [Kiwix](https://en.wikipedia.org/wiki/Kiwix)  *is a free and open-source offline web browser*
+- [ZIM (file format)](https://en.wikipedia.org/wiki/ZIM_(file_format))  *stores wiki content for offline usage.*
 - Software
    - [Comparison of note-taking software](https://en.wikipedia.org/wiki/Comparison_of_note-taking_software)
    - [List of concept- and mind-mapping software](https://en.wikipedia.org/wiki/List_of_concept-_and_mind-mapping_software#Free_and_open-source)
@@ -64,6 +67,8 @@
 - [Template:Computable knowledge](https://en.wikipedia.org/wiki/Template:Computable_knowledge)
 - [Comparison of documentation generators](https://en.wikipedia.org/wiki/Comparison_of_documentation_generators)
 - [Living document](https://en.wikipedia.org/wiki/Living_document)
+- [Tag (metadata)](https://en.wikipedia.org/wiki/Tag_(metadata))  *is a keyword or term assigned to a piece of information (such as an Internet bookmark, multimedia, database record, or computer file).*
+   - [Knowledge tags](https://en.wikipedia.org/wiki/Tag_(metadata)#Knowledge_tags)
 
 # Wiktionary
 

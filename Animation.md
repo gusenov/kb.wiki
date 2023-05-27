@@ -22,6 +22,8 @@
 - [Twelve basic principles of animation](https://en.wikipedia.org/wiki/Twelve_basic_principles_of_animation)
 - [Ragdoll physics](https://en.wikipedia.org/wiki/Ragdoll_physics)  *is a type of procedural animation used by physics engines, which is often used as a replacement for traditional static death animations in video games and animated films.*
 - [Live2D](https://en.wikipedia.org/wiki/Live2D)  *can be used to generate real-time 2D animations, usually anime-style characters, using layered, continuous parts based on an illustration, without the need of frame-by-frame animation or a 3D model.*
+- [Procedural animation](https://en.wikipedia.org/wiki/Procedural_animation)  *is a type of computer animation, used to automatically generate animation in real-time to allow for a more diverse series of actions than could otherwise be created using predefined animations.*
+   - [Процедурная анимация](https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%86%D0%B5%D0%B4%D1%83%D1%80%D0%BD%D0%B0%D1%8F_%D0%B0%D0%BD%D0%B8%D0%BC%D0%B0%D1%86%D0%B8%D1%8F)  *вид компьютерной анимации, который автоматически генерирует анимацию в режиме реального времени согласно установленным правилам, законам и ограничениям.*
 
 # Stack Exchange
 

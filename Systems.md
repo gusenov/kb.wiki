@@ -47,7 +47,17 @@
    - [Знаковая система (семиотика)](https://ru.wikipedia.org/wiki/%D0%97%D0%BD%D0%B0%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0_(%D1%81%D0%B5%D0%BC%D0%B8%D0%BE%D1%82%D0%B8%D0%BA%D0%B0))
       - *Другим примером знаковой системы является [метаязык](https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%82%D0%B0%D1%8F%D0%B7%D1%8B%D0%BA) — язык для описания языков.*
       - *В математике знаковой системе соответствует понятие [математической структуры](https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0).*
-
+- [Category:Systems engineering](https://en.wikipedia.org/wiki/Category:Systems_engineering)
+- [Category:Systems theory](https://en.wikipedia.org/wiki/Category:Systems_theory)
+- [Behavioral systems analysis](https://en.wikipedia.org/wiki/Behavioral_systems_analysis)
+- [Open system (systems theory)](https://en.wikipedia.org/wiki/Open_system_(systems_theory))
+- [Data-driven control system](https://en.wikipedia.org/wiki/Data-driven_control_system)
+- [System identification](https://en.wikipedia.org/wiki/System_identification)
+- [Template:Systems science](https://en.wikipedia.org/wiki/Template:Systems_science)
+- [Template:Systems engineering](https://en.wikipedia.org/wiki/Template:Systems_engineering)
+- [System dynamics (SD)](https://en.wikipedia.org/wiki/System_dynamics)  *is an approach to understanding the nonlinear behaviour of complex systems over time using stocks, flows, internal feedback loops, table functions and time delays.*
+- [Linear system](https://en.wikipedia.org/wiki/Linear_system)  *is a mathematical model of a system based on the use of a linear operator.*
+- [Nonlinear system](https://en.wikipedia.org/wiki/Nonlinear_system)  *is a system in which the change of the output is not proportional to the change of the input.*
 
 # Interview
 

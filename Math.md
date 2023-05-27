@@ -21,6 +21,9 @@
 
 # Wikipedia
 
+- [Template:Areas of mathematics](https://en.wikipedia.org/wiki/Template:Areas_of_mathematics)
+- [Metamathematics](https://en.wikipedia.org/wiki/Metamathematics)  *is the study of mathematics itself using mathematical methods.*
+- [Foundations of mathematics](https://en.wikipedia.org/wiki/Foundations_of_mathematics)  *is the study of the philosophical and logical and/or algorithmic basis of mathematics, or, in a broader sense, the mathematical investigation of what underlies the philosophical theories concerning the nature of mathematics.*
 - [Infinite divisibility](https://en.wikipedia.org/wiki/Infinite_divisibility)
 - [Arity](https://en.wikipedia.org/wiki/Arity)
 - [List of unsolved problems in mathematics](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics)
@@ -152,7 +155,8 @@
 # Queueing theory
 
 - Wikipedia
-   - [Теория массового обслуживания](https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F_%D0%BC%D0%B0%D1%81%D1%81%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE_%D0%BE%D0%B1%D1%81%D0%BB%D1%83%D0%B6%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F)
+   - [Queueing theory](https://en.wikipedia.org/wiki/Queueing_theory)  *is the mathematical study of waiting lines, or queues.*
+      - [Теория массового обслуживания (теория очередей)](https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F_%D0%BC%D0%B0%D1%81%D1%81%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE_%D0%BE%D0%B1%D1%81%D0%BB%D1%83%D0%B6%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F)  *раздел теории вероятностей, целью исследований которого является рациональный выбор структуры системы обслуживания и процесса обслуживания на основе изучения потоков требований на обслуживание, поступающих в систему и выходящих из неё, длительности ожидания и длины очередей. В теории массового обслуживания используются методы теории вероятностей и математической статистики.*
    - [Категория:Теория массового обслуживания](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F_%D0%BC%D0%B0%D1%81%D1%81%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE_%D0%BE%D0%B1%D1%81%D0%BB%D1%83%D0%B6%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F)
 - [twirpx.com / Академическая и специальная литература / Математика / Теория вероятностей и математическая статистика / Теория вероятностей / Теория массового обслуживания (теория очередей)](https://www.twirpx.com/files/science/mathematics/tvms/probability_theory/queuing_theory/)
 

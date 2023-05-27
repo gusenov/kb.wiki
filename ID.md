@@ -5,6 +5,14 @@
 - [Handle (computing)](https://en.wikipedia.org/wiki/Handle_(computing))
 - [Handle System](https://en.wikipedia.org/wiki/Handle_System)
 - [Identity correlation](https://en.wikipedia.org/wiki/Identity_correlation)
+- [Category:Unique identifiers](https://en.wikipedia.org/wiki/Category:Unique_identifiers)  *represent various schemes used to uniquely reference people, companies, and other things across domains, systems and organizations.*
+- [Unique identifier](https://en.wikipedia.org/wiki/Unique_identifier)  *is an identifier that is guaranteed to be unique among all identifiers used for those objects and for a specific purpose.*
+- [Universally unique identifier](https://en.wikipedia.org/wiki/Universally_unique_identifier)  *is a 128-bit label used for information in computer systems.*
+- [Snowflake ID](https://en.wikipedia.org/wiki/Snowflake_ID)  *are a form of unique identifier used in distributed computing.*
+- [Object identifier (OID)](https://en.wikipedia.org/wiki/Object_identifier)  *for naming any object, concept, or "thing" with a globally unambiguous persistent name.*
+- [Digital object identifier (DOI)](https://en.wikipedia.org/wiki/Digital_object_identifier)  *is a persistent identifier or handle used to uniquely identify various objects*
+- [Uniform Resource Identifier (URI)](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier)  *is a unique sequence of characters that identifies a logical or physical resource used by web technologies.*
+- [Uniform Resource Name (URN)](https://en.wikipedia.org/wiki/Uniform_Resource_Name)  *is a Uniform Resource Identifier (URI) that uses the urn scheme.*
 
 # Correlation ID (Transit ID)
 

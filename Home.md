@@ -30,7 +30,7 @@
       - [[Swift|Swift]] (преемник Objective-C)
    - [[Ruby|Ruby]]
    - [[PHP|PHP]]
-   - SQL
+   - [[SQL|SQL]]
       - PL/SQL
       - Transact-SQL
    - [[Bourne shell|bash]]

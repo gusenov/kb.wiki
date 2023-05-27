@@ -43,6 +43,7 @@
 - [Visual computing](https://en.wikipedia.org/wiki/Visual_computing) is a generic term for all computer science disciplines dealing with images and 3D models, such as computer graphics, image processing, visualization, computer vision, virtual and augmented reality and video processing.
 - [Screen space ambient occlusion](https://en.wikipedia.org/wiki/Screen_space_ambient_occlusion)
 - [Deferred shading](https://en.wikipedia.org/wiki/Deferred_shading)
+- [OpenGL Shading Language](https://en.wikipedia.org/wiki/OpenGL_Shading_Language)
 - [OpenGL Mathematics](https://ru.wikipedia.org/wiki/OpenGL_Mathematics)
 - [Двоичное разбиение пространства](https://ru.wikipedia.org/wiki/%D0%94%D0%B2%D0%BE%D0%B8%D1%87%D0%BD%D0%BE%D0%B5_%D1%80%D0%B0%D0%B7%D0%B1%D0%B8%D0%B5%D0%BD%D0%B8%D0%B5_%D0%BF%D1%80%D0%BE%D1%81%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%82%D0%B2%D0%B0)  *метод рекурсивного разбиения евклидова пространства в выпуклые множества и гиперплоскости. В результате объекты получают представление в виде структуры данных, называемой BSP-деревом.*
 - [GLScene](https://en.wikipedia.org/wiki/GLScene)  *is a free OpenGL-based library for Delphi, C++ and Free Pascal.*
@@ -56,6 +57,8 @@
 - [Path tracing](https://en.wikipedia.org/wiki/Path_tracing)
 - [Space partitioning](https://en.wikipedia.org/wiki/Space_partitioning)  *is the process of dividing a space (usually a Euclidean space) into two or more disjoint subsets.*
 - [Binary space partitioning](https://en.wikipedia.org/wiki/Binary_space_partitioning)  *is a method for space partitioning which recursively subdivides a Euclidean space into two convex sets by using hyperplanes as partitions.*
+- [Cel shading (toon shading)](https://en.wikipedia.org/wiki/Cel_shading)  *is a type of non-photorealistic rendering designed to make 3-D computer graphics appear to be flat by using less shading color instead of a shade gradient or tints and shades.*
+- [Shader](https://en.wikipedia.org/wiki/Shader)  *is a computer program that calculates the appropriate levels of light, darkness, and color during the rendering of a 3D scene—a process known as shading.*
 
 # Scene
 

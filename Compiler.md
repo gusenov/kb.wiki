@@ -61,6 +61,7 @@
    - [Расширенная форма Бэкуса — Наура](https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D1%84%D0%BE%D1%80%D0%BC%D0%B0_%D0%91%D1%8D%D0%BA%D1%83%D1%81%D0%B0_%E2%80%94_%D0%9D%D0%B0%D1%83%D1%80%D0%B0)
 - [Категория:Синтаксический анализ](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%A1%D0%B8%D0%BD%D1%82%D0%B0%D0%BA%D1%81%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7)
 - [Static single-assignment form (SSA form)](https://en.wikipedia.org/wiki/Static_single-assignment_form)  *is a property of an intermediate representation (IR) that requires each variable to be assigned exactly once and defined before it is used.*
+- [Tombstone diagram](https://en.wikipedia.org/wiki/Tombstone_diagram)  *consist of a set of “puzzle pieces” representing compilers and other related language processing programs.*
 
 # Python
 

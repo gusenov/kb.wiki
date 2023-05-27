@@ -3,6 +3,10 @@
    - [Learn](https://hash.ai/docs/simulation)
    - [GitHub](https://github.com/hashintel/hash)
 
+# Wikipedia
+
+- [Military simulation](https://en.wikipedia.org/wiki/Military_simulation)  *are simulations in which theories of warfare can be tested and refined without the need for actual hostilities.*
+
 # Books
 
 - **[Simulation with Python. Develop Simulation and Modeling in Natural Sciences, Engineering, and Social Sciences](https://link.springer.com/book/10.1007/978-1-4842-8185-7)** by *Rongpeng Li, Aiichiro Nakano* - 166 pages

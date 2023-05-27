@@ -14,8 +14,15 @@
 - [List of tools for static code analysis](https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis)
 - [Klocwork](https://en.wikipedia.org/wiki/Klocwork) *is used to identify security, safety and reliability issues in C, C++, C#, Java, JavaScript and Python code.*
 - [Coverity](https://en.wikipedia.org/wiki/Coverity) *is a static code analysis tool for C, C++, C#, Java, JavaScript, PHP, Python, .NET, ASP.NET, Objective-C, Go, JSP, Ruby, Swift, Fortran, Scala, VB.NET, iOS, and Typescript.*
+- [Dynamic program analysis](https://en.wikipedia.org/wiki/Dynamic_program_analysis)  *is the analysis of computer software that is performed by executing programs on a real or virtual processor.*
+- [DynamoRIO](https://en.wikipedia.org/wiki/DynamoRIO)  *is a BSD licensed dynamic binary instrumentation framework for the development of dynamic program analysis tools.*
+- [Pin (computer program)](https://en.wikipedia.org/wiki/Pin_(computer_program))  *is a platform for creating analysis tools.*
 - [Indentation style](https://en.wikipedia.org/wiki/Indentation_style)
 - [Hungarian notation](https://en.wikipedia.org/wiki/Hungarian_notation)
+- [Category:Code comprehension tools](https://en.wikipedia.org/wiki/Category:Code_comprehension_tools)
+- [Category:Code navigation tools](https://en.wikipedia.org/wiki/Category:Code_navigation_tools)
+- [Category:Code search engines](https://en.wikipedia.org/wiki/Category:Code_search_engines)
+- [LXR Cross Referencer (LXR)](https://en.wikipedia.org/wiki/LXR_Cross_Referencer)  *is a general-purpose source code indexer and cross-referencer for code comprehension that provides web-based browsing of source code, with links to the definition and usage of any identifier.*
 
 # Static code analysis
 

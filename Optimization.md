@@ -15,6 +15,14 @@
 - [Locality of reference (principle of locality)](https://en.wikipedia.org/wiki/Locality_of_reference)  *is the tendency of a processor to access the same set of memory locations repetitively over a short period of time.*
    - *Locality is a type of predictable behavior that occurs in computer systems. Systems that exhibit strong locality of reference are great candidates for performance optimization through the use of techniques such as the [caching](https://en.wikipedia.org/wiki/CPU_cache), [prefetching](https://en.wikipedia.org/wiki/Prefetch_instruction) for memory and advanced [branch predictors](https://en.wikipedia.org/wiki/Branch_predictor) at the [pipelining](https://en.wikipedia.org/wiki/Pipeline_(computing)) stage of a processor core.*
 - [Распараллеливание программ](https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D1%81%D0%BF%D0%B0%D1%80%D0%B0%D0%BB%D0%BB%D0%B5%D0%BB%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC)
+- [Instrumentation (computer programming)](https://en.wikipedia.org/wiki/Instrumentation_(computer_programming))  *refers to the measure of a product's performance, in order to diagnose errors and to write trace information.*
+- [DynInst](https://ru.wikipedia.org/wiki/DynInst)  *может быть весьма полезной при разработке инструментов измерения производительности, отладчиков и симуляторов.*
+- [Performance measurement](https://en.wikipedia.org/wiki/Performance_measurement)
+- [Performance management](https://en.wikipedia.org/wiki/Performance_management)
+- [Program optimization - Wikipedia](https://en.wikipedia.org/wiki/Program_optimization)
+- [Optimizing compiler](https://en.wikipedia.org/wiki/Optimizing_compiler)
+   - [Types of optimization](https://en.wikipedia.org/wiki/Optimizing_compiler#Types_of_optimization)
+- [Template:Compiler optimizations - Wikipedia](https://en.wikipedia.org/wiki/Template:Compiler_optimizations)
 
 # Mechanical Sympathy
 

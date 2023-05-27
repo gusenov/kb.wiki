@@ -31,6 +31,8 @@
 - [Box2D](https://en.wikipedia.org/wiki/Box2D)  *is a free open source 2-dimensional physics simulator engine written in C++*
 - [Degrees of freedom (physics and chemistry)](https://en.wikipedia.org/wiki/Degrees_of_freedom_(physics_and_chemistry))  *is an independent physical parameter in the formal description of the state of a physical system.*
 - [Configuration space (physics)](https://en.wikipedia.org/wiki/Configuration_space_(physics))  *In classical mechanics, the parameters that define the configuration of a system are called generalized coordinates, and the space defined by these coordinates is called the configuration space of the physical system.*
+- [Superposition principle](https://en.wikipedia.org/wiki/Superposition_principle)
+   - [Принцип суперпозиции](https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B8%D0%BD%D1%86%D0%B8%D0%BF_%D1%81%D1%83%D0%BF%D0%B5%D1%80%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D0%B8%D0%B8)  *принцип в физике и математике, описывающий наложение процессов (например, волн) и, как следствие, возникновение конструктивной и деструктивной интерференции.*
 
 # Mathematical physics
 

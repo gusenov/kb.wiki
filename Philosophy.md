@@ -2,6 +2,8 @@
 
 - [List of unsolved problems in philosophy](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_philosophy)
    - [Вечные вопросы философии](https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D1%87%D0%BD%D1%8B%D0%B5_%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B_%D1%84%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84%D0%B8%D0%B8)
+- [If a tree falls in a forest](https://en.wikipedia.org/wiki/If_a_tree_falls_in_a_forest)
+   - [Звук падающего дерева в лесу](https://ru.wikipedia.org/wiki/%D0%97%D0%B2%D1%83%D0%BA_%D0%BF%D0%B0%D0%B4%D0%B0%D1%8E%D1%89%D0%B5%D0%B3%D0%BE_%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D0%B0_%D0%B2_%D0%BB%D0%B5%D1%81%D1%83)
 - [Шаблон:Философия сознания](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%A4%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84%D0%B8%D1%8F_%D1%81%D0%BE%D0%B7%D0%BD%D0%B0%D0%BD%D0%B8%D1%8F)
 - [Золотая ветвь](https://ru.wikipedia.org/wiki/%D0%97%D0%BE%D0%BB%D0%BE%D1%82%D0%B0%D1%8F_%D0%B2%D0%B5%D1%82%D0%B2%D1%8C)
    - «Фрейзер, разделяя идеи классического эволюционизма и предполагая, что человеческая культура в своём развитии везде проходит одинаковые ступени, разработал трехступенчатую теорию развития культуры: **магия — религия — наука»**.

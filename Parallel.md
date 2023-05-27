@@ -23,3 +23,7 @@
 - [Vectorization](https://en.wikipedia.org/wiki/Vectorization)
 - [Array programming](https://en.wikipedia.org/wiki/Array_programming)  *a style of computer programming where operations are applied to whole arrays instead of individual elements*
 - [Instruction-level parallelism (ILP)](https://en.wikipedia.org/wiki/Instruction-level_parallelism)  *is the parallel or simultaneous execution of a sequence of instructions in a computer program.*
+- [Category:SIMD computing](https://en.wikipedia.org/wiki/Category:SIMD_computing)
+- [Readers–writer lock](https://en.wikipedia.org/wiki/Readers%E2%80%93writer_lock)  *is a synchronization primitive that solves one of the readers–writers problems.*
+- [Readers–writers problem](https://en.wikipedia.org/wiki/Readers%E2%80%93writers_problem)  *are examples of a common computing problem in concurrency.*
+- [Template:Concurrent computing](https://en.wikipedia.org/wiki/Template:Concurrent_computing)

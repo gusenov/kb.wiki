@@ -13,6 +13,7 @@
 - [Prompt engineering](https://en.wikipedia.org/wiki/Prompt_engineering)
 - [GPT-4](https://en.wikipedia.org/wiki/GPT-4)
 - [Artificial intelligence systems integration](https://en.wikipedia.org/wiki/Artificial_intelligence_systems_integration)
+- [Artificial general intelligence (AGI)](https://en.wikipedia.org/wiki/Artificial_general_intelligence)  *can learn to accomplish any intellectual task that human beings or other animals can perform.*
 
 # AI pair programming tool
 

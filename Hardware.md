@@ -62,6 +62,12 @@
 - [Hardware description language](https://en.wikipedia.org/wiki/Hardware_description_language)
 - [Category:Memory management](https://en.wikipedia.org/wiki/Category:Memory_management)
 - [Template:IBM midrange computers](https://en.wikipedia.org/wiki/Template:IBM_midrange_computers)
+- [Category:x86 instructions](https://en.wikipedia.org/wiki/Category:X86_instructions)
+- [Advanced Vector Extensions (AVX)](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions)  *are extensions to the x86 instruction set architecture for microprocessors from Intel and Advanced Micro Devices (AMD).*
+- [Template:Intel technology](https://en.wikipedia.org/wiki/Template:Intel_technology)
+- [Template:AMD technology](https://en.wikipedia.org/wiki/Template:AMD_technology)
+- [Category:AMD technologies](https://en.wikipedia.org/wiki/Category:AMD_technologies)
+- [ARM (архитектура)](https://ru.wikipedia.org/wiki/ARM_(%D0%B0%D1%80%D1%85%D0%B8%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D0%B0))
 
 # Hardware description language
 

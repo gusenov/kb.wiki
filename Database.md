@@ -18,8 +18,13 @@
 - [List of column-oriented DBMSes](https://en.wikipedia.org/wiki/List_of_column-oriented_DBMSes)
    - *DuckDB (C++) - an embeddable, in-process, column-oriented SQL OLAP RDBMS*
 - [Redis (Remote Dictionary Server)](https://en.wikipedia.org/wiki/Redis) is an in-memory data structure store, used as a distributed, in-memory key–value database, cache and message broker, with optional durability.
-- [Database normalization](https://en.wikipedia.org/wiki/Database_normalization)
+- [Database normalization](https://en.wikipedia.org/wiki/Database_normalization)  *is the process of structuring a relational database in accordance with a series of so-called normal forms in order to reduce data redundancy and improve data integrity.*
    - [Нормальная форма](https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D1%80%D0%BC%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%84%D0%BE%D1%80%D0%BC%D0%B0)
+- [Domain-key normal form (DKNF)](https://en.wikipedia.org/wiki/Domain-key_normal_form)  *is a normal form used in database normalization which requires that the database contains no constraints other than domain constraints and key constraints.*
+- [Denormalization](https://en.wikipedia.org/wiki/Denormalization)  *is the process of trying to improve the read performance of a database, at the expense of losing some write performance, by adding redundant copies of data or by grouping data.*
+- [Database refactoring](https://en.wikipedia.org/wiki/Database_refactoring)  *is a simple change to a database schema that improves its design while retaining both its behavioral and informational semantics.*
+- [Database design](https://en.wikipedia.org/wiki/Database_design)  *is the organization of data according to a database model.*
+- [Lossless join decomposition](https://en.wikipedia.org/wiki/Lossless_join_decomposition)
 
 # IMDB (in-memory database)
 
