@@ -28,6 +28,11 @@
 - [British Pharmacopoeia](https://en.wikipedia.org/wiki/British_Pharmacopoeia)  *It is an annually published collection of quality standards for medicinal substances in the UK, which is used by individuals and organisations involved in pharmaceutical research, development, manufacture and testing.*
 - [Template:Pharmaceutical and biotechnology industry in the United Kingdom](https://en.wikipedia.org/wiki/Template:Pharmaceutical_and_biotechnology_industry_in_the_United_Kingdom)
 - [Drug design](https://en.wikipedia.org/wiki/Drug_design)  *often referred to as rational drug design or simply rational design, is the inventive process of finding new medications based on the knowledge of a biological target.*
+- [Biomedicine](https://en.wikipedia.org/wiki/Biomedicine)  *is a branch of medical science that applies biological and physiological principles to clinical practice.*
+   - [Биомедицина](https://ru.wikipedia.org/wiki/%D0%91%D0%B8%D0%BE%D0%BC%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D0%B0)
+- [Category:Tumor markers](https://en.wikipedia.org/wiki/Category:Tumor_markers)  *Biomarkers found in blood, urine, or body tissues that can be introduced or elevated by the presence of one or more types of cancer.*
+   - [Категория:Опухолевые маркеры](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%9E%D0%BF%D1%83%D1%85%D0%BE%D0%BB%D0%B5%D0%B2%D1%8B%D0%B5_%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%80%D1%8B)
+- [Template:Tumor markers](https://en.wikipedia.org/wiki/Template:Tumor_markers)
 
 # Herbs
 

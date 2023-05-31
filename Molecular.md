@@ -22,3 +22,6 @@
 - [Molecular model](https://en.wikipedia.org/wiki/Molecular_model)  *is a physical model of an atomistic system that represents molecules and their processes.*
 - [Molecular dynamics](https://en.wikipedia.org/wiki/Molecular_dynamics)  *is a computer simulation method for analyzing the physical movements of atoms and molecules.*
    - [Метод классической молекулярной динамики](https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4_%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B9_%D0%BC%D0%BE%D0%BB%D0%B5%D0%BA%D1%83%D0%BB%D1%8F%D1%80%D0%BD%D0%BE%D0%B9_%D0%B4%D0%B8%D0%BD%D0%B0%D0%BC%D0%B8%D0%BA%D0%B8)  *позволяет с использованием современных ЭВМ рассматривать системы, состоящие из нескольких миллионов атомов на временах порядка нескольких пикосекунд. Применение других подходов (тяжело-атомные, крупно-зернистые (coarse-grained) модели) позволяет увеличить шаг интегрирования и тем самым увеличить доступное для наблюдения время до порядка микросекунд.*
+- [Category:Biomolecules by type of organism](https://en.wikipedia.org/wiki/Category:Biomolecules_by_type_of_organism)
+- [Category:Biomolecules](https://en.wikipedia.org/wiki/Category:Biomolecules)
+   - [Категория:Биомолекулы](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%91%D0%B8%D0%BE%D0%BC%D0%BE%D0%BB%D0%B5%D0%BA%D1%83%D0%BB%D1%8B)

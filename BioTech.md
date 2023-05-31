@@ -28,6 +28,10 @@
 - [Systems biology](https://en.wikipedia.org/wiki/Systems_biology)  *is the computational and mathematical analysis and modeling of complex biological systems.*
 - [Microscopy](https://en.wikipedia.org/wiki/Microscopy)  *is the technical field of using microscopes to view objects and areas of objects that cannot be seen with the naked eye (objects that are not within the resolution range of the normal eye).*
 - [List of microscopy visualization systems](https://en.wikipedia.org/wiki/List_of_microscopy_visualization_systems)
+- [Computational biology](https://en.wikipedia.org/wiki/Computational_biology)
+   - [Вычислительная биология](https://ru.wikipedia.org/wiki/%D0%92%D1%8B%D1%87%D0%B8%D1%81%D0%BB%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%B1%D0%B8%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F)  *междисциплинарный подход, использующий достижения информатики (и вычислительной техники), прикладной математики и статистики для решения проблем, поставляемых биологией.*
+- [Category:Human biology](https://en.wikipedia.org/wiki/Category:Human_biology)
+   - [Категория:Биология человека](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%91%D0%B8%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F_%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA%D0%B0)
 
 # Q&A
 
