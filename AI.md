@@ -1,4 +1,29 @@
 - [Jina AI: MLOps for Multimodal AI, Neural Search, Generative AI, Creative AI](https://jina.ai/)
+- [Google DeepMind](https://www.deepmind.com/)  *AI could be one of humanity’s most useful inventions*
+   - [Blog](https://www.deepmind.com/blog)
+      - [Optimising computer systems with more generalised AI tools](https://www.deepmind.com/blog/optimising-computer-systems-with-more-generalised-ai-tools)
+         - [Игровой ИИ DeepMind внезапно преуспел в оптимизации фундаментальных алгоритмов](https://3dnews.ru/1088120/igrovoy-ii-deepmind-vnezapno-preuspel-v-optimizatsii-infrastrukturi-i-koda)
+            - модели, первоначально обученные на играх, решили использовать для других задач, к которым они продемонстрировали неожиданные способности
+            - первоначально предназначенные для побед в играх ИИ-модели сумели изучить, казалось бы, чуждые для себя области и предложить для них способы оптимизировать рабочие задачи, проявив при этом определённую гибкость
+   - Модели ИИ серии DeepMind Alpha
+      - AlphaGo
+         - обучали на играх, в которые играли люди
+         - впервые обыграла чемпиона мира по го
+      - AlphaGo Zero
+         - обучалась, играя сама с собой
+      - AlphaZero
+         - таким же способом освоила шахматы и японскую игру сёги
+         - разработала новые, более эффективные способы умножения некоторых математических матриц
+         - разработала новые способы прогнозирования этой нагрузки и управления ею
+      - MuZero
+         - обучилась этим и другим играм, даже не зная их правил, которые, к слову, ограничивают игрока в способах решения задачи
+         - удалось снизить битрейт видео (YouTube), и предложить новые споособы группировки кадров
+      - AlphaDev
+         - помогла улучшить алгоритмы сортировки по сравнению со стандартными в используемой Google библиотеке
+         - оптимизировала функцию хеширования для небольших диапазонов байтов (от 9 до 16)
+   - Wikipedia
+      - [DeepMind](https://en.wikipedia.org/wiki/DeepMind)
+         - [AlphaCode](https://en.wikipedia.org/wiki/DeepMind#AlphaCode) *AI-powered coding engine that creates computer programs*
 
 # Wikipedia
 
@@ -6,8 +31,6 @@
    - [Категория:Применение искусственного интеллекта](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE_%D0%B8%D0%BD%D1%82%D0%B5%D0%BB%D0%BB%D0%B5%D0%BA%D1%82%D0%B0)
 - [Computational intelligence](https://en.wikipedia.org/wiki/Computational_intelligence)
    - [Вычислительный интеллект](https://ru.wikipedia.org/wiki/%D0%92%D1%8B%D1%87%D0%B8%D1%81%D0%BB%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%B8%D0%BD%D1%82%D0%B5%D0%BB%D0%BB%D0%B5%D0%BA%D1%82)
-- [DeepMind](https://en.wikipedia.org/wiki/DeepMind)
-   - [AlphaCode](https://en.wikipedia.org/wiki/DeepMind#AlphaCode) *AI-powered coding engine that creates computer programs*
 - [LaMDA (Language Model for Dialogue Applications)](https://en.wikipedia.org/wiki/LaMDA)  *is a family of conversational neural language models developed by Google.*
 - [AI winter](https://en.wikipedia.org/wiki/AI_winter)  *is a period of reduced funding and interest in artificial intelligence research.*
 - [Prompt engineering](https://en.wikipedia.org/wiki/Prompt_engineering)

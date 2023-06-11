@@ -10,6 +10,7 @@
    - [Twitter / @eigensteve](https://twitter.com/eigensteve)
    - [YouTube](https://www.youtube.com/c/eigensteve)
 - [EnjoyMathematics](https://www.enjoymathematics.com/)
+- [Discovering novel algorithms with AlphaTensor](https://www.deepmind.com/blog/discovering-novel-algorithms-with-alphatensor)  *AlphaZero разработала новые, более эффективные способы умножения некоторых математических матриц*
 
 # for Programmers
 

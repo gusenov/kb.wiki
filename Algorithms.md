@@ -9,6 +9,7 @@
 - [algoanim.ide.sk](http://algoanim.ide.sk/)  *Algorithm Animations and Visualizations*
 - [algorithm-visualizer.org](https://algorithm-visualizer.org/)
 - [toptal.com / Sorting Algorithms Animations](https://www.toptal.com/developers/sorting-algorithms)
+- [AlphaDev discovers faster sorting algorithms](https://www.deepmind.com/blog/alphadev-discovers-faster-sorting-algorithms)  *родственная AlphaZero модель AlphaDev помогла улучшить алгоритмы сортировки по сравнению со стандартными в используемой Google библиотеке*
 
 # Wikipedia
 

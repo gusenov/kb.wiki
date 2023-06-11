@@ -15,6 +15,7 @@
 - [List of cluster management software](https://en.wikipedia.org/wiki/List_of_cluster_management_software)
 - [Comparison of cluster software](https://en.wikipedia.org/wiki/Comparison_of_cluster_software)
 - [Borg (cluster manager)](https://en.wikipedia.org/wiki/Borg_(cluster_manager))
+   - *В принадлежащих Google центрах обработки данных (ЦОД) работает система Borg, ответственная за распределение задач — она анализирует запросы и мгновенно распределяет необходимые ресурсы. В своей работе система руководствуется установленными вручную правилами, которые в принципе не могут учитывать всех реальных схем распределения рабочей нагрузки, порождая тем самым неизбежную неэффективность, которую к тому же трудно отследить.*
 
 # Books
 
