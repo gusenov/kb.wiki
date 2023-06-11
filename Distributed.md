@@ -1,3 +1,5 @@
+- [The Design Patterns for Distributed Systems Handbook – Key Concepts Every Developer Should Know](https://www.freecodecamp.org/news/design-patterns-for-distributed-systems/)
+
 # Wikipedia
 
 - [Category:Distributed computing problems](https://en.wikipedia.org/wiki/Category:Distributed_computing_problems)

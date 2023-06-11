@@ -1,6 +1,7 @@
 - [A Gentle Introduction to Rust](https://stevedonovan.github.io/rust-gentle-intro/)
 - [Tproger / Rust](https://tproger.ru/tag/rust/)
 - [Docs.rs](https://docs.rs/)
+- [freeCodeCamp.org](https://www.youtube.com/@freecodecamp) / [Learn Rust Programming - Complete Course](https://www.youtube.com/watch?v=BpPEoZW5IiY)
 
 # Community
 
