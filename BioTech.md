@@ -11,6 +11,7 @@
 - [DNA computing](https://en.wikipedia.org/wiki/DNA_computing)
 - [Биологически значимые элементы](https://ru.wikipedia.org/wiki/%D0%91%D0%B8%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8_%D0%B7%D0%BD%D0%B0%D1%87%D0%B8%D0%BC%D1%8B%D0%B5_%D1%8D%D0%BB%D0%B5%D0%BC%D0%B5%D0%BD%D1%82%D1%8B)
 - [Незаменимые пищевые вещества](https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD%D0%B8%D0%BC%D1%8B%D0%B5_%D0%BF%D0%B8%D1%89%D0%B5%D0%B2%D1%8B%D0%B5_%D0%B2%D0%B5%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B0)
+- [Взаимодействия нутриентов](https://ru.wikipedia.org/wiki/%D0%92%D0%B7%D0%B0%D0%B8%D0%BC%D0%BE%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F_%D0%BD%D1%83%D1%82%D1%80%D0%B8%D0%B5%D0%BD%D1%82%D0%BE%D0%B2)
 - [Чувство кворума](https://ru.wikipedia.org/wiki/%D0%A7%D1%83%D0%B2%D1%81%D1%82%D0%B2%D0%BE_%D0%BA%D0%B2%D0%BE%D1%80%D1%83%D0%BC%D0%B0)
 - [Cladogram](https://en.wikipedia.org/wiki/Cladogram)  *is a diagram used in cladistics to show relations among organisms.*
 - [Adaptive system](https://en.wikipedia.org/wiki/Adaptive_system)  *is a set of interacting or interdependent entities, real or abstract, forming an integrated whole that together are able to respond to environmental changes or changes in the interacting parts, in a way analogous to either continuous physiological homeostasis or evolutionary adaptation in biology.*
@@ -21,6 +22,7 @@
    - [Биологическая систематика](https://ru.wikipedia.org/wiki/%D0%91%D0%B8%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0)
 - [Category:Bioinformatics](https://en.wikipedia.org/wiki/Category:Bioinformatics)  *and computational biology are interdisciplinary fields of research, development and application of algorithms, computational and statistical methods for management and analysis of biological data, and for solving basic biological problems.*
 - [Biological data visualization](https://en.wikipedia.org/wiki/Biological_data_visualization)  *is a branch of bioinformatics concerned with the application of computer graphics, scientific visualization, and information visualization to different areas of the life sciences.*
+- [Category:Bioinformatics software](https://en.wikipedia.org/wiki/Category:Bioinformatics_software)
 - [List of open-source bioinformatics software](https://en.wikipedia.org/wiki/List_of_open-source_bioinformatics_software)
 - [Category:Biological databases](https://en.wikipedia.org/wiki/Category:Biological_databases)
 - [Modelling biological systems](https://en.wikipedia.org/wiki/Modelling_biological_systems)  *is a significant task of systems biology and mathematical biology.*
@@ -32,6 +34,10 @@
    - [Вычислительная биология](https://ru.wikipedia.org/wiki/%D0%92%D1%8B%D1%87%D0%B8%D1%81%D0%BB%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%B1%D0%B8%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F)  *междисциплинарный подход, использующий достижения информатики (и вычислительной техники), прикладной математики и статистики для решения проблем, поставляемых биологией.*
 - [Category:Human biology](https://en.wikipedia.org/wiki/Category:Human_biology)
    - [Категория:Биология человека](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%91%D0%B8%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F_%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA%D0%B0)
+- [Cell signaling](https://en.wikipedia.org/wiki/Cell_signaling)  *is the ability of a cell to receive, process, and transmit signals with its environment and with itself.*
+- [Multicellular organism](https://en.wikipedia.org/wiki/Multicellular_organism)
+- [Inflammation](https://en.wikipedia.org/wiki/Inflammation)  *is part of the complex biological response of body tissues to harmful stimuli, such as pathogens, damaged cells, or irritants, and is a protective response involving immune cells, blood vessels, and molecular mediators.*
+   - [Воспаление](https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D1%81%D0%BF%D0%B0%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5)  *это комплексный, местный и общий защитно-приспособительный процесс, возникающий в ответ на повреждение (alteratio) или действие патогенного раздражителя и проявляющийся в реакциях, направленных на устранение продуктов, а если возможно, то и агентов повреждения (exudatio и др.) и приводящий к максимальному восстановлению в зоне повреждения (proliferatio).*
 
 # Q&A
 

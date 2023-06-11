@@ -11,6 +11,10 @@
 
 - [Template:Cloud computing](https://en.wikipedia.org/wiki/Template:Cloud_computing)
 - [As a service](https://en.wikipedia.org/wiki/As_a_service)
+- [Cluster manager](https://en.wikipedia.org/wiki/Cluster_manager)
+- [List of cluster management software](https://en.wikipedia.org/wiki/List_of_cluster_management_software)
+- [Comparison of cluster software](https://en.wikipedia.org/wiki/Comparison_of_cluster_software)
+- [Borg (cluster manager)](https://en.wikipedia.org/wiki/Borg_(cluster_manager))
 
 # Books
 

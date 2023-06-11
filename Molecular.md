@@ -25,3 +25,5 @@
 - [Category:Biomolecules by type of organism](https://en.wikipedia.org/wiki/Category:Biomolecules_by_type_of_organism)
 - [Category:Biomolecules](https://en.wikipedia.org/wiki/Category:Biomolecules)
    - [Категория:Биомолекулы](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%91%D0%B8%D0%BE%D0%BC%D0%BE%D0%BB%D0%B5%D0%BA%D1%83%D0%BB%D1%8B)
+- [Hormone](https://en.wikipedia.org/wiki/Hormone)  *is a class of signaling molecules in multicellular organisms that are sent to distant organs by complex biological processes to regulate physiology and behavior.*
+- [Template:Hormones](https://en.wikipedia.org/wiki/Template:Hormones)
