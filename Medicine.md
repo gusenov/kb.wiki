@@ -63,10 +63,24 @@
 - [Lab4U](https://lab4u.ru/)  *Медицинские анализы*
    - [Расшифровка анализов онлайн](https://lab4u.ru/rasshifrovka-analizov/)  *нормы, повышенные и пониженные показатели крови, мочи, кала*
    - [Калькулятор пересчета единиц измерения](https://lab4u.ru/rasshifrovka-analizov/convertion/)
+   - [Анализы](https://lab4u.ru/analizy-i-tseny/)
+      - [Витамины и минералы](https://lab4u.ru/store/section/vitaminy_i_mineraly/)
+         - [Минеральный обмен](https://lab4u.ru/store/test/mineralnyy-obmen/)
+            - [рекомендуется сдавать вместе с витамином D](https://lab4u.ru/articles/kaltsiy-v-organizme-normy-defitsity-i-izbytok/)
+            - [позволит оценить процессы всасывания, переноса и выброса кальция, фосфора, магния в костях и крови](https://lab4u.ru/articles/kaltsiy-v-organizme-normy-defitsity-i-izbytok/)
 - [ИНВИТРО](https://www.invitro.ru/)  *Клинико-диагностические лаборатории*
    - [в Республике Казахстан](https://invitro.kz/)
+   - [Профили](https://www.invitro.ru/analizes/profi/)
+      - [Витамины](https://www.invitro.ru/analizes/profi/3020/)
+         - [Витамин D и минеральный обмен](https://www.invitro.ru/analizes/profi/3020/63088/)
 - [Лабораторная служба Хеликс](https://helix.ru/)
+- [INVIVO](https://invivo.kz/ru/)
+   - [Анализы](https://invivo.kz/ru/analyzes/)
+      - [Комплексный анализ на витамины и минералы](https://invivo.kz/ru/almaty/analyzes/packages/kompleksnyi-analiz-na-vitaminy-i-mineraly-15-105/)
 - [ОЛИМП](https://www.kdlolymp.kz/)  *Клинико-диагностические лаборатории*
+   - [Анализы и цены](https://www.kdlolymp.kz/pricelist/)
+      - Профили
+         - [Витамины и микроэлементы](https://www.kdlolymp.kz/services/profil-vitaminy-i-mikroelementy)
 - [SYNLAB](https://www.synlab.com/)  *сеть лабораторий в Европе*
    - [SYNLAB Eesti](https://synlab.ee/ru/)  *медицинская лаборатория в Эстонии*
 - [KDL](https://kdl.ru/)  *Клинико-диагностические лаборатории*
