@@ -1,5 +1,6 @@
 - [vc.ru / Право](https://vc.ru/legal)
 - **[Computable Models of the Law. Languages, Dialogues, Games, Ontologies](https://link.springer.com/book/10.1007/978-3-540-85569-9#about)** by *Pompeu Casanovas, Giovanni Sartor, Núria Casellas, Rossella Rubino* - 344 pages
+- [Generative AI could radically alter the practice of law](https://www.economist.com/business/2023/06/06/generative-ai-could-radically-alter-the-practice-of-law)
 
 # Wiki
 
