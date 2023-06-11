@@ -24,6 +24,7 @@
       - [CI/CD Tools Comparison: A Comprehensive Guide With Examples](https://www.lambdatest.com/learning-hub/cicd)
          - [38 Best CI/CD Tools For 2022](https://www.lambdatest.com/blog/best-ci-cd-tools/)
             - [Хабр / 38 лучших CI/CD-инструментов в 2022 году](https://habr.com/ru/company/southbridge/blog/706646/)
+- [ByteByteGo](https://www.linkedin.com/company/bytebytego) / [Netflix Tech Stack - (CI/CD Pipeline)](https://www.linkedin.com/posts/bytebytego_systemdesign-coding-interviewtips-activity-7072804200992124929-fvcg)
 
 # Collections
 
