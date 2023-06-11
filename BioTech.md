@@ -4,6 +4,7 @@
          - [NCBI C++ Toolkit](https://www.ncbi.nlm.nih.gov/toolkit)  *is a public-domain collection of portable libraries, consisting of a cross-platform application framework and a set of utilities and supporting classes to work with biological data.*
             - Developer Documentation
                - [C++ Toolkit book (online)](https://ncbi.github.io/cxx-toolkit/)
+- [Journey to the Microcosmos](https://www.youtube.com/@journeytomicro) / [WHAT IS DEATH?](https://www.youtube.com/watch?v=ibpdNqrtar0)
 
 # Wikipedia
 
