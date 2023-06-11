@@ -767,6 +767,9 @@
 - [Unknown Horizons!](https://unknown-horizons.org/)  *open source real-time economy simulation game with strategy elements in an isometric 2D engine*
    - [GitHub](https://github.com/unknown-horizons/unknown-horizons)
 
+## [Fyrox](https://fyrox.rs/)  *A feature-rich game engine built in Rust*
+
+- [FyroxEngine/Fyrox](https://github.com/FyroxEngine/Fyrox)  *3D and 2D game engine written in Rust*
 
 
 
