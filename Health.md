@@ -16,3 +16,7 @@
 # Коллекции
 
 - [Хабр / Здоровье](https://habr.com/ru/hub/health/)  *как прожить подольше*
+
+# Wikipedia
+
+- [Category:Health video games](https://en.wikipedia.org/wiki/Category:Health_video_games)

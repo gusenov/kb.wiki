@@ -1,3 +1,7 @@
+# Wikipedia
+
+- [Debug code](https://en.wikipedia.org/wiki/Debug_code)
+
 # Books
 
 - [The Debugging Book](https://www.debuggingbook.org/)
