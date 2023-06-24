@@ -7,6 +7,9 @@
 - [**Test-Driven Development with React. Apply Test-Driven Development in Your Applications**](https://link.springer.com/book/10.1007/978-1-4842-6972-5#about) by *Juntao Qiu* - 197 pages
 - [**Simplify Testing with React Testing Library. Create maintainable tests using RTL that do not break with changes**](https://www.packtpub.com/product/simplify-testing-with-react-testing-library/9781800564459) by *Scottie Crump* - 246 pages
 - [**React 17 Design Patterns and Best Practices. Design, build, and deploy production-ready web applications using industry-standard practices**](https://www.packtpub.com/product/react-17-design-patterns-and-best-practices-third-edition/9781800560444) by *Carlos Santana Roldán* - 394 pages
+- **[The Road to React](http://leanpub.com/the-road-to-learn-react)** by *Robin Wieruch* - 291 pages
+- **[React Application Architecture for Production](https://www.packtpub.com/product/react-application-architecture-for-production/9781801070539)** by *Alan Alickovic* - 230 pages
+- **[Simplifying State Management in React Native](https://www.packtpub.com/product/simplifying-state-management-in-react-native/9781803235035)** by *Aleksandra Desmurs-Linczewska* - 202 pages
 
 # Wikipedia
 

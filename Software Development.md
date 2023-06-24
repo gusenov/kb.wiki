@@ -9,6 +9,11 @@
 - [**Software Development Pearls. Lessons from Fifty Years of Software Experience**](https://www.oreilly.com/library/view/software-development-pearls/9780137487806/) by *Karl Wiegers* - 336 pages
 - **[Lean Software Systems Engineering for Developers. Managing Requirements, Complexity, Teams, and Change Like a Champ](https://link.springer.com/book/10.1007/978-1-4842-6933-6)** by *Doug Durham, Chad Michel* - 197 pages
 
+# Software Requirements
+
+- **[Software Requirements Essentials. Core Practices for Successful Business Analysis](http://www.softwarereqs.com/)** by *Karl Wiegers and Candase Hokanson* - 208 pages
+- **[Managing Software Requirements the Agile Way](https://www.packtpub.com/product/managing-software-requirements-the-agile-way/9781800206465)** by *Fred Heath* - 214 pages
+
 # Wikipedia
 
 - [Category:Software development books](https://en.wikipedia.org/wiki/Category:Software_development_books)

@@ -1,6 +1,7 @@
 - [**ASIC Design and Synthesis. RTL Design Using Verilog**](https://link.springer.com/book/10.1007/978-981-33-4642-0#about) by *Vaibbhav Taraate* - 330 pages
 - YouTube
    - [Explaining Desktop PC Hardware](https://www.youtube.com/watch?v=nTtdEYRh8WI) by *[ExplainingComputers](https://www.youtube.com/@ExplainingComputers)*
+- **[Understanding Semiconductors. A Technical Guide for Non-Technical People](https://link.springer.com/book/10.1007/978-1-4842-8847-4)** by *Corey Richard* - 301 pages
 
 # Computer Organization
 

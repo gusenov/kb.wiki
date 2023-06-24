@@ -21,6 +21,7 @@
 - [**Quantum Computing Solutions. Solving Real-World Problems Using Quantum Computing and Algorithms**](https://link.springer.com/book/10.1007/978-1-4842-6516-1#about) by *Bhagvan Kommadi* - 300 pages
 - **[Quantum Computing Experimentation with Amazon Braket. Explore Amazon Braket quantum computing to solve combinatorial optimization problems](https://www.packtpub.com/product/quantum-computing-experimentation-with-amazon-braket/9781800565265)** by *Alex Khan* - 422 pages
 - [**Dancing with Qubits. How quantum computing works and how it can change the world**](https://www.packtpub.com/product/dancing-with-qubits/9781838827366) by *Robert S. Sutor* - 516 pages
+- **[Quantum Computing in Action](https://www.manning.com/books/quantum-computing-in-action)** by *Johan Vos* - 264 pages
 
 # Q&A
 

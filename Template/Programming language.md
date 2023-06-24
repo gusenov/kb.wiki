@@ -15,3 +15,13 @@
 # Standard library
 
 # Command-Line
+
+# Domain-Driven
+
+# Functional
+
+# Full-Stack
+
+# Concurrency
+
+# System Programming

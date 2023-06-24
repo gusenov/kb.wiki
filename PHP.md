@@ -3,3 +3,7 @@
 # GitHub
 
 - [codedokode/pasta: Уроки и черновики для изучающих PHP](https://github.com/codedokode/pasta)
+
+# Test-Driven Development (TDD)
+
+- **[Test-Driven Development with PHP 8. Build extensible, reliable, and maintainable enterprise-level applications using TDD and BDD with PHP](https://www.packtpub.com/product/test-driven-development-with-php-8/9781803230757)** by *Rainier Sarabia* - 336 pages

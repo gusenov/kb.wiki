@@ -104,6 +104,7 @@
 
 - [Making Games with Python & Pygame](https://inventwithpython.com/pygame/)
    - [Squirrel Eat Squirrel](https://inventwithpython.com/pygame/chapter8.html)
+- **[Human-Computer Interaction in Game Development with Python. Design and Develop a Game Interface Using HCI Technologies and Techniques](https://link.springer.com/book/10.1007/978-1-4842-8182-6)** by *Joseph Thachil George, Meghna Joseph George* - 323 pages
 
 ## JavaScript
 
@@ -146,6 +147,7 @@
    - [YouTube](https://www.youtube.com/acegikmo)
       - [Math for Game Devs [2022]](https://www.youtube.com/playlist?list=PLImQaTpSAdsArRFFj8bIfqMk2X7Vlf3XF)
 - [3D Math Primer for Graphics and Game Development](https://gamemath.com/book/)
+- **[Mathematics for Game Programming and Computer Graphics. Explore the essential mathematics for creating, rendering, and manipulating 3D virtual environments](https://www.packtpub.com/product/mathematics-for-game-programming-and-computer-graphics/9781801077330)** by *Penny de Byl* - 444 pages
 
 # Physics
 
@@ -181,6 +183,7 @@
 - **Game Audio Programming 3. Principles and Practices** edited by *Guy Somberg*
 - **Linux Sound Programming** by *Jan Newmarch*
 - [**Game Audio Implementation. A Practical Guide Using the Unreal Engine**](http://www.gameaudioimplementation.com/) by *Richard Stevens and Dave Raybould* - 486 pages
+- **[Music for Film and Game Soundtracks with FL Studio](https://www.packtpub.com/product/music-for-film-and-game-soundtracks-with-fl-studio/9781803233291)** by *Joshua Au-Yeung* - 266 pages
 - DSP Motion
    - [DSP Motion. *Draw* sounds for your games and animations](https://twitter.com/tsugistudio/status/1544225968013066241)
    - [DTF / DSP Motion позволяет рисовать звуковые эффекты для ваших анимаций](https://dtf.ru/s/gamedevnews/185268-dsp-motion-pozvolyaet-risovat-zvukovye-effekty-dlya-vashih-animaciy)
@@ -273,6 +276,7 @@
 - [**Building Multiplayer Games in Unity. Using Mirror Networking**](https://link.springer.com/book/10.1007/978-1-4842-7474-3#about) by *Dylan Engelbrecht* - 235 pages
 - [**Developing Turn-Based Multiplayer Games with GameMaker Studio 2 and NodeJS**](https://link.springer.com/book/10.1007/978-1-4842-3861-5#about) by *Yadu Rajiv* - 206 pages
 - [**Multiplayer Game Programming. Architecting Networked Games**](https://www.oreilly.com/library/view/multiplayer-game-programming/9780134034355/) by *Joshua Glazer, Sanjay Madhav* - 386 pages
+- **[Networking and Online Games: Understanding and Engineering Multiplayer Internet Games](https://www.wiley.com/en-us/Networking+and+Online+Games%3A+Understanding+and+Engineering+Multiplayer+Internet+Games-p-9780470018576)** by *Grenville Armitage, Mark Claypool, Philip Branch* - 232 pages
 - [Amazon GameLift](https://aws.amazon.com/gamelift/) Enhance session-based multiplayer experiences with dedicated cloud servers
 - [PRISM-games](https://www.prismmodelchecker.org/games/) *is an extension of PRISM for the verification of probabilistic systems that can incorporate competitive or collaborative behaviour, modelled as stochastic multi-player games.*
 
@@ -522,6 +526,13 @@
 
 ## Unity
 
+- Books
+   - [Unity Game Development Succinctly](https://www.syncfusion.com/ebooks/unity_game_development_succinctly)
+   - **Game Development Patterns with Unity 2021. Explore practical game development using software design patterns and best practices in Unity and C#** by *David Baron*
+   - **[Game Development with Unity for .NET Developers. The ultimate guide to creating games with Unity and Microsoft Game Stack](https://www.packtpub.com/product/game-development-with-unity-for-net-developers/9781801078078)** by *Jiadong Chen* - 584 pages
+   - **[Unity Certified Programmer Exam Guide. Pass the Unity certification exam with the help of expert tips and techniques](https://www.packtpub.com/product/unity-certified-programmer-exam-guide-second-edition/9781803246215)** by *Philip Walker* - 766 pages
+   - **[Unity Game Optimization](https://www.packtpub.com/product/unity-game-optimization-third-edition/9781838556518)** by *Dr. Davide Aversa , Chris Dickinson* - 404 pages
+   - **[Introduction to Unity ML-Agents. Understand the Interplay of Neural Networks and Simulation Space Using the Unity ML-Agents Package](https://link.springer.com/book/10.1007/978-1-4842-8998-3)** by *Dylan Engelbrecht* - 204 pages
 - [Unity User Manual](https://docs.unity3d.com/Manual/index.html)
    - [Physics](https://docs.unity3d.com/Manual/PhysicsSection.html)
       - [Built-in 3D Physics](https://docs.unity3d.com/Manual/PhysicsOverview.html)
@@ -532,10 +543,6 @@
    - [Games](https://blog.unity.com/games)
    - [Build your live game in a single modular platform with Unity Gaming Services](https://blog.unity.com/games/build-your-live-game-in-a-single-modular-platform-with-unity-gaming-services)
 - [Unity Learn platform / Courses & tutorials in game design, VR, AR, & Real-time 3D](https://learn.unity.com)
-- [Unity Game Development Succinctly](https://www.syncfusion.com/ebooks/unity_game_development_succinctly)
-- **Game Development Patterns with Unity 2021. Explore practical game development using software design patterns and best practices in Unity and C#** by *David Baron*
-- **[Game Development with Unity for .NET Developers. The ultimate guide to creating games with Unity and Microsoft Game Stack](https://www.packtpub.com/product/game-development-with-unity-for-net-developers/9781801078078)** by *Jiadong Chen* - 584 pages
-- **[Unity Certified Programmer Exam Guide. Pass the Unity certification exam with the help of expert tips and techniques](https://www.packtpub.com/product/unity-certified-programmer-exam-guide-second-edition/9781803246215)** by *Philip Walker* - 766 pages
 - The Unity Shaders Bible
    - [Twitter (@ushadersbible)](https://twitter.com/ushadersbible)
 - [GitHub / Unity Technologies](https://github.com/Unity-Technologies)
@@ -562,6 +569,9 @@
 - [Visual Shader Editor is back](https://godotengine.org/article/visual-shader-editor-back)  *(allows creating shaders using nodes and connections, instead of typing code)*
 - [an open-source app to learn @godotengine's GDScript programming language right in your browser.](https://gdquest.github.io/learn-gdscript/)
 - [Godot Editor (Beta) arrives to the Play Store](https://godotengine.org/article/android_godot_editor_play_store_beta_release/)
+- Books
+   - **[Game Development with Blender and Godot. Leverage the combined power of Blender and Godot for building a point-and-click adventure game](https://www.packtpub.com/product/game-development-with-blender-and-godot/9781801816021)** by *Kumsal Obuz* - 330 pages
+   - **[Procedural Generation in Godot. Learn to Generate Enjoyable Content for Your Games](https://link.springer.com/book/10.1007/978-1-4842-8795-8)** by *Christopher Pitt* - 253 pages
 
 ## [The Mirror](https://www.themirror.space/)
 
@@ -627,6 +637,7 @@
 - [GitHub](https://github.com/SFML/SFML)
 - [**SFML Essentials. A fast-paced, practical guide to building functionally enriched 2D games using the core concepts of SFML**](https://www.packtpub.com/product/sfml-essentials/9781784397326) by *Milcho G. Milchev* - 156 pages
 - [**C++ Game Development By Example. Learn to build games and graphics with SFML, OpenGL, and Vulkan using C++ programming**](https://www.packtpub.com/product/c-game-development-by-example/9781789535303) by *Siddharth Shekar* - 420 pages
+- **[SFML Game Development](https://www.packtpub.com/product/sfml-game-development/9781849696845)** by *Artur Moreira , Henrik Vogelius Hansson , Jan Haller* - 296 pages
 
 ## LibGDX
 
@@ -786,6 +797,17 @@
 
 # Game Design
 
+- Books
+   - **Game Balance** by *Ian Schreiber and Brenda Romero*
+   - **[The Way We Play. Theory of Game Design](https://link.springer.com/book/10.1007/978-1-4842-8789-7)** by *Michael Killick* - 228 pages
+   - Reverse Design by [*Patrick Holleman*](https://www.routledge.com/search?author=Patrick%20Holleman)
+      - **[Final Fantasy VI](https://www.routledge.com/Reverse-Design-Final-Fantasy-VI/Holleman/p/book/9781138323964)** 
+      - **[Chrono Trigger](https://www.routledge.com/Reverse-Design-Chrono-Trigger/Holleman/p/book/9781138323735)**
+      - **[Super Mario World](https://www.routledge.com/Reverse-Design-Super-Mario-World/Holleman/p/book/9781138323254)** 
+      - **[Half-Life](https://www.routledge.com/Reverse-Design-Half-Life/Holleman/p/book/9781138323902)**
+      - **[Final Fantasy VII](https://www.routledge.com/Reverse-Design-Final-Fantasy-VII/Holleman/p/book/9781138324107)** 
+      - **[Diablo II](https://www.routledge.com/Reverse-Design-Diablo-II/Holleman/p/book/9781138323278)**
+   - **[Exploring Game Mechanics. Principles and Techniques to Make Fun, Engaging Games](https://link.springer.com/book/10.1007/978-1-4842-8873-3)** by *Maithili Dhule* - 193 pages
 - [DTF](https://dtf.ru)
    - [Riot games выпустили бесплатный курс по игровому дизайну](https://dtf.ru/gamedev/72760-riot-games-vypustili-besplatnyy-kurs-dlya-geymdizaynerov)
    - [Хидео Кодзима: «Я хочу создать игру, которая меняется в реальном времени»](https://dtf.ru/gameindustry/865243-hideo-kodzima-ya-hochu-sozdat-igru-kotoraya-menyaetsya-v-realnom-vremeni)
@@ -798,19 +820,11 @@
    - [Как красиво упаковать игру? АБ тесты оформления мобильных игр](https://www.youtube.com/watch?v=x9xBD42LDiY) by *[Евгений Гришаков](https://www.youtube.com/@Grishakof)*
    - [GDC](https://www.youtube.com/@Gdconf)
       - [It's About Time: System Design for Mobile Free-to-Play](https://www.youtube.com/watch?v=tSyt0alpoyg)
-- **Game Balance** by *Ian Schreiber and Brenda Romero*
 - Wikipedia
    - [Category:Video game terminology](https://en.wikipedia.org/wiki/Category:Video_game_terminology)
    - [4X — eXplore, eXpand, eXploit, eXterminate](https://ru.wikipedia.org/wiki/4X)
    - [Game mechanics](https://en.wikipedia.org/wiki/Game_mechanics)
    - [Template:Video game gameplay](https://en.wikipedia.org/wiki/Template:Video_game_gameplay)
-- Reverse Design by [*Patrick Holleman*](https://www.routledge.com/search?author=Patrick%20Holleman)
-   - **[Final Fantasy VI](https://www.routledge.com/Reverse-Design-Final-Fantasy-VI/Holleman/p/book/9781138323964)** 
-   - **[Chrono Trigger](https://www.routledge.com/Reverse-Design-Chrono-Trigger/Holleman/p/book/9781138323735)**
-   - **[Super Mario World](https://www.routledge.com/Reverse-Design-Super-Mario-World/Holleman/p/book/9781138323254)** 
-   - **[Half-Life](https://www.routledge.com/Reverse-Design-Half-Life/Holleman/p/book/9781138323902)**
-   - **[Final Fantasy VII](https://www.routledge.com/Reverse-Design-Final-Fantasy-VII/Holleman/p/book/9781138324107)** 
-   - **[Diablo II](https://www.routledge.com/Reverse-Design-Diablo-II/Holleman/p/book/9781138323278)**
 - LINUX.ORG.RU
    - [Хочу начать писать игру](https://www.linux.org.ru/forum/games/15694267)
 - [CoreMission.net](https://coremission.net/)  *Разработка игр, коллективный бэкстейдж-проект об играх и геймдеве*
@@ -998,6 +1012,7 @@
    - [Amazon Luna](https://en.wikipedia.org/wiki/Amazon_Luna)
    - [List of Amazon Luna games](https://en.wikipedia.org/wiki/List_of_Amazon_Luna_games)
 - [Microsoft Azure for Game Development](https://azure.microsoft.com/en-us/solutions/gaming/)
+- **[Game Backend Development with Microsoft Azure and PlayFab](https://link.springer.com/book/10.1007/978-1-4842-8910-5)** by *Balint Bors* - 378 pages
 - [How-To Geek / Cloud Gaming](https://www.howtogeek.com/category/cloud-gaming/)
 
 ## [Google Stadia](https://stadia.google.com/) (cloud gaming service)

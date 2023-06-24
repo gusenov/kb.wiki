@@ -4,6 +4,10 @@
 - [Everything Isa](https://wiki.c2.com/?EverythingIsa)
 - [Larry Wall: 5 Programming Languages Everyone Should Know](https://www.youtube.com/watch?v=LR8fQiskYII)
 - [**Introducing Software Verification with Dafny Language. Proving Program Correctness**](https://link.springer.com/book/10.1007/978-1-4842-7978-6#about) by *Boro Sitnikovski* - 131 pages
+- **[Introduction to Dependent Types with Idris. Encoding Program Proofs in Types](https://link.springer.com/book/10.1007/978-1-4842-9259-4)** by *Boro Sitnikovski* - 157 pages
+   - *Writing correct code in software engineering is a complex and expensive task, and too often our written code produces inaccurate or unexpected results. There are several ways to deal with this problem.* 
+      - *In practice, the most common approach is to write tests, which means that you are writing more code to test your original code. However, these tests can only detect problems in specific cases. As Edsger Dijkstra noted, “testing shows the presence, not the absence of bugs.”*
+      - *A less common approach is to find a proof of correctness for your code. A software proof of correctness is a logical proof that the software is functioning according to given specifications. With valid proofs, you can cover all possible cases and be more confident that the code does exactly what it was intended to do.*
 - [Val](https://www.val-lang.dev/) is a research programming language to explore the concepts of mutable value semantics and generic programming for high-level systems programming.
 
 # Wikipedia
@@ -33,6 +37,7 @@
 
 # Books
 
+- **[Strange Code. Esoteric Languages That Make Programming Fun Again](https://nostarch.com/strange-code)** by *Ronald T. Kneusel* - 496 pages
 - Язык компьютера (1989)
    - [Лайвлиб](https://www.livelib.ru/book/1000687705-yazyk-kompyutera)
    - [OZON](https://www.ozon.ru/product/yazyk-kompyutera-6242203/?sh=ML1RfkuyKg)

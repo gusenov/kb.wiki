@@ -13,6 +13,8 @@
 - [**Learning Test-Driven Development. A Polyglot Guide to Writing Uncluttered Code**](https://www.oreilly.com/library/view/learning-test-driven-development/9781098106461/) by *Saleem Siddiqui* - 280 pages
 - [100-Year QA-Textbook](https://mentorpiece.education/textbook/)  *Manual Testing QA Course for beginners*
    - [Хабр / Зачем появился бесплатный интерактивный «100-years QA-textbook» на 500+ страниц для обучающихся тестированию](https://habr.com/ru/post/710324/)
+- **[How to Test a Time Machine](https://www.packtpub.com/product/how-to-test-a-time-machine/9781801817028)** by *Noemí Ferrera* - 384 pages
+- **[Build Your Own Test Framework. A Practical Guide to Writing Better Automated Tests](https://link.springer.com/book/10.1007/978-1-4842-9247-1)** by *Daniel Irvine* - 269 pages
 
 # Taxonomy
 

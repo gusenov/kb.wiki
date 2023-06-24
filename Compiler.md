@@ -27,6 +27,8 @@
 
 - **LLVM Techniques, Tips, and Best Practices Clang and Middle-End Libraries. Design powerful and reliable compilers using the latest libraries and tools from LLVM** by *Min-Yih Hsu*
 - **[Learn LLVM 12](https://www.packtpub.com/product/learn-llvm-12/9781839213502)** by *Kai Nacke* - 392 pages
+   - Chapter 11: Debugging Using LLVM Tools
+      - [Performance profiling with XRay](https://subscription.packtpub.com/book/cloud-and-networking/9781839213502/14/ch14lvl1sec77/performance-profiling-with-xray)
 
 # Courses
 

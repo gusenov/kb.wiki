@@ -9,3 +9,7 @@
 - [Software-defined data center](https://en.wikipedia.org/wiki/Software-defined_data_center)
    - *all elements of the infrastructure — networking, storage, CPU and security – are virtualized and delivered as a service*
 - [Firecracker (software)](https://en.wikipedia.org/wiki/Firecracker_(software))
+
+# Books
+
+- **[Virtualization Essentials](https://www.wiley.com/en-us/Virtualization+Essentials,+3rd+Edition-p-9781394181575)** by *Matthew Portnoy* - 336 pages

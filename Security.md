@@ -11,6 +11,7 @@
 - [**File System Forensic Analysis**](https://www.oreilly.com/library/view/file-system-forensic/0321268172/) by *Brian Carrier* - 600 pages
 - **[Theoretical Cybersecurity. Principles and Advanced Concepts](https://link.springer.com/book/10.1007/978-1-4842-8300-4)** by *Dr. Jacob G. Oakley, Michael Butler, Wayne York, Dr. Matthew Puckett, Dr. J. Louis Sewell* - 213 pages
 - **[Windows and Linux Penetration Testing from Scratch](https://www.packtpub.com/product/windows-and-linux-penetration-testing-from-scratch/9781801815123)** by *Phil Bramwell* - 510 pages
+- **[The Vulnerability Researcher’s Handbook](https://www.packtpub.com/product/the-vulnerability-researchers-handbook/9781803238876)** by *Benjamin Strout* - 260 pages
 
 # Authentication
 

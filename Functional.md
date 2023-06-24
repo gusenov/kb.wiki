@@ -6,6 +6,7 @@
 
 - **Becoming Functional** by *Joshua Backfield*
 - **Functional Thinking** by *Neal Ford*
+- **[Learning Functional Programming](https://www.oreilly.com/library/view/learning-functional-programming/9781098111748/)** by *Jack Widman* - 135 pages
 
 # Wikipedia
 

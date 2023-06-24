@@ -14,10 +14,14 @@
 - [**API Testing and Development with Postman. A practical guide to creating, testing, and managing APIs for automated software testing**](https://www.packtpub.com/product/api-testing-and-development-with-postman/9781800569201) by *Dave Westerveld* - 340 pages
 - [**API Design Patterns**](https://www.manning.com/books/api-design-patterns) by *JJ Geewax* - 480 pages
 - **[Mastering Minimal APIs in ASP.NET Core. Build, test, and prototype web APIs quickly using .NET and C#](https://www.packtpub.com/product/mastering-minimal-apis-in-aspnet-core/9781803237824)** by *Andrea Tosato, Marco Minerva, Emanuele Bartolesi* - 240 pages
+- **[Testing Web APIs](https://www.manning.com/books/testing-web-apis)** by *Mark Winteringham* - 264 pages
+- **[Pro RESTful APIs with Micronaut. Build Java-Based Microservices with REST, JSON, and XML](https://link.springer.com/book/10.1007/978-1-4842-9200-6)** by *Sanjay Patni* - 141 pages
+- **[Patterns for API Design. Simplifying Integration with Loosely Coupled Message Exchanges](https://www.informit.com/store/patterns-for-api-design-simplifying-integration-with-9780137670109)** by *Olaf Zimmermann, Mirko Stocker, Daniel Lübke, Uwe Zdun, Cesare Pautasso* - 544 pages
 
 # FastAPI
 
 - **[Building Python Web APIs with FastAPI. A fast-paced guide to building high-performance, robust web APIs with very little boilerplate code](https://www.packtpub.com/product/building-web-apis-with-fastapi-and-python/9781801076630)** by *Abdulazeez Abdulazeez Adeshina* - 216 pages
+- **[High-Performance Web Apps with FastAPI. The Asynchronous Web Framework Based on Modern Python](https://link.springer.com/book/10.1007/978-1-4842-9178-8)** by *Malhar Lathkar* - 309 pages
 
 # Strapi
 

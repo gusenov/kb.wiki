@@ -7,3 +7,7 @@
 
 - [Pure Data](https://en.wikipedia.org/wiki/Pure_Data)
 - [Template:Pop music](https://en.wikipedia.org/wiki/Template:Pop_music)
+
+# Books
+
+- **[The Music Producer’s Ultimate Guide to FL Studio 20](https://www.packtpub.com/product/the-music-producers-ultimate-guide-to-fl-studio-20/9781800565326)** by *Joshua Au-Yeung* - 336 pages

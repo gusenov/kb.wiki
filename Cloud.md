@@ -21,6 +21,7 @@
 
 - **[Systematic Cloud Migration. A Hands-On Guide to Architecture, Design, and Technical Implementation](https://link.springer.com/book/10.1007/978-1-4842-7252-7)** by *Taras Gleb* - 230 pages
 - **[Introducing Microsoft Orleans. Implementing Cloud-Native Services with a Virtual Actor Framework](https://www.springerprofessional.de/en/introducing-microsoft-orleans/22833694)** by *Thomas Nelson* - 214 pages
+- **[Serverless Beyond the Buzzword. A Strategic Approach to Modern Cloud Management](https://serverlessbook.co/)** by *Thomas Smart* - 710 pages
 
 # Amazon
 
@@ -61,8 +62,10 @@
    - [Modern application integration patterns](https://catalog.us-east-1.prod.workshops.aws/workshops/be7e1ee7-b91f-493d-93b0-8f7c5b002479/en-US)
 - Books
    - **[AWS for Non-Engineers](https://www.manning.com/books/aws-for-non-engineers)** by *HIROKO NISHIMURA* - 176 pages
+   - **[Distributed Serverless Architectures on AWS. Design and Implement Serverless Architectures](https://link.springer.com/book/10.1007/978-1-4842-9159-7)** by *Jithin Jude Paul* - 153 pages
    - [**Serverless Architectures on AWS**](https://www.manning.com/books/serverless-architectures-on-aws-second-edition) by *PETER SBARSKI, YAN CUI, AJAY NAIR* - 256 pages
    - **[Developing on AWS with C#. A Comprehensive Guide on Using C# to Build Solutions on the AWS Platform](https://www.oreilly.com/library/view/developing-on-aws/9781492095866/)** by *Noah Gift and James Charlesworth* - 256 pages
+   - **[AWS Certified Solutions Architect - Associate Guide](https://www.packtpub.com/product/aws-certified-solutions-architect-associate-guide/9781789130669)** by *Gabriel Ramirez , Stuart Scott* - 626 pages
 
 # Google
 
@@ -75,6 +78,7 @@
    - [**Building Serverless Applications with Google Cloud Run. A Real-World Guide to Building Production-Ready Services**](https://www.oreilly.com/library/view/building-serverless-applications/9781492057086/) by *Wietse Venema* - 339 pages
    - [**Architecting Google Cloud Solutions. Learn to design robust and future-proof solutions with Google Cloud technologies**](https://www.packtpub.com/product/architecting-google-cloud-solutions/9781800563308) by *Victor Dantas* - 472 pages
    - **[Professional Cloud Architect – Google Cloud Certification Guide. Build a solid foundation in Google Cloud Platform to achieve the most lucrative IT certification](https://www.packtpub.com/product/professional-cloud-architect-google-cloud-certification-guide-second-edition/9781801812290)** by *Konrad Cłapa, Brian Gerrard* - 664 pages
+   - **[Google Cloud Certified Associate Cloud Engineer Study Guide](https://www.wiley.com/en-ie/Google+Cloud+Certified+Associate+Cloud+Engineer+Study+Guide,+2nd+Edition-p-9781119871446)** by *Dan Sullivan* - 576 pages
 
 # Oracle
 

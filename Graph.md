@@ -5,6 +5,7 @@
 - [Viewing Matrices & Probability as Graphs](https://www.math3ma.com/blog/matrices-probability-graphs)
    - *A nice fact I like: Every matrix corresponds to a graph, and so familiar things (e.g. matrix multiplication) have nice pictures! Another nice fact: joint probability distributions *also* correspond to graphs. They have telling pictures, too.*
 - [Инструмент для работы с графами онлайн](https://graphonline.ru/)
+- **[Graph Data Processing with Cypher](https://www.packtpub.com/product/graph-data-processing-with-cypher/9781804611074)** by *Ravindranatha Anthapu* - 332 pages
 
 # Wikipedia
 
@@ -39,6 +40,7 @@
 - [**Visual Design of GraphQL Data. A Practical Introduction with Legacy Data and Neo4j **](https://link.springer.com/book/10.1007/978-1-4842-3904-9#about) by *Thomas Frisendal* - 111 pages
 - [**Graph Algorithms. Practical Examples in Apache Spark and Neo4j**] (https://www.oreilly.com/library/view/graph-algorithms/9781492047674/) by *Mark Needham and Amy E. Hodler* - 268 pages
    - [**Графовые алгоритмы. Практическая реализация на платформах Apache Spark и Neo4j**](https://dmkpress.com/catalog/computer/databases/978-5-97060-799-2/) (*Марк Нидхем, Эми Ходлер*) - 258 страниц
+- **[Graph Data Science with Neo4j. Learn how to use Neo4j 5 with Graph Data Science library 2.0 and its Python driver for your project](https://www.packtpub.com/product/graph-data-science-with-neo4j/9781804612743)** by *Estelle Scifo* - 288 pages
 
 # Online
 

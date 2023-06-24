@@ -128,3 +128,7 @@
 # Microsoft
 
 - [The AI Blog](https://blogs.microsoft.com/ai/)
+
+# Books
+
+- **[The Cambridge Handbook of Artificial Intelligence](https://www.cambridge.org/core/books/cambridge-handbook-of-artificial-intelligence/3DCB2E04739722A99EDE86B7A34A30E3#)** edited by *Keith Frankish, William M. Ramsey*

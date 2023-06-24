@@ -10,6 +10,7 @@
 - [**Smaller C. Lean Code for Small Machines**](https://www.oreilly.com/library/view/smaller-c/9781098100322/) by *Marc Loy* - 314 pages
 - [**Pointers in C Programming. A Modern Approach to Memory Management, Recursive Data Structures, Strings, and Arrays**](https://link.springer.com/book/10.1007/978-1-4842-6927-5#about) by *Thomas Mailund* - 537 pages
 - [**Extreme C**](https://www.packtpub.com/free-ebook/extreme-c/9781789343625) by *Kamran Amini* - 822 pages
+- **[Tiny C Projects](https://www.manning.com/books/tiny-c-projects)** by *Dan Gookin* - 384 pages
 
 # System Programming
 

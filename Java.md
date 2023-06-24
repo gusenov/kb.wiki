@@ -10,12 +10,17 @@
 - [Язык программирования Java. Основы](http://it.kgsu.ru/JA_OS/)
 - [Apache Tapestry](https://tapestry.apache.org/) *A component-oriented framework for creating highly scalable web applications in Java.*
 
+# Test-Driven Development (TDD)
+
+- **[Test-Driven Development with Java](https://www.packtpub.com/product/test-driven-development-with-java/9781803236230)** by *Alan Mellor* - 348 pages
+
 # Coding Conventions
 
 - [spring-io/spring-javaformat](https://github.com/spring-io/spring-javaformat)  *A set of plugins that can be applied to any Java project to provide a consistent “Spring” style.*
 
 # Books
 
+- **[Java Memory Management](https://www.packtpub.com/product/java-memory-management/9781801812856)** by *Maaike van Putten , Seán Kennedy* - 146 pages
 - **[Java 17 Quick Syntax Reference. A Pocket Guide to the Java SE Language, APIs, and Library](https://link.springer.com/book/10.1007/978-1-4842-7371-5)** by *Mikael Olsson* - 131 pages
 - **[Modernizing Enterprise Java](https://developers.redhat.com/e-books/modernizing-enterprise-java)** by *Markus  Eisele and Natale  Vinto* - 162 pages
 - **Beginning Java MVC 1.0. Model View Controller Development to Build Web, Cloud, and Microservices Applications** by *Peter Späth*
@@ -25,6 +30,10 @@
 - **[Core Java, Volume I: Fundamentals ](https://www.pearson.com/store/p/core-java-volume-i--fundamentals/P100001123316/9780135166307)** by *Cay S. Horstmann* - 928 pages
 - **[Java: The Complete Reference](https://www.oreilly.com/library/view/java-the-complete/9781260463422/)** by *Herbert Schildt* - 1280 pages
 - **[Java Pocket Guide: Instant Help for Java Programmers](https://www.oreilly.com/library/view/java-pocket-guide/9781491938683/)** by *Robert Liguori, Patricia Liguori* - 288 pages
+- **[Java Design: Objects, UML, and Process](https://www.oreilly.com/library/view/javatm-design-objects/0201750449/)** by *Kirk Knoernschild* - 257 pages
+- **[Pro Cloud Native Java EE Apps. DevOps with MicroProfile, Jakarta EE 10 APIs, and Kubernetes](https://link.springer.com/book/10.1007/978-1-4842-8900-6)** by *Luqman Saeed , Ghazy Abdallah* - 356 pages
+- **[Java Application Architecture: Modularity Patterns with Examples Using OSGi](https://www.oreilly.com/library/view/java-application-architecture/9780132874779/)** by *Kirk Knoernschild*
+- **[Scalable Data Architecture with Java. Build efficient enterprise-grade data architecting solutions using Java](https://www.packtpub.com/product/scalable-data-architecture-with-java/9781801073080)** by *Sinchan Banerjee* - 382 pages
 
 # Wikipedia
 
@@ -58,8 +67,12 @@
 
 # Spring
 
+- **[Building Modern Business Applications. Reactive Cloud Architecture for Java, Spring, and PostgreSQL](https://link.springer.com/book/10.1007/978-1-4842-8992-1)** by *Peter Royal* - 186 pages
+- **[Introducing Spring Framework 6. Learning and Building Java-based Applications With Spring](https://link.springer.com/book/10.1007/978-1-4842-8637-1)** by *Felipe Gutierrez, Joseph B. Ottinger* - 214 pages
 - [**Spring Quick Reference Guide. A Pocket Handbook for Spring Framework, Spring Boot, and More**](https://link.springer.com/book/10.1007/978-1-4842-6144-6#about) by *Adam L. Davis* - 253 pages
 - **[Spring REST. Building Java Microservices and Cloud Applications](https://link.springer.com/book/10.1007/978-1-4842-7477-4#about)** by *Balaji Varanasi, Maxim Bartkov* - 243 pages
+- **[Java Persistence with Spring Data and Hibernate](https://www.manning.com/books/java-persistence-with-spring-data-and-hibernate)** by *Cătălin Tudose* - 616 pages
+- **[Spring 5 Design Patterns](https://www.packtpub.com/product/spring-5-design-patterns/9781788299459)** by *Dinesh Rajput* - 396 pages
 
 # Coding Interview
 

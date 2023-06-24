@@ -20,6 +20,16 @@
 
 - **[AI and the Project Manager. How the Rise of Artificial Intelligence Will Change Your World](https://www.routledge.com/AI-and-the-Project-Manager-How-the-Rise-of-Artificial-Intelligence-Will/Taylor/p/book/9781032006574)** by *Peter Taylor* - 158 pages
 - **An Introduction to Management Science. Quantitative Approaches to Decision Making](https://www.cengage.uk/c/an-introduction-to-management-science-16e-camm-cochran-fry-ohlmann-anderson-sweeney-williams/9780357715468/)** by *Anderson, Sweeney, Williams, Camm, Cochran, Fry, Ohlmann*
+- [TameFlow Books](https://tameflow.com/books/)  *cover a broad range of topics on operational, financial, informational and psychological flow.*
+   - **[Standing on Bits: Agile Software Engineering Management at Scale with the Theory of Constraints](https://tameflow.com/book/standing-on-bits/)** by *Steve Tendon* - 77 pages
+      - how to merge ideas from Agile and the Theory of Constraints to get the best of both worlds, and be able to manage software engineering efforts at scale.
+   - **[The Book of TameFlow: Theory of Constraints Applied to Knowledge-Work Management](https://tameflow.com/book/the-book-of-tameflow/)** by *Steve Tendon* - 315 pages
+      - how to manage *Operational*, *Financial* and *Informational Flow* in large organizations that have to deal with: *multiple Projects* or *Products*, *Events* (or deadlines), *Stakeholders*, and *Teams* — or **PEST** environments.
+   - **[Hyper-Productive Knowledge Work Performance: The TameFlow Approach and Its Application to Scrum and Kanban (The Tameflow Hyper-productivity)](https://tameflow.com/book/hyper-productive-knowledge-work-performance/)** by *Steve Tendon, Wolfram Muller* - 321 pages
+      - collection of ideas that are foundational to the TameFlow Approach — a must read for anyone learning about the TameFlow Approach.
+   - **[Agility Across Time and Space: Implementing Agile Methods in Global Software Projects](https://www.amazon.com/Agility-Across-Time-Space-Implementing-ebook/dp/B008HNGOD4/)** by *Darja Šmite, Nils Brede Moe, Pär J. Ågerfalk* - 380 pages
+      - a collection of essays by multiple authors, focusing how to use Agile methods in globally distributed teams.
+- **[The Project Manager's Guide to Mastering Agile: Principles and Practices for an Adaptive Approach](https://www.wiley.com/en-us/The+Project+Manager's+Guide+to+Mastering+Agile%3A+Principles+and+Practices+for+an+Adaptive+Approach,+2nd+Edition-p-9781119931355)** by *Charles G. Cobb* - 608 pages
 
 # Stack Exchange
 

@@ -11,6 +11,8 @@
 
 # Infrastructure as code (IaC)
 
+- **[Terraform for Google Cloud Essential Guide](https://www.packtpub.com/product/terraform-for-google-cloud-essential-guide/9781804619629)** by *Bernd Nordhausen* - 180 pages
+   - *Google Cloud has adopted Terraform as the standard Infrastructure-as-Code (IaC) tool. Thus, a good understanding of Terraform is essential for any cloud architect and engineer working on Google Cloud.*
 - [**Terraform Cookbook. Efficiently define, launch, and manage Infrastructure as Code across various cloud platforms**](https://www.packtpub.com/product/terraform-cookbook/9781800207554) by *Mikael Krief* - 366 pages
 
 # CI/CD
@@ -25,6 +27,7 @@
          - [38 Best CI/CD Tools For 2022](https://www.lambdatest.com/blog/best-ci-cd-tools/)
             - [Хабр / 38 лучших CI/CD-инструментов в 2022 году](https://habr.com/ru/company/southbridge/blog/706646/)
 - [ByteByteGo](https://www.linkedin.com/company/bytebytego) / [Netflix Tech Stack - (CI/CD Pipeline)](https://www.linkedin.com/posts/bytebytego_systemdesign-coding-interviewtips-activity-7072804200992124929-fvcg)
+- **[Continuous Integration (CI) and Continuous Delivery (CD). A Practical Guide to Designing and Developing Pipelines](https://link.springer.com/book/10.1007/978-1-4842-9228-0)** by *Henry van Merode* - 422 pages
 
 # Collections
 

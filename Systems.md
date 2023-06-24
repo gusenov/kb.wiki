@@ -73,3 +73,8 @@
    - [system design](https://www.freecodecamp.org/news/tag/system-design/)
       - [Software System Design for Beginners](https://www.freecodecamp.org/news/software-system-design-for-beginners/)  *basic engineering design patterns that are used to build large-scale distributed systems*
           - YouTube / [freeCodeCamp.org](https://www.youtube.com/@freecodecamp) / [System Design for Beginners Course](https://www.youtube.com/watch?v=m8Icp_Cid5o)
+
+# Books
+
+- **[System Design Interview : Mastering Basic Introduction to System Analysis and Design](https://www.amazon.com/System-Design-Interview-Mastering-Introduction-ebook/dp/B09DQ5RY26)** by *Groks King* - 169 pages
+- **[System Design Interview Fundamentals](https://www.amazon.com/System-Design-Interview-Fundamentals-Rylan/dp/B09BF9K98C)** by *Rylan Liu* - 418 pages

@@ -84,6 +84,7 @@
    - [NVIDIA Deep Learning Institute](https://courses.nvidia.com/courses/)
    - [NVIDIA On-Demand](https://www.nvidia.com/en-us/on-demand/)  *Explore the extensive catalog of sessions, podcasts, demos, research posters and more.*
       - [Introduction to Graph Neural Networks](https://www.nvidia.com/en-us/on-demand/session/gtcfall22-dlit41288/)
+- **[3D Deep Learning with Python](https://www.packtpub.com/product/3d-deep-learning-with-python/9781803247823)** by *Xudong Ma , Vishakh Hegde , Lilit Yolyan* - 236 pages
 
 # Transformers
 

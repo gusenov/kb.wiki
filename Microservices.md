@@ -3,6 +3,8 @@
 - **[Bootstrapping Microservices with Docker, Kubernetes, and Terraform. A PROJECT-BASED GUIDE](https://www.manning.com/books/bootstrapping-microservices-with-docker-kubernetes-and-terraform)** by *ASHLEY DAVIS* - 440 pages
 - **[Pro Java Microservices with Quarkus and Kubernetes. A Hands-on Guide](https://link.springer.com/book/10.1007/978-1-4842-7170-4#about)** by *Nebrass Lamouchi* - 406 pages
 - **[Python Microservices Development. Build efficient and lightweight microservices using the Python tooling ecosystem](https://www.packtpub.com/product/python-microservices-development-second-edition/9781801076302)** by *Simon Fraser, Tarek Ziadé* - 310 p.
+- **[Microservices Design Patterns in .NET](https://www.packtpub.com/product/microservices-design-patterns-in-net/9781804610305)** by *Trevoir Williams* - 300 pages
+- **[Implementing Event-Driven Microservices Architecture in .NET 7](https://www.packtpub.com/product/implementing-event-driven-microservices-architecture-in-net-7/9781803232782)** by *Joshua Garverick , Omar Dean McIver* - 326 pages
 
 # GitHub
 

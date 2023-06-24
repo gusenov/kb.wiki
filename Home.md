@@ -39,7 +39,7 @@
    - [[Lisp|Lisp]]
       - [[Clojure|Clojure]]
       - [[Racket|Racket]]
-   - OCaml
+   - [[OCaml|OCaml]]
       - F#
    - [[Erlang|Erlang]]
    - [[Prolog|Prolog]]

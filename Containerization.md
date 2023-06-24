@@ -19,9 +19,14 @@
 
 # Kubernetes
 
+- **[Quick Start Kubernetes](http://leanpub.com/quickstartkubernetes)** by *Nigel Poulton* - 99 pages
 - **[OpenShift for Developers. A Guide for Impatient Beginners](https://www.redhat.com/en/openshift-developers-free-ebook-red-hat-openshift)** by *Joshua Wood and Brian Tannous* - 148 pages
 - [**kubectl: CommandLine Kubernetes in a Nutshell. Deploy, manage, and debug container workloads using the Kubernetes CLI**](https://www.packtpub.com/product/kubectl-command-line-kubernetes-in-a-nutshell/9781800561878) by *Rimantas Mocevicius* - 136 pages
 - **[Kubernetes Application Developer. Develop Microservices and Design a Software Solution on the Cloud](https://link.springer.com/book/10.1007/978-1-4842-8032-4)** by *Prateek Khushalani* - 164 pages
+- **[Kubernetes Patterns](https://k8spatterns.io/)** by *Bilgin Ibryam, Roland Huss* - 390 pages
+- **[50 Kubernetes Concepts Every DevOps Engineer Should Know](https://www.packtpub.com/product/50-kubernetes-concepts-every-devops-engineer-should-know/9781804611470)** by *Michael Levan* - 278 pages
+- **[Practical Debugging at Scale: Cloud Native Debugging in Kubernetes and Production](https://debugagent.com/debugging-book)** by *Shai Almog* - 292 pages
+   - [YouTube](https://www.youtube.com/playlist?list=PL8GhfcywW9YM3OsfxnaxAci6dJgkuOQWn)
 - Хабр
    - [Kubernetes и моделирование на minizinc](https://habr.com/ru/post/578666/)
 - GitHub

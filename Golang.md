@@ -17,3 +17,26 @@
 # GitHub
 
 - [uber-go/fx: A dependency injection based application framework for Go.](https://github.com/uber-go/fx)
+
+# Test-Driven Development (TDD)
+
+- **[Test-Driven Development in Go](https://www.packtpub.com/product/test-driven-development-in-go/9781803247878)** by *Adelina Simion* - 338 pages
+
+# Domain-Driven
+
+- **[Domain-Driven Design with Golang](https://www.packtpub.com/product/domain-driven-design-with-golang/9781804613450)** by *Matthew Boyle* - 204 pages
+
+# Functional
+
+- **[Functional Programming in Go](https://www.packtpub.com/product/functional-programming-in-go/9781801811163)** by *Dylan Meeus* - 248 pages
+
+# Full-Stack
+
+- **[Full-Stack Web Development with Go. Build your web applications quickly using the Go programming language and Vue.js](https://www.packtpub.com/product/full-stack-web-development-with-go/9781803234199)** by *Nanik Tolaram , Nick Glynn* - 302 pages
+   - *walks you through creating and developing a complete modern web service, from authn/authz, interop, server-side rendering, and databases, to modern frontend frameworks with Tailwind and Go-powered APIs*
+   - *how to structure the app and look at the relevant pieces, such as database and security, before integrating all the different parts together to build a complete web product*
+   - *fitness tracking application*
+
+# Concurrency
+
+- **[Effective Concurrency in Go](https://www.packtpub.com/product/effective-concurrency-in-go/9781804619070)** by *Burak Serdar* - 212 pages

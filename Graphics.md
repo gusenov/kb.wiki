@@ -90,12 +90,18 @@
 - **[Bounce Tumble, and Splash! Simulating the Physical World with Blender 3D](https://www.wiley.com/en-us/Bounce%2C+Tumble%2C+and+Splash%21%3A+Simulating+the+Physical+World+with+Blender+3D-p-9780470192801)** by *Tony Mullen* - 400 pages
 - **[Introduction to Blender 3.0. Learn Organic and Architectural Modeling, Lighting, Materials, Painting, Rendering, and Compositing with Blender](https://link.springer.com/book/10.1007/978-1-4842-7954-0)** by *Gianpiero Moioli* - 466 pages
 - **[Squeaky Clean Topology in Blender. Create accurate deformations and optimized geometry for characters and hard surface models](https://www.packtpub.com/product/squeaky-clean-topology-in-blender/9781803244082)** by *Michael Steppig* - 248 pages
+- **[Learn Blender Simulations the Right Way](https://www.packtpub.com/product/learn-blender-simulations-the-right-way/9781803234151)** by *Stephen Pearson* - 368 pages
+- **[Procedural 3D Modeling Using Geometry Nodes in Blender. Discover the professional usage of geometry nodes and develop a creative approach to a node-based workflow](https://www.packtpub.com/product/procedural-3d-modeling-using-geometry-nodes-in-blender/9781804612552)** by *Siemen Lens* - 282 pages
 
 # Maya
 
 - Понимая MAYA (С. Цыпцын)
 - **[Beginning VFX with Autodesk Maya. Create Industry-Standard Visual Effects from Scratch](https://www.oreilly.com/library/view/beginning-vfx-with/9781484278574/)** by *Abhishek Kumar* - 400 pages
 - [Maya Math · A series of videos covering the basics of vector and matrix math and how we can use this in Maya.](https://saihtam.com/posts/maya-math/)
+
+# Autodesk 3dsMax
+
+- **[3ds Max Animation with Biped](https://www.oreilly.com/library/view/3ds-max-animation/0321375726/)** by *Michele Bousquet, Michael McCarthy* - 304 pages
 
 # Rigging
 
@@ -105,6 +111,7 @@
 
 # Inkscape
 
+- **[Inkscape by Example. A project-based guide to exploring the endless features of Inkscape and upgrading your skills](https://www.packtpub.com/product/inkscape-by-example/9781803243146)** by *István Szép* - 230 pages
 - [**The Book of Inkscape. The Definitive Guide to the Graphics Editor**](https://nostarch.com/inkscape2E) by *Dmitry Kirsanov*
 
 # Cloud

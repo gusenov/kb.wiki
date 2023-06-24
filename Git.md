@@ -45,3 +45,7 @@
    - [Why does git store file contents as a blob?](https://stackoverflow.com/questions/48959416/why-does-git-store-file-contents-as-a-blob)
 - Super User
    - [encryption - Setting up an encrypted git-repository](https://superuser.com/questions/1162907/setting-up-an-encrypted-git-repository)
+
+# Books
+
+- **[Git for Electronic Circuit Design. CAD and Version Control for Electrical Engineers](https://link.springer.com/book/10.1007/978-1-4842-8124-6)** by *Altay Brusan, Aytac Durmaz* - 238 pages

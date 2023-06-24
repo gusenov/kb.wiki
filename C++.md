@@ -91,13 +91,10 @@
 - Stepanov
    - [From Mathematics to Generic Programming](https://www.fm2gp.com/)
    - [Elements of Programming](http://elementsofprogramming.com/)
-- ["С++17 STL. Стандартная библиотека шаблонов" (Я.Галовиц)](https://www.packtpub.com/product/c-17-stl-cookbook/9781787120495)
-- **C++17 Standard Library Quick Reference. A Pocket Guide to Data Structures, Algorithms, and Functions** by *Peter Van Weert, Marc Gregoire*
 - **Expert C++. Become a proficient programmer by learning coding best practices with C++17 and C++20's latest features** by *Vardan Grigoryan, Shunguang Wu*
 - **Software Architecture with C++. Design modern systems using effective architecture concepts, design patterns, and techniques with C++20** by *Adrian Ostrowski, Piotr Gaczkowski*
 - **Practical C++ Design from Programming to Architecture** by *Adam B. Singer*
 - **C++ Cookbook** by *D. Ryan Stephens, Christopher Diggins, Jonathan Turkanis, and Jeff Cogswell*
-- **C++ High Performance. Boost and optimize the performance of your C++17 code** by *Viktor Sehr*
 - [**introduction to computing systems. from bits & gates to C/C++ & beyond**](https://www.mheducation.com/highered/product/introduction-computing-systems-bits-gates-c-c-beyond-patt-patel/M9781260150537.html) by *Yale N. Patt, J. Patel* - 800 pages
 - [**C++ Coding Standards. 101 Rules, Guidelines, and Best Practices**](https://www.oreilly.com/library/view/c-coding-standards/0321113586/) by *Herb Sutter, Andrei Alexandrescu* - 240 pages
 - [**Large-Scale C++ Volume I: Process and Architecture**](https://www.oreilly.com/library/view/large-scale-c-volume/9780133927573/) by *John Lakos* - 1024 pages
@@ -105,6 +102,35 @@
 - [**Discovering Modern C++**](https://www.pearson.com/us/higher-education/program/Gottschling-Discovering-Modern-C-2nd-Edition/PGM2775899.html) by *Peter Gottschling* - 480 pages
 - **[Идиомы и паттерны проектирования в современном С++. Применение современных паттернов проектирования к решению типичных задач на С++ для построения надежных приложений](https://dmkpress.com/catalog/computer/programming/c/978-5-97060-786-2/)** by *Федор Г. Пикус* - 452 страницы
 - **[C++ Software Design: Design Principles and Patterns for High-Quality Software](https://www.oreilly.com/library/view/c-software-design/9781098113155/)** by *Klaus Iglberger* - 435 pages
+- **[Advanced C++](https://www.packtpub.com/product/advanced-c/9781838821135)** by *Gazihan Alankus, Olena Lizina, Rakesh Mane, Vivek Nagarajan, Brian Price* - 762 pages
+   - 4. Separation of Concerns - Software Architecture, Functions, and Variadic Templates
+- **[The C++ Standard Library](https://leanpub.com/cpplibrary)** by *Rainer Grimm* - 344 pages
+- **[Effective Modern C++](https://www.oreilly.com/library/view/effective-modern-c/9781491908419/)** by [Scott Meyers](https://www.amazon.com/stores/author/B004BBEYYW) - 336 pages
+- **[C++ Core Guidelines](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md) [Explained: Best Practices for Modern C++](https://www.pearson.com/us/higher-education/program/Grimm-C-Core-Guidelines-Explained-Best-Practices-for-Modern-C/PGM2928303.html)** by *Rainer Grimm* - 528 pages
+   - [GitHub](https://github.com/RainerGrimm/CppCoreGuidelines)
+- **[Practical C++ Programming](https://www.oreilly.com/library/view/practical-c-programming/0596004192/)** by *Steve Oualline* - 600 pages
+   - [23. Modular Programming](https://www.oreilly.com/library/view/practical-c-programming/0596004192/ch23.html)
+- **[The Modern C++ Challenge. Become an expert programmer by solving real-world problems](https://www.packtpub.com/product/the-modern-c-challenge/9781788993869)** by *Marius Bancila* - 328 pages
+   - collection of 100 real-world problems
+- **[Professional C++](https://www.wiley.com/en-us/Professional+C%2B%2B%2C+5th+Edition-p-9781119695400)** by *Marc Gregoire* - 1312 pages
+   - Part VI: Appendices
+      - Appendix A: C++ Interviews
+- **[C++ Windows Programming](https://web.archive.org/web/20230311001228/https://www.packtpub.com/product/c-windows-programming/9781786464224)** by *Stefan Björnander* - 588 pages
+   - the Tetris game, a drawing program, a word processor, and a spreadsheet program
+   - how to develop object-oriented graphical applications
+   - how the Win32 API works, the second part of this book gives a detailed description
+- **[C++ Software Interoperability for Windows Programmers. Connecting to C#, R, and Python Clients](https://link.springer.com/book/10.1007/978-1-4842-7966-3)** by *Adam Gladstone* - 225 pages
+   - software interoperability deals with how software components written in one language may be connected to other components written in other languages
+   - connect a C++ codebase (our starting point) to client software written in three different languages: C#, R, and Python
+
+# C++17
+
+- ["С++17 STL. Стандартная библиотека шаблонов" (Я.Галовиц)](https://www.packtpub.com/product/c-17-stl-cookbook/9781787120495)
+- **C++17 Standard Library Quick Reference. A Pocket Guide to Data Structures, Algorithms, and Functions** by *Peter Van Weert, Marc Gregoire*
+- **C++ High Performance. Boost and optimize the performance of your C++17 code** by *Viktor Sehr*
+- **[C++17 By Example. Practical projects to get you up and running with C++17](https://www.packtpub.com/product/c17-by-example/9781788391818)** by *Stefan Björnander* - 442 pages
+   - Chapter 9: Domain-Specific Language
+   - Chapter 10: Advanced Domain-Specific Language
 
 # C++20
 
@@ -113,6 +139,7 @@
 - [**Clean C++20. Sustainable Software Development Patterns and Best Practices**](https://link.springer.com/book/10.1007/978-1-4842-5949-8#about) by *Stephan Roth* - 491 pages
 - [**Design Patterns in Modern C++20. Reusable Approaches for Object-Oriented Software Design**](https://link.springer.com/book/10.1007/978-1-4842-7295-4#about) by *Dmitri Nesteruk* - 386 pages
 - [**Modern C++ Programming Cookbook. Master C++ core language and standard library features, with over 100 recipes, updated to C++20**](https://www.packtpub.com/product/modern-c-programming-cookbook-second-edition/9781800208988) by *Marius Bancila* - 750 pages
+- **[C++20 STL Cookbook](https://www.packtpub.com/product/c20-stl-cookbook/9781803248714)** by *Bill Weinman* - 450 pages
 
 # Idioms
 
@@ -120,11 +147,20 @@
 - RAII
    - [Fluent C++ / To RAII or Not to RAII?](https://www.fluentcpp.com/2018/02/13/to-raii-or-not-to-raii/)
 
+# Data Structures and Algorithms (DSA)
+
+- **[C++ Data Structures and Algorithm Design Principles](https://www.packtpub.com/product/c-data-structures-and-algorithm-design-principles/9781838828844)** by *John Carey, Shreyans Doshi, Payas Rajan* - 626 pages
+- **[Problems Solving in Data Structures & Algorithms using C++](https://www.amazon.com/Problems-Solving-Structures-Algorithms-using/dp/9356273170)** by [Hemant Jain](https://www.amazon.com/stores/author/B06XDCB2KQ/allbooks) - 588 pages
+   - [GitHub](https://github.com/Hemant-Jain-Author/Problem-Solving-in-Data-Structures-and-Algorithms-using-Cpp)
+- **[Data Structures and Algorithms in C++](https://web.archive.org/web/20210425173523/http://www.mathcs.duq.edu/drozdek/DSinCpp/)** by [Adam Drozdek](https://www.duq.edu/faculty-and-staff/adam-drozdek.php) - 784 pages
+
 # Concurrency
 
 - [**Concurrency with Modern C++. What every professional C++ programmer should know about concurrency.**](https://leanpub.com/concurrencywithmodernc) by *Rainer Grimm* - 728 pages
 - [**C++. Практика многопоточного программирования**](https://www.piter.com/collection/bestsellery-manning/product/c-praktika-mnogopotochnogo-programmirovaniya) by *Уильямс Э.* - 640 страниц
 - [**Mastering C++ Multithreading. Write robust, concurrent, and parallel applications**](https://www.packtpub.com/product/mastering-c-multithreading/9781787121706) by *Maya Posch* - 244 pages
+- **[Modern Parallel Programming with C++ and Assembly Language. X86 SIMD Development Using AVX, AVX2, and AVX-512](https://link.springer.com/book/10.1007/978-1-4842-7918-2)** by *Daniel Kusswurm* - 633
+- **[Data Parallel C++. Mastering DPC++ for Programming of Heterogeneous Systems using C++ and SYCL](https://link.springer.com/book/10.1007/978-1-4842-5574-2)** by *James Reinders, Ben Ashbaugh, James Brodman, Michael Kinsner, John Pennycook, Xinmin Tian* - 548 pages
 
 # Templates
 
@@ -132,6 +168,7 @@
    - [Expression templates](https://en.wikipedia.org/wiki/Expression_templates)  *are a C++ template metaprogramming technique that builds structures representing a computation at compile time, where expressions are evaluated only as needed to produce efficient code for the entire computation.*
 - [Boost.MPL](https://www.boost.org/doc/libs/release/libs/mpl/) *is a general-purpose, high-level C++ template metaprogramming framework of compile-time algorithms, sequences and metafunctions.*
 - [**Шаблоны C++. Справочник разработчика**]() by *Вандевурд, Дэвид, Джосаттис, Николаи М., Грегор, Дуглас.* - 848 страниц
+- **[Template Metaprogramming with C++. Learn everything about C++ templates and unlock the power of template metaprogramming](https://www.packtpub.com/product/template-metaprogramming-with-c/9781803243450)** by *Marius Bancila* - 480 pages
 - [Test primality in C++: based on naive set theory, and it uses the C++ template mechanism](https://cs.brown.edu/~jhughes/trivia/prog.html)
 - Dr Dobb's / A Simple and Efficient FFT Implementation in C++
    - [Part I](https://drdobbs.com/cpp/a-simple-and-efficient-fft-implementatio/199500857)
@@ -150,6 +187,17 @@
 - [**Optimized C++**](https://www.oreilly.com/library/view/optimized-c/9781491922057/) by *Kurt Guntheroth* - 388 pages
 - [**The Art of Writing Efficient Programs. An advanced programmer's guide to efficient hardware utilization and compiler optimizations using C++ examples**](https://www.packtpub.com/product/the-art-of-writing-efficient-programs/9781800208117) by *Fedor G. Pikus* - 464 pages
 - [**C++ High Performance. Master the art of optimizing the functioning of your C++ code**](https://www.packtpub.com/product/c-high-performance-second-edition/9781839216541) by *Björn Andrist, Viktor Sehr* - 540 pages
+
+# Embedded
+
+- **[Embedded Programming with Modern C++ Cookbook](https://www.packtpub.com/product/embedded-programming-with-modern-c-cookbook/9781838821043)** by *Igor Viarheichyk* - 412 pages
+   - 6 Memory Management
+   - 13 Guidelines for Real-Time Systems
+   - 14 Guidelines for Safety-Critical Systems
+
+# System Programming
+
+- **[Hands-On System Programming with C++. Build performant and concurrent Unix and Linux systems with C++17](https://www.packtpub.com/product/hands-on-system-programming-with-c/9781789137880)** by *Dr. Rian Quinn* - 552 pages
 
 # Courses
 
@@ -236,6 +284,8 @@
       - [CMake Tutorial](https://cmake.org/cmake/help/latest/guide/tutorial/index.html)
 - [More Modern CMake](https://hsf-training.github.io/hsf-training-cmake-webpage/)
 - [**CMake Cookbook** by *By Radovan Bast, Roberto Di Remigio*](https://www.packtpub.com/product/cmake-cookbook/9781788470711)
+- **[Modern CMake for C++. Discover a better approach to building, testing, and packaging your software](https://www.packtpub.com/product/modern-cmake-for-c/9781801070058)** by *Rafał Świdziński* - 460 pages
+- **[CMake Best Practices. Discover proven techniques for creating and maintaining programming projects with CMake](https://www.packtpub.com/product/cmake-best-practices/9781803239729)** by *Dominik Berner, Mustafa Kemal Gilor* - 406 pages
 
 ## Linking
 
@@ -337,6 +387,7 @@
 
 # Interview Questions
 
+- **[Programming Problems. A Primer for The Technical Interview. Volume I: Fundamentals in C++11](https://www.amazon.in/Programming-Problems-Primer-Technical-Interview-ebook/dp/B007QO8SA2/)** by *Bradley Green* - 155 pages
 - [Antonio Gulli](https://www.amazon.com/Antonio-Gulli/e/B00IVUHQX0/) (Eng Director for the Office of the CTO)
    - **[A Collection of Design Pattern Interview Questions Solved in C++](https://www.amazon.com/gp/product/B00KIEEZHM/)**
    - **[A Collection of Dynamic Programming Interview Questions Solved in C++](https://www.amazon.com/gp/product/B00KIEESUQ/)**

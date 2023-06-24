@@ -6,3 +6,7 @@
 - [Media type](https://en.wikipedia.org/wiki/Media_type)
 - [Список MIME-типов](https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_MIME-%D1%82%D0%B8%D0%BF%D0%BE%D0%B2)
 - [List of open-source codecs](https://en.wikipedia.org/wiki/List_of_open-source_codecs)
+
+# Books
+
+- **[Quick Start Guide to FFmpeg. Learn to Use the Open Source Multimedia-Processing Tool like a Pro](https://link.springer.com/book/10.1007/978-1-4842-8701-9)** by *V. Subhash* - 280 pages

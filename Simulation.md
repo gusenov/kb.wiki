@@ -10,6 +10,8 @@
 # Books
 
 - **[Simulation with Python. Develop Simulation and Modeling in Natural Sciences, Engineering, and Social Sciences](https://link.springer.com/book/10.1007/978-1-4842-8185-7)** by *Rongpeng Li, Aiichiro Nakano* - 166 pages
+- **[Modeling and Simulation in Python. An Introduction for Scientists and Engineers](https://nostarch.com/modeling-and-simulation-python)** by *Allen B. Downey* - 280 pages
+   - [Text and supporting code for Modeling and Simulation in Python](https://allendowney.github.io/ModSimPy/)
 
 # Papers
 

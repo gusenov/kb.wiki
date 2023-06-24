@@ -9,6 +9,8 @@
    - [**Data Algorithms with Spark**](https://www.oreilly.com/library/view/data-algorithms-with/9781492082378/) - 435 pages
 - **[Advanced Analytics with PySpark. Patterns for Learning from Data at Scale Using Python and Spark](https://www.oreilly.com/library/view/advanced-analytics-with/9781098103644/)** by *Akash Tandon, Sandy Ryza, Uri Laserson, Sean Owen, and Josh Wills* - 233 pages
 - [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/) by *Jake VanderPlas*
+- **[The Kaggle Book](https://www.packtpub.com/product/the-kaggle-book/9781801817479)** by *Konrad Banachewicz , Luca Massaron* - 534 pages
+- **[The Kaggle Workbook](https://www.packtpub.com/product/the-kaggle-workbook/9781804611210)** by *Konrad Banachewicz , Luca Massaron* - 172 pages
 
 # Interview Questions
 
@@ -16,3 +18,7 @@
    - **[A collection of Data Science Interview Questions Solved in Python and Spark: BigData and Machine Learning in Python and Spark (A Collection of Programming Interview Questions Book 6)](https://www.amazon.com/gp/product/B016RM5JPU/)**
    - **[Special Edition Data Science Interview Questions Solved in Python and Spark: with Deep Learning and Reinforcement Learning Bonus Questions (BigData and Machine Learning in Python and Spark)](https://www.amazon.com/gp/product/B01HVSRTNO/)**
    - **[A collection of Advanced Data Science and Machine Learning Interview Questions Solved in Python and Spark (II) (A Collection of Programming Interview Questions Book 7)](https://www.amazon.com/gp/product/B01I02UDD8/)**
+
+# Math
+
+- **[Practical Linear Algebra for Data Science. From Core Concepts to Applications Using Python](https://www.oreilly.com/library/view/practical-linear-algebra/9781098120603/)** by *Mike X Cohen* - 326 pages

@@ -8,3 +8,9 @@
 - **[CRACKING the CODING INTERVIEW](https://www.crackingthecodinginterview.com/)** by *GAYLE LAAKMANN McDowELL*
    - [Interview Prep Sheets](https://www.crackingthecodinginterview.com/resources.html)
 - **[Dynamic Programming for Coding Interviews. A Bottom-Up approach to problem solving](https://notionpress.com/read/dynamic-programming-for-coding-interviews/paperback)** by *Meenakshi & Kamal Rawat* - 142 pages
+- iq.OPENGENUS.org
+   - **[Problems on Array: For Interviews and Competitive Programming](https://iq.opengenus.org/problems-on-array-book/)** by *Aditya Chatterjee, Tushti, Ue Kiao* - 336 pages
+   - **[Binary Tree Problems. Must for Interviews and Competitive Coding](https://www.amazon.com/Binary-Tree-Problems-Interviews-Competitive/dp/B094T5KC63)** by *Aditya Chatterjee, Srishti Guleria, Ue Kiao* - 373 pages
+- **[Top coding interview problems asked in Google with solutions: Algorithmic Approach](https://www.amazon.com/stores/Lin-Quan/author/B00BZCWZAU?ref=ap_rdr&store_ref=ap_rdr&isDramIntegrated=true&shoppingPortalEnabled=true)** by *Lin Quan* - 162 pages
+- **[Elements of Programming Interviews](https://elementsofprogramminginterviews.com/)** by *Adnan Aziz, Tsung-Hsien Lee, Amit Prakash*
+   - [adnanaziz/EPIJudge](https://github.com/adnanaziz/EPIJudge)
