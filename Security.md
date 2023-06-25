@@ -1,3 +1,7 @@
+- [Joern](https://joern.io/)  *The Bug Hunter's Workbench (complete code analysis platform)*
+   - [clickable specification](https://cpg.joern.io/)
+   - [joernio/joern](https://github.com/joernio/joern)  *Open-source code analysis platform for C/C++/Java/Binary/Javascript/Python/Kotlin based on code property graphs.*
+
 # Google
 
 - [Google Online Security Blog](https://security.googleblog.com/)
