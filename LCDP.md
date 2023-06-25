@@ -10,3 +10,10 @@
 # Amazon
 
 - [TechCrunch / AWS launches Application Composer, a low-code tool for building serverless apps](https://techcrunch.com/2022/12/01/aws-launches-application-composer-a-low-code-tool-for-building-serverless-apps/)
+
+# GitHub
+
+- [kairichard/awesome-nocode-lowcode](https://github.com/kairichard/awesome-nocode-lowcode)  *A curated list of awesome nocode / lowcode applications to build other applications*
+- [steedos/awesome-low-code](https://github.com/steedos/awesome-low-code)  *Awesome Low-Code Application Platforms*
+- [antdimot/awesome-lowcode](https://github.com/antdimot/awesome-lowcode)  *A collection of Awesome low-code development platform (LCDP).*
+- [zenitysec/awesome-low-code](https://github.com/zenitysec/awesome-low-code)  *Awesome Low Code platforms, vendors, tools and resources*
