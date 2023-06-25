@@ -1,4 +1,8 @@
 - [Jina AI: MLOps for Multimodal AI, Neural Search, Generative AI, Creative AI](https://jina.ai/)
+- [Stanford / Human-Centered AI](https://hai.stanford.edu/)
+   - [Reflections on Foundation Models](https://hai.stanford.edu/news/reflections-foundation-models)
+- [Stanford / Center for Research on Foundation Models](https://crfm.stanford.edu/)
+   - [Alpaca: A Strong, Replicable Instruction-Following Model](https://crfm.stanford.edu/2023/03/13/alpaca.html)
 - [Google DeepMind](https://www.deepmind.com/)  *AI could be one of humanity’s most useful inventions*
    - [Blog](https://www.deepmind.com/blog)
       - [Optimising computer systems with more generalised AI tools](https://www.deepmind.com/blog/optimising-computer-systems-with-more-generalised-ai-tools)
