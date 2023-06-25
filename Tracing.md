@@ -2,6 +2,9 @@
 
 - [LTTng](https://lttng.org/)  *an open source [tracing](https://lttng.org/docs/#doc-nuts-and-bolts) framework for Linux*
 - [Eclipse Trace Compass](https://www.eclipse.org/tracecompass/)  *is an open source application to solve performance and reliability issues by reading and analyzing traces and logs of a system.*
+- [magic-trace](https://magic-trace.org/)  *collects and displays high-resolution traces of what a process is doing*
+   - [GitHub](https://github.com/janestreet/magic-trace)
+   - [Jane Street Tech Blog / Magic-trace: Diagnosing tricky performance issues easily with Intel Processor Trace](https://blog.janestreet.com/magic-trace/)
 
 # Wikipedia
 
