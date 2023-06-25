@@ -83,6 +83,10 @@
 - [**The Eclipse Modeling Project** focuses on the evolution and promotion of model-based development technologies within the Eclipse community by providing a unified set of modeling frameworks, tooling, and standards implementations.](https://projects.eclipse.org/projects/modeling)
 - [Eclipse Sirius dramatically reduces the time for creating domain-specific modeling workbenches.](https://www.eclipse.org/sirius/)
    - [How to create and manage Modeling Projects, which are used in Sirius to organize your models and their representations (diagrams, tables, etc.).](https://www.eclipse.org/sirius/doc/user/general/Modeling%20Project.html)
+- [Epsilon](https://www.eclipse.org/epsilon/)  *is a family of scripting languages and tools for automating common model-based software engineering tasks such as code generation, model-to-model transformation, model validation and model visualisation, that work out of the box with EMF (including Xtext and Sirius), UML (including Cameo/MagicDraw), Simulink, XML and other types of models.*
+   - Documentation
+      - Tools
+         - [Flexmi](https://www.eclipse.org/epsilon/doc/flexmi/)  *is a reflective textual syntax for EMF models.*
 
 # Enterprise
 
