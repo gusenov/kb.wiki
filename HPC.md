@@ -6,6 +6,9 @@
 - [HPC Wiki](https://hpc-wiki.info/hpc/HPC_Wiki)  *High Performance Computing Information*
 - [bwHPC Wiki](https://wiki.bwhpc.de/e/Main_Page)  *High Performance Computing (HPC), Data Intensive Computing (DIC) and Large Scale Scientific Data Management (LS2DM)*
 - [HLRS](https://www.hlrs.de/) / [Platforms wiki](https://kb.hlrs.de/platforms/index.php/Platforms)
+- [HPC²SE](https://www.uni-muenster.de/HPC2SE/)
+   - [Software](https://www.uni-muenster.de/HPC2SE/software/)
+   - [GitLab](https://zivgitlab.uni-muenster.de/HPC2SE-Project)
 
 # Wikipedia
 
