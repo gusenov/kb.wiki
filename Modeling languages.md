@@ -68,6 +68,7 @@
 - [Sensitivity analysis](https://en.wikipedia.org/wiki/Sensitivity_analysis)  *is the study of how the uncertainty in the output of a mathematical model or system (numerical or otherwise) can be divided and allocated to different sources of uncertainty in its inputs.*
 - [Service-oriented modeling](https://en.wikipedia.org/wiki/Service-oriented_modeling)  *includes a modeling language that can be employed by both the "problem domain organization" (the business), and "solution domain organization" (the information technology department)*
 - [SoaML](https://en.wikipedia.org/wiki/SoaML)  *describing a UML profile and metamodel for the modeling and design of services within a service-oriented architecture.*
+- [Logic model](https://en.wikipedia.org/wiki/Logic_model)  *are hypothesized descriptions of the chain of causes and effects leading to an outcome of interest (e.g. prevalence of cardiovascular diseases, annual traffic collision, etc).*
 
 # MBSE
 

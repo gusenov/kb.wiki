@@ -58,6 +58,8 @@
 - [System dynamics (SD)](https://en.wikipedia.org/wiki/System_dynamics)  *is an approach to understanding the nonlinear behaviour of complex systems over time using stocks, flows, internal feedback loops, table functions and time delays.*
 - [Linear system](https://en.wikipedia.org/wiki/Linear_system)  *is a mathematical model of a system based on the use of a linear operator.*
 - [Nonlinear system](https://en.wikipedia.org/wiki/Nonlinear_system)  *is a system in which the change of the output is not proportional to the change of the input.*
+- [Incidence structure](https://en.wikipedia.org/wiki/Incidence_structure)  *is an abstract system consisting of two types of objects and a single relationship between these types of objects.*
+- [Template:Incidence structures](https://en.wikipedia.org/wiki/Template:Incidence_structures)
 
 # Interview
 

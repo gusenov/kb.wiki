@@ -43,6 +43,8 @@
    - [Ферменты пищеварения](https://ru.wikipedia.org/wiki/%D0%A4%D0%B5%D1%80%D0%BC%D0%B5%D0%BD%D1%82%D1%8B_%D0%BF%D0%B8%D1%89%D0%B5%D0%B2%D0%B0%D1%80%D0%B5%D0%BD%D0%B8%D1%8F)
 - [Biodiversity](https://en.wikipedia.org/wiki/Biodiversity)  *is the variety and variability of life on Earth.*
    - [Биоразнообразие](https://ru.wikipedia.org/wiki/%D0%91%D0%B8%D0%BE%D1%80%D0%B0%D0%B7%D0%BD%D0%BE%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%B8%D0%B5)
+- [Антагонист (биохимия)](https://ru.wikipedia.org/wiki/%D0%90%D0%BD%D1%82%D0%B0%D0%B3%D0%BE%D0%BD%D0%B8%D1%81%D1%82_(%D0%B1%D0%B8%D0%BE%D1%85%D0%B8%D0%BC%D0%B8%D1%8F))  *вещество, которое ослабляет действие другого вещества или проявляет противоположные эффекты.*
+- [Персистентность](https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%80%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BD%D1%82%D0%BD%D0%BE%D1%81%D1%82%D1%8C)  *продолжительность сохранения ксенобиотиком биологической активности в окружающей среде или её отдельных объектах: в почве, атмосфере, гидросфере, растениях, тканях и т. д.*
 
 # Q&A
 

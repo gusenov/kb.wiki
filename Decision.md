@@ -6,6 +6,7 @@
 - [Template:Strategic planning tools](https://en.wikipedia.org/wiki/Template:Strategic_planning_tools)
 - [Template:Group creativity techniques](https://en.wikipedia.org/wiki/Template:Group_creativity_techniques)
 - [Design structure matrix (DSM)](https://en.wikipedia.org/wiki/Design_structure_matrix)  *is a simple, compact and visual representation of a system or project in the form of a square matrix.*
+- [Category:Decision-making paradoxes](https://en.wikipedia.org/wiki/Category:Decision-making_paradoxes)
 
 # Books
 

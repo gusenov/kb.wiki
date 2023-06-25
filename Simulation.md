@@ -5,6 +5,14 @@
 
 # Wikipedia
 
+- [Computer simulation](https://en.wikipedia.org/wiki/Computer_simulation)  *is the process of mathematical modelling, performed on a computer, which is designed to predict the behaviour of, or the outcome of, a real-world or physical system.*
+- [Simulation software](https://en.wikipedia.org/wiki/Simulation_software)  *is based on the process of modeling a real phenomenon with a set of mathematical formulas.*
+- [Category:Simulation software](https://en.wikipedia.org/wiki/Category:Simulation_software)  *are computer software for simulation of physical or abstract systems.*
+- [List of computer simulation software](https://en.wikipedia.org/wiki/List_of_computer_simulation_software)
+- [List of discrete event simulation software](https://en.wikipedia.org/wiki/List_of_discrete_event_simulation_software)
+- [Simulation language](https://en.wikipedia.org/wiki/Simulation_language)  *is used to describe the operation of a simulation on a computer.*
+   - two major types of simulation: [continuous](https://en.wikipedia.org/wiki/Continuous_simulation) and [discrete event](https://en.wikipedia.org/wiki/Discrete_event_simulation)
+- [Discrete-event simulation (DES)](https://en.wikipedia.org/wiki/Discrete-event_simulation)  *models the operation of a system as a (discrete) sequence of events in time.*
 - [Military simulation](https://en.wikipedia.org/wiki/Military_simulation)  *are simulations in which theories of warfare can be tested and refined without the need for actual hostilities.*
 
 # Books
