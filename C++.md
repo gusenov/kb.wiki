@@ -394,6 +394,7 @@
 - [ORBIT PROFILER](https://orbitprofiler.com/)
    - [google/orbit](https://github.com/google/orbit)  *C/C++ Performance Profiler*
 - YouTube / [Google for Developers](https://www.youtube.com/@GoogleDevelopers) / [Performance profiling solutions on Stadia](https://www.youtube.com/watch?v=8V-EPBPGZPs)
+- [morganstanley/Xpedite](https://github.com/morganstanley/Xpedite)  *A non-sampling profiler purpose built to measure and optimize performance of C++ low latency/real time systems*
 
 # Tracing
 
