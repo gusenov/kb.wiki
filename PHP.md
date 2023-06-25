@@ -1,3 +1,8 @@
+- [Xdebug](https://xdebug.org/)  *Debugger and Profiler Tool for PHP*
+   - [GitHub](https://github.com/xdebug/xdebug)
+
+# Books
+
 - **PHP 8 Quick Scripting Reference. A Pocket Guide to PHP Web Scripting** by *Mikael Olsson*
 
 # GitHub
