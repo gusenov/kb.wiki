@@ -39,6 +39,8 @@
 - [Multicellular organism](https://en.wikipedia.org/wiki/Multicellular_organism)
 - [Inflammation](https://en.wikipedia.org/wiki/Inflammation)  *is part of the complex biological response of body tissues to harmful stimuli, such as pathogens, damaged cells, or irritants, and is a protective response involving immune cells, blood vessels, and molecular mediators.*
    - [Воспаление](https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D1%81%D0%BF%D0%B0%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5)  *это комплексный, местный и общий защитно-приспособительный процесс, возникающий в ответ на повреждение (alteratio) или действие патогенного раздражителя и проявляющийся в реакциях, направленных на устранение продуктов, а если возможно, то и агентов повреждения (exudatio и др.) и приводящий к максимальному восстановлению в зоне повреждения (proliferatio).*
+- [Digestive enzyme](https://en.wikipedia.org/wiki/Digestive_enzyme)
+   - [Ферменты пищеварения](https://ru.wikipedia.org/wiki/%D0%A4%D0%B5%D1%80%D0%BC%D0%B5%D0%BD%D1%82%D1%8B_%D0%BF%D0%B8%D1%89%D0%B5%D0%B2%D0%B0%D1%80%D0%B5%D0%BD%D0%B8%D1%8F)
 
 # Q&A
 

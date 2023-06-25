@@ -52,6 +52,7 @@
 - [Category:Video games by country of developer](https://en.wikipedia.org/wiki/Category:Video_games_by_country_of_developer)
 - [Category:Video games developed in the United States](https://en.wikipedia.org/wiki/Category:Video_games_developed_in_the_United_States)
 - [List of PlayStation VR games](https://en.wikipedia.org/wiki/List_of_PlayStation_VR_games)
+- [History of video games](https://en.wikipedia.org/wiki/History_of_video_games)
 
 # Подборки
 

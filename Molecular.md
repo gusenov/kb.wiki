@@ -7,6 +7,7 @@
    - [Category:Monte Carlo molecular modelling software](https://en.wikipedia.org/wiki/Category:Monte_Carlo_molecular_modelling_software)
    - [Comparison of software for molecular mechanics modeling](https://en.wikipedia.org/wiki/Comparison_of_software_for_molecular_mechanics_modeling)
    - [Comparison of force-field implementations](https://en.wikipedia.org/wiki/Comparison_of_force-field_implementations)  *notable computer programs implementing molecular mechanics force fields.*
+- [Molecule editor](https://en.wikipedia.org/wiki/Molecule_editor)  *is a computer program for creating and modifying representations of chemical structures.*
 - [List of molecular graphics systems](https://en.wikipedia.org/wiki/List_of_molecular_graphics_systems)  *notable software systems that are used for visualizing macromolecules*
 - [Molecular graphics](https://en.wikipedia.org/wiki/Molecular_graphics)  *is the discipline and philosophy of studying molecules and their properties through graphical representation.*
 - [Template:Molecular visualization](https://en.wikipedia.org/wiki/Template:Molecular_visualization)

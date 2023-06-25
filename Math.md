@@ -135,6 +135,8 @@
 
 # Probability theory
 
+- Wikipedia
+   - [Rule of succession](https://en.wikipedia.org/wiki/Rule_of_succession)  *used, particularly to estimate underlying probabilities when there are few observations or events that have not been observed to occur at all in (finite) sample data.*
 - Боровков А.А. Теория вероятностей
 
 # Теория вероятностей и математическая статистика
@@ -177,6 +179,7 @@
 
 - Wikipedia
    - [Template:Linear algebra](https://en.wikipedia.org/wiki/Template:Linear_algebra)
+   - [Householder transformation](https://en.wikipedia.org/wiki/Householder_transformation)  *is a linear transformation that describes a reflection about a plane or hyperplane containing the origin.*
 - [Devpractice Team. Линейная алгебра на Python](https://devpractice.ru/book-linalg-python/) - 114 страниц
 - [Immersive Math](http://immersivemath.com/ila/index.html)  *This is a nice interactive free textbook on linear algebra*
 

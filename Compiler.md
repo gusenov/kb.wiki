@@ -64,6 +64,12 @@
 - [Категория:Синтаксический анализ](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%A1%D0%B8%D0%BD%D1%82%D0%B0%D0%BA%D1%81%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7)
 - [Static single-assignment form (SSA form)](https://en.wikipedia.org/wiki/Static_single-assignment_form)  *is a property of an intermediate representation (IR) that requires each variable to be assigned exactly once and defined before it is used.*
 - [Tombstone diagram](https://en.wikipedia.org/wiki/Tombstone_diagram)  *consist of a set of “puzzle pieces” representing compilers and other related language processing programs.*
+- [Template:Executables](https://en.wikipedia.org/wiki/Template:Executables)
+- [Mach-O](https://en.wikipedia.org/wiki/Mach-O)  *short for Mach object file format, is a file format for executables, object code, shared libraries, dynamically loaded code, and core dumps. It was developed to replace the a.out format.*
+- [Binary File Descriptor library](https://en.wikipedia.org/wiki/Binary_File_Descriptor_library)  *mechanism for the portable manipulation of object files in a variety of formats.*
+- [Бутстрэппинг (значения)](https://ru.wikipedia.org/wiki/%D0%91%D1%83%D1%82%D1%81%D1%82%D1%80%D1%8D%D0%BF%D0%BF%D0%B8%D0%BD%D0%B3_(%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D1%8F))
+- [Bootstrapping (compilers)](https://en.wikipedia.org/wiki/Bootstrapping_(compilers))
+   - [Раскрутка компилятора](https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D1%81%D0%BA%D1%80%D1%83%D1%82%D0%BA%D0%B0_%D0%BA%D0%BE%D0%BC%D0%BF%D0%B8%D0%BB%D1%8F%D1%82%D0%BE%D1%80%D0%B0)
 
 # Python
 

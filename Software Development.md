@@ -38,6 +38,7 @@
 - [Programming in the large and programming in the small](https://en.wikipedia.org/wiki/Programming_in_the_large_and_programming_in_the_small)  *designing a larger system as a composition of smaller parts*
    - *A language that was designed to explicitly support programming in the large is BPEL.*
 - [Category:Software engineering folklore](https://en.wikipedia.org/wiki/Category:Software_engineering_folklore)
+- [Phabricator](https://en.wikipedia.org/wiki/Phabricator)  *is a suite of web-based development collaboration tools, which includes Differential code review tool, Diffusion repository browser, Herald change monitoring tool, Maniphest bug tracker, Phriction wiki.*
 
 # Methodology
 

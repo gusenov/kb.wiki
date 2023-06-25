@@ -23,6 +23,8 @@
 - [Function (computer programming)](https://en.wikipedia.org/wiki/Function_(computer_programming))
 - [Category:Static program analysis tools](https://en.wikipedia.org/wiki/Category:Static_program_analysis_tools)
 - [Value semantics](https://en.wikipedia.org/wiki/Value_semantics) *(also value-type semantics or copy-by-value semantics) means for an object that only its value counts, not its identity.*
+- [Category:Programming tools](https://en.wikipedia.org/wiki/Category:Programming_tools)
+- [Category:Computer programming tool stubs](https://en.wikipedia.org/wiki/Category:Computer_programming_tool_stubs)
 
 # Books
 

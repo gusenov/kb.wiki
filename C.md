@@ -23,6 +23,7 @@
 - [MISRA C](https://en.wikipedia.org/wiki/MISRA_C) *is a set of software development guidelines*
    - There is also a set of guidelines for MISRA C++
 - [ANSI/ISO C Specification Language](https://en.wikipedia.org/wiki/ANSI/ISO_C_Specification_Language) *is a specification language for C programs, using Hoare style pre- and postconditions and invariants, that follows the design by contract paradigm.*
+- [C string handling](https://en.wikipedia.org/wiki/C_string_handling)
 
 # Tools
 

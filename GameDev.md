@@ -1090,3 +1090,7 @@
 
 - YouTube
    - [Xbox Game Development Explained](https://www.youtube.com/watch?v=NglZrJHm1Y0) by *[Ask Gamedev](https://www.youtube.com/@AskGamedev)*
+
+# Save
+
+- [Saved game](https://en.wikipedia.org/wiki/Saved_game)  *is a piece of digitally stored information about the progress of a player in a video game.*

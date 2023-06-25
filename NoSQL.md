@@ -1,5 +1,9 @@
 - [**Seven Databases in Seven Weeks. A Guide to Modern Databases and the NoSQL Movement**](https://pragprog.com/titles/pwrdata/seven-databases-in-seven-weeks-second-edition/) by *Luc Perkins with Eric Redmond and Jim R. Wilson* - 358 pages
 
+# Wikipedia
+
+- [WiredTiger](https://en.wikipedia.org/wiki/WiredTiger)  *is a NoSQL, Open Source extensible platform for data management.*
+
 # MongoDB
 
 - [MongoDB Documentation](https://docs.mongodb.com/)
