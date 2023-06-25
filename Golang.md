@@ -16,6 +16,7 @@
 
 # GitHub
 
+- [palantir/stacktrace](https://github.com/palantir/stacktrace/)  *Stack traces for Go errors*
 - [uber-go/fx: A dependency injection based application framework for Go.](https://github.com/uber-go/fx)
 
 # Test-Driven Development (TDD)
