@@ -14,6 +14,7 @@
 - [tmux](https://en.wikipedia.org/wiki/Tmux)  *is an open-source terminal multiplexer for Unix-like operating systems.*
 - [Template:Linux distributions](https://en.wikipedia.org/wiki/Template:Linux_distributions)
 - [BusyBox](https://en.wikipedia.org/wiki/BusyBox)  *is a software suite that provides several Unix utilities in a single executable file.*
+- [eBPF](https://en.wikipedia.org/wiki/EBPF)  *is a technology that can run sandboxed programs in a privileged context such as the operating system kernel.*
 
 # Q&A
 
