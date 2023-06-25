@@ -385,6 +385,10 @@
    - [crosire/blink: A tool which allows you to edit source code of any MSVC C++ project live at runtime](https://github.com/crosire/blink)
    - [ddovod/jet-live: c++ hot code reload for linux and macos](https://github.com/ddovod/jet-live)
 
+# Wikipedia
+
+- [Rule of three (C++ programming)](https://en.wikipedia.org/wiki/Rule_of_three_(C%2B%2B_programming))
+
 # Interview Questions
 
 - **[Programming Problems. A Primer for The Technical Interview. Volume I: Fundamentals in C++11](https://www.amazon.in/Programming-Problems-Primer-Technical-Interview-ebook/dp/B007QO8SA2/)** by *Bradley Green* - 155 pages

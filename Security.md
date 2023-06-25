@@ -85,6 +85,7 @@
 - [Category:Intelligence assessment](https://en.wikipedia.org/wiki/Category:Intelligence_assessment)
 - [Category:Business intelligence](https://en.wikipedia.org/wiki/Category:Business_intelligence)
 - [Category:Intelligence gathering disciplines](https://en.wikipedia.org/wiki/Category:Intelligence_gathering_disciplines)
+- [Category:Software bugs](https://en.wikipedia.org/wiki/Category:Software_bugs)
 
 # Anonymity
 

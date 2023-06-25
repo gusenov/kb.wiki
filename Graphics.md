@@ -59,6 +59,11 @@
 - [Binary space partitioning](https://en.wikipedia.org/wiki/Binary_space_partitioning)  *is a method for space partitioning which recursively subdivides a Euclidean space into two convex sets by using hyperplanes as partitions.*
 - [Cel shading (toon shading)](https://en.wikipedia.org/wiki/Cel_shading)  *is a type of non-photorealistic rendering designed to make 3-D computer graphics appear to be flat by using less shading color instead of a shade gradient or tints and shades.*
 - [Shader](https://en.wikipedia.org/wiki/Shader)  *is a computer program that calculates the appropriate levels of light, darkness, and color during the rendering of a 3D scene—a process known as shading.*
+- [Category:Computer graphics algorithms](https://en.wikipedia.org/wiki/Category:Computer_graphics_algorithms)
+- [Shading](https://en.wikipedia.org/wiki/Shading)  *refers to the depiction of depth perception in 3D models (within the field of 3D computer graphics) or illustrations (in visual art) by varying the level of darkness.*
+- [Category:Shading](https://en.wikipedia.org/wiki/Category:Shading)
+- [Shading language](https://en.wikipedia.org/wiki/Shading_language)  *is a graphics programming language adapted to programming shader effects (characterizing surfaces, volumes, and objects).*
+- [Category:Shading languages](https://en.wikipedia.org/wiki/Category:Shading_languages)
 
 # Scene
 

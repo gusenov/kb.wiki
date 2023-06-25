@@ -52,6 +52,8 @@
 - [Sitemaps](https://en.wikipedia.org/wiki/Sitemaps)
 - [Moodle](https://en.wikipedia.org/wiki/Moodle)
 - [Ontology language](https://en.wikipedia.org/wiki/Ontology_language)
+- [Ontology learning](https://en.wikipedia.org/wiki/Ontology_learning)  *is the automatic or semi-automatic creation of ontologies, including extracting the corresponding domain's terms and the relationships between the concepts that these terms represent from a corpus of natural language text, and encoding them with an ontology language for easy retrieval.*
+- [Ontology engineering](https://en.wikipedia.org/wiki/Ontology_engineering)  *is a field which studies the methods and methodologies for building ontologies, which encompasses a representation, formal naming and definition of the categories, properties and relations between the concepts, data and entities.*
 - [Mereology](https://en.wikipedia.org/wiki/Mereology) *is the study of parts and the wholes they form.*
 - [Номинация](https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D0%BC%D0%B8%D0%BD%D0%B0%D1%86%D0%B8%D1%8F) *процесс наименования*
 - [Mind map](https://en.wikipedia.org/wiki/Mind_map)
@@ -69,6 +71,20 @@
 - [Living document](https://en.wikipedia.org/wiki/Living_document)
 - [Tag (metadata)](https://en.wikipedia.org/wiki/Tag_(metadata))  *is a keyword or term assigned to a piece of information (such as an Internet bookmark, multimedia, database record, or computer file).*
    - [Knowledge tags](https://en.wikipedia.org/wiki/Tag_(metadata)#Knowledge_tags)
+- [Formal concept analysis](https://en.wikipedia.org/wiki/Formal_concept_analysis)  *is a principled way of deriving a concept hierarchy or formal ontology from a collection of objects and their properties.*
+- [Semantic spectrum](https://en.wikipedia.org/wiki/Semantic_spectrum)  *is a series of increasingly precise or rather semantically expressive definitions for data elements in knowledge representations, especially for machine use.*
+- [Faceted classification](https://en.wikipedia.org/wiki/Faceted_classification)  *is a classification scheme used in organizing knowledge into a systematic order.*
+- [Knowledge worker](https://en.wikipedia.org/wiki/Knowledge_worker)  *whose main capital is knowledge.*
+- [Category:Note-taking](https://en.wikipedia.org/wiki/Category:Note-taking)
+- [Менеджмент знаний](https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%BC%D0%B5%D0%BD%D1%82_%D0%B7%D0%BD%D0%B0%D0%BD%D0%B8%D0%B9)  *систематические процессы по созданию, сбору, накоплению, сохранению, распределению и применению знаний*
+- [Категория:Управление знаниями](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%A3%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B7%D0%BD%D0%B0%D0%BD%D0%B8%D1%8F%D0%BC%D0%B8)
+- [Empiricism](https://en.wikipedia.org/wiki/Empiricism)  *is an epistemological theory that holds that knowledge or justification comes only or primarily from sensory experience.*
+   - [Эмпиризм](https://ru.wikipedia.org/wiki/%D0%AD%D0%BC%D0%BF%D0%B8%D1%80%D0%B8%D0%B7%D0%BC)  *метод познания через ощущения, в котором знания могут быть либо представлены как описание этого ощущения, либо сведены к нему.*
+- [Cognition](https://en.wikipedia.org/wiki/Cognition)  *is the "mental action or process of acquiring knowledge and understanding through thought, experience, and the senses".*
+   - [Познание](https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B7%D0%BD%D0%B0%D0%BD%D0%B8%D0%B5)  *совокупность процессов, процедур и методов приобретения знаний о явлениях и закономерностях действительности.*
+- [Enterprise bookmarking](https://en.wikipedia.org/wiki/Enterprise_bookmarking)  *is a method for Web 2.0 users to tag, organize, store, and search bookmarks of both web pages on the Internet and data resources stored in a distributed database or fileserver.*
+- [Zettelkasten](https://en.wikipedia.org/wiki/Zettelkasten)  *consists of small items of information stored on paper slips or cards that may be linked to each other through subject headings or other metadata such as numbers and tags.*
+   - [Цеттелькастен](https://ru.wikipedia.org/wiki/%D0%A6%D0%B5%D1%82%D1%82%D0%B5%D0%BB%D1%8C%D0%BA%D0%B0%D1%81%D1%82%D0%B5%D0%BD)  *«ящики для заметок» — система ведения заметок и управления личными знаниями, используемая в исследованиях и учёбе*
 
 # Wiktionary
 

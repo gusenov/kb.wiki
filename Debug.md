@@ -1,6 +1,13 @@
 # Wikipedia
 
 - [Debug code](https://en.wikipedia.org/wiki/Debug_code)
+- [Core dump](https://en.wikipedia.org/wiki/Core_dump)  *consists of the recorded state of the working memory of a computer program at a specific time, generally when the program has crashed or otherwise terminated abnormally.*
+- [Категория:Отладка программ](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%9E%D1%82%D0%BB%D0%B0%D0%B4%D0%BA%D0%B0_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC)
+- [Стековый кадр](https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D0%BA%D0%BE%D0%B2%D1%8B%D0%B9_%D0%BA%D0%B0%D0%B4%D1%80)  *механизм передачи аргументов и выделения временной памяти (в процедурах языков программирования высокого уровня) с использованием системного стека.*
+- [Stack trace](https://en.wikipedia.org/wiki/Stack_trace)  *is a report of the active stack frames at a certain point in time during the execution of a program.*
+   - [Трассировка стека](https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%B0%D1%81%D1%81%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D1%81%D1%82%D0%B5%D0%BA%D0%B0)  *это отчёт о действующих кадрах стека в определённый момент времени во время выполнения программы.*
+- [Call stack](https://en.wikipedia.org/wiki/Call_stack)  *is a stack data structure that stores information about the active subroutines of a computer program.*
+   - [Стек вызовов](https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D0%BA_%D0%B2%D1%8B%D0%B7%D0%BE%D0%B2%D0%BE%D0%B2)  *в теории вычислительных систем, LIFO-стек, хранящий информацию для возврата управления из подпрограмм (процедур, функций) в программу (или подпрограмму, при вложенных или рекурсивных вызовах) и/или для возврата в программу из обработчика прерывания (в том числе при переключении задач в многозадачной среде).*
 
 # Books
 
