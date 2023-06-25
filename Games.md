@@ -230,3 +230,8 @@
 - [Wikipedia](https://en.wikipedia.org/wiki/Duelyst)
 - [PC Gamer / Duelyst source code is now free for everyone, 'no strings attached'](https://www.pcgamer.com/duelyst-source-code-is-now-free-for-everyone-no-strings-attached/)
 - [GitHub](https://github.com/open-duelyst/duelyst)
+
+# [Barotrauma](https://www.barotraumagame.com/)  *A 2D online multiplayer game taking place in a submarine travelling through the icy depths of Jupiter's moon Europa.*
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Barotrauma_(video_game))
+- [GitHub](https://github.com/Regalis11/Barotrauma)
