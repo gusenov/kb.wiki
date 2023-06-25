@@ -37,6 +37,14 @@
 - [Хендбуки Академии Яндекса / Основы С++](https://academy.yandex.ru/handbook/cpp)
 - [PVS‑Studio is a solution to enhance code quality, security (SAST), and safety](https://pvs-studio.com/en/)
    - [Posts: C++](https://pvs-studio.com/en/blog/posts/cpp/)
+- [Practical Guide to Bare Metal C++](https://arobenko.github.io/bare_metal_cpp/)
+   - [arobenko/bare_metal_cpp_src](https://github.com/arobenko/bare_metal_cpp_src)  *source repository*
+   - [GitBook)
+   - Table of Contents
+      - [Know Your Compiler Output](https://arobenko.github.io/bare_metal_cpp/#_know_your_compiler_output)
+         - [Removing Standard Library and C++ Runtime](https://arobenko.github.io/bare_metal_cpp/#compiler_output-nostdlib)
+- [yet another insignificant Programming Notes](https://www3.ntu.edu.sg/home/ehchua/programming/index.html)
+   - [C/C++ Programming](https://www3.ntu.edu.sg/home/ehchua/programming/index.html#Cpp)
 
 # Standards
 
@@ -215,6 +223,7 @@
 - [University of Waterloo](https://uwaterloo.ca/)
    - [Department of Electrical and Computer Engineering](https://uwaterloo.ca/electrical-computer-engineering/)
       - **[ECE 050 Introduction to Programming](https://ece.uwaterloo.ca/~ece050/)** *This is a course designed to teach a new student how to program in C++. It does not assume any prior knowledge of programming.*
+- [Software Design Using C++](https://cis.stvincent.edu/html/tutorials/swd/index.html) by Br. David Carlson with contributions by Br. Isidore Minerd
 
 # Blogs
 
@@ -293,6 +302,10 @@
    - [GitHub](https://github.com/rui314/mold)
    - [matt godbolt on Twitter: "Need an awesome, blazing-fast C++ linker? Look no further than @rui314's fantastic "mold" linker. It's SO fast, making edit/compile/test cycles so much more pleasant"](https://twitter.com/mattgodbolt/status/1592528818828627974)
 
+## Mangling
+
+- [gchatelet/gcc_cpp_mangling_documentation](https://github.com/gchatelet/gcc_cpp_mangling_documentation)  *Reverse engineering of Linux/OSX gcc C++ name mangling*
+
 # Interpreter
 
 - Stack Overflow
@@ -322,6 +335,7 @@
    - [koute/bytehound: A memory profiler for Linux.](https://github.com/koute/bytehound)
 - [В отчете АНБ США говорится о том, что злоумышленники все чаще и чаще начинают использовать уязвимости, связанные с управлением памятью, так как что C и C++ не обеспечивают должный уровень безопасности при работе с ней.](https://www.securitylab.ru/news/534754.php) [PDF](https://media.defense.gov/2022/Nov/10/2003112742/-1/-1/0/CSI_SOFTWARE_MEMORY_SAFETY.PDF)
 - [Have you ever wondered why people bother writing custom allocators?](https://web.archive.org/web/20210228205423/https://slembcke.github.io/2020/10/12/CustomAllocators.html) by [Scott Lembcke](https://twitter.com/slembcke)
+- [DoorDash Engineering Blog / Examining Problematic Memory in C/C++ Applications with BPF, perf, and Memcheck](https://doordash.engineering/2021/04/01/examining-problematic-memory-with-bpf-perf-and-memcheck/)
 
 # Serialization
 
