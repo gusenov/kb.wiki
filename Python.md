@@ -1,4 +1,6 @@
 - [Python documentation](https://docs.python.org)
+   - [The Python Standard Library](https://docs.python.org/library/)
+      - [traceback — Print or retrieve a stack traceback](https://docs.python.org/library/traceback.html)
 - Stepik
    - [Программирование на Python](https://stepik.org/67)
 - [Хендбуки Академии Яндекса / Основы Python](https://academy.yandex.ru/handbook/python)

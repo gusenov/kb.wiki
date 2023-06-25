@@ -395,6 +395,12 @@
 - [Call Stack Logger – Function instrumentation as a way to trace program’s flow of execution](https://sii.pl/blog/en/call-stack-logger-function-instrumentation-as-a-way-to-trace-programs-flow-of-execution/) by *Tomasz Augustyn*
    - [TomaszAugustyn/call-stack-logger](https://github.com/TomaszAugustyn/call-stack-logger)  *Call Stack Logger uses function instrumentation to facilitate logging of every function call. Each nesting adds an ident, whereas returning from a function removes it. As the result call stack tree is produced at the runtime giving knowledge of the actual program's flow of execution.*
    - [Хабр / Call Stack Logger — инструментирование функций как способ отслеживания потока выполнения программы](https://habr.com/ru/companies/otus/articles/718258/)
+- [opentracing/opentracing-cpp](https://github.com/opentracing/opentracing-cpp)  *OpenTracing API for C++*
+- [namhyung/uftrace](https://github.com/namhyung/uftrace)  *Function graph tracer for C/C++/Rust/Python*
+   - [Slides](https://uftrace.github.io/)
+   - [uftrace/doc/uftrace-live.md](https://github.com/namhyung/uftrace/blob/master/doc/uftrace-live.md)
+- YouTube / CppCon 2016 / [“uftrace: A function graph tracer for C/C++ userspace programs"](https://www.youtube.com/watch?v=LNav5qvyK7I) by *Honggyu Kim*
+- [“Goodbye ! printf()” hands-on tutorials with uftrace: function graph tracer for C/C++](https://it.yonsei.ac.kr/index.php?act=procFileOutput&file_srl=1385&file_key=a0002b1860c36f105efc04e5595094b6) by *Taeung Song 송태웅 , KOSSLAB*
 
 # Tutorials
 

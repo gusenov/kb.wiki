@@ -30,3 +30,7 @@
 - **[Learning Modern Linux. A Handbook for the Cloud Native Practitioner](https://www.oreilly.com/library/view/learning-modern-linux/9781098108939/)** by *Michael Hausenblas* - 258 pages
 - [**Introducing Linux Distros**](https://link.springer.com/book/10.1007/978-1-4842-1392-6) by *Jose Dieguez Castro* - 366 pages
 - [**Linux Programming Interface. A Linux and UNIX System Programming Handbook**](https://nostarch.com/tlpi) by Michael Kerrisk - 1552 pages
+
+# eBPF
+
+- [iovisor/bpftrace](https://github.com/iovisor/bpftrace)  *High-level tracing language for Linux eBPF*
