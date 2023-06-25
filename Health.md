@@ -4,6 +4,8 @@
    - [Как сидячая работа чуть было не сделала меня инвалидом](https://dtf.ru/life/1086889-kak-sidyachaya-rabota-chut-bylo-ne-sdelala-menya-invalidom)
 - YouTube
    - [ЗАБОЛЕВАНИЯ и как их избежать: От глаз до поясницы и мышиного дерматита](https://www.youtube.com/watch?v=ZdvBPXnlE8k) by *[Алексей Макаренков](https://www.youtube.com/@MakarenkOFF)*
+- ["For my bad back, I follow a few “osteopath/chiropractor/exercise” types on Instagram so I get motivation to do some simple exercises every day." (CZ)](https://www.binance.com/en/blog/from-cz/cz-on-time-management-937115089915394194)
+   - [в Instagram подписан на специалистов в области остеопатии и хиропрактики для выполнения упражнений](https://forklog.com/news/chanpen-chzhao-ya-ochen-skuchnyj-paren-kotoryj-tratit-vremya-na-knigi-a-ne-lyudej)
 
 # CTS
 
