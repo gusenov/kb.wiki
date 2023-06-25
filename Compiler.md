@@ -27,6 +27,15 @@
 
 # LLVM
 
+- [documentation](https://llvm.org/docs/)
+   - XRay
+      - [XRay Instrumentation](https://llvm.org/docs/XRay.html)
+      - [XRay Flight Data Recorder Trace Format](https://llvm.org/docs/XRayFDRFormat.html)
+      - [Debugging with XRay](https://llvm.org/docs/XRayExample.html)
+- YouTube / [LLVM](https://www.youtube.com/@LLVMPROJ) / [“XRay in LLVM: Function Call Tracing and Analysis”](https://www.youtube.com/watch?v=jyL-__zOGcU) by *D. Michael*
+- [reviews.llvm.org](https://reviews.llvm.org/)
+- [Google Группы / LLVM Development](https://groups.google.com/g/llvm-dev/)
+   - [[llvm-dev] How to dynamically turn on/off XRay tracing?](https://groups.google.com/g/llvm-dev/c/UVjY5_G1nhs)
 - **LLVM Techniques, Tips, and Best Practices Clang and Middle-End Libraries. Design powerful and reliable compilers using the latest libraries and tools from LLVM** by *Min-Yih Hsu*
 - **[Learn LLVM 12](https://www.packtpub.com/product/learn-llvm-12/9781839213502)** by *Kai Nacke* - 392 pages
    - Chapter 11: Debugging Using LLVM Tools

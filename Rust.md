@@ -1,3 +1,7 @@
+- [Rust Programming Language](https://www.rust-lang.org/)
+   - [doc.rust-lang.org/beta](https://doc.rust-lang.org/beta/)
+      - [The Unstable Book](https://doc.rust-lang.org/beta/unstable-book/index.html)  *has documentation for unstable features.*
+         - [instrument_xray](https://doc.rust-lang.org/beta/unstable-book/compiler-flags/instrument-xray.html)
 - [A Gentle Introduction to Rust](https://stevedonovan.github.io/rust-gentle-intro/)
 - [Tproger / Rust](https://tproger.ru/tag/rust/)
 - [Docs.rs](https://docs.rs/)
