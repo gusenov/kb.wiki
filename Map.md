@@ -1,6 +1,9 @@
 - [Barry Lawrence Ruderman Antique Maps Inc.](https://www.raremaps.com/)
 - [Ancient Earth globe](https://dinosaurpictures.org/ancient-earth#240)
 - [[[WM:TECHBLOG]]](https://techblog.wikimedia.org/) / [Modernizing our tech stack for serving maps at Wikipedia](https://techblog.wikimedia.org/2022/05/06/modernizing-our-tech-stack-for-serving-maps-at-wikipedia/)
+- [OpenStreetMap](https://www.openstreetmap.org/)
+   - [OpenStreetMap Wiki](https://wiki.openstreetmap.org/wiki/Main_Page)
+      - [Map features](https://wiki.openstreetmap.org/wiki/Map_features)
 
 # Wikipedia
 
