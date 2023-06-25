@@ -2,12 +2,47 @@
 - [Медач](https://medach.pro/)
 - [anatomystandard.com](https://www.anatomystandard.com/)
    - [Twitter](https://twitter.com/AnatomyStandard)
-- [PubMed](https://pubmed.ncbi.nlm.nih.gov/)  *агрегатор научных статей*
+- [National Center for Biotechnology Information](https://www.ncbi.nlm.nih.gov/)
+   - [PubMed Central® (PMC)](https://www.ncbi.nlm.nih.gov/pmc/)  *is a free full-text archive of biomedical and life sciences journal literature at the U.S. National Institutes of Health's National Library of Medicine (NIH/NLM)*
+   - [PubMed](https://pubmed.ncbi.nlm.nih.gov/)  *агрегатор научных статей*
 - [Кохрейновская библиотека](https://www.cochranelibrary.com/advanced-search)  *база данных международной некоммерческой организации «[Кохрейновское сотрудничество](https://www.cochrane.org/)», участвующей в разработке руководств Всемирной организации здравоохранения.*
    - Название организации происходит от фамилии ее основателя — шотландского ученого-медика XX века Арчибальда Кохрейна, который отстаивал необходимость доказательной медицины и проведения грамотных клинических испытаний и написал книгу «Эффективность и действенность: случайные размышления о здравоохранении». Ученые-медики и фармацевты считают Кохрейновскую базу данных одним из самых авторитетных источников подобной информации: публикации, включенные в нее, прошли отбор по стандартам доказательной медицины и рассказывают о результатах рандомизированных двойных слепых плацебо-контролируемых клинических исследований.
    - Двойной слепой рандомизированный плацебо-контролируемый метод — способ клинического исследования лекарств, при котором испытуемые не посвящаются в важные детали проводимого исследования. «Двойной слепой» означает, что о том, кого чем лечат, не знают ни испытуемые, ни экспериментаторы, «рандомизированный» — что распределение по группам случайно, а плацебо используется для того, чтобы показать, что действие препарата не основано на самовнушении и что данное лекарство помогает лучше, чем таблетка без действующего вещества. Этот метод мешает субъективному искажению результатов. Иногда группе контроля дают другой препарат с уже доказанной эффективностью, а не плацебо, чтобы показать, что препарат не просто лечит лучше, чем ничего, но и превосходит аналоги.
    - Кохрейновская библиотека публикует и собственные систематические обзоры, где аккумулирует результаты всех вошедших в базу исследований какого-либо метода или препарата, часто построенные на выводах нескольких независимо проводивших обзор ученых. 
 - [Сокращения медицинских организаций в литературе](https://meduniver.com/Medical/Xirurgia/sokrachenia_medicinskix_organizacii.html)
+- [BMC](https://www.biomedcentral.com/)
+   - [BMC Medicine](https://bmcmedicine.biomedcentral.com/)
+      - [Articles](https://bmcmedicine.biomedcentral.com/articles/)
+- [Medscape](https://www.medscape.com/)
+   - [emedicine.medscape.com](https://emedicine.medscape.com/)
+- [NHS](https://www.nhs.uk/)
+   - [Health A to Z](https://www.nhs.uk/conditions/)
+- [UpToDate](https://www.uptodate.com/contents/search)
+- [Gastroenterology](https://www.gastrojournal.org/)
+- [MedlinePlus](https://medlineplus.gov/)  *Health Information from the National Library of Medicine*
+   - [Medical Encyclopedia](https://medlineplus.gov/encyclopedia.html)
+- [Национальная служба здравоохранения Англии, NHS](https://www.nhsinform.scot/)
+   - [Illnesses and conditions](https://www.nhsinform.scot/illnesses-and-conditions/)
+      - [Stomach, liver and gastrointestinal tract](https://www.nhsinform.scot/illnesses-and-conditions/stomach-liver-and-gastrointestinal-tract/)
+- [Frontiers](https://www.frontiersin.org/)  *Publisher of peer-reviewed articles in open access journals*
+- [JAMA Network (Journals of the American Medical Association)](https://jamanetwork.com/)
+   - [JAMA Internal Medicine](https://jamanetwork.com/journals/jamainternalmedicine/)
+- [Pancreatic Cancer UK](https://www.pancreaticcancer.org.uk/)  *For Everyone Affected by Pancreatic Cancer*
+   - [Information about pancreatic cancer](https://www.pancreaticcancer.org.uk/information/)
+- [Columbia University Department of Surgery](https://columbiasurgery.org/)
+   - [Pancreas](https://columbiasurgery.org/pancreas)
+- [справочник MSD](https://www.msdmanuals.com/)
+
+# Clinic
+
+- [клиника Майо](https://www.mayoclinic.org/)
+   - [Medical Diseases & Conditions](https://www.mayoclinic.org/diseases-conditions)
+   - [Medical Professionals](https://www.mayoclinic.org/medical-professionals/)
+      - [Digestive Diseases](https://www.mayoclinic.org/medical-professionals/digestive-diseases/)
+   - [Mayo Clinic Proceedings](https://www.mayoclinicproceedings.org/)
+- [клиника Джона Хопкинса](https://www.hopkinsmedicine.org/)
+   - [Health](https://www.hopkinsmedicine.org/health/)
+      - [Conditions and Diseases](https://www.hopkinsmedicine.org/health/conditions-and-diseases/)
 
 # Wikipedia
 
@@ -53,6 +88,7 @@
 - [grls.rosminzdrav.ru](https://grls.rosminzdrav.ru/Default.aspx)  *Государственный реестр лекарственных средств*
 - [Indicator.ru / Чем нас лечат](https://indicator.ru/label/chem-nas-lechat)  *обзоры самых продаваемых, согласно статистике, лекарств*
 - [Справочник Видаль «Лекарственные препараты в России»](https://www.vidal.ru/)
+- [Apteka.ru](https://apteka.ru/)
 
 # Advisement
 
@@ -86,3 +122,14 @@
    - [SYNLAB Eesti](https://synlab.ee/ru/)  *медицинская лаборатория в Эстонии*
 - [KDL](https://kdl.ru/)  *Клинико-диагностические лаборатории*
 - [МедЛаб](https://medlabtest.ua/ru)  *Медицинская лаборатория*
+
+# Россия
+
+- [ПроДокторов](https://prodoctorov.ru/)  *сайт отзывов пациентов о врачах в России*
+- [Диагностика DocDoc](https://diagnostica.docdoc.ru/)  *поиск диагностических центров Москвы*
+- [Деалмед](http://www.dealmed.ru/)  *Медицинское оборудование и медтехника*
+
+# USA
+
+- [SCCM](https://www.sccm.org/)  *Society of Critical Care Medicine (Общество медицины неотложных состояний)* 
+- [ASCRS](https://fascrs.org/)  *American Society of Colon and Rectal Surgeons*
