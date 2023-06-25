@@ -45,6 +45,7 @@
          - [Removing Standard Library and C++ Runtime](https://arobenko.github.io/bare_metal_cpp/#compiler_output-nostdlib)
 - [yet another insignificant Programming Notes](https://www3.ntu.edu.sg/home/ehchua/programming/index.html)
    - [C/C++ Programming](https://www3.ntu.edu.sg/home/ehchua/programming/index.html#Cpp)
+- [C++ notes](https://www.dcs.bbk.ac.uk/~roger/cpp/) by *Roger Mitton*
 
 # Standards
 
