@@ -1,3 +1,9 @@
+- [HSC Chemistry & Physics](https://scienceready.com.au/)
+   - [Explore](https://scienceready.com.au/collections/)
+   - Free Resources
+      - [HSC Physics](https://scienceready.com.au/pages/hsc-physics)
+      - [HSC Chemistry](https://scienceready.com.au/pages/hsc-chemistry)
+
 # Wikipedia
 
 - [Chemical equilibrium](https://en.wikipedia.org/wiki/Chemical_equilibrium)
