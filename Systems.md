@@ -65,6 +65,7 @@
    - **[System Design Interview: An Insider’s Guide](https://bytebytego.com/)** by *Alex Xu*
    - [Twitter / @alexxubyte](https://twitter.com/alexxubyte)
 - **[A collection of System Design Interview Questions](https://www.amazon.com/gp/product/B01IL2W45W/)** by *[Antonio Gulli](https://www.amazon.com/Antonio-Gulli/e/B00IVUHQX0/)* (Eng Director for the Office of the CTO)
+- [Udemy / Mastering the System Design Interview](https://www.udemy.com/course/system-design-interview-prep/)
 
 # Courses
 
