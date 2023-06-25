@@ -3,6 +3,11 @@
 - [C Programming Boot Camp](https://gribblelab.org/teaching/CBootCamp/)
 - [opensource.apple.com/source/Libc](https://opensource.apple.com/source/Libc/)
 - [Bounded Flexible Arrays in C](https://people.kernel.org/kees/bounded-flexible-arrays-in-c)  *How to modernize C arrays for greater memory safety: a case-study in refactoring the Linux kernel and a look to the future*
+- Cosmopolitan Libc
+   - [Cosmopolitan Libc: build-once run-anywhere C library](https://justine.lol/cosmopolitan/)
+      - [jart/cosmopolitan: build-once run-anywhere c library](https://github.com/jart/cosmopolitan)
+   - [Debugging C With Cosmopolitan Libc](https://ahgamut.github.io/2022/10/23/debugging-c-with-cosmo/)
+      - [Hacker News](https://news.ycombinator.com/item?id=33312012)
 
 # Books
 
@@ -33,3 +38,5 @@
 # GitHub
 
 - [rui314/chibicc: A small C compiler](https://github.com/rui314/chibicc) *is the most readable compiler in the small C compiler category. One of the key points to achieve that is to avoid writing code that is too clever.*
+
+# Debugging
