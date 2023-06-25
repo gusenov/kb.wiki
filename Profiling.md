@@ -1,0 +1,6 @@
+- [Profilerpedia](https://profilerpedia.markhansen.co.nz/)  *Software Profiling Tool Catalog*
+   - [mhansen/profilerpedia](https://github.com/mhansen/profilerpedia/)  *Catalog of profilers, profile data formats, data format converters, and profile analysis UIs.*
+   - [Profile Data Formats](https://profilerpedia.markhansen.co.nz/formats/)
+      - [uftrace](https://profilerpedia.markhansen.co.nz/formats/uftrace/)
+- [Perfetto](https://perfetto.dev/)  *System profiling, app tracing and trace analysis*
+   - [google/perfetto)](https://github.com/google/perfetto)  *Performance instrumentation and tracing for Android, Linux and Chrome (read-only mirror of https://android.googlesource.com/platform/external/perfetto/*

@@ -380,6 +380,22 @@
 - **Modern C++ Programming with Test-Driven Development** by *Jeff Langr*
 - **[Test-Driven Development with C++: A simple guide to writing bug-free Agile code](https://books.google.kz/books?id=ZNSYEAAAQBAJ)** by *Abdul Wahid Tanner* ([GitHub](https://github.com/PacktPublishing/Test-Driven-Development-with-CPP))
 
+# Profiling
+
+- [NERSC/timemory](https://github.com/NERSC/timemory/)  *Modular C++ Toolkit for Performance Analysis and Logging. Profiling API and Tools for C, C++, CUDA, Fortran, and Python. The C++ template API is essentially a framework to creating tools: it is designed to provide a unifying interface for recording various performance measurements alongside data logging and interfaces to other tools.*
+   - [Documentation](https://timemory.readthedocs.io/en/develop/)
+      - [Tools](https://timemory.readthedocs.io/en/develop/tools.html)
+         - [timemory-compiler-instrument library](https://timemory.readthedocs.io/en/develop/tools/timemory-compiler-instrument/README.html)
+- [ORBIT PROFILER](https://orbitprofiler.com/)
+   - [google/orbit](https://github.com/google/orbit)  *C/C++ Performance Profiler*
+- YouTube / [Google for Developers](https://www.youtube.com/@GoogleDevelopers) / [Performance profiling solutions on Stadia](https://www.youtube.com/watch?v=8V-EPBPGZPs)
+
+# Tracing
+
+- [Call Stack Logger – Function instrumentation as a way to trace program’s flow of execution](https://sii.pl/blog/en/call-stack-logger-function-instrumentation-as-a-way-to-trace-programs-flow-of-execution/) by *Tomasz Augustyn*
+   - [TomaszAugustyn/call-stack-logger](https://github.com/TomaszAugustyn/call-stack-logger)  *Call Stack Logger uses function instrumentation to facilitate logging of every function call. Each nesting adds an ident, whereas returning from a function removes it. As the result call stack tree is produced at the runtime giving knowledge of the actual program's flow of execution.*
+   - [Хабр / Call Stack Logger — инструментирование функций как способ отслеживания потока выполнения программы](https://habr.com/ru/companies/otus/articles/718258/)
+
 # Tutorials
 
 - [learncpp.com](https://www.learncpp.com/)
