@@ -1,3 +1,5 @@
+- [Eclipse Trace Compass](https://www.eclipse.org/tracecompass/)  *is an open source application to solve performance and reliability issues by reading and analyzing traces and logs of a system.*
+
 # Wikipedia
 
 - [Tracing (software)](https://en.wikipedia.org/wiki/Tracing_(software))  *involves a specialized use of logging to record information about a program's execution.*
