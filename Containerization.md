@@ -32,6 +32,7 @@
 - GitHub
    - [techiescamp/kubernetes-learning-path](https://github.com/techiescamp/kubernetes-learning-path)  *A roadmap to learn Kubernetes from scratch (Beginner to Advanced level)*
       - [Changelog.com](https://changelog.com/news/a-roadmap-to-learn-kubernetes-from-scratch-qMnN)
+   - [pixie-io/pixie](https://github.com/pixie-io/pixie)  *Instant Kubernetes-Native Application Observability*
 
 # [Oracle](https://www.oracle.com/)
 
