@@ -26,6 +26,8 @@
 # Domain-Driven
 
 - **[Domain-Driven Design with Golang](https://www.packtpub.com/product/domain-driven-design-with-golang/9781804613450)** by *Matthew Boyle* - 204 pages
+- [quii/learn-go-with-tests](https://github.com/quii/learn-go-with-tests)  *Learn Go with test-driven development*
+   - [GitBook](https://quii.gitbook.io/learn-go-with-tests/)
 
 # Functional
 
