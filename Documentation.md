@@ -39,6 +39,7 @@
   - [Google Play Academy](https://playacademy.exceedlms.com)
   - [Google Research](https://research.google/)
   - [Google Dev Library | What will you build?](https://devlibrary.withgoogle.com/)
+  - [Google Developers Codelabs](https://codelabs.developers.google.com/)  *provide a guided, tutorial, hands-on coding experience.*
 - Yandex
   - [Технологии Яндекса](https://yandex.ru/dev/)
   - [Академия Яндекса](https://academy.yandex.ru/)
