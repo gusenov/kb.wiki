@@ -77,6 +77,7 @@
       - [Spring 2022](https://courses.engr.illinois.edu/cs225/sp2022/)
 - University of Southern California
    - [Data Structures and Object Oriented Design](http://bits.usc.edu/cs104/)
+- [CS 361, Advanced Data Structures and Algorithms](https://www.cs.odu.edu/~zeil/cs361/latest/Directory/outline/) by *Dr. Steven J. Zeil*
 
 # Коллекции
 
