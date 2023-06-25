@@ -55,6 +55,9 @@
 - [MIT OpenCourseWare](https://ocw.mit.edu/)
    - Performance Engineering of Software Systems
       - [Fall 2018](https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/)
+- [CO 339 – Performance Engineering](https://co339.pages.doc.ic.ac.uk/) by *Holger Pirk*
+   - Slides
+      - [Performance Tracing & Profiling](https://co339.pages.doc.ic.ac.uk/decks/Profiling.pdf)
 
 # I/O
 
