@@ -3,6 +3,10 @@
 - [The Mature Optimization Handbook (Carlos Bueno, Facebook’s Performance team)](https://carlos.bueno.org/optimization/)
 - [wiki.c2.com/?PrematureOptimization](https://wiki.c2.com/?PrematureOptimization)
 - [Software optimization resources](https://www.agner.org/optimize/)
+- Building a Continuous Profiler
+   - [Part 1: An Intro to App Profiling](https://blog.px.dev/cpu-profiling/)
+   - [Part 2: A Simple eBPF-Based Profiler](https://blog.px.dev/cpu-profiling-2)
+   - [Part 3: Optimizing for Prod Systems](https://blog.px.dev/cpu-profiling-3)
 
 # Wikipedia
 
