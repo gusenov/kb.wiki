@@ -271,6 +271,10 @@
    - [reddit](https://www.reddit.com/r/cpp/comments/100mglk/chronological_list_of_resources_to_learn_c_from/)
 - https://vk.com/c_plus_plus_programming_language
 
+# IDE
+
+- [MaskRay/ccls](https://github.com/MaskRay/ccls)  *C/C++/ObjC language server supporting cross references, hierarchies, completion and semantic highlighting*
+
 # Build
 
 - [Makefile Tutorial By Example](https://theicfire.github.io/makefiletutorial)
