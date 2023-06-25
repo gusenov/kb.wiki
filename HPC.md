@@ -3,6 +3,9 @@
    - [GitLab](https://gitlab.com/score-p/)
    - [GitHub](https://github.com/score-p/)
    - arXiv.org / [An LLVM Instrumentation Plug-in for Score-P](https://arxiv.org/pdf/1712.01718.pdf)
+- [HPC Wiki](https://hpc-wiki.info/hpc/HPC_Wiki)  *High Performance Computing Information*
+- [bwHPC Wiki](https://wiki.bwhpc.de/e/Main_Page)  *High Performance Computing (HPC), Data Intensive Computing (DIC) and Large Scale Scientific Data Management (LS2DM)*
+- [HLRS](https://www.hlrs.de/) / [Platforms wiki](https://kb.hlrs.de/platforms/index.php/Platforms)
 
 # Wikipedia
 
