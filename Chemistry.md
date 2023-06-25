@@ -39,3 +39,10 @@
 
 - [The world's largest quantum chemistry dataset to empower new materials design and drug discovery](https://phys.org/news/2022-11-world-largest-quantum-chemistry-dataset.html)
    - [AIRI-Institute/nablaDFT: nablaDFT: Large-Scale Conformational Energy and Hamiltonian Prediction benchmark and dataset](https://github.com/AIRI-Institute/nablaDFT)
+
+# Courses
+
+- [Stephen Milczanowski](https://web.fscj.edu/Milczanowski/)
+   - [CHM 1032 (Principles of General Chemistry)](https://web.fscj.edu/Milczanowski/Three2/chm32.html)
+   - [CHM 2210 (Organic I)](https://web.fscj.edu/Milczanowski/ten/Org10.html)
+   - [CHM 2211 (Organic II)](https://web.fscj.edu/Milczanowski/eleven/Org11.html)
