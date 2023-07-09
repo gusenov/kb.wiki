@@ -81,6 +81,8 @@
 - [Бутстрэппинг (значения)](https://ru.wikipedia.org/wiki/%D0%91%D1%83%D1%82%D1%81%D1%82%D1%80%D1%8D%D0%BF%D0%BF%D0%B8%D0%BD%D0%B3_(%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D1%8F))
 - [Bootstrapping (compilers)](https://en.wikipedia.org/wiki/Bootstrapping_(compilers))
    - [Раскрутка компилятора](https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D1%81%D0%BA%D1%80%D1%83%D1%82%D0%BA%D0%B0_%D0%BA%D0%BE%D0%BC%D0%BF%D0%B8%D0%BB%D1%8F%D1%82%D0%BE%D1%80%D0%B0)
+- [Cross compiler](https://en.wikipedia.org/wiki/Cross_compiler)  *is a compiler capable of creating executable code for a platform other than the one on which the compiler is running.*
+   - [Кросс-компилятор](https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%BE%D1%81%D1%81-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B8%D0%BB%D1%8F%D1%82%D0%BE%D1%80)  *компилятор, производящий исполняемый код для платформы, отличной от той, на которой исполняется сам кросс-компилятор.*
 
 # Python
 

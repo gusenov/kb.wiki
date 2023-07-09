@@ -15,6 +15,10 @@
 - [Category:Project management techniques](https://en.wikipedia.org/wiki/Category:Project_management_techniques)
 - [Project management simulation](https://en.wikipedia.org/wiki/Project_management_simulation)  *is simulation used for project management training and analysis.*
 - [Category:Project management education](https://en.wikipedia.org/wiki/Category:Project_management_education)
+- [ITIL](https://en.wikipedia.org/wiki/ITIL)  *is a set of detailed practices for IT activities such as [IT service management (ITSM)](https://en.wikipedia.org/wiki/IT_service_management) and [IT asset management (ITAM)](https://en.wikipedia.org/wiki/Data_center_management#Data_center_asset_management) that focus on aligning IT services with the needs of the business.*
+- [Information technology management](https://en.wikipedia.org/wiki/Information_technology_management)  *is the discipline whereby all of the information technology resources of a firm are managed in accordance with its needs and priorities.*
+- [COBIT](https://en.wikipedia.org/wiki/COBIT)  *is a framework created by ISACA for information technology (IT) management and IT governance.*
+- [Corporate governance of information technology](https://en.wikipedia.org/wiki/Corporate_governance_of_information_technology)  *is a subset discipline of corporate governance, focused on information technology (IT) and its performance and risk management.*
 
 # Books
 

@@ -15,6 +15,8 @@
 - [Template:Linux distributions](https://en.wikipedia.org/wiki/Template:Linux_distributions)
 - [BusyBox](https://en.wikipedia.org/wiki/BusyBox)  *is a software suite that provides several Unix utilities in a single executable file.*
 - [eBPF](https://en.wikipedia.org/wiki/EBPF)  *is a technology that can run sandboxed programs in a privileged context such as the operating system kernel.*
+- [Linux Standard Base (LSB)](https://en.wikipedia.org/wiki/Linux_Standard_Base)  *was a joint project by several Linux distributions under the organizational structure of the Linux Foundation to standardize the software system structure, including the Filesystem Hierarchy Standard.*
+- [Filesystem Hierarchy Standard (FHS)](https://en.wikipedia.org/wiki/Filesystem_Hierarchy_Standard)  *is a reference describing the conventions used for the layout of a UNIX system.*
 
 # Q&A
 

@@ -28,3 +28,9 @@
    - [Категория:Биомолекулы](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%91%D0%B8%D0%BE%D0%BC%D0%BE%D0%BB%D0%B5%D0%BA%D1%83%D0%BB%D1%8B)
 - [Hormone](https://en.wikipedia.org/wiki/Hormone)  *is a class of signaling molecules in multicellular organisms that are sent to distant organs by complex biological processes to regulate physiology and behavior.*
 - [Template:Hormones](https://en.wikipedia.org/wiki/Template:Hormones)
+- [Molecular nanotechnology (MNT)](https://en.wikipedia.org/wiki/Molecular_nanotechnology)  *is a technology based on the ability to build structures to complex, atomic specifications by means of mechanosynthesis.*
+- [Template:Molecular nanotechnology footer](https://en.wikipedia.org/wiki/Template:Molecular_nanotechnology_footer)
+- [Molecular machine](https://en.wikipedia.org/wiki/Molecular_machine#Biological)  *are a class of molecules typically described as an assembly of a discrete number of molecular components intended to produce mechanical movements in response to specific stimuli, mimicking macromolecular devices such as switches and motors.*
+   - [Молекулярная машина](https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D0%BB%D0%B5%D0%BA%D1%83%D0%BB%D1%8F%D1%80%D0%BD%D0%B0%D1%8F_%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0)  *это молекулярный компонент, который производит квази-механические движения (выход) в ответ на определенные стимулы (вход).*
+- [Molecular assembler](https://en.wikipedia.org/wiki/Molecular_assembler)  *"proposed device able to guide chemical reactions by positioning reactive molecules with atomic precision"*
+   - [Наноассемблер](https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D0%BD%D0%BE%D0%B0%D1%81%D1%81%D0%B5%D0%BC%D0%B1%D0%BB%D0%B5%D1%80)  *это разрабатываемое устройство наноразмеров, способное собирать из отдельных атомов или молекул сколь угодно сложные конструкции по вводимому в них плану.*

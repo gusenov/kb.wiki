@@ -27,3 +27,6 @@
 - [Comparison of file managers](https://en.wikipedia.org/wiki/Comparison_of_file_managers)
 - [Template:File managers](https://en.wikipedia.org/wiki/Template:File_managers)
 - [Open file format](https://en.wikipedia.org/wiki/Open_file_format)  *can be used and implemented by anyone*
+- [Flat-file database](https://en.wikipedia.org/wiki/Flat-file_database)  *is a database stored in a file called a flat file.*
+- [Berkeley DB](https://en.wikipedia.org/wiki/Berkeley_DB)  *(typical flat-file database)*
+- [AWK](https://en.wikipedia.org/wiki/AWK)  *(classical flat-file processor)*

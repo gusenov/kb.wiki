@@ -29,6 +29,10 @@
    - There is also a set of guidelines for MISRA C++
 - [ANSI/ISO C Specification Language](https://en.wikipedia.org/wiki/ANSI/ISO_C_Specification_Language) *is a specification language for C programs, using Hoare style pre- and postconditions and invariants, that follows the design by contract paradigm.*
 - [C string handling](https://en.wikipedia.org/wiki/C_string_handling)
+- [C standard library](https://en.wikipedia.org/wiki/C_standard_library)
+   - [Implementations](https://en.wikipedia.org/wiki/C_standard_library#Implementations)
+   - [Стандартная библиотека языка Си](https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82%D0%BD%D0%B0%D1%8F_%D0%B1%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA%D0%B0_%D1%8F%D0%B7%D1%8B%D0%BA%D0%B0_%D0%A1%D0%B8)
+- [Category:C standard library](https://en.wikipedia.org/wiki/Category:C_standard_library)
 
 # Tools
 
