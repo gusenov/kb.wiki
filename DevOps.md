@@ -1,4 +1,5 @@
 - [Periodic Table of DevOps Tools](https://digital.ai/periodic-table-of-devops-tools)
+- freeCodeCamp.org / [#DevOps](https://www.freecodecamp.org/news/tag/devops/)
 
 # Books
 
@@ -28,6 +29,9 @@
             - [Хабр / 38 лучших CI/CD-инструментов в 2022 году](https://habr.com/ru/company/southbridge/blog/706646/)
 - [ByteByteGo](https://www.linkedin.com/company/bytebytego) / [Netflix Tech Stack - (CI/CD Pipeline)](https://www.linkedin.com/posts/bytebytego_systemdesign-coding-interviewtips-activity-7072804200992124929-fvcg)
 - **[Continuous Integration (CI) and Continuous Delivery (CD). A Practical Guide to Designing and Developing Pipelines](https://link.springer.com/book/10.1007/978-1-4842-9228-0)** by *Henry van Merode* - 422 pages
+- freeCodeCamp.org
+   - [#DevOps](https://www.freecodecamp.org/news/tag/devops/)
+      - [How to Setup a CI/CD Pipeline with GitHub Actions and AWS](https://www.freecodecamp.org/news/how-to-setup-a-ci-cd-pipeline-with-github-actions-and-aws)
 
 # Collections
 
