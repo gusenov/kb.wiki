@@ -782,6 +782,9 @@
 
 - [FyroxEngine/Fyrox](https://github.com/FyroxEngine/Fyrox)  *3D and 2D game engine written in Rust*
 
+## [gameplay3d](https://www.gameplay3d.io/)  *free 2D/3D game framework*
+
+- [GitHub](https://github.com/gameplay3d/GamePlay)
 
 
 # Roadmap
