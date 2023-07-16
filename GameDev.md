@@ -558,6 +558,8 @@
 - [SRP (Scriptable Render Pipeline)](https://unity.com/srp)  *lets you tailor the rendering process to your target platform so you can optimize performance for specific hardware.*
    - [HDRP (HIGH DEFINITION RENDER PIPELINE)](https://unity.com/srp/High-Definition-Render-Pipeline)  *provides advanced 3D real-time rendering technologies optimized for PC (Windows/Mac/Linux/VR) and high-end consoles (PlayStation 4/5, Xbox One, Xbox One Series X and S).*
 - [How Shader Graph can be applied to your 2D or 3D game](https://unity.com/features/shader-graph)
+- YouTube
+   - [Unity 3D Platformer - Learn to Make a 3D Action Platformer!](https://www.youtube.com/playlist?list=PLiyfvmtjWC_V_H-VMGGAZi7n5E0gyhc37)
 
 ## Godot
 
