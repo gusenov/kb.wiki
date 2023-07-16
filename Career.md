@@ -2,6 +2,7 @@
 - [Google Summer of Code](https://summerofcode.withgoogle.com/)  *is a global, online program focused on bringing new contributors into open source software development.*
 - [vc.ru / Как подготовиться к собеседованию на английском?](https://vc.ru/u/1098662-agilefluent/385811-kak-podgotovitsya-k-sobesedovaniyu-na-angliyskom)
 - [YouTube / Публичные собеседования на Хабр Карьере](https://www.youtube.com/playlist?list=PLiBYz3OQubLoC99cMtRsnO2CCCbj_A2VN)
+- [Яндекс Практикум](https://practicum.yandex.ru/) / [Блог](https://practicum.yandex.ru/blog) / [Карьера](https://practicum.yandex.ru/blog/career/)
 
 # Wikipedia
 

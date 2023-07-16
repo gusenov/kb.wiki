@@ -5,6 +5,7 @@
 - [Trending repositories on GitHub](https://github.com/trending)
 - [Stack Overflow Insights](https://insights.stackoverflow.com/survey)
 - [TechCrunch – Startup and Technology News](https://techcrunch.com/)
+- [Яндекс Практикум](https://practicum.yandex.ru/) / [Блог](https://practicum.yandex.ru/blog) / [Тренды](https://practicum.yandex.ru/blog/trends/)
 
 # [MIT Technology Review](https://www.technologyreview.com/)
 

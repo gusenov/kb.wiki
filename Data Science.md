@@ -1,4 +1,5 @@
 - [Хендбуки Академии Яндекса / ПАНДАН в социальных науках](https://academy.yandex.ru/handbook/data-analysis)
+- [Яндекс Практикум](https://practicum.yandex.ru/) / [Блог](https://practicum.yandex.ru/blog) / [Анализ данных](https://practicum.yandex.ru/blog/data-science/)
 
 # Books
 
