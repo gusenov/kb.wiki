@@ -57,6 +57,7 @@
    - [Designing An Object Oriented Animation Engine](https://www.cprogramming.com/tutorial/animation/animation_engine_design.html)
 - [unrealengine.com/en-US/feed/all/animation](https://www.unrealengine.com/en-US/feed/all/animation)
    - [Break into 3D animation with our free starter course](https://www.unrealengine.com/en-US/blog/break-into-3d-animation-with-our-free-starter-course)
+- GameDeveloper.com / [Improved Lerp Smoothing](https://www.gamedeveloper.com/programming/improved-lerp-smoothing-)
 
 # Procedural Generation
 
