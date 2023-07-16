@@ -17,6 +17,7 @@
    - [Сервис DALL-E Mini, первая версия нейросети от OpenAI: на любой текстовый запрос он выдаёт результат в виде коллажа из девяти изображений.](https://huggingface.co/spaces/dalle-mini/dalle-mini)
 - [Хендбуки Академии Яндекса / Учебник по машинному обучению](https://academy.yandex.ru/handbook/ml)
 - [Neural networks and deep learning](http://neuralnetworksanddeeplearning.com/index.html) by *[Michael Nielsen](https://michaelnielsen.org/)*
+- [PapersWithCode.com](https://paperswithcode.com/)
 
 # GitHub
 
