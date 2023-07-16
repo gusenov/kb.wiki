@@ -7,6 +7,10 @@
 - [TechCrunch – Startup and Technology News](https://techcrunch.com/)
 - [Яндекс Практикум](https://practicum.yandex.ru/) / [Блог](https://practicum.yandex.ru/blog) / [Тренды](https://practicum.yandex.ru/blog/trends/)
 
+# Wikipedia
+
+- [List of emerging technologies](https://en.wikipedia.org/wiki/List_of_emerging_technologies)
+
 # [MIT Technology Review](https://www.technologyreview.com/)
 
 - [LinkedIn]](https://www.linkedin.com/company/mit-technology-review/)

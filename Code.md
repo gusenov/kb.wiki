@@ -23,6 +23,9 @@
 - [Category:Code navigation tools](https://en.wikipedia.org/wiki/Category:Code_navigation_tools)
 - [Category:Code search engines](https://en.wikipedia.org/wiki/Category:Code_search_engines)
 - [LXR Cross Referencer (LXR)](https://en.wikipedia.org/wiki/LXR_Cross_Referencer)  *is a general-purpose source code indexer and cross-referencer for code comprehension that provides web-based browsing of source code, with links to the definition and usage of any identifier.*
+- [Characters per line](https://en.wikipedia.org/wiki/Characters_per_line)
+   - [In programming](https://en.wikipedia.org/wiki/Characters_per_line#In_programming)
+- [Code audit](https://en.wikipedia.org/wiki/Code_audit)  *is a comprehensive analysis of source code in a programming project with the intent of discovering bugs, security breaches or violations of programming conventions.*
 
 # Static code analysis
 

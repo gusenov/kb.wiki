@@ -30,3 +30,4 @@
 - [Flat-file database](https://en.wikipedia.org/wiki/Flat-file_database)  *is a database stored in a file called a flat file.*
 - [Berkeley DB](https://en.wikipedia.org/wiki/Berkeley_DB)  *(typical flat-file database)*
 - [AWK](https://en.wikipedia.org/wiki/AWK)  *(classical flat-file processor)*
+- [Everything is a file](https://en.wikipedia.org/wiki/Everything_is_a_file)  *is an idea that Unix, and its derivatives, handle input/output to and from resources such as documents, hard-drives, modems, keyboards, printers and even some inter-process and network communications as simple streams of bytes exposed through the filesystem name space.*

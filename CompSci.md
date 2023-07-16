@@ -64,6 +64,7 @@
 - [List of important publications in theoretical computer science](https://en.wikipedia.org/wiki/List_of_important_publications_in_theoretical_computer_science)
 - [State (computer science)](https://en.wikipedia.org/wiki/State_(computer_science))
    - *a system is described as stateful if it is designed to remember preceding events or user interactions; the remembered information is called the state of the system.*
+- [Category:Philosophy of computer science](https://en.wikipedia.org/wiki/Category:Philosophy_of_computer_science)
 
 # Books
 

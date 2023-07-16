@@ -156,6 +156,8 @@
 - [Time series](https://en.wikipedia.org/wiki/Time_series)
    - [Временной ряд](https://ru.wikipedia.org/wiki/%D0%92%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D0%B9_%D1%80%D1%8F%D0%B4)
 - [Категория:Анализ временных рядов](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%90%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7_%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D1%85_%D1%80%D1%8F%D0%B4%D0%BE%D0%B2)
+- [Template:Statistical software](https://en.wikipedia.org/wiki/Template:Statistical_software)
+- [OpenBUGS](https://en.wikipedia.org/wiki/OpenBUGS)  *is a software application for the Bayesian analysis of complex statistical models using Markov chain Monte Carlo (MCMC) methods.*
 
 # Queueing theory
 

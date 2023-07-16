@@ -13,6 +13,7 @@
 - [Digital object identifier (DOI)](https://en.wikipedia.org/wiki/Digital_object_identifier)  *is a persistent identifier or handle used to uniquely identify various objects*
 - [Uniform Resource Identifier (URI)](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier)  *is a unique sequence of characters that identifies a logical or physical resource used by web technologies.*
 - [Uniform Resource Name (URN)](https://en.wikipedia.org/wiki/Uniform_Resource_Name)  *is a Uniform Resource Identifier (URI) that uses the urn scheme.*
+- [Discriminator](https://en.wikipedia.org/wiki/Discriminator)  *is a field of characters designed to separate a certain element from others of the same identifier.*
 
 # Correlation ID (Transit ID)
 

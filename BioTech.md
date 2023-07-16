@@ -47,6 +47,7 @@
 - [Персистентность](https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%80%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BD%D1%82%D0%BD%D0%BE%D1%81%D1%82%D1%8C)  *продолжительность сохранения ксенобиотиком биологической активности в окружающей среде или её отдельных объектах: в почве, атмосфере, гидросфере, растениях, тканях и т. д.*
 - [Biophysics](https://en.wikipedia.org/wiki/Biophysics)  *is an interdisciplinary science that applies approaches and methods traditionally used in physics to study biological phenomena.*
 - [Biomechanics](https://en.wikipedia.org/wiki/Biomechanics)  *is the study of the structure, function and motion of the mechanical aspects of biological systems, at any level from whole organisms to organs, cells and cell organelles, using the methods of mechanics.*
+- [Irreducible complexity](https://en.wikipedia.org/wiki/Irreducible_complexity)  *is the argument that certain biological systems with multiple interacting parts would not function if one of the parts were removed, so supposedly could not have evolved by successive small modifications from earlier less complex systems through natural selection, which would need all intermediate precursor systems to have been fully functional.*
 
 # Q&A
 

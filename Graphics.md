@@ -64,6 +64,7 @@
 - [Category:Shading](https://en.wikipedia.org/wiki/Category:Shading)
 - [Shading language](https://en.wikipedia.org/wiki/Shading_language)  *is a graphics programming language adapted to programming shader effects (characterizing surfaces, volumes, and objects).*
 - [Category:Shading languages](https://en.wikipedia.org/wiki/Category:Shading_languages)
+- [Global illumination](https://en.wikipedia.org/wiki/Global_illumination)  *is a group of algorithms used in 3D computer graphics that are meant to add more realistic lighting to 3D scenes.*
 
 # Scene
 
