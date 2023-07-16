@@ -59,6 +59,7 @@
 # Xcode
 
 - [Xcode Cloud](https://developer.apple.com/xcode-cloud/)
+- [XcodeReleases.com](https://xcodereleases.com/)
 
 # Eclipse
 
