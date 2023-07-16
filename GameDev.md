@@ -786,6 +786,10 @@
 
 - [GitHub](https://github.com/gameplay3d/GamePlay)
 
+## Halley Game Engine  *A lightweight game engine written in modern C++*
+
+- [GitHub](https://github.com/amzeratul/halley)
+
 
 # Roadmap
 
