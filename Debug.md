@@ -1,3 +1,5 @@
+- Rosetta Code / [Print debugging statement](https://rosettacode.org/wiki/Print_debugging_statement)
+
 # Wikipedia
 
 - [Debug code](https://en.wikipedia.org/wiki/Debug_code)
