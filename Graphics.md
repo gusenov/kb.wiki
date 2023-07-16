@@ -12,6 +12,7 @@
    - **[Quaternions for Computer Graphics](https://dev.johnvince.co.uk/index.php?p=2_4)** by *John Vince* - 181 pages
 - [A Primer on Bézier Curves](https://pomax.github.io/bezierinfo/)
 - [Shadertoy](https://www.shadertoy.com/)
+- [Computer Graphics and Computer Animation: A Retrospective Overview](https://ohiostate.pressbooks.pub/graphicshistory/) by *Wayne E. Carlson*
 
 # Pixar
 
