@@ -208,6 +208,17 @@
 
 - **[Hands-On System Programming with C++. Build performant and concurrent Unix and Linux systems with C++17](https://www.packtpub.com/product/hands-on-system-programming-with-c/9781789137880)** by *Dr. Rian Quinn* - 552 pages
 
+# Web
+
+- [Oat++](https://oatpp.io/)  *An Open Source C++ Web Framework*
+   - [oatpp/oatpp](https://github.com/oatpp/oatpp)  *Light and powerful C++ web framework for highly scalable and resource-efficient web application. It's zero-dependency and easy-portable.*
+   - Overview   
+      - [Object-Relational Mapping (ORM) Framework](https://oatpp.io/docs/components/orm/)
+- [TreeFrog Framework](https://www.treefrogframework.org/)  *High-speed C++ MVC Framework for Web Application*
+   - [User Guide](https://www.treefrogframework.org/en/user-guide/)
+      - [Model](https://www.treefrogframework.org/en/user-guide/model/)
+         - [O/R Mapping](https://www.treefrogframework.org/en/user-guide/model/or-mapping.html)
+
 # Courses
 
 - [Introduction to the fundamentals of computer systems programming](https://cs61.seas.harvard.edu)

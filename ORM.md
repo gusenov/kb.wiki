@@ -1,3 +1,4 @@
+- Microsoft Learn / [Entity Framework](https://learn.microsoft.com/en-us/ef/)  *is a modern object-relation mapper that lets you build a clean, portable, and high-level data access layer with .NET (C#) across a variety of databases, including SQL Database (on-premises and Azure), SQLite, MySQL, PostgreSQL, and Azure Cosmos DB. It supports LINQ queries, change tracking, updates, and schema migrations.*
 - [Prisma | Next-generation ORM for Node.js & TypeScript](https://www.prisma.io/)
    - [Prisma Blog](https://www.prisma.io/blog)
       - [Improving query performance with database indexes using Prisma: B-tree indexes](https://www.prisma.io/blog/improving-query-performance-using-indexes-2-MyoiJNMFTsfq)
