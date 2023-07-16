@@ -561,6 +561,7 @@
 - [How Shader Graph can be applied to your 2D or 3D game](https://unity.com/features/shader-graph)
 - YouTube
    - [Unity 3D Platformer - Learn to Make a 3D Action Platformer!](https://www.youtube.com/playlist?list=PLiyfvmtjWC_V_H-VMGGAZi7n5E0gyhc37)
+- [Free Unity 3D Games Programming Course](https://www.homeandlearn.co.uk/games-programming/3d-games-programming.html)
 
 ## Godot
 
