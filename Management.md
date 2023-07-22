@@ -2,6 +2,7 @@
 - [**Fixing Your Scrum. Practical Solutions to Common Scrum Problems**](https://pragprog.com/titles/rrscrum/fixing-your-scrum/) by *Ryan Ripley, Todd Miller* - 240 pages
 - [Atlassian / Agile Coach](https://www.atlassian.com/ru/agile)
 - [Яндекс Практикум](https://practicum.yandex.ru/) / [Блог](https://practicum.yandex.ru/blog) / [Менеджмент](https://practicum.yandex.ru/blog/managment/)
+- [MIT Sloan Management Review](https://sloanreview.mit.edu/)  *explore how leadership and management are transforming in a disruptive world.*
 
 # Wikipedia
 
