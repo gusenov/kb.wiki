@@ -49,3 +49,8 @@
 - [rui314/chibicc: A small C compiler](https://github.com/rui314/chibicc) *is the most readable compiler in the small C compiler category. One of the key points to achieve that is to avoid writing code that is too clever.*
 
 # Debugging
+
+# Analysis
+
+- [Frama-C](https://www.frama-c.com/index.html)  *Framework for Modular Analysis of C programs*
+   - [Slicing](https://www.frama-c.com/fc-plugins/slicing.html)  *plug-in produces an output program which is made of a subset of the statements of the analyzed program, in the same order as in the analyzed program. The statements are selected according to a user-provided slicing criterion. The output program is guaranteed to be compilable C code, and to have the same behavior as the analyzed program from the point of view of the provided slicing criterion.*
