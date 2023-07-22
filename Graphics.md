@@ -88,8 +88,6 @@
    - [Python API](https://docs.blender.org/api/current/)
    - [Developer Wiki](https://wiki.blender.org/wiki/Main_Page)
 - [**Blender 3D: A Beginners 15 Step Exercise Book**](https://blenderzen.com/) by *Thomas Mc Donald*
-- [**The Blender Python API: Precision 3D Modeling and Add-on Development**](https://link.springer.com/book/10.1007/978-1-4842-2802-9#about) by *Chris Conlan* - 138 pages
-- **[Python Scripting in Blender](https://www.packtpub.com/product/python-scripting-in-blender/9781803234229)** by *Paolo Acampora* - 360 pages
 - [**Core Blender Development. Understanding the Essential Source Code**](https://link.springer.com/book/10.1007/978-1-4842-6415-7#about) by *Brad E. Hollister* - 244 pages
 - [**3D Game Design with Unreal Engine 4 and Blender** by *Justin Plowman*](https://www.packtpub.com/product/3d-game-design-with-unreal-engine-4-and-blender/9781785881466)
 - [XYZ School / Intro Blender](https://www.school-xyz.com/intro-blender)
@@ -98,11 +96,21 @@
 - [**Blender 3D Basics. Beginner's Guide. A quick and easy-to-use guide to create 3D modeling and animation using Blender 2.7**](https://www.packtpub.com/product/blender-3d-basics-beginner-s-guide-second-edition/9781783984909) by *Gordon Fisher* - 526 pages
 - [**3D Scientific Visualization with Blender®**](https://www.cv.nrao.edu/~bkent/blender/) by *Brian R Kent, PhD* - 105 pages
    - [Presentation](https://bluewaters.ncsa.illinois.edu/liferay-content/document-library/content/3D%20Scientific%20Visualization%20with%20Blender%20by%20Brian%20Kent.pdf)
-- **[Bounce Tumble, and Splash! Simulating the Physical World with Blender 3D](https://www.wiley.com/en-us/Bounce%2C+Tumble%2C+and+Splash%21%3A+Simulating+the+Physical+World+with+Blender+3D-p-9780470192801)** by *Tony Mullen* - 400 pages
 - **[Introduction to Blender 3.0. Learn Organic and Architectural Modeling, Lighting, Materials, Painting, Rendering, and Compositing with Blender](https://link.springer.com/book/10.1007/978-1-4842-7954-0)** by *Gianpiero Moioli* - 466 pages
 - **[Squeaky Clean Topology in Blender. Create accurate deformations and optimized geometry for characters and hard surface models](https://www.packtpub.com/product/squeaky-clean-topology-in-blender/9781803244082)** by *Michael Steppig* - 248 pages
-- **[Learn Blender Simulations the Right Way](https://www.packtpub.com/product/learn-blender-simulations-the-right-way/9781803234151)** by *Stephen Pearson* - 368 pages
 - **[Procedural 3D Modeling Using Geometry Nodes in Blender. Discover the professional usage of geometry nodes and develop a creative approach to a node-based workflow](https://www.packtpub.com/product/procedural-3d-modeling-using-geometry-nodes-in-blender/9781804612552)** by *Siemen Lens* - 282 pages
+
+## Simulation
+
+- **[Bounce Tumble, and Splash! Simulating the Physical World with Blender 3D](https://www.wiley.com/en-us/Bounce%2C+Tumble%2C+and+Splash%21%3A+Simulating+the+Physical+World+with+Blender+3D-p-9780470192801)** by *Tony Mullen* - 400 pages
+- **[Learn Blender Simulations the Right Way](https://www.packtpub.com/product/learn-blender-simulations-the-right-way/9781803234151)** by *Stephen Pearson* - 368 pages
+
+## Scripting
+
+- [**The Blender Python API: Precision 3D Modeling and Add-on Development**](https://link.springer.com/book/10.1007/978-1-4842-2802-9#about) by *Chris Conlan* - 138 pages
+- **[Python Scripting in Blender](https://www.packtpub.com/product/python-scripting-in-blender/9781803234229)** by *Paolo Acampora* - 360 pages
+- Udemy / [Python Scripting in Blender 3x with Practical Projects](https://www.udemy.com/course/python-scripting-in-blender-with-practical-projects/)
+- [njanakiev/blender-scripting](https://github.com/njanakiev/blender-scripting)  *collection of simple to more involved examples to scripting in Blender with Python.*
 
 # Maya
 
