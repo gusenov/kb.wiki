@@ -7,6 +7,7 @@
 - **Becoming Functional** by *Joshua Backfield*
 - **Functional Thinking** by *Neal Ford*
 - **[Learning Functional Programming](https://www.oreilly.com/library/view/learning-functional-programming/9781098111748/)** by *Jack Widman* - 135 pages
+- **[Introducing ReScript. Functional Programming for Web Applications](https://link.springer.com/book/10.1007/978-1-4842-8888-7)** by *Danny Yang* - 263 pages
 
 # Wikipedia
 

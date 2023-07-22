@@ -16,6 +16,7 @@
 - [**Wireshark Fundamentals. A Network Engineer’s Handbook to Analyzing Network Traffic**](https://link.springer.com/book/10.1007/978-1-4842-8002-7) by *Vinit Jain* - 257 pages
 - **[Wireshark for Network Forensics. An Essential Guide for IT and Cloud Professionals](https://link.springer.com/book/10.1007/978-1-4842-9001-9)** by *Nagendra Kumar Nainar , Ashish Panda* - 271 pages
 - **[NETWORKING ESSENTIALS. A COMPTIA NETWORK+ N10-008 TEXTBOOK](https://www.pearson.com/store/p/networking-essentials/P200000000114/9780137455799)** by *JEFFREY S. BEASLEY AND PIYASAT NILKAEW* - 848 pages
+- **[Network Science with Python](https://www.packtpub.com/product/network-science-with-python/9781801073691)** by *David Knickerbocker* - 414 pages
 
 # Wikipedia
 

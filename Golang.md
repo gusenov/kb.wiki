@@ -1,6 +1,7 @@
 - **Hands-On Software Architecture with Golang. Design and architect highly scalable and robust applications using Go** by *Jyotiswarup Raiturkar*
 - **NETWORK PROGRAMMING WITH GO. Code Secure and Reliable Network Services from Scratch** by *Adam Woodbeck*
 - **[Event-Driven Architecture in Golang. Building complex systems with asynchronicity and eventual consistency](https://www.packtpub.com/product/event-driven-architecture-in-golang/9781803238012)** by *Michael Stack* - 384 pages (event-driven microservices)
+- **[Shipping Go. Develop, deliver, discuss, design, and go again](https://www.manning.com/books/shipping-go)** by *Joel Holmes* - 248 pages
 
 # Coding Conventions
 

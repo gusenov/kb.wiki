@@ -149,6 +149,7 @@
 - [**Design Patterns in Modern C++20. Reusable Approaches for Object-Oriented Software Design**](https://link.springer.com/book/10.1007/978-1-4842-7295-4#about) by *Dmitri Nesteruk* - 386 pages
 - [**Modern C++ Programming Cookbook. Master C++ core language and standard library features, with over 100 recipes, updated to C++20**](https://www.packtpub.com/product/modern-c-programming-cookbook-second-edition/9781800208988) by *Marius Bancila* - 750 pages
 - **[C++20 STL Cookbook](https://www.packtpub.com/product/c20-stl-cookbook/9781803248714)** by *Bill Weinman* - 450 pages
+- **[C++20 Quick Syntax Reference: A Pocket Guide to the Language, APIs, and Library](https://www.oreilly.com/library/view/c20-quick-syntax/9781484259955/)** by *Mikael Olsson* - 205 pages
 
 # Idioms
 
@@ -482,6 +483,8 @@
    - [Top 60 C++ Interview Questions And Answers for Freshers to Experienced](https://www.simplilearn.com/tutorials/cpp-tutorial/cpp-interview-questions)
 - [Interview Kickstart](https://www.interviewkickstart.com/)
    - [Top C++ Interview Questions for Experienced Developers](https://www.interviewkickstart.com/interview-questions/cpp-interview-questions-for-experienced-developers)
+- **[Cracking the C++ Programming Skills: IT Job Interview Series](https://www.ikbooks.com/books/book/engineering-computer-science/computer-science-information-technology/cracking-c-programming-skills/9789385909382/)** by *Shriram K. Vasudevan, Subashri Vasudevan, RMD Sundaram & Abhishek S Nagarajan* - 242 pages
+   - *C++ programming questions and answers*
 
 # Online
 

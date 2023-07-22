@@ -525,6 +525,7 @@
 - [**Beginning Unreal Engine 4 Blueprints Visual Scripting. Using C++: From Beginner to Pro**](https://link.springer.com/book/10.1007/978-1-4842-6396-9#about) by *Satheesh Pv* - 165 pages
 - [**Unreal Engine 4 Game Development Quick Start Guide. Programming professional 3D games with Unreal Engine 4**](https://www.packtpub.com/product/unreal-engine-4-game-development-quick-start-guide/9781789950687) by *Rachel Cordone* - 202 pages
 - [**Learning C++ by Creating Games with UE4. Learn C++ programming with a fun, real-world application that allows you to create your own games!**](https://www.packtpub.com/product/learning-c-by-creating-games-with-ue4/9781784396572) by *William Sherif* - 342 pages
+- **[Unreal Engine 4.X By Example](https://www.packtpub.com/product/unreal-engine-4x-by-example/9781785885532)** by *Benjamin Carnall* - 506 pages
 
 ### 5
 
@@ -536,6 +537,7 @@
 
 - Books
    - [Unity Game Development Succinctly](https://www.syncfusion.com/ebooks/unity_game_development_succinctly)
+   - **[Unity 2017 Game Development Essentials](https://web.archive.org/web/20180611035303/https://www.packtpub.com/game-development/unity-2017-game-development-essentials-third-edition)** by *Tommaso Lintrami* - 672 pages
    - **Game Development Patterns with Unity 2021. Explore practical game development using software design patterns and best practices in Unity and C#** by *David Baron*
    - **[Game Development with Unity for .NET Developers. The ultimate guide to creating games with Unity and Microsoft Game Stack](https://www.packtpub.com/product/game-development-with-unity-for-net-developers/9781801078078)** by *Jiadong Chen* - 584 pages
    - **[Unity Certified Programmer Exam Guide. Pass the Unity certification exam with the help of expert tips and techniques](https://www.packtpub.com/product/unity-certified-programmer-exam-guide-second-edition/9781803246215)** by *Philip Walker* - 766 pages
@@ -654,7 +656,8 @@
 
 ## LibGDX
 
-- [**Learning LibGDX Game Development. Wield the power of the LibGDX framework to create a cross-platform game Suryakumar**](https://www.packtpub.com/product/learning-libgdx-game-development-second-edition/9781783554775) by *Balakrishnan Nair, Andreas Oehlke* - 478 pages
+- **[Learning Libgdx Game Development](https://www.packtpub.com/product/learning-libgdx-game-development/9781782166047)** by *Andreas Oehlke* - 388 pages
+- [**Learning LibGDX Game Development. Wield the power of the LibGDX framework to create a cross-platform game**](https://www.packtpub.com/product/learning-libgdx-game-development-second-edition/9781783554775) by *Suryakumar B Nair, Andreas Oehlke* - 478 pages
 
 ## Flame engine
 
@@ -1122,3 +1125,7 @@
 # Save
 
 - [Saved game](https://en.wikipedia.org/wiki/Saved_game)  *is a piece of digitally stored information about the progress of a player in a video game.*
+
+# Blockchain
+
+- **[Building Games with Ethereum Smart Contracts. Intermediate Projects for Solidity Developers](https://www.oreilly.com/library/view/building-games-with/9781484234921/)** by *Kedar Iyer, Chris Dannen* - 287 pages

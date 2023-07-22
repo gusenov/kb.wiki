@@ -37,6 +37,7 @@
    - **[Agility Across Time and Space: Implementing Agile Methods in Global Software Projects](https://www.amazon.com/Agility-Across-Time-Space-Implementing-ebook/dp/B008HNGOD4/)** by *Darja Šmite, Nils Brede Moe, Pär J. Ågerfalk* - 380 pages
       - a collection of essays by multiple authors, focusing how to use Agile methods in globally distributed teams.
 - **[The Project Manager's Guide to Mastering Agile: Principles and Practices for an Adaptive Approach](https://www.wiley.com/en-us/The+Project+Manager's+Guide+to+Mastering+Agile%3A+Principles+and+Practices+for+an+Adaptive+Approach,+2nd+Edition-p-9781119931355)** by *Charles G. Cobb* - 608 pages
+- **[Think Like a CTO](https://www.manning.com/books/think-like-a-cto)** by *Alan Williamson* - 320 pages
 
 # Stack Exchange
 
