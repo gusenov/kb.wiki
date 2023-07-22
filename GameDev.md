@@ -569,6 +569,8 @@
 - YouTube
    - [Unity 3D Platformer - Learn to Make a 3D Action Platformer!](https://www.youtube.com/playlist?list=PLiyfvmtjWC_V_H-VMGGAZi7n5E0gyhc37)
 - [Free Unity 3D Games Programming Course](https://www.homeandlearn.co.uk/games-programming/3d-games-programming.html)
+- [Makaka Games](https://makaka.org/) / [Unity Tutorials](https://makaka.org/unity-tutorials)
+   - [Unity Optimization Tips: Mobile & Desktop](https://makaka.org/unity-tutorials/optimization)
 
 ## Godot
 
