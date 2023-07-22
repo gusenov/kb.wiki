@@ -1,6 +1,7 @@
 - [The Linux Kernel Archives](https://kernel.org/)
    - [The Linux Kernel documentation](https://www.kernel.org/doc/html/latest/index.html)
    - [people.kernel.org](https://people.kernel.org/read)  *is a collection of individual blogs authored by Linux kernel developers.*
+- [LKML.ORG](https://lkml.org/)  *(unofficial) Linux Kernel Mailing List archive*
 - [Ubuntu Manpage](https://manpages.ubuntu.com/manpages/)
 
 # Wikipedia
