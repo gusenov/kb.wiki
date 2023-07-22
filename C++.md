@@ -453,6 +453,7 @@
 
 # Interview Questions
 
+- [Udemy / Cracking the C++ Coding Interview](https://www.udemy.com/course/cracking-the-c-coding-interview/)
 - **[Programming Problems. A Primer for The Technical Interview. Volume I: Fundamentals in C++11](https://www.amazon.in/Programming-Problems-Primer-Technical-Interview-ebook/dp/B007QO8SA2/)** by *Bradley Green* - 155 pages
 - [Antonio Gulli](https://www.amazon.com/Antonio-Gulli/e/B00IVUHQX0/) (Eng Director for the Office of the CTO)
    - **[A Collection of Design Pattern Interview Questions Solved in C++](https://www.amazon.com/gp/product/B00KIEEZHM/)**
