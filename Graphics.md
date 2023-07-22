@@ -88,6 +88,7 @@
    - [Developer Wiki](https://wiki.blender.org/wiki/Main_Page)
 - [**Blender 3D: A Beginners 15 Step Exercise Book**](https://blenderzen.com/) by *Thomas Mc Donald*
 - [**The Blender Python API: Precision 3D Modeling and Add-on Development**](https://link.springer.com/book/10.1007/978-1-4842-2802-9#about) by *Chris Conlan* - 138 pages
+- **[Python Scripting in Blender](https://www.packtpub.com/product/python-scripting-in-blender/9781803234229)** by *Paolo Acampora* - 360 pages
 - [**Core Blender Development. Understanding the Essential Source Code**](https://link.springer.com/book/10.1007/978-1-4842-6415-7#about) by *Brad E. Hollister* - 244 pages
 - [**3D Game Design with Unreal Engine 4 and Blender** by *Justin Plowman*](https://www.packtpub.com/product/3d-game-design-with-unreal-engine-4-and-blender/9781785881466)
 - [XYZ School / Intro Blender](https://www.school-xyz.com/intro-blender)
