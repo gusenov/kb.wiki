@@ -133,3 +133,8 @@
 
 - [SCCM](https://www.sccm.org/)  *Society of Critical Care Medicine (Общество медицины неотложных состояний)* 
 - [ASCRS](https://fascrs.org/)  *American Society of Colon and Rectal Surgeons*
+
+# GitHub
+
+- [fahadshamshad/awesome-transformers-in-medical-imaging](https://github.com/fahadshamshad/awesome-transformers-in-medical-imaging)  *A collection of resources on applications of Transformers in Medical Imaging.*
+- [Finspire13/Awesome-Surgical-Video-Analysis](https://github.com/Finspire13/Awesome-Surgical-Video-Analysis)  *Papers of ComputerVision x Surgery*

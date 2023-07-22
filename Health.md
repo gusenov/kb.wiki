@@ -22,3 +22,8 @@
 # Wikipedia
 
 - [Category:Health video games](https://en.wikipedia.org/wiki/Category:Health_video_games)
+
+# GitHub
+
+- [kakoni/awesome-healthcare](https://github.com/kakoni/awesome-healthcare)  *Curated list of awesome open source healthcare software, libraries, tools and resources.*
+- [prabhic/awesome-health](https://github.com/prabhic/awesome-health)  *A curated list of health resources*

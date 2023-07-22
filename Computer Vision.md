@@ -12,3 +12,7 @@
 # Books
 
 - **[Hands-On Computer Vision with Detectron2](https://www.packtpub.com/product/hands-on-computer-vision-with-detectron2/9781800561625)** by *Van Vung Pham* - 318 pages
+
+# GitHub
+
+- [rlczddl/awesome-3d-human-reconstruction](https://github.com/rlczddl/awesome-3d-human-reconstruction)

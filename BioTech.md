@@ -5,6 +5,8 @@
             - Developer Documentation
                - [C++ Toolkit book (online)](https://ncbi.github.io/cxx-toolkit/)
 - [Journey to the Microcosmos](https://www.youtube.com/@journeytomicro) / [WHAT IS DEATH?](https://www.youtube.com/watch?v=ibpdNqrtar0)
+- [SimTK](https://simtk.org/)  *Enabling groundbreaking biomedical research via open access to high-quality simulation tools, accurate models, and the people behind them.*
+   - [OpenCap](https://simtk.org/projects/opencap)  *is a software package to estimate 3D human movement dynamics from smartphone videos.*
 
 # Wikipedia
 
