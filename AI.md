@@ -137,6 +137,7 @@
 
 # Microsoft
 
+- [AI for Beginners](https://microsoft.github.io/AI-For-Beginners/)
 - [The AI Blog](https://blogs.microsoft.com/ai/)
 
 # Books
