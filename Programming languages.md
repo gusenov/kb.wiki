@@ -38,6 +38,7 @@
       - *The basic idea behind SOS is to define the behavior of a program in terms of the behavior of its parts, thus providing a structural, i.e., syntax-oriented and inductive, view on operational semantics.*
 - [Visual programming language](https://en.wikipedia.org/wiki/Visual_programming_language)  *lets users create programs by manipulating program elements graphically rather than by specifying them textually.*
    - [List of visual languages](https://en.wikipedia.org/wiki/Visual_programming_language#List_of_visual_languages)
+- [Raptor (programming language)](https://en.wikipedia.org/wiki/Raptor_(programming_language))  *a product of the United States Air Force, for drawing executable flowcharts.*
 
 # Books
 
