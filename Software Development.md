@@ -108,3 +108,7 @@
 - [Software Engineering Stack Exchange](https://softwareengineering.stackexchange.com/)
    - [quality - Why isn't software as reliable as a car?](https://softwareengineering.stackexchange.com/questions/41050/why-isnt-software-as-reliable-as-a-car)
    - [development process - Why can't the IT industry deliver large, faultless projects quickly as in other industries?](https://softwareengineering.stackexchange.com/questions/158640/why-cant-the-it-industry-deliver-large-faultless-projects-quickly-as-in-other)
+
+# GitHub
+
+- [charlax/professional-programming](https://github.com/charlax/professional-programming)  *A collection of learning resources for curious software engineers*
