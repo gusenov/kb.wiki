@@ -128,6 +128,7 @@
 # Graph
 
 - [**The Rise of the Knowledge Graph. Toward Modern Data Integration and the Data Fabric Architecture**](https://www.oreilly.com/library/view/the-rise-of/9781098100407/) by *Sean Martin, Ben Szekely, and Dean Allemang* - 88 pages
+- **[Building Knowledge Graphs](https://www.oreilly.com/library/view/building-knowledge-graphs/9781098127091/)** by *Jesus Barrasa, Jim Webber* - 288 pages
 
 # GitHub
 
