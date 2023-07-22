@@ -5,7 +5,7 @@
 
 # Q&A
 
-- [Code Golf Stack Exchange](https://codegolf.stackexchange.com/)
+- [Code Golf Stack Exchange](https://codegolf.stackexchange.com/)  *recreational programming competitions*
 - [Puzzling Stack Exchange](https://puzzling.stackexchange.com/)
 
 # Collections
