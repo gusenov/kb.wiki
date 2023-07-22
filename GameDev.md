@@ -811,6 +811,10 @@
 - Harvard University
    - [Game Development Courses](https://pll.harvard.edu/subject/game-development)
 - [Utrecht University (The Netherlands) / Game and Media Technology Program / Nicolas PRONOST](https://perso.liris.cnrs.fr/nicolas.pronost/teaching.html)
+- [CMSC 425: 0101/0201. Game Programming]()  *introduction to the principles, practices, and technologies of computer game programming and design.*
+   - [Spring 2018](https://www.cs.umd.edu/class/spring2018/cmsc425/)
+   - [Spring 2019](https://www.cs.umd.edu/class/spring2019/cmsc425/)
+   - [Spring 2020](https://www.cs.umd.edu/class/spring2020/cmsc425/)
 
 # Game Design
 
