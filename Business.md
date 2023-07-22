@@ -8,6 +8,11 @@
 - [Business process, business method or business function](https://en.wikipedia.org/wiki/Business_process)  *is a collection of related, structured activities or tasks by people or equipment in which a specific sequence produces a service or product (serves a particular business goal) for a particular customer or customers.*
 - [Business process management (BPM)](https://en.wikipedia.org/wiki/Business_process_management)  *is the discipline in which people use various methods to discover, model, analyze, measure, improve, optimize, and automate business processes.*
 - [Business process mapping](https://en.wikipedia.org/wiki/Business_process_mapping)  *refers to activities involved in defining what a business entity does, who is responsible, to what standard a business process should be completed, and how the success of a business process can be determined.*
+- [Business simulation](https://en.wikipedia.org/wiki/Business_simulation)  *or corporate simulation is simulation used for business training, education or analysis.*
+- [Business simulation game](https://en.wikipedia.org/wiki/Business_simulation_game)  *are games that focus on the management of economic processes, usually in the form of a business.*
+- [Category:Business simulation games](https://en.wikipedia.org/wiki/Category:Business_simulation_games)  *are games that simulate a real-world, historical, or hypothetical economy or business.*
+- [Business game](https://en.wikipedia.org/wiki/Business_game)  *refers to simulation games that are used as an educational tool for teaching business.*
+- [Business performance management](https://en.wikipedia.org/wiki/Business_performance_management)
 
 # Books
 

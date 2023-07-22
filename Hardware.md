@@ -69,6 +69,15 @@
 - [Template:AMD technology](https://en.wikipedia.org/wiki/Template:AMD_technology)
 - [Category:AMD technologies](https://en.wikipedia.org/wiki/Category:AMD_technologies)
 - [ARM (архитектура)](https://ru.wikipedia.org/wiki/ARM_(%D0%B0%D1%80%D1%85%D0%B8%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D0%B0))
+- [List of emulators](https://en.wikipedia.org/wiki/List_of_emulators)
+- [Clock rate](https://en.wikipedia.org/wiki/Clock_rate)  *is used as an indicator of the processor's speed*
+   - [Тактовый сигнал](https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D0%BA%D1%82%D0%BE%D0%B2%D1%8B%D0%B9_%D1%81%D0%B8%D0%B3%D0%BD%D0%B0%D0%BB)
+- [HDL simulators](https://en.wikipedia.org/wiki/List_of_HDL_simulators)  *are software packages that simulate expressions written in one of the hardware description languages, such as VHDL, Verilog, SystemVerilog.*
+- [Electronic circuit simulation](https://en.wikipedia.org/wiki/Electronic_circuit_simulation)  *uses mathematical models to replicate the behavior of an actual electronic device or circuit.*
+- [Computer architecture simulator](https://en.wikipedia.org/wiki/Computer_architecture_simulator)  *is a program that simulates the execution of computer architecture.*
+- [Instruction set simulator (ISS)](https://en.wikipedia.org/wiki/Instruction_set_simulator)  *is a simulation model, usually coded in a high-level programming language, which mimics the behavior of a mainframe or microprocessor by "reading" instructions and maintaining internal variables which represent the processor's registers.*
+- [Microarchitecture simulation](https://en.wikipedia.org/wiki/Microarchitecture_simulation)  *is an important technique in computer architecture research and computer science education.*
+   - [Examples](https://en.wikipedia.org/wiki/Microarchitecture_simulation#Examples)
 
 # Hardware description language
 

@@ -193,6 +193,12 @@
 
 # Visual
 
+- Wikipedia
+   - [Delta timing](https://en.wikipedia.org/wiki/Delta_timing)  *is a concept used amongst programmers in relation to hardware and network responsiveness.*
+   - [Isometric video game graphics](https://en.wikipedia.org/wiki/Isometric_video_game_graphics)  *are graphics employed in video games and pixel art that use a parallel projection, but which angle the viewpoint to reveal facets of the environment that would otherwise not be visible from a top-down perspective or side view, thereby producing a three-dimensional (3D) effect.*
+   - [Tile-based video game](https://en.wikipedia.org/wiki/Tile-based_video_game)  *is a type of video or video game where the playing area consists of small square (or, much less often, rectangular, parallelogram, or hexagonal) graphic images referred to as tiles laid out in a grid.*
+      - [Тайловая графика](https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B0%D1%8F_%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA%D0%B0)  *метод создания больших изображений (как правило, уровней в компьютерных играх) из маленьких фрагментов одинаковых размеров, подобно картинам из изразцов.*
+   - [Tiled](https://ru.wikipedia.org/wiki/Tiled)  *кроссплатформенный открытый редактор тайловых карт для игр.*
 - DTF
    - [Эффекты для игр](https://dtf.ru/gamedev/1582863-ya-u-mamy-veefykser)  *с чего начать?*
 
@@ -836,6 +842,8 @@
    - [4X — eXplore, eXpand, eXploit, eXterminate](https://ru.wikipedia.org/wiki/4X)
    - [Game mechanics](https://en.wikipedia.org/wiki/Game_mechanics)
    - [Template:Video game gameplay](https://en.wikipedia.org/wiki/Template:Video_game_gameplay)
+   - [Compulsion loop (core loop)](https://en.wikipedia.org/wiki/Compulsion_loop)  *is a habitual chain of activities that will be repeated by the user to cause them to continue the activity. Typically, this loop is designed to create a neurochemical reward in the user such as the release of dopamine.*
+   - [Player character](https://en.wikipedia.org/wiki/Player_character)  *is a fictional character in a video game or tabletop role-playing game whose actions are controlled by a player rather than the rules of the game.*
 - LINUX.ORG.RU
    - [Хочу начать писать игру](https://www.linux.org.ru/forum/games/15694267)
 - [CoreMission.net](https://coremission.net/)  *Разработка игр, коллективный бэкстейдж-проект об играх и геймдеве*
@@ -858,6 +866,8 @@
 
 ## Story
 
+- Wikipedia
+   - [RPG Maker](https://en.wikipedia.org/wiki/RPG_Maker)  *is a series of programs for the development of role-playing video games (RPGs) with story-driven elements*
 - [**Dynamic Story Scripting with the ink Scripting Language**](https://www.packtpub.com/product/dynamic-story-scripting-with-the-ink-scripting-language/9781801819329) by *Daniel Cox* - 272 pages
 - [Articy](https://www.articy.com/en/)  *The solution for interactive storytelling and game content management.*
 

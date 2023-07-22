@@ -21,6 +21,7 @@
 - [Category:Prototype-based programming languages](https://en.wikipedia.org/wiki/Category:Prototype-based_programming_languages)
 - [Class invariant](https://en.wikipedia.org/wiki/Class_invariant)  *an invariant used for constraining objects of a class.*
    - [Инвариант класса](https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82_%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B0)  *инвариант, используемый для ограничения объектов класса.*
+- [Mixin](https://en.wikipedia.org/wiki/Mixin)  *is a class that contains methods for use by other classes without having to be the parent class of those other classes.*
 
 # Коллекции
 

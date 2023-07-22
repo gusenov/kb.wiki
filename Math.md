@@ -27,6 +27,7 @@
 - [Template:Areas of mathematics](https://en.wikipedia.org/wiki/Template:Areas_of_mathematics)
 - [Metamathematics](https://en.wikipedia.org/wiki/Metamathematics)  *is the study of mathematics itself using mathematical methods.*
 - [Foundations of mathematics](https://en.wikipedia.org/wiki/Foundations_of_mathematics)  *is the study of the philosophical and logical and/or algorithmic basis of mathematics, or, in a broader sense, the mathematical investigation of what underlies the philosophical theories concerning the nature of mathematics.*
+- [Template:Foundations-footer](https://en.wikipedia.org/wiki/Template:Foundations-footer)  *Major topics in Foundations of Mathematics*
 - [Infinite divisibility](https://en.wikipedia.org/wiki/Infinite_divisibility)
 - [Arity](https://en.wikipedia.org/wiki/Arity)
 - [List of unsolved problems in mathematics](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics)
@@ -51,6 +52,18 @@
 - [Mathematical structure](https://en.wikipedia.org/wiki/Mathematical_structure)  *is a set endowed with some additional features on the set (e.g. an operation, relation, metric, or topology).*
    - [Математическая структура](https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0)
 - [Voronoi diagram](https://en.wikipedia.org/wiki/Voronoi_diagram)  *is a partition of a plane into regions close to each of a given set of objects.*
+- [Self-similarity](https://en.wikipedia.org/wiki/Self-similarity)
+   - [Самоподобие](https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BC%D0%BE%D0%BF%D0%BE%D0%B4%D0%BE%D0%B1%D0%B8%D0%B5)
+- [Monomial](https://en.wikipedia.org/wiki/Monomial)  *a polynomial which has only one term.*
+- [Category:Systems of set theory](https://en.wikipedia.org/wiki/Category:Systems_of_set_theory)
+- [Recreational mathematics ](https://en.wikipedia.org/wiki/Recreational_mathematics)
+- [Треугольник Серпинского](https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%B5%D1%83%D0%B3%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA_%D0%A1%D0%B5%D1%80%D0%BF%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE)
+- [Шаблон:Геометрические закономерности в природе](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5_%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%D0%B5%D1%80%D0%BD%D0%BE%D1%81%D1%82%D0%B8_%D0%B2_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%B5)
+- [Шаблон:Кривые](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%9A%D1%80%D0%B8%D0%B2%D1%8B%D0%B5)
+- [Шаблон:Фракталы](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%A4%D1%80%D0%B0%D0%BA%D1%82%D0%B0%D0%BB%D1%8B)
+- [Barnsley fern](https://en.wikipedia.org/wiki/Barnsley_fern)
+   - [Папоротник Барнсли](https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D1%82%D0%BD%D0%B8%D0%BA_%D0%91%D0%B0%D1%80%D0%BD%D1%81%D0%BB%D0%B8)
+- [Linear map](https://en.wikipedia.org/wiki/Linear_map)  *is a mapping V → W between two vector spaces that preserves the operations of vector addition and scalar multiplication.*
 
 # Коллекции
 

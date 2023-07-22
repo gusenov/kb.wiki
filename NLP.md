@@ -13,6 +13,10 @@
 - [Generative Pre-trained Transformer 3 (GPT-3)](https://en.wikipedia.org/wiki/GPT-3)
 - [Computational lexicology](https://en.wikipedia.org/wiki/Computational_lexicology)  *is a branch of computational linguistics, which is concerned with the use of computers in the study of lexicon.*
 - [Lexical Markup Framework](https://en.wikipedia.org/wiki/Lexical_Markup_Framework)  *standard for natural language processing (NLP) and machine-readable dictionary (MRD) lexicons.*
+- [Natural-language understanding](https://en.wikipedia.org/wiki/Natural-language_understanding)
+   - [Понимание естественного языка](https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BD%D0%B8%D0%BC%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B5%D1%81%D1%82%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE_%D1%8F%D0%B7%D1%8B%D0%BA%D0%B0)
+- [Part-of-speech tagging](https://en.wikipedia.org/wiki/Part-of-speech_tagging)  *also called grammatical tagging is the process of marking up a word in a text (corpus) as corresponding to a particular part of speech, based on both its definition and its context.*
+   - [Частеречная разметка](https://ru.wikipedia.org/wiki/%D0%A7%D0%B0%D1%81%D1%82%D0%B5%D1%80%D0%B5%D1%87%D0%BD%D0%B0%D1%8F_%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%82%D0%BA%D0%B0)  *этап автоматической обработки текста, задачей которого является определение части речи и грамматических характеристик слов в тексте (корпусе) с приписыванием им соответствующих тегов.*
 
 # Books
 

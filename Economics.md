@@ -15,3 +15,7 @@
 - [Common law of business balance](https://en.wikipedia.org/wiki/Common_law_of_business_balance) *"you get what you pay for"*
 - [Business valuation](https://en.wikipedia.org/wiki/Business_valuation) *is a process and a set of procedures used to estimate the economic value of an owner's interest in a business.*
 - [Business value](https://en.wikipedia.org/wiki/Business_value) *is an informal term that includes all forms of value that determine the health and well-being of the firm in the long run.*
+- [Category:Econometric modeling](https://en.wikipedia.org/wiki/Category:Econometric_modeling)
+- [Dynamic microsimulation pension model](https://en.wikipedia.org/wiki/Dynamic_microsimulation_pension_model)  *is a type of a pension model projecting a pension system by means of a microsimulation and generating the complete history of each individual in a data set.*
+- [Simulations and games in economics education](https://en.wikipedia.org/wiki/Simulations_and_games_in_economics_education)
+- [Category:Economic simulation board games](https://en.wikipedia.org/wiki/Category:Economic_simulation_board_games)

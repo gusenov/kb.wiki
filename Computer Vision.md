@@ -1,6 +1,7 @@
 # Wikipedia
 
 - [Region Based Convolutional Neural Networks (R-CNN)](https://en.wikipedia.org/wiki/Region_Based_Convolutional_Neural_Networks)  *are a family of machine learning models for computer vision and specifically object detection.*
+- [Tesseract (software)](https://en.wikipedia.org/wiki/Tesseract_(software))  *is an optical character recognition engine for various operating systems.*
 
 # Courses
 

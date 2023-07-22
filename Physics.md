@@ -29,8 +29,12 @@
 - [Bullet (software)](https://en.wikipedia.org/wiki/Bullet_(software))  *is a physics engine which simulates collision detection as well as soft and rigid body dynamics.*
 - [Havok (software)](https://en.wikipedia.org/wiki/Havok_(software))  *provides a physics engine component and related functions to video games.*
 - [Box2D](https://en.wikipedia.org/wiki/Box2D)  *is a free open source 2-dimensional physics simulator engine written in C++*
+- [Ragdoll physics](https://en.wikipedia.org/wiki/Ragdoll_physics)  *is a type of procedural animation used by physics engines, which is often used as a replacement for traditional static death animations in video games and animated films.*
+   - [Ragdoll-физика](https://ru.wikipedia.org/wiki/Ragdoll-%D1%84%D0%B8%D0%B7%D0%B8%D0%BA%D0%B0)  *вид процедурной анимации, пришедший на замену статичной, пререндерной анимации.*
 - [Degrees of freedom (physics and chemistry)](https://en.wikipedia.org/wiki/Degrees_of_freedom_(physics_and_chemistry))  *is an independent physical parameter in the formal description of the state of a physical system.*
 - [Configuration space (physics)](https://en.wikipedia.org/wiki/Configuration_space_(physics))  *In classical mechanics, the parameters that define the configuration of a system are called generalized coordinates, and the space defined by these coordinates is called the configuration space of the physical system.*
+- [Superposition](https://en.wikipedia.org/wiki/Superposition)
+   - [Суперпозиция](https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D0%BF%D0%B5%D1%80%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D0%B8%D1%8F)
 - [Superposition principle](https://en.wikipedia.org/wiki/Superposition_principle)
    - [Принцип суперпозиции](https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B8%D0%BD%D1%86%D0%B8%D0%BF_%D1%81%D1%83%D0%BF%D0%B5%D1%80%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D0%B8%D0%B8)  *принцип в физике и математике, описывающий наложение процессов (например, волн) и, как следствие, возникновение конструктивной и деструктивной интерференции.*
 

@@ -25,6 +25,7 @@
 - [Database refactoring](https://en.wikipedia.org/wiki/Database_refactoring)  *is a simple change to a database schema that improves its design while retaining both its behavioral and informational semantics.*
 - [Database design](https://en.wikipedia.org/wiki/Database_design)  *is the organization of data according to a database model.*
 - [Lossless join decomposition](https://en.wikipedia.org/wiki/Lossless_join_decomposition)
+- [Relational database](https://en.wikipedia.org/wiki/Relational_database)  *is a (most commonly digital) database based on the relational model of data*
 
 # IMDB (in-memory database)
 

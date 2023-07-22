@@ -41,3 +41,12 @@
 # Q&A
 
 - [DevOps Stack Exchange](https://devops.stackexchange.com/)
+
+# Wikipedia
+
+- [List of software package management systems](https://en.wikipedia.org/wiki/List_of_software_package_management_systems)
+- [Template:Package management systems](https://en.wikipedia.org/wiki/Template:Package_management_systems)
+- [Package format](https://en.wikipedia.org/wiki/Package_format)  *is a type of archive containing computer programs and additional metadata needed by package managers.*
+   - [Common formats](https://en.wikipedia.org/wiki/Package_format#Common_formats)
+- [Software repository](https://en.wikipedia.org/wiki/Software_repository)  *is a storage location for software packages.*
+   - [Selected repositories](https://en.wikipedia.org/wiki/Software_repository#Selected_repositories)

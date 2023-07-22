@@ -4,6 +4,10 @@
 - [Specification language](https://en.wikipedia.org/wiki/Specification_language) *is a formal language in computer science used during systems analysis, requirements analysis, and systems design to describe a system at a much higher level than a programming language, which is used to produce the executable code for a system.*
 - [Category:Specification languages](https://en.wikipedia.org/wiki/Category:Specification_languages)
 - [Myhill–Nerode theorem](https://en.wikipedia.org/wiki/Myhill%E2%80%93Nerode_theorem)  *provides a necessary and sufficient condition for a language to be regular*
+- [Formal specification](https://en.wikipedia.org/wiki/Formal_specification)  *are mathematically based techniques whose purpose are to help with the implementation of systems and software.*
+   - [Software tools](https://en.wikipedia.org/wiki/Formal_specification#Software_tools)
+- [Proof assistant](https://en.wikipedia.org/wiki/Proof_assistant)  *is a software tool to assist with the development of formal proofs by human-machine collaboration.*
+   - [System comparison](https://en.wikipedia.org/wiki/Proof_assistant#System_comparison)
 
 # Stack Exchange
 

@@ -1,0 +1,10 @@
+# Wikipedia
+
+- [Virtual learning environment](https://en.wikipedia.org/wiki/Virtual_learning_environment)  *in educational technology is a web-based platform for the digital aspects of courses of study, usually within educational institutions.*
+- [Instructional simulation](https://en.wikipedia.org/wiki/Instructional_simulation)  *is a simulation of some type of reality (system or environment) but which also includes instructional elements that help a learner explore, navigate or obtain more information about that system or environment that cannot generally be acquired from mere experimentation.*
+- [Training simulation](https://en.wikipedia.org/wiki/Training_simulation)  *is a virtual medium through which various types of skills can be acquired.*
+- [Category:Educational games](https://en.wikipedia.org/wiki/Category:Educational_games)
+- [Lifelong learning](https://en.wikipedia.org/wiki/Lifelong_learning)
+   - [Непрерывное образование](https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BF%D1%80%D0%B5%D1%80%D1%8B%D0%B2%D0%BD%D0%BE%D0%B5_%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5)
+- [Continuing education](https://en.wikipedia.org/wiki/Continuing_education)
+- [Category:Learning methods](https://en.wikipedia.org/wiki/Category:Learning_methods)

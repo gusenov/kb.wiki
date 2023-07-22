@@ -17,6 +17,8 @@
 - [Dynamization](https://en.wikipedia.org/wiki/Dynamization)
 - [Bloom filter](https://en.wikipedia.org/wiki/Bloom_filter) *is a space-efficient probabilistic data structure, that is used to test whether an element is a member of a set.*
 - [Octree](https://en.wikipedia.org/wiki/Octree)  *is a tree data structure in which each internal node has exactly eight children.*
+- [Associative containers](https://en.wikipedia.org/wiki/Associative_containers)  *refer to a group of class templates in the standard library of the C++ programming language that implement ordered associative arrays.*
+- [Associative array (symbol table)](https://en.wikipedia.org/wiki/Associative_array)  *is an abstract data type that stores a collection of (key, value) pairs, such that each possible key appears at most once in the collection.*
 
 # Python
 

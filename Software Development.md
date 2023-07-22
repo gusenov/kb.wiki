@@ -40,6 +40,8 @@
 - [Category:Software engineering folklore](https://en.wikipedia.org/wiki/Category:Software_engineering_folklore)
 - [Phabricator](https://en.wikipedia.org/wiki/Phabricator)  *is a suite of web-based development collaboration tools, which includes Differential code review tool, Diffusion repository browser, Herald change monitoring tool, Maniphest bug tracker, Phriction wiki.*
 - [Category:Software development philosophies](https://en.wikipedia.org/wiki/Category:Software_development_philosophies)
+- [Software prototyping](https://en.wikipedia.org/wiki/Software_prototyping#Application_definition_or_simulation_software)  *is the activity of creating prototypes of software applications, i.e., incomplete versions of the software program being developed.*
+   - [Tools](https://en.wikipedia.org/wiki/Software_prototyping#Tools)
 
 # Methodology
 

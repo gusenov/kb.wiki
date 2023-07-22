@@ -12,6 +12,8 @@
 
 # Wikipedia
 
+- [Model](https://en.wikipedia.org/wiki/Model)  *is an informative representation of an object, person or system.*
+   - [Модель](https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C)  *— система, исследование которой служит средством для получения информации о другой системе; представление некоторого иного процесса, устройства или концепции - оригинала.*
 - [All models are wrong](https://en.wikipedia.org/wiki/All_models_are_wrong)
 - [Map–territory relation](https://en.wikipedia.org/wiki/Map%E2%80%93territory_relation)  *is the relationship between an object and a representation of that object*
    - "the map is not the territory"
@@ -32,6 +34,7 @@
 - [Category:Data modeling](https://en.wikipedia.org/wiki/Category:Data_modeling)
 - [Category:Data modeling languages](https://en.wikipedia.org/wiki/Category:Data_modeling_languages)
 - [Category:Data modeling tools](https://en.wikipedia.org/wiki/Category:Data_modeling_tools)
+- [Data mapping](https://en.wikipedia.org/wiki/Data_mapping)  *data element mappings between two distinct data models*
 - [Metamodeling](https://en.wikipedia.org/wiki/Metamodeling)
    - [Meta-models are closely related to ontologies. Both are often used to describe and analyze the relations between concepts.](https://en.wikipedia.org/wiki/Metamodeling#Relationship_to_ontologies)
 - [Semantic data model](https://en.wikipedia.org/wiki/Semantic_data_model)
@@ -51,6 +54,7 @@
 - [IDEF](https://en.wikipedia.org/wiki/IDEF) *is a family of modeling languages in the field of systems and software engineering.*
    - [для решения задач моделирования сложных систем, позволяют отображать и анализировать модели деятельности широкого спектра сложных систем в различных разрезах](https://ru.wikipedia.org/wiki/IDEF)
 - [Category:Scientific modelling](https://en.wikipedia.org/wiki/Category:Scientific_modelling)
+- [Systems modeling](https://en.wikipedia.org/wiki/Systems_modeling)  *is the interdisciplinary study of the use of models to conceptualize and construct systems in business and IT development.*
 - [Systems Modeling Language (SysML)](https://en.wikipedia.org/wiki/Systems_Modeling_Language)
 - [Happy path](https://en.wikipedia.org/wiki/Happy_path) *is a default scenario featuring no exceptional or error conditions.*
 - [Conceptual model](https://en.wikipedia.org/wiki/Conceptual_model)
@@ -69,6 +73,14 @@
 - [Service-oriented modeling](https://en.wikipedia.org/wiki/Service-oriented_modeling)  *includes a modeling language that can be employed by both the "problem domain organization" (the business), and "solution domain organization" (the information technology department)*
 - [SoaML](https://en.wikipedia.org/wiki/SoaML)  *describing a UML profile and metamodel for the modeling and design of services within a service-oriented architecture.*
 - [Logic model](https://en.wikipedia.org/wiki/Logic_model)  *are hypothesized descriptions of the chain of causes and effects leading to an outcome of interest (e.g. prevalence of cardiovascular diseases, annual traffic collision, etc).*
+- [Model-based specification](https://en.wikipedia.org/wiki/Model-based_specification)  *is an approach to formal specification where the system specification is expressed as a system state model.*
+- [Model transformation language](https://en.wikipedia.org/wiki/Model_transformation_language)  *in systems and software engineering is a language intended specifically for model transformation.*
+   - [Available transformation languages](https://en.wikipedia.org/wiki/Model_transformation_language#Available_transformation_languages)
+- [Model order reduction](https://en.wikipedia.org/wiki/Model_order_reduction)  *is a technique for reducing the computational complexity of mathematical models in numerical simulations.*
+- [Model selection](https://en.wikipedia.org/wiki/Model_selection)  *is the task of selecting a model from among various candidates on the basis of performance criterion to choose the best one.*
+- [Grey box model](https://en.wikipedia.org/wiki/Grey_box_model)  *combines a partial theoretical structure with data to complete the model.*
+- [Parameter space](https://en.wikipedia.org/wiki/Parameter_space)  *is the space of possible parameter values that define a particular mathematical model, often a subset of finite-dimensional Euclidean space.*
+- [Category:Cognitive modeling](https://en.wikipedia.org/wiki/Category:Cognitive_modeling)
 
 # MBSE
 

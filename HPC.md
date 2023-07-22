@@ -13,3 +13,6 @@
 # Wikipedia
 
 - [High-performance computing](https://en.wikipedia.org/wiki/High-performance_computing)
+- [TOP500](https://en.wikipedia.org/wiki/TOP500)  *most powerful non-distributed computer systems in the world.*
+- [Category:Supercomputer benchmarks](https://en.wikipedia.org/wiki/Category:Supercomputer_benchmarks)
+- [Category:Benchmarks (computing)](https://en.wikipedia.org/wiki/Category:Benchmarks_(computing))

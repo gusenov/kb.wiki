@@ -23,6 +23,8 @@
 - [CEGUI](https://en.wikipedia.org/wiki/CEGUI)  *is a graphical user interface (GUI) library for the programming language C++.*
 - [Cut, copy, and paste](https://en.wikipedia.org/wiki/Cut,_copy,_and_paste)
 - [Human–computer interaction (HCI)](https://en.wikipedia.org/wiki/Human%E2%80%93computer_interaction)
+- [Template:Brain–computer interface](https://en.wikipedia.org/wiki/Template:Brain%E2%80%93computer_interface)
+- [Layout (computing)](https://en.wikipedia.org/wiki/Layout_(computing))  *is the process of calculating the position of objects in space subject to various constraints.*
 
 # HIG
 

@@ -20,6 +20,8 @@
 - [Information technology management](https://en.wikipedia.org/wiki/Information_technology_management)  *is the discipline whereby all of the information technology resources of a firm are managed in accordance with its needs and priorities.*
 - [COBIT](https://en.wikipedia.org/wiki/COBIT)  *is a framework created by ISACA for information technology (IT) management and IT governance.*
 - [Corporate governance of information technology](https://en.wikipedia.org/wiki/Corporate_governance_of_information_technology)  *is a subset discipline of corporate governance, focused on information technology (IT) and its performance and risk management.*
+- [IT risk management](https://en.wikipedia.org/wiki/IT_risk_management)  *is the application of risk management methods to information technology in order to manage IT risk*
+- [Category:IT risk management](https://en.wikipedia.org/wiki/Category:IT_risk_management)
 
 # Books
 

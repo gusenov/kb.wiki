@@ -39,6 +39,7 @@
 - [Multimodal learning](https://en.wikipedia.org/wiki/Multimodal_learning)
 - [Foundation models](https://en.wikipedia.org/wiki/Foundation_models)  *is a large artificial intelligence model trained on a vast quantity of unlabeled data at scale (usually by self-supervised learning) resulting in a model that can be adapted to a wide range of downstream tasks.*
 - [Reinforcement learning](https://en.wikipedia.org/wiki/Reinforcement_learning)  *is an area of machine learning concerned with how intelligent agents ought to take actions in an environment in order to maximize the notion of cumulative reward.*
+- [Synthetic data](https://en.wikipedia.org/wiki/Synthetic_data)  *is information that's artificially generated rather than produced by real-world events.*
 
 # Math
 

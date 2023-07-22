@@ -23,10 +23,12 @@
 - [DynInst](https://ru.wikipedia.org/wiki/DynInst)  *может быть весьма полезной при разработке инструментов измерения производительности, отладчиков и симуляторов.*
 - [Performance measurement](https://en.wikipedia.org/wiki/Performance_measurement)
 - [Performance management](https://en.wikipedia.org/wiki/Performance_management)
-- [Program optimization - Wikipedia](https://en.wikipedia.org/wiki/Program_optimization)
+- [Program optimization](https://en.wikipedia.org/wiki/Program_optimization)
 - [Optimizing compiler](https://en.wikipedia.org/wiki/Optimizing_compiler)
    - [Types of optimization](https://en.wikipedia.org/wiki/Optimizing_compiler#Types_of_optimization)
 - [Template:Compiler optimizations - Wikipedia](https://en.wikipedia.org/wiki/Template:Compiler_optimizations)
+- [Partial evaluation](https://en.wikipedia.org/wiki/Partial_evaluation)  *is a technique for several different types of program optimization by specialization. The most straightforward application is to produce new programs that run faster than the originals while being guaranteed to behave in the same way.*
+- [Inline expansion](https://en.wikipedia.org/wiki/Inline_expansion)  *is a manual or compiler optimization that replaces a function call site with the body of the called function.*
 
 # Mechanical Sympathy
 

@@ -1,5 +1,7 @@
 # Wikipedia
 
+- [Категория:Философские термины](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%A4%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84%D1%81%D0%BA%D0%B8%D0%B5_%D1%82%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D1%8B)
+- [Критерий](https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%B8%D1%82%D0%B5%D1%80%D0%B8%D0%B9)  *признак, основание, правило принятия решения по оценке чего-либо на соответствие предъявленным требованиям (мере).*
 - [List of unsolved problems in philosophy](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_philosophy)
    - [Вечные вопросы философии](https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D1%87%D0%BD%D1%8B%D0%B5_%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B_%D1%84%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84%D0%B8%D0%B8)
 - [If a tree falls in a forest](https://en.wikipedia.org/wiki/If_a_tree_falls_in_a_forest)

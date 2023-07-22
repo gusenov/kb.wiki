@@ -20,6 +20,8 @@
 - [Template:Linux package management systems](https://en.wikipedia.org/wiki/Template:Linux_package_management_systems)
 - [Unix architecture](https://en.wikipedia.org/wiki/Unix_architecture)  *is a computer operating system system architecture that embodies the Unix philosophy.*
 - [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy)  *is a set of cultural norms and philosophical approaches to minimalist, modular software development.*
+- [systemd](https://en.wikipedia.org/wiki/Systemd)
+- [eBPF](https://en.wikipedia.org/wiki/EBPF)  *is a technology that can run sandboxed programs in a privileged context such as the operating system kernel.*
 
 # Q&A
 

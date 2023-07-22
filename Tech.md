@@ -10,6 +10,8 @@
 # Wikipedia
 
 - [List of emerging technologies](https://en.wikipedia.org/wiki/List_of_emerging_technologies)
+- [Template:Emerging technologies](https://en.wikipedia.org/wiki/Template:Emerging_technologies)
+- [Category:Emerging technologies](https://en.wikipedia.org/wiki/Category:Emerging_technologies)
 
 # [MIT Technology Review](https://www.technologyreview.com/)
 

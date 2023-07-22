@@ -45,6 +45,13 @@
 # Википедия
 
 - [Категория:Электронные библиотеки](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5_%D0%B1%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA%D0%B8)
+- [Template:E-book digital distribution platforms](https://en.wikipedia.org/wiki/Template:E-book_digital_distribution_platforms)
+- [Kindle Direct Publishing](https://en.wikipedia.org/wiki/Kindle_Direct_Publishing)
+- [Category:Self-publishing companies](https://en.wikipedia.org/wiki/Category:Self-publishing_companies)  *provide assistance to authors who self-publish their own books or other media.*
+- [Category:Self-publishing online stores](https://en.wikipedia.org/wiki/Category:Self-publishing_online_stores)
+- [Self-publishing](https://en.wikipedia.org/wiki/Self-publishing)
+- [Template:Self-publishing](https://en.wikipedia.org/wiki/Template:Self-publishing)
+- [List of self-publishing companies](https://en.wikipedia.org/wiki/List_of_self-publishing_companies)
 
 # Подборки
 

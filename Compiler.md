@@ -83,6 +83,10 @@
    - [Раскрутка компилятора](https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D1%81%D0%BA%D1%80%D1%83%D1%82%D0%BA%D0%B0_%D0%BA%D0%BE%D0%BC%D0%BF%D0%B8%D0%BB%D1%8F%D1%82%D0%BE%D1%80%D0%B0)
 - [Cross compiler](https://en.wikipedia.org/wiki/Cross_compiler)  *is a compiler capable of creating executable code for a platform other than the one on which the compiler is running.*
    - [Кросс-компилятор](https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%BE%D1%81%D1%81-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B8%D0%BB%D1%8F%D1%82%D0%BE%D1%80)  *компилятор, производящий исполняемый код для платформы, отличной от той, на которой исполняется сам кросс-компилятор.*
+- [Data dependency](https://en.wikipedia.org/wiki/Data_dependency)  *is a situation in which a program statement (instruction) refers to the data of a preceding statement.*
+- [Reaching definition](https://en.wikipedia.org/wiki/Reaching_definition)  *for a given instruction is an earlier instruction whose target variable can reach (be assigned to) the given one without an intervening assignment*
+- [Dead-code elimination](https://en.wikipedia.org/wiki/Dead-code_elimination)  *is a compiler optimization to remove dead code (code that does not affect the program results).*
+- [Source-to-source compiler](https://en.wikipedia.org/wiki/Source-to-source_compiler)  *is a type of translator that takes the source code of a program written in a programming language as its input and produces an equivalent source code in the same or a different programming language.*
 
 # Python
 

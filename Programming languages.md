@@ -12,6 +12,8 @@
 
 # Wikipedia
 
+- [List of programming languages by type](https://en.wikipedia.org/wiki/List_of_programming_languages_by_type)
+   - [Constraint programming languages](https://en.wikipedia.org/wiki/List_of_programming_languages_by_type#Constraint_programming_languages)
 - [Category:Logic programming languages](https://en.wikipedia.org/wiki/Category:Logic_programming_languages)
 - [Category:Concurrent programming languages](https://en.wikipedia.org/wiki/Category:Concurrent_programming_languages)
 - [Linda (coordination language)](https://en.wikipedia.org/wiki/Linda_(coordination_language))
@@ -34,6 +36,8 @@
 - [Operational semantics](https://en.wikipedia.org/wiki/Operational_semantics) *is a category of formal programming language semantics in which certain desired properties of a program, such as correctness, safety or security, are verified by constructing proofs from logical statements about its execution and procedures, rather than by attaching mathematical meanings to its terms (denotational semantics).*
    - [Structural operational semantics](https://en.wikipedia.org/wiki/Operational_semantics#Structural_operational_semantics)
       - *The basic idea behind SOS is to define the behavior of a program in terms of the behavior of its parts, thus providing a structural, i.e., syntax-oriented and inductive, view on operational semantics.*
+- [Visual programming language](https://en.wikipedia.org/wiki/Visual_programming_language)  *lets users create programs by manipulating program elements graphically rather than by specifying them textually.*
+   - [List of visual languages](https://en.wikipedia.org/wiki/Visual_programming_language#List_of_visual_languages)
 
 # Books
 

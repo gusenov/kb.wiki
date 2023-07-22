@@ -6,3 +6,5 @@
 # Wikipedia
 
 - [Template:Mobile operating systems](https://en.wikipedia.org/wiki/Template:Mobile_operating_systems)
+- [Category:Mobile virtual network operators](https://en.wikipedia.org/wiki/Category:Mobile_virtual_network_operators)
+- [Google Fi](https://en.wikipedia.org/wiki/Google_Fi)  *provides telephone calls, SMS, and mobile broadband using cellular networks and Wi-Fi.*

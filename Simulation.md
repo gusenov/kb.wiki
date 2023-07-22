@@ -14,6 +14,10 @@
    - two major types of simulation: [continuous](https://en.wikipedia.org/wiki/Continuous_simulation) and [discrete event](https://en.wikipedia.org/wiki/Discrete_event_simulation)
 - [Discrete-event simulation (DES)](https://en.wikipedia.org/wiki/Discrete-event_simulation)  *models the operation of a system as a (discrete) sequence of events in time.*
 - [Military simulation](https://en.wikipedia.org/wiki/Military_simulation)  *are simulations in which theories of warfare can be tested and refined without the need for actual hostilities.*
+- [Simulation video game](https://en.wikipedia.org/wiki/Simulation_video_game)  *are a diverse super-category of video games, generally designed to closely simulate real world activities.*
+- [MASSIVE (Multiple Agent Simulation System in Virtual Environment)](https://en.wikipedia.org/wiki/MASSIVE_(software))  *is considered, by industry professionals, to be a high-end computer animation and artificial intelligence software package used for generating crowd-related visual effects for film and television.*
+- [Simantics System Dynamics](https://en.wikipedia.org/wiki/Simantics_System_Dynamics)  *used for modelling and simulating large hierarchical models with multidimensional variables created in a traditional way with stock and flow diagrams and causal loop diagrams.*
+- [Business simulation](https://en.wikipedia.org/wiki/Business_simulation)
 
 # Books
 

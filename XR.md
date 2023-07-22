@@ -5,3 +5,4 @@
 - [Template:Augmented Reality and Virtual Reality](https://en.wikipedia.org/wiki/Template:Augmented_Reality_and_Virtual_Reality)
 - [Virtual artifact](https://en.wikipedia.org/wiki/Virtual_artifact)
 - [PlayStation VR](https://en.wikipedia.org/wiki/PlayStation_VR)
+- [Open world](https://en.wikipedia.org/wiki/Open_world)  *is a virtual world in which the player can approach objectives freely, as opposed to a world with more linear and structured gameplay.*

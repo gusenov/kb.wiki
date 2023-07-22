@@ -51,9 +51,27 @@
 - [Category:Video games by development status](https://en.wikipedia.org/wiki/Category:Video_games_by_development_status)
 - [Category:Video games by country of developer](https://en.wikipedia.org/wiki/Category:Video_games_by_country_of_developer)
 - [Category:Video games developed in the United States](https://en.wikipedia.org/wiki/Category:Video_games_developed_in_the_United_States)
+- [Pervasive game](https://en.wikipedia.org/wiki/Pervasive_game)  *is one where the gaming experience is extended out in the real world, or where the fictive world in which the game takes place blends with the physical world.*
+- [Template:Pervasive games](https://en.wikipedia.org/wiki/Template:Pervasive_games)
+- [Serious game](https://en.wikipedia.org/wiki/Serious_game)  *is a game designed for a primary purpose other than pure entertainment.*
 - [List of PlayStation VR games](https://en.wikipedia.org/wiki/List_of_PlayStation_VR_games)
 - [History of video games](https://en.wikipedia.org/wiki/History_of_video_games)
 - [Category:Video games with available source code](https://en.wikipedia.org/wiki/Category:Video_games_with_available_source_code)
+- [Ultimate Epic Battle Simulator (UEBS)](https://en.wikipedia.org/wiki/Ultimate_Epic_Battle_Simulator)
+   - [компьютерная инди-игра в жанре симулятора массовых сражений с элементами стратегии](https://ru.wikipedia.org/wiki/Ultimate_Epic_Battle_Simulator)
+- [City-building game](https://en.wikipedia.org/wiki/City-building_game)  *is a genre of simulation video game where players act as the overall planner and leader of a city or town, looking down on it from above, and being responsible for its growth and management strategy.*
+   - [Градостроительный симулятор](https://ru.wikipedia.org/wiki/%D0%93%D1%80%D0%B0%D0%B4%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%B8%D0%BC%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80)  *компьютерная игра, в которой симулируется строительство и управление городом.*
+- [Category:City-building games](https://en.wikipedia.org/wiki/Category:City-building_games)
+   - [Категория:Градостроительные симуляторы](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%93%D1%80%D0%B0%D0%B4%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5_%D1%81%D0%B8%D0%BC%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%D1%8B)
+- [Category:Construction and management simulation games](https://en.wikipedia.org/wiki/Category:Construction_and_management_simulation_games)
+- [Cities: Skylines](https://en.wikipedia.org/wiki/Cities:_Skylines)  *is a city-building game*
+- [Parkitect](https://en.wikipedia.org/wiki/Parkitect)  *is a construction and management simulation video game*
+- [Stellaris (video game)](https://en.wikipedia.org/wiki/Stellaris_(video_game))  *is a 4X grand strategy video game*
+- [Endless Space](https://en.wikipedia.org/wiki/Endless_Space)  *is a 4X turn-based strategy video game*
+- [Surviving Mars](https://en.wikipedia.org/wiki/Surviving_Mars)  *is a city building survival video game*
+- [Dyson Sphere Program](https://en.wikipedia.org/wiki/Dyson_Sphere_Program)  *is a factory simulation game*
+- [Zeus: Master of Olympus](https://en.wikipedia.org/wiki/Zeus:_Master_of_Olympus)  *is a single-player strategy game*
+- [Caesar (video game)](https://en.wikipedia.org/wiki/Caesar_(video_game))  *is a city-building video game*
 
 # Подборки
 

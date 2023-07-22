@@ -28,3 +28,7 @@
    - *In popular usage, the term BDD almost always refers to Reduced Ordered Binary Decision Diagram (ROBDD in the literature, used when the ordering and reduction aspects need to be emphasized). The advantage of an ROBDD is that it is canonical (unique) for a particular function and variable order. This property makes it useful in functional equivalence checking and other operations like functional technology mapping.*
 - [Metalogic](https://en.wikipedia.org/wiki/Metalogic)  *is the study of the metatheory of logic.*
 - [Template:Metalogic](https://en.wikipedia.org/wiki/Template:Metalogic)
+- [Необходимое и достаточное условия](https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D0%BE%D0%B5_%D0%B8_%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D0%B5_%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F)
+- [Закон достаточного основания](https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD_%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F)
+- [Logic simulation](https://en.wikipedia.org/wiki/Logic_simulation)  *is the use of simulation software to predict the behavior of digital circuits and hardware description languages.*
+- [Automated theorem proving](https://en.wikipedia.org/wiki/Automated_theorem_proving)  *is a subfield of automated reasoning and mathematical logic dealing with proving mathematical theorems by computer programs.*

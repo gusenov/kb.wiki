@@ -25,6 +25,9 @@
 
 - [C POSIX library](https://en.wikipedia.org/wiki/C_POSIX_library)
 - [Frama-C](https://en.wikipedia.org/wiki/Frama-C) *as a static analyzer, inspects programs without executing them*
+   - [Architecture](https://en.wikipedia.org/wiki/Frama-C#Architecture)
+      - Several modules can manipulate the abstract syntax tree to add ANSI/ISO C Specification Language (ACSL) annotations. Among frequently used[vague] plugins are:
+         - *Slicing* – enables slicing of a program. It enables generation of a smaller new C program that preserves some given properties.
 - [MISRA C](https://en.wikipedia.org/wiki/MISRA_C) *is a set of software development guidelines*
    - There is also a set of guidelines for MISRA C++
 - [ANSI/ISO C Specification Language](https://en.wikipedia.org/wiki/ANSI/ISO_C_Specification_Language) *is a specification language for C programs, using Hoare style pre- and postconditions and invariants, that follows the design by contract paradigm.*
@@ -33,6 +36,8 @@
    - [Implementations](https://en.wikipedia.org/wiki/C_standard_library#Implementations)
    - [Стандартная библиотека языка Си](https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82%D0%BD%D0%B0%D1%8F_%D0%B1%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA%D0%B0_%D1%8F%D0%B7%D1%8B%D0%BA%D0%B0_%D0%A1%D0%B8)
 - [Category:C standard library](https://en.wikipedia.org/wiki/Category:C_standard_library)
+- [International Obfuscated C Code Contest](https://en.wikipedia.org/wiki/International_Obfuscated_C_Code_Contest)  *is a computer programming contest for the most creatively obfuscated C code.*
+- [cscope](https://en.wikipedia.org/wiki/Cscope)  *is a programming tool which works in console mode, text-based interface, that allows computer programmers or software developers to search source code of the programming language C, with some support for C++ and Java.*
 
 # Tools
 

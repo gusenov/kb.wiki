@@ -10,7 +10,15 @@
 
 # Wikipedia
 
+- [Категория:Общие понятия о функциях](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%9E%D0%B1%D1%89%D0%B8%D0%B5_%D0%BF%D0%BE%D0%BD%D1%8F%D1%82%D0%B8%D1%8F_%D0%BE_%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D1%8F%D1%85)
 - [Functor (functional programming)](https://en.wikipedia.org/wiki/Functor_(functional_programming))
 - [Function object](https://en.wikipedia.org/wiki/Function_object)
 - [Combinator library](https://en.wikipedia.org/wiki/Combinator_library) *is a software library which implements combinators for a functional programming language; "the key idea is this: a combinator library offers functions (the combinators) that combine functions together to make bigger functions".*
 - [Cameleon (programming language)](https://en.wikipedia.org/wiki/Cameleon_(programming_language))  *graphical language for functional programming*
+- [Function composition](https://en.wikipedia.org/wiki/Function_composition)
+   - [Композиция функций](https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D0%B8%D1%8F_%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%B9)  *суперпозиция*
+- [Map or mapping (mathematics)](https://en.wikipedia.org/wiki/Map_(mathematics))  *generalizations of the concept of function*
+- [Functional predicate](https://en.wikipedia.org/wiki/Functional_predicate)  *is a logical symbol that may be applied to an object term to produce another object term.*
+- [Map (higher-order function)](https://en.wikipedia.org/wiki/Map_(higher-order_function))  *is the name of a higher-order function that applies a given function to each element of a collection, e.g. a list or set, returning the results in a collection of the same type.*
+- [Higher-order function](https://en.wikipedia.org/wiki/Higher-order_function)  *takes one or more functions as arguments AND/OR returns a function as its result*
+- [Pure function](https://en.wikipedia.org/wiki/Pure_function)  *is a computational analogue of a mathematical function.*

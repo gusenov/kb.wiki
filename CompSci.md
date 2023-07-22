@@ -65,6 +65,7 @@
 - [State (computer science)](https://en.wikipedia.org/wiki/State_(computer_science))
    - *a system is described as stateful if it is designed to remember preceding events or user interactions; the remembered information is called the state of the system.*
 - [Category:Philosophy of computer science](https://en.wikipedia.org/wiki/Category:Philosophy_of_computer_science)
+- [Template:Informatics](https://en.wikipedia.org/wiki/Template:Informatics)
 
 # Books
 
@@ -79,6 +80,7 @@
       - Approximate Model Counting, Sparse XOR Constraints and Minimum Distance
          - *#SAT (aka model-counting) is the problem of counting the number of satisfying assignments of a given Boolean formula and is a #P-complete problem. Indeed, every NP Turing machine can be encoded as a formula whose satisfying assignments correspond to the accepting paths of the machine.*
    - Models and Puzzles
+- **[Code: The Hidden Language of Computer Hardware and Software](https://en.wikipedia.org/wiki/Code:_The_Hidden_Language_of_Computer_Hardware_and_Software)** by *Charles Petzold* - 480 pages
 
 # YouTube
 

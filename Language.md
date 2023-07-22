@@ -37,6 +37,7 @@
 - [Lexical semantics](https://en.wikipedia.org/wiki/Lexical_semantics)  *is the study of word meanings.*
 - [Morphology (linguistics)](https://en.wikipedia.org/wiki/Morphology_(linguistics))  *is the study of words, how they are formed, and their relationship to other words in the same language.*
 - [Morphological pattern](https://en.wikipedia.org/wiki/Morphological_pattern)  *is a set of associations and/or operations that build the various forms of a lexeme, possibly by inflection, agglutination, compounding or derivation.*
+- [Transformational grammar](https://en.wikipedia.org/wiki/Transformational_grammar)  *is part of the theory of generative grammar, especially of natural languages.*
 
 # Books
 

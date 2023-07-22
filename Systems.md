@@ -14,6 +14,7 @@
 - [Template:Systems science](https://en.wikipedia.org/wiki/Template:Systems_science)
 - [Systems science](https://en.wikipedia.org/wiki/Systems_science)
 - [Category:Systems engineering](https://en.wikipedia.org/wiki/Category:Systems_engineering)
+- [Formal system](https://en.wikipedia.org/wiki/Formal_system)  *is an abstract structure used for inferring theorems from axioms according to a set of rules.*
 - [In computer science, **formal specifications** are mathematically based techniques whose purpose are to help with the implementation of systems and software. ](https://en.wikipedia.org/wiki/Formal_specification)
 - [A **specification language** is a formal language in computer science used during systems analysis, requirements analysis, and systems design to describe a system at a much higher level than a programming language, which is used to produce the executable code for a system.](https://en.wikipedia.org/wiki/Specification_language)
 - [**Specification and Description Language (SDL)** is a specification language targeted at the unambiguous specification and description of the behaviour of reactive and distributed systems.](https://en.wikipedia.org/wiki/Specification_and_Description_Language)
@@ -60,6 +61,16 @@
 - [Nonlinear system](https://en.wikipedia.org/wiki/Nonlinear_system)  *is a system in which the change of the output is not proportional to the change of the input.*
 - [Incidence structure](https://en.wikipedia.org/wiki/Incidence_structure)  *is an abstract system consisting of two types of objects and a single relationship between these types of objects.*
 - [Template:Incidence structures](https://en.wikipedia.org/wiki/Template:Incidence_structures)
+- [Dynamical system](https://en.wikipedia.org/wiki/Dynamical_system)
+   - [Динамическая система](https://ru.wikipedia.org/wiki/%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0)
+- [Минимальность (динамические системы)](https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C_(%D0%B4%D0%B8%D0%BD%D0%B0%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B))
+- [Deterministic system](https://en.wikipedia.org/wiki/Deterministic_system)  *is a system in which no randomness is involved in the development of future states of the system.*
+- [Black box](https://en.wikipedia.org/wiki/Black_box)  *is a system which can be viewed in terms of its inputs and outputs (or transfer characteristics), without any knowledge of its internal workings.*
+- [Sensitivity analysis](https://en.wikipedia.org/wiki/Sensitivity_analysis)  *is the study of how the uncertainty in the output of a mathematical model or system (numerical or otherwise) can be divided and allocated to different sources of uncertainty in its inputs.*
+   - [Анализ чувствительности](https://ru.wikipedia.org/wiki/%D0%90%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7_%D1%87%D1%83%D0%B2%D1%81%D1%82%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8)
+- [Схема функциональной целостности](https://ru.wikipedia.org/wiki/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0_%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9_%D1%86%D0%B5%D0%BB%D0%BE%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B8)  *это логически универсальное графическое средство структурного представления исследуемых свойств системных объектов.*
+- [Attractor](https://en.wikipedia.org/wiki/Attractor)  *is a set of states toward which a system tends to evolve, for a wide variety of starting conditions of the system.*
+   - [Аттрактор](https://ru.wikipedia.org/wiki/%D0%90%D1%82%D1%82%D1%80%D0%B0%D0%BA%D1%82%D0%BE%D1%80)  *компактное подмножество фазового пространства динамической системы, все траектории из некоторой окрестности которого стремятся к нему при времени, стремящемся к бесконечности.*
 
 # Interview
 

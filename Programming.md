@@ -25,6 +25,19 @@
 - [Value semantics](https://en.wikipedia.org/wiki/Value_semantics) *(also value-type semantics or copy-by-value semantics) means for an object that only its value counts, not its identity.*
 - [Category:Programming tools](https://en.wikipedia.org/wiki/Category:Programming_tools)
 - [Category:Computer programming tool stubs](https://en.wikipedia.org/wiki/Category:Computer_programming_tool_stubs)
+- [Program transformation](https://en.wikipedia.org/wiki/Program_transformation)  *is any operation that takes a computer program and generates another program.*
+- [List of program transformation systems](https://en.wikipedia.org/wiki/List_of_program_transformation_systems)
+- [Automatic programming](https://en.wikipedia.org/wiki/Automatic_programming)  *is a type of computer programming in which some mechanism generates a computer program to allow human programmers to write the code at a higher abstraction level.*
+- [Program synthesis](https://en.wikipedia.org/wiki/Program_synthesis)  *is the task to construct a program that provably satisfies a given high-level formal specification.*
+- [Program comprehension](https://en.wikipedia.org/wiki/Program_comprehension)  *program understanding*
+- [Call graph](https://en.wikipedia.org/wiki/Call_graph)  *is a control-flow graph, which represents calling relationships between subroutines in a computer program.*
+   - [Software](https://en.wikipedia.org/wiki/Call_graph#Software)
+- [Termination analysis](https://en.wikipedia.org/wiki/Termination_analysis)  *is program analysis which attempts to determine whether the evaluation of a given program halts for each input.*
+- [Patch (computing)](https://en.wikipedia.org/wiki/Patch_(computing))  *is a set of changes to a computer program or its supporting data designed to update, fix, or improve it.*
+- [Defensive programming](https://en.wikipedia.org/wiki/Defensive_programming)
+- [Concern (computer science)](https://en.wikipedia.org/wiki/Concern_(computer_science))  *is a particular set of information that has an effect on the code of a computer program.*
+- [Template:Program analysis](https://en.wikipedia.org/wiki/Template:Program_analysis)
+- [Program slicing](https://en.wikipedia.org/wiki/Program_slicing)  *is the computation of the set of program statements, the program slice, that may affect the values at some point of interest, referred to as a slicing criterion.*
 
 # Books
 

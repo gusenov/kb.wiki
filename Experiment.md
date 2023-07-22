@@ -14,3 +14,10 @@
 - [Thought experiment](https://en.wikipedia.org/wiki/Thought_experiment)  *is a hypothetical situation in which a hypothesis, theory, or principle is laid out for the purpose of thinking through its consequences.*
 - [Trial and error](https://en.wikipedia.org/wiki/Trial_and_error)  *is a fundamental method of problem-solving characterized by repeated, varied attempts which are continued until success, or until the practicer stops trying.*
    - [Метод проб и ошибок](https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4_%D0%BF%D1%80%D0%BE%D0%B1_%D0%B8_%D0%BE%D1%88%D0%B8%D0%B1%D0%BE%D0%BA)  *врождённый эмпирический метод мышления человека.*
+- [Experiment](https://en.wikipedia.org/wiki/Experiment)
+- [Template:Experimental design](https://en.wikipedia.org/wiki/Template:Experimental_design)
+- [Concept development and experimentation](https://en.wikipedia.org/wiki/Concept_development_and_experimentation)
+- [Design of experiments](https://en.wikipedia.org/wiki/Design_of_experiments)
+- [Empirical research](https://en.wikipedia.org/wiki/Empirical_research)
+- [List of experiments](https://en.wikipedia.org/wiki/List_of_experiments)
+- [Black box](https://en.wikipedia.org/wiki/Black_box)

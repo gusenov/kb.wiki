@@ -27,3 +27,7 @@
 - [Readers–writer lock](https://en.wikipedia.org/wiki/Readers%E2%80%93writer_lock)  *is a synchronization primitive that solves one of the readers–writers problems.*
 - [Readers–writers problem](https://en.wikipedia.org/wiki/Readers%E2%80%93writers_problem)  *are examples of a common computing problem in concurrency.*
 - [Template:Concurrent computing](https://en.wikipedia.org/wiki/Template:Concurrent_computing)
+- [Map (parallel pattern)](https://en.wikipedia.org/wiki/Map_(parallel_pattern))  *is an idiom in parallel computing where a simple operation is applied to all elements of a sequence, potentially in parallel.*
+- [Flynn's taxonomy](https://en.wikipedia.org/wiki/Flynn%27s_taxonomy)
+- [Single instruction, multiple data](https://en.wikipedia.org/wiki/Single_instruction,_multiple_data)
+- [Bulk synchronous parallel (BSP)](https://en.wikipedia.org/wiki/Bulk_synchronous_parallel)  *abstract computer is a bridging model for designing parallel algorithms.*
