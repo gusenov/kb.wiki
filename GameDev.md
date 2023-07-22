@@ -103,6 +103,7 @@
 
 ## Python
 
+- RealPython.com / [Top Python Game Engines](https://realpython.com/top-python-game-engines/)
 - [Making Games with Python & Pygame](https://inventwithpython.com/pygame/)
    - [Squirrel Eat Squirrel](https://inventwithpython.com/pygame/chapter8.html)
 - **[Human-Computer Interaction in Game Development with Python. Design and Develop a Game Interface Using HCI Technologies and Techniques](https://link.springer.com/book/10.1007/978-1-4842-8182-6)** by *Joseph Thachil George, Meghna Joseph George* - 323 pages
