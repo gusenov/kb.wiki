@@ -7,6 +7,8 @@
 - [Xakep / Что нужно знать каждому программисту по версии Google](https://xakep.ru/2014/12/01/google-programmers/)
    - [PDF](google-programmers.pdf)
 - [Programming Fundamentals. A Modular Structured Approach](https://press.rebus.community/programmingfundamentals/) by *Kenneth Leroy Busbee and Dave Braunschweig*
+- reddit
+   - [r/learnprogramming](https://www.reddit.com/r/learnprogramming/)
 
 # Wikipedia
 
