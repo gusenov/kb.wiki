@@ -9,6 +9,9 @@
 - [Javarush](https://javarush.ru/)
 - [Язык программирования Java. Основы](http://it.kgsu.ru/JA_OS/)
 - [Apache Tapestry](https://tapestry.apache.org/) *A component-oriented framework for creating highly scalable web applications in Java.*
+- [Error Prone](https://errorprone.info/)
+   - [google/error-prone](https://github.com/google/error-prone)  *Catch common Java mistakes as compile-time errors*
+   - [google/Refaster](https://github.com/google/Refaster)
 
 # Test-Driven Development (TDD)
 
