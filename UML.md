@@ -21,6 +21,13 @@
    - [UML. Руководство пользователя (Буч Г., Якобсон А., Рамбо Дж.)](http://bourabai.ru/dbt/uml/content.htm)
 - [openu.ru/Books/UML](https://openu.ru/Books/UML/)
    - [N-ary association (n-арная ассоциация)](https://openu.ru/Books/UML/N-ary_association.asp)  *Ассоциация между тремя и более классами.*
+- [SparxSystems.com](https://sparxsystems.com/)
+   - [Resources](https://sparxsystems.com/resources/index.html)
+      - [Tutorials](https://sparxsystems.com/resources/tutorials/index.html)
+         - [UML 2 Tutorial](https://sparxsystems.com/resources/tutorials/uml2/index.html)
+            - Structural Modeling Diagrams
+            - Behavioral Modeling Diagrams
+               - [Sequence Diagram](https://sparxsystems.com/resources/tutorials/uml2/sequence-diagram.html)
 
 # UML-RSDS
 
@@ -38,18 +45,26 @@
 
 # IBM
 
+- IBM Developer
+   - [Explore the UML sequence diagram](https://developer.ibm.com/articles/the-sequence-diagram/)
 - [IBM Documentation](https://www.ibm.com/docs/en)
    - [Rational Software Architect](https://www.ibm.com/docs/en/rational-soft-arch)
       - [Relationship types](https://www.ibm.com/docs/en/rational-soft-arch/9.7.0?topic=SS8PJ7_9.7.0/com.ibm.xtools.modeler.doc/topics/rreltyp.html)
    - [Rational Software Architect Standard Edition](https://www.ibm.com/docs/en/rsas/)
       - [Transforming C++ code into UML models](https://www.ibm.com/docs/en/rsas/7.5.0?topic=tm-transforming-code-into-uml-models)
 
-# Stack Overflow
+# Stack Exchange
 
 - [class - uml classdiagram constructor with parameters](https://stackoverflow.com/questions/4006868/uml-classdiagram-constructor-with-parameters)
    - *The common way is to write constructors like methods and simply omit the return type.*
 - [c# - realization and generalization UML?](https://stackoverflow.com/questions/56627811/realization-and-generalization-uml)
    - *Generalization is different and occurs when you use inheritance. For example the base class "Animal" and the class that inherits from an animal: "Tiger". In this case, you can call it "**is a**" relationship. A "Tiger" is an "Animal". A "Tiger" **is generalized** by "Animal.*
+- [uml - self message(non recursive) vs self recursive message](https://stackoverflow.com/questions/11626473/self-messagenon-recursive-vs-self-recursive-message)
+   - use a self message when you are calling functions in the class which either don't call other functions, don't send any messages (or they do but you don't want to show this in the sequence).
+   - If you also want to model how the inner functions of the class interact with other lifelines, you have to use recursive calls to show this, **otherwise the reader can't know that the messages are sent/received from the inner function.**
+- [uml - How do I represent a recursive process down a tree in a sequence diagramm?](https://softwareengineering.stackexchange.com/questions/343318/how-do-i-represent-a-recursive-process-down-a-tree-in-a-sequence-diagramm)
+   - A sequence diagram doesn't represent a process, but a sequence of interaction between objects, where an object is a specific instance of a class.
+   - Therefore, the representation of the recursion would be similar to the way you represent it in code: **in one diagram you would only show what happen at one level of your recursion**
 
 # Tools
 
