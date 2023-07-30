@@ -806,6 +806,9 @@
 
 - [GitHub](https://github.com/amzeratul/halley)
 
+## [Castle Game Engine](https://castle-engine.io/)  *Free open-source cross-platform 3D 2D game engine with editor and powerful Pascal API*
+
+- [GitHub](https://github.com/castle-engine/)
 
 # Roadmap
 
