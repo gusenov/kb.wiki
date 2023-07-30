@@ -1,3 +1,6 @@
+- freeCodeCamp.org
+   - [Advanced C# Programming Course](https://www.youtube.com/watch?v=YT8s-90oDC0)
+
 # Books
 
 - [**C# 10 Quick Syntax Reference. A Pocket Guide to the Language, APIs, and Library**](https://link.springer.com/book/10.1007/978-1-4842-7981-6#about) by *Mikael Olsson* - 196 pages
