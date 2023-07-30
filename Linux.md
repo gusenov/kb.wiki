@@ -42,3 +42,7 @@
 # eBPF
 
 - [iovisor/bpftrace](https://github.com/iovisor/bpftrace)  *High-level tracing language for Linux eBPF*
+
+# Distributions
+
+- freeCodeCamp.org / [Lightweight Linux Distributions For Older PCs](https://www.freecodecamp.org/news/lightweight-linux-distributions-for-your-pc/)
