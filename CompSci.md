@@ -8,6 +8,7 @@
       - [YouTube](https://www.youtube.com/watch?v=HB5TrK7A4pI)
 - [Computer Science Roadmap: Curriculum for the self taught developer](https://roadmap.sh/computer-science/)
 - freeCodeCamp.org / [Teach Yourself Computer Science – Key CS Concepts You Should Know](https://www.freecodecamp.org/news/what-every-software-engineer-should-know/)
+- [Stanford CS Theory](https://theory.stanford.edu/main/index.shtml)
 
 # Blogs
 
