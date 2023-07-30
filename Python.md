@@ -9,6 +9,8 @@
 - [Cinder](https://trycinder.com/)
    - [facebookincubator/cinder](https://github.com/facebookincubator/cinder)  *Cinder is Meta's internal performance-oriented production version of CPython.*
    - [Writing a symbolizer (a function that can go from address to function name) for the Cinder JIT](https://bernsteinbear.com/blog/cinder-jit-symbolizer/) by *Max Bernstein*
+- Real Python
+   - [Profiling in Python](https://realpython.com/python-profiling/)  *How to Find Performance Bottlenecks*
 
 # Wikipedia
 
