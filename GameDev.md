@@ -575,6 +575,7 @@
 - [Free Unity 3D Games Programming Course](https://www.homeandlearn.co.uk/games-programming/3d-games-programming.html)
 - [Makaka Games](https://makaka.org/) / [Unity Tutorials](https://makaka.org/unity-tutorials)
    - [Unity Optimization Tips: Mobile & Desktop](https://makaka.org/unity-tutorials/optimization)
+   - [Best Game Assets in Store](https://makaka.org/unity-tutorials/best-unity-assets)
 
 ## Godot
 
