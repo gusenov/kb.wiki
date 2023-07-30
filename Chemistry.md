@@ -48,3 +48,9 @@
    - [CHM 1032 (Principles of General Chemistry)](https://web.fscj.edu/Milczanowski/Three2/chm32.html)
    - [CHM 2210 (Organic I)](https://web.fscj.edu/Milczanowski/ten/Org10.html)
    - [CHM 2211 (Organic II)](https://web.fscj.edu/Milczanowski/eleven/Org11.html)
+
+# Virtual
+
+- [Searching Chemical Action and Network (SCAN)](https://scan.sci.hokudai.ac.jp/)
+   - [GitHub](https://github.com/scan-team/)
+   - phys.org / [A user-friendly platform for virtual exploration of chemical reactions](https://phys.org/news/2023-06-user-friendly-platform-virtual-exploration-chemical.html)
