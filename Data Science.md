@@ -12,6 +12,8 @@
 - [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/) by *Jake VanderPlas*
 - **[The Kaggle Book](https://www.packtpub.com/product/the-kaggle-book/9781801817479)** by *Konrad Banachewicz , Luca Massaron* - 534 pages
 - **[The Kaggle Workbook](https://www.packtpub.com/product/the-kaggle-workbook/9781804611210)** by *Konrad Banachewicz , Luca Massaron* - 172 pages
+- [«Статистика и котики»](https://ast.ru/book/statistika-i-kotiki-836271/) (Савельев Владимир)
+   - [Я прочитал книгу «Статистика и котики» и начал разбираться в анализе данных](https://journal.tinkoff.ru/i-read-statistics/)
 
 # Interview Questions
 
