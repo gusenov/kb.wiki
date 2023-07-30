@@ -35,6 +35,10 @@
 
 - [4RSTSIM](https://www.youtube.com/user/4RSTSIM)
 
+# Superconductivity
+
+- [компьютерные чипсеты, которым не потребуется охлаждение благодаря нулевым резистивным потерям](https://trashbox.ru/link/2023-07-27-otkryt-sverhprovodnik-rabotayuschij-pri-komnatnoj-temperature)
+
 # See also
 
 - [[Робототехника|Robotics]]
