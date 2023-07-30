@@ -70,6 +70,8 @@
 - [Template:Tumor markers](https://en.wikipedia.org/wiki/Template:Tumor_markers)
 - [Category:Health software](https://en.wikipedia.org/wiki/Category:Health_software)
 - [Category:Medical video games](https://en.wikipedia.org/wiki/Category:Medical_video_games)
+- [Regenerative medicine](https://en.wikipedia.org/wiki/Regenerative_medicine)  *deals with the "process of replacing, engineering or regenerating human or animal cells, tissues or organs to restore or establish normal function".*
+   - [Регенеративная медицина](https://ru.wikipedia.org/wiki/%D0%A0%D0%B5%D0%B3%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F_%D0%BC%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D0%B0)
 
 # Herbs
 

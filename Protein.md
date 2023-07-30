@@ -8,6 +8,8 @@
    - [Категория:Белки по видам](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%91%D0%B5%D0%BB%D0%BA%D0%B8_%D0%BF%D0%BE_%D0%B2%D0%B8%D0%B4%D0%B0%D0%BC)
 - [Category:Human proteins](https://en.wikipedia.org/wiki/Category:Human_proteins)
    - [Категория:Белки человека](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%91%D0%B5%D0%BB%D0%BA%D0%B8_%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA%D0%B0)
+- [Template:Clusters of differentiation](https://en.wikipedia.org/wiki/Template:Clusters_of_differentiation)
+   - [Шаблон:Кластеры дифференцировки](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%9A%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D1%80%D1%8B_%D0%B4%D0%B8%D1%84%D1%84%D0%B5%D1%80%D0%B5%D0%BD%D1%86%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B8)
 - [Protein structure prediction](https://en.wikipedia.org/wiki/Protein_structure_prediction)  *is the inference of the three-dimensional structure of a protein from its amino acid sequence—that is, the prediction of its secondary and tertiary structure from primary structure.*
 - [Ribbon diagram](https://en.wikipedia.org/wiki/Ribbon_diagram)  *also known as Richardson diagrams, are 3D schematic representations of protein structure and are one of the most common methods of protein depiction used today.*
 - [Gene prediction](https://en.wikipedia.org/wiki/Gene_prediction)  *or gene finding refers to the process of identifying the regions of genomic DNA that encode genes.*
