@@ -3,6 +3,7 @@
 - [New Scientist](https://www.newscientist.com/)
 - [DTF / Научпоп](https://dtf.ru/science)
 - [Газета.Ru / Новости науки и техники](https://www.gazeta.ru/science/)
+- [OpenReview.net](https://openreview.net/)  *aims to promote openness in scientific communication, particularly the peer review process*
 
 # Patents
 
