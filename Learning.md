@@ -47,6 +47,7 @@
    - [Gallery of Jupyter Books](https://executablebooks.org/en/latest/gallery.html)
 - [VK Образование](https://education.vk.company/)
    - [Бесплатное образование в сфере IT и digital для специалистов](https://education.vk.company/professionals)
+- YouTube / [Fireship](https://www.youtube.com/@Fireship) / [100 Seconds of Code](https://www.youtube.com/playlist?list=PL0vfts4VzfNiI1BsIK5u7LpPaIDKMJIDN)
 
 # University
 
