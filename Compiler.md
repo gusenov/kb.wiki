@@ -89,6 +89,8 @@
 - [Reaching definition](https://en.wikipedia.org/wiki/Reaching_definition)  *for a given instruction is an earlier instruction whose target variable can reach (be assigned to) the given one without an intervening assignment*
 - [Dead-code elimination](https://en.wikipedia.org/wiki/Dead-code_elimination)  *is a compiler optimization to remove dead code (code that does not affect the program results).*
 - [Source-to-source compiler](https://en.wikipedia.org/wiki/Source-to-source_compiler)  *is a type of translator that takes the source code of a program written in a programming language as its input and produces an equivalent source code in the same or a different programming language.*
+- [Category:Free compilers and interpreters](https://en.wikipedia.org/wiki/Category:Free_compilers_and_interpreters)
+- [MLIR (software)](https://en.wikipedia.org/wiki/MLIR_(software))  *is a framework for compiler development. The project belongs to the LLVM ecosystem and aims to abstract intermediate representations through the concept of dialects.*
 
 # Python
 

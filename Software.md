@@ -62,3 +62,4 @@
 - [Software archaeology](https://en.wikipedia.org/wiki/Software_archaeology)
    - [Techniques](https://en.wikipedia.org/wiki/Software_archaeology#Techniques)
 - [Category:Atlassian products](https://en.wikipedia.org/wiki/Category:Atlassian_products)
+- [Category:Fictional software](https://en.wikipedia.org/wiki/Category:Fictional_software)

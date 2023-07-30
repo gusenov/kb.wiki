@@ -49,6 +49,10 @@
 - [Navigation mesh](https://en.wikipedia.org/wiki/Navigation_mesh)  *is an abstract data structure used in artificial intelligence applications to aid agents in pathfinding through complicated spaces.*
 - [Artificial brain](https://en.wikipedia.org/wiki/Artificial_brain)
 - [Blue Brain Project](https://en.wikipedia.org/wiki/Blue_Brain_Project)
+- [Artificial intelligence in fiction](https://en.wikipedia.org/wiki/Artificial_intelligence_in_fiction)
+- [List of fictional artificial intelligences](https://en.wikipedia.org/wiki/List_of_fictional_artificial_intelligences)
+- [Category:Fictional artificial intelligences](https://en.wikipedia.org/wiki/Category:Fictional_artificial_intelligences)
+- [Category:Fiction about artificial intelligence](https://en.wikipedia.org/wiki/Category:Fiction_about_artificial_intelligence)
 
 # AI pair programming tool
 
