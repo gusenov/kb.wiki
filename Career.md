@@ -15,3 +15,10 @@
 # LinkedIn
 
 - [How to display self-employed on LinkedIn experience](https://webapps.stackexchange.com/questions/30897/how-to-display-self-employed-on-linkedin-experience)
+
+# Resume
+
+- [The No. 1 red flag on a resume according to a former Google recruiter](https://www.cnbc.com/2023/07/19/the-number-one-red-flag-on-a-resume-according-to-a-former-google-recruiter.html)
+   - there are various don’ts to keep in mind: Don’t misspell words. Don’t go over two pages. Don’t write a list of vague skills without providing proof you’ve actually accrued them.
+   - “The No. 1 thing I don’t want to see on a resume is probably text bricks,” he says, which is to say “endless streams of text that have a lot of words but not a lot of content.”
+   - Below each job title should be a series of one-line bullets. Instead, people will write “three to four sentences per bullet.”
