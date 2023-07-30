@@ -111,6 +111,7 @@
 ## JavaScript
 
 - **Making Games with JavaScript** by *Christopher Pitt*
+- [JavaScript for Games](https://jsforgames.com/)
 
 ## GDL
 
