@@ -32,6 +32,8 @@
       - [XRay Instrumentation](https://llvm.org/docs/XRay.html)
       - [XRay Flight Data Recorder Trace Format](https://llvm.org/docs/XRayFDRFormat.html)
       - [Debugging with XRay](https://llvm.org/docs/XRayExample.html)
+- [MLIR](https://mlir.llvm.org/)  *Multi-Level IR Compiler Framework*
+   - [Dialects](https://mlir.llvm.org/docs/Dialects/)
 - YouTube / [LLVM](https://www.youtube.com/@LLVMPROJ) / [“XRay in LLVM: Function Call Tracing and Analysis”](https://www.youtube.com/watch?v=jyL-__zOGcU) by *D. Michael*
 - [reviews.llvm.org](https://reviews.llvm.org/)
 - [Google Группы / LLVM Development](https://groups.google.com/g/llvm-dev/)
