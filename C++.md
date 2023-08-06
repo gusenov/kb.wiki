@@ -244,6 +244,7 @@
    - [C++ Team Blog](https://devblogs.microsoft.com/cppblog/)
 - [Fluent C++ - Jonathan Boccara's blog](https://www.fluentcpp.com/)
 - [Dave Abrahams](https://daveabrahams.com/)
+- [The Old New Thing](https://devblogs.microsoft.com/oldnewthing/) by *Raymond Chen*
 
 # Community
 
