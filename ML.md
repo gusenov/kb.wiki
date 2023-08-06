@@ -103,3 +103,12 @@
 # Papers
 
 - [Could an FFT be used to speed up a CNN. Yep, there’s already literature on that](https://arxiv.org/abs/1312.5851)
+
+# Bayesian Nonparametrics
+
+- [A Bayesian nonparametric model is a Bayesian model on an infinite-dimensional parameter space. The parameter space is typically chosen as the set of all possible solutions for a given learning problem.](https://link.springer.com/referenceworkentry/10.1007/978-0-387-30164-8_66)
+- [Bayesian nonparametrics goes a step further by providing models whose complexity grows with the size of the data. We expect to see, e.g., a greater diversity of topics as we read more documents from a news publication, a greater diversity of image subjects as we view more photographs online, and more friend groups as we examine more individuals participating in a social network. Bayesian nonparametrics provides modeling solutions in all of these cases by replacing the finite-dimensional prior distributions of classical Bayesian analysis with infinite-dimensional stochastic processes.](https://stat.mit.edu/research/nonparametric-bayesian-statistics/)
+- [Nonparametric Bayes](https://www.stats.ox.ac.uk/~teh/npbayes.html) by *Yee Whye Teh*
+- [Tutorials on Bayesian Nonparametrics](http://www.gatsby.ucl.ac.uk/~porbanz/npb-tutorial.html) by *Peter Orbanz*
+- [Non-parametric Bayesian Models](https://mlg.eng.cam.ac.uk/zoubin/nonparam.html) by *Zoubin Ghahramani*
+- [Bayesian Nonparametrics](https://people.eecs.berkeley.edu/~jordan/bnp.html) by *Michael I. Jordan*
