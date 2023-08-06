@@ -9,6 +9,8 @@
 - [Computer Science Roadmap: Curriculum for the self taught developer](https://roadmap.sh/computer-science/)
 - freeCodeCamp.org / [Teach Yourself Computer Science – Key CS Concepts You Should Know](https://www.freecodecamp.org/news/what-every-software-engineer-should-know/)
 - [Stanford CS Theory](https://theory.stanford.edu/main/index.shtml)
+- YouTube
+   - [CS50](https://www.youtube.com/cs50)  *Harvard University's introduction to the intellectual enterprises of computer science and the art of programming.*
 
 # Blogs
 
