@@ -1,3 +1,29 @@
+- Forbes
+   - [The Next Frontier For Large Language Models Is Biology](https://www.forbes.com/sites/robtoews/2023/07/16/the-next-frontier-for-large-language-models-is-biology/?sh=1c2917946f05)
+      - *language of biology*
+      - *biology is a decipherable, programmable, in some ways even digital system.*
+      - *DNA encodes the complete genetic instructions for every living organism on earth using just four variables—A (adenine), C (cytosine), G (guanine) and T (thymine).*
+      - *every protein in every living being consists of and is defined by a one-dimensional string of amino acids linked together in a particular order. Proteins range from a few dozen to several thousand amino acids in length, with 20 different amino acids to choose from.*
+      - *biology can be thought of as an information processing system*
+      - *Large language models are at their most powerful when they can feast on vast volumes of signal-rich data, inferring latent patterns and deep structure that go well beyond the capacity of any human to absorb.*
+      - *language of life*
+      - *Proteins are involved in virtually every important activity that happens inside every living thing: digesting food, contracting muscles, moving oxygen throughout the body, attacking foreign viruses. Your hormones are made out of proteins; so is your hair.*
+      - *Proteins are so important because they are so versatile. They are able to undertake a vast array of different structures and functions, far more than any other type of biomolecule. This incredible versatility is a direct consequence of how proteins are built.*
+      - *every protein consists of a string of building blocks known as amino acids strung together in a particular order. Based on this one-dimensional amino acid sequence, proteins fold into complex three-dimensional shapes that enable them to carry out their biological functions.*
+      - *A protein’s shape relates closely to its function. To take one example, antibody proteins fold into shapes that enable them to precisely identify and target foreign bodies, like a key fitting into a lock. As another example, enzymes—proteins that speed up biochemical reactions—are specifically shaped to bind with particular molecules and thus catalyze particular reactions. Understanding the shapes that proteins fold into is thus essential to understanding how organisms function, and ultimately how life itself works.*
+      - *Determining a protein’s three-dimensional structure based solely on its one-dimensional amino acid sequence has stood as a grand challenge in the field of biology for over half a century. Referred to as the “protein folding problem,” it has stumped generations of scientists. One commentator in 2007 described the protein folding problem as “one of the most important yet unsolved issues of modern science.”*
+      - *AlphaFold was not built using large language models. It relies on an older bioinformatics construct called multiple sequence alignment (MSA), in which a protein’s sequence is compared to evolutionarily similar proteins in order to deduce its structure.*
+      - *the total set of proteins that exist in the human body—the so-called “human proteome”—is estimated to number somewhere between 80,000 and 400,000 proteins.*
+      - *We will be able to design new protein therapeutics to address the full gamut of human illness—from cancer to autoimmune diseases, from diabetes to neurodegenerative disorders. Looking beyond medicine, we will be able to create new classes of proteins with transformative applications in agriculture, industrials, materials science, environmental remediation and beyond.*
+      - *Protein sequence data can be tokenized and for all intents and purposes treated as textual data; after all, it consists of linear strings of amino acids in a certain order, like words in a sentence. Large language models can be trained solely on protein sequences to develop a nuanced understanding of protein structure and biology.*
+      - *“Today we can for all practical purposes read, write, and edit any sequence of DNA, but we cannot compose it. The code of life is a symphony, guiding intricate and beautiful parts performed by an untold number of players and instruments. Maybe we can cut and paste pieces from nature’s compositions, but we do not know how to write the bars for a single enzymic passage.”*
+      - *These novel proteins will serve as therapeutics for a wide range of human illnesses, from infectious diseases to cancer; they will help make gene editing a reality; they will transform materials science; they will improve agricultural yields; they will neutralize pollutants in the environment; and so much more that we cannot yet even imagine.*
+      - *Language models can be used to generate other classes of biomolecules, notably nucleic acids. A buzzy startup named Inceptive, for example, is applying LLMs to generate novel RNA therapeutics.*
+      - *Other groups have even broader aspirations, aiming to build generalized “foundation models for biology” that can fuse diverse data types spanning genomics, protein sequences, cellular structures, epigenetic states, cell images, mass spectrometry, spatial transcriptomics and beyond.*
+      - *The ultimate goal is to move beyond modeling an individual molecule like a protein to modeling proteins’ interactions with other molecules, then to modeling whole cells, then tissues, then organs—and eventually entire organisms.*
+      - *The idea of building an artificial intelligence system that can understand and design every intricate detail of a complex biological system is mind-boggling. In time, this will be within our grasp.*
+- TechCrunch
+   - [Generate Biomedicines raises $370M Series B with a focus on protein-based drugs](https://techcrunch.com/2021/11/18/generate-biomedicines-raises-370m-series-b-with-a-focus-on-protein-based-drugs/)
 - [Institute for Protein Design](https://www.ipd.uw.edu/)
    - [Software](https://www.ipd.uw.edu/software/)
    - [GitHub](https://github.com/uw-ipd)
@@ -17,6 +43,7 @@
 - [RosettaCommons](https://www.rosettacommons.org/about)
    - [GitHub](https://github.com/RosettaCommons)
       - [RosettaCommons/RFdiffusion](https://github.com/RosettaCommons/RFdiffusion)  *This new tool brought protein designers closer to solving crucial problems in biotechnology, including the development of highly specific protein binders for accelerated vaccine design, engineering of symmetric proteins for gene delivery, and robust motif scaffolding for precise enzyme design.*
+- [Protein Linguistics](https://moalquraishi.wordpress.com/2018/02/15/protein-linguistics/) by *Mohammed AlQuraishi*
 
 # Wikipedia
 
@@ -54,3 +81,14 @@
 
 - [deepmind/alphafold: Open source code for AlphaFold.](https://github.com/deepmind/alphafold)
 - [jasonkyuyim/se3_diffusion](https://github.com/jasonkyuyim/se3_diffusion)  *Implementation for SE(3) diffusion model with application to protein backbone generation*
+
+# Books
+
+- [Introduction to Protein Architecture: The Structural Biology of Proteins](https://www.amazon.com/Introduction-Protein-Architecture-Structural-Proteins/dp/0198504748) by *Arthur M. Lesk*
+
+# AlphaFold
+
+- WIRED
+   - [DeepMind wants to use its AI to cure neglected diseases](https://www.wired.co.uk/article/deepmind-alphafold-protein-diseases)
+- Forbes
+   - [AlphaFold Is The Most Important Achievement In AI—Ever](https://www.forbes.com/sites/robtoews/2021/10/03/alphafold-is-the-most-important-achievement-in-ai-ever/?sh=48ffe5886e0a)
