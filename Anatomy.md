@@ -1,6 +1,8 @@
 - [Primal Pictures](https://www.primalpictures.com/)  *3D Anatomy Software*
    - [Anatomy.tv](https://www.anatomy.tv/titles#DiseaseandConditions)
 - [AnatomyStandard.com](https://www.anatomystandard.com/)
+- YouTube
+   - [Institute of Human Anatomy](https://www.youtube.com/@TheAnatomyLab)
 
 # Apps
 
