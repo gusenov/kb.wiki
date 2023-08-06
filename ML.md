@@ -40,6 +40,7 @@
 - [Foundation models](https://en.wikipedia.org/wiki/Foundation_models)  *is a large artificial intelligence model trained on a vast quantity of unlabeled data at scale (usually by self-supervised learning) resulting in a model that can be adapted to a wide range of downstream tasks.*
 - [Reinforcement learning](https://en.wikipedia.org/wiki/Reinforcement_learning)  *is an area of machine learning concerned with how intelligent agents ought to take actions in an environment in order to maximize the notion of cumulative reward.*
 - [Synthetic data](https://en.wikipedia.org/wiki/Synthetic_data)  *is information that's artificially generated rather than produced by real-world events.*
+- [Neural scaling law](https://en.wikipedia.org/wiki/Neural_scaling_law)  *is a scaling law relating parameters of a family of neural networks.*
 
 # Math
 
@@ -78,6 +79,7 @@
 - **[Practical Simulations for Machine Learning. Using Synthetic Data for AI](https://www.oreilly.com/library/view/practical-simulations-for/9781492089919/)** by *Paris and Mars Buttfield-Addison, Tim Nugent, and Jon Manning* - 331 pages
 - ["Pattern Recognition and Machine Learning"](https://www.microsoft.com/en-us/research/people/cmbishop/prml-book/) by [@ChrisBishopMSFT](https://twitter.com/ChrisBishopMSFT)
 - **[The Shape of Data. Geometry-Based Machine Learning and Data Analysis in R](https://nostarch.com/shapeofdata)** by *Colleen M. Farrelly and Yaé Ulrich Gaba* - 264 pages
+- [Encyclopedia of Machine Learning](https://link.springer.com/referencework/10.1007/978-0-387-30164-8) - 1031 pages
 
 # Deep Learning
 
@@ -99,6 +101,8 @@
 # Courses
 
 - [A list of publicly-accessible courses from CMU, ranging from machine learning to computer systems to CS theory](https://fanpu.io/cmu-online/) by [Fan Pu Zeng](https://twitter.com/FanPu_Zeng/status/1613024292756946945)
+- [36-708 Statistical Machine Learning, Spring 2018](https://www.stat.cmu.edu/~larry/=sml/) by *Larry Wasserman*
+- [CS281: Advanced Machine Learning](https://groups.seas.harvard.edu/courses/cs281/)
 
 # Papers
 
