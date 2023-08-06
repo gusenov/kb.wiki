@@ -425,6 +425,74 @@
 - YouTube / CppCon 2016 / [“uftrace: A function graph tracer for C/C++ userspace programs"](https://www.youtube.com/watch?v=LNav5qvyK7I) by *Honggyu Kim*
 - [“Goodbye ! printf()” hands-on tutorials with uftrace: function graph tracer for C/C++](https://it.yonsei.ac.kr/index.php?act=procFileOutput&file_srl=1385&file_key=a0002b1860c36f105efc04e5595094b6) by *Taeung Song 송태웅 , KOSSLAB*
 
+# Benchmarking
+
+- [C++ Benchmarking](https://ssciwr.github.io/cpp-benchmarking/)
+   - [ssciwr/cpp-benchmarking](https://github.com/ssciwr/cpp-benchmarking)  *Performance benchmarking C++ applications*
+   - Micro-benchmarking tools
+      - [Google benchmark](https://github.com/google/benchmark)
+         - Widely used and actively maintained
+         - See also Quick-bench (online version a bit like compiler explorer)
+      - [Celero](https://github.com/DigitalInBlue/Celero)
+         - Actively maintained
+      - [Nonius](https://github.com/libnonius/nonius)
+         - Older, less/not actively maintained
+      - [Catch2](https://github.com/catchorg/Catch2/blob/devel/docs/benchmarks.md)
+         - Some integration of nonius to add benchmarks to unit tests
+      - Do it yourself solution
+         - E.g. using std::chrono::high_resolution_clock
+         - Not recommended
+   - Profiling Tools
+      - Perf
+         - No special instrumentation or re-compilation of code required
+         - Relatively simple to use, pre-installed on most linux distributions
+         - But linux only, and need sudo permissions:
+         - https://www.kernel.org/doc/html/latest/admin-guide/perf-security.html
+      - [Intel VTune](https://www.intel.com/content/www/us/en/developer/tools/oneapi/vtune-profiler.html#gs.oekasc)
+      - [Likwid](https://github.com/RRZE-HPC/likwid)
+      - [Gperftools](https://github.com/gperftools/gperftools)
+      - [Orbit](https://github.com/google/orbit/)
+      - [Tracy](https://github.com/wolfpld/tracy)
+      - [Optick](https://optick.dev/)
+      - [and many more…](http://pramodkumbhar.com/2017/04/summary-of-profiling-tools/)
+   - Perf visualization
+      - Raw assembly can be overwhelming
+      - Can be easier to interpret a call graph, flame graph, etc
+      - Options (all inconvenient in different ways)
+         - https://github.com/KDAB/hotspot
+            - Works directly on perf.data, but output seems incomplete / wrong
+         - https://github.com/brendangregg/FlameGraph
+            - Use supplied perl script to convert trace data first
+         - https://github.com/google/pprof
+            - But also need https://github.com/google/perf_data_converter
+         - https://www.eclipse.org/tracecompass
+            - But you need to re-compile perf with CTF support 
+   - Recommended resources
+      - Benchmarking
+         - Chandler Carruth talks on benchmarking/performance
+            - [Tuning C++: Benchmarks, and CPUs, and Compilers! Oh My!](https://www.youtube.com/watch?v=nXaxk27zwlk)
+            - [Efficiency with Algorithms, Performance with Data Structures](https://www.youtube.com/watch?v=fHNmRkzxHWs)
+            - [Going Nowhere Faster](https://www.youtube.com/watch?v=2EWejmkKlxs)
+         - Fedor Pikus talk on branchless programming
+            - [Branchless Programming in C++](https://www.youtube.com/watch?v=g-WPhYREFjk)
+      - Profiling
+         - http://pramodkumbhar.com/2017/04/summary-of-profiling-tools/
+      - Performance
+         - Mike Acton talk on data oriented design
+            - [Data-Oriented Design and C++](https://www.youtube.com/watch?v=rX0ItVEVjHc)
+         - Ulrich Drepper paper on memory and cache
+            - [What Every Programmer Should Know About Memory](https://www.akkadia.org/drepper/cpumemory.pdf)
+            - Not for “every programmer” but excellent info on RAM / cache / performance
+            - From 2007 but still very relevant
+         - A curated list of c++ performance-related resources
+            - [AwesomePerfCpp](https://fenbf.github.io/AwesomePerfCpp/)
+      - Hash maps
+         - Malte Skarupke talk on hash map implementations and performance
+            - [You Can Do Better than std::unordered_map](https://www.youtube.com/watch?v=M2fKMP47slQ)
+         - Matt Kulukundis talks on Google’s hash map
+            - [Designing a Fast, Efficient, Cache-friendly Hash Table, Step by Step](https://www.youtube.com/watch?v=ncHmEUmJZf4)
+            - [Abseil's Open Source Hashtables: 2 Years In](https://www.youtube.com/watch?v=JZE3_0qvrMg)
+
 # Tutorials
 
 - [learncpp.com](https://www.learncpp.com/)
