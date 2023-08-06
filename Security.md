@@ -165,3 +165,12 @@
    - ssh-agent при таком подходе должен запускаться до KeePass, и экспортировать пемренную $SSH_AUTH_SOCK так, что бы KeePass её увидел.
    - IdentityFile в ~/.ssh/config не указан вообще – ssh-client сам обратится к ssh-agent и попробует подключиться с доступными ключами.
    - ssh-agent пытается запросить разрешение для пользователя, а для этого используется ssh-askpass, которого может не быть в системе.
+
+# Archive
+
+- WASM.RU
+   - [2015](https://web.archive.org/web/20150822173152/http://www.wasm.ru/)
+   - [2016](https://web.archive.org/web/20160808095926/http://www.wasm.ru/)
+- [eXeL@B](https://web.archive.org/web/20200927044728/https://exelab.ru/)  *Исследование (РЕВЕРСИНГ) программ*
+- [VXHeaven.org](https://web.archive.org/web/20170817143838/http://vxheaven.org/)  *information about computer viruses*
+- [WEB-HACK.ru](https://web.archive.org/web/20101111082826/http://www.web-hack.ru/)  *Сетевая Безопасность*
