@@ -40,6 +40,10 @@
 - [Concern (computer science)](https://en.wikipedia.org/wiki/Concern_(computer_science))  *is a particular set of information that has an effect on the code of a computer program.*
 - [Template:Program analysis](https://en.wikipedia.org/wiki/Template:Program_analysis)
 - [Program slicing](https://en.wikipedia.org/wiki/Program_slicing)  *is the computation of the set of program statements, the program slice, that may affect the values at some point of interest, referred to as a slicing criterion.*
+- [Abstract syntax tree (AST)](https://en.wikipedia.org/wiki/Abstract_syntax_tree)  *is a tree representation of the abstract syntactic structure of text (often source code) written in a formal language.*
+- [Code property graph (CPG)](https://en.wikipedia.org/wiki/Code_property_graph)  *is a computer program representation that captures syntactic structure, control flow, and data dependencies in a property graph.*
+- [Control-flow graph (CFG)](https://en.wikipedia.org/wiki/Control-flow_graph)  *is a representation, using graph notation, of all paths that might be traversed through a program during its execution.*
+- [Program dependence graph (PDG)](https://en.wikipedia.org/wiki/Program_dependence_graph)  *is a representation, using graph notation, that makes data dependencies and control dependencies explicit.*
 
 # Books
 

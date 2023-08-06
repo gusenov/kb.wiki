@@ -18,6 +18,7 @@
 - [MASSIVE (Multiple Agent Simulation System in Virtual Environment)](https://en.wikipedia.org/wiki/MASSIVE_(software))  *is considered, by industry professionals, to be a high-end computer animation and artificial intelligence software package used for generating crowd-related visual effects for film and television.*
 - [Simantics System Dynamics](https://en.wikipedia.org/wiki/Simantics_System_Dynamics)  *used for modelling and simulating large hierarchical models with multidimensional variables created in a traditional way with stock and flow diagrams and causal loop diagrams.*
 - [Business simulation](https://en.wikipedia.org/wiki/Business_simulation)
+- [Process simulation](https://en.wikipedia.org/wiki/Process_simulation)  *is used for the design, development, analysis, and optimization of technical processes such as: chemical plants, chemical processes, environmental systems, power stations, complex manufacturing operations, biological processes, and similar technical functions.*
 
 # Books
 

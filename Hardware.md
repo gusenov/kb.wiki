@@ -78,6 +78,7 @@
 - [Instruction set simulator (ISS)](https://en.wikipedia.org/wiki/Instruction_set_simulator)  *is a simulation model, usually coded in a high-level programming language, which mimics the behavior of a mainframe or microprocessor by "reading" instructions and maintaining internal variables which represent the processor's registers.*
 - [Microarchitecture simulation](https://en.wikipedia.org/wiki/Microarchitecture_simulation)  *is an important technique in computer architecture research and computer science education.*
    - [Examples](https://en.wikipedia.org/wiki/Microarchitecture_simulation#Examples)
+- [SYCL](https://en.wikipedia.org/wiki/SYCL)  *is a higher-level programming model to improve programming productivity on various hardware accelerators.*
 
 # Hardware description language
 

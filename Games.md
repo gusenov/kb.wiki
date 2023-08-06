@@ -51,6 +51,14 @@
 - [Category:Video games by development status](https://en.wikipedia.org/wiki/Category:Video_games_by_development_status)
 - [Category:Video games by country of developer](https://en.wikipedia.org/wiki/Category:Video_games_by_country_of_developer)
 - [Category:Video games developed in the United States](https://en.wikipedia.org/wiki/Category:Video_games_developed_in_the_United_States)
+- [Category:Lists of best-selling video games](https://en.wikipedia.org/wiki/Category:Lists_of_best-selling_video_games)
+- [Template:Best-selling video games](https://en.wikipedia.org/wiki/Template:Best-selling_video_games)
+- [List of best-selling video games](https://en.wikipedia.org/wiki/List_of_best-selling_video_games)
+- [Lists of best-selling video games by platform](https://en.wikipedia.org/wiki/Lists_of_best-selling_video_games_by_platform)
+- [List of best-selling video game franchises](https://en.wikipedia.org/wiki/List_of_best-selling_video_game_franchises)
+- [List of most-played mobile games by player count](https://en.wikipedia.org/wiki/List_of_most-played_mobile_games_by_player_count)
+- [Arcade video game](https://en.wikipedia.org/wiki/Arcade_video_game)
+   - [Highest-grossing](https://en.wikipedia.org/wiki/Arcade_video_game#Highest-grossing)
 - [Pervasive game](https://en.wikipedia.org/wiki/Pervasive_game)  *is one where the gaming experience is extended out in the real world, or where the fictive world in which the game takes place blends with the physical world.*
 - [Template:Pervasive games](https://en.wikipedia.org/wiki/Template:Pervasive_games)
 - [Serious game](https://en.wikipedia.org/wiki/Serious_game)  *is a game designed for a primary purpose other than pure entertainment.*

@@ -28,6 +28,7 @@
 - [Metamathematics](https://en.wikipedia.org/wiki/Metamathematics)  *is the study of mathematics itself using mathematical methods.*
 - [Foundations of mathematics](https://en.wikipedia.org/wiki/Foundations_of_mathematics)  *is the study of the philosophical and logical and/or algorithmic basis of mathematics, or, in a broader sense, the mathematical investigation of what underlies the philosophical theories concerning the nature of mathematics.*
 - [Template:Foundations-footer](https://en.wikipedia.org/wiki/Template:Foundations-footer)  *Major topics in Foundations of Mathematics*
+- [Intuitionistic type theory](https://en.wikipedia.org/wiki/Intuitionistic_type_theory)  *is a type theory and an alternative foundation of mathematics.*
 - [Infinite divisibility](https://en.wikipedia.org/wiki/Infinite_divisibility)
 - [Arity](https://en.wikipedia.org/wiki/Arity)
 - [List of unsolved problems in mathematics](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics)
@@ -64,6 +65,7 @@
 - [Barnsley fern](https://en.wikipedia.org/wiki/Barnsley_fern)
    - [Папоротник Барнсли](https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D1%82%D0%BD%D0%B8%D0%BA_%D0%91%D0%B0%D1%80%D0%BD%D1%81%D0%BB%D0%B8)
 - [Linear map](https://en.wikipedia.org/wiki/Linear_map)  *is a mapping V → W between two vector spaces that preserves the operations of vector addition and scalar multiplication.*
+- [Quaternary numeral system](https://en.wikipedia.org/wiki/Quaternary_numeral_system)
 
 # Коллекции
 
@@ -171,6 +173,7 @@
 - [Категория:Анализ временных рядов](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%90%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7_%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D1%85_%D1%80%D1%8F%D0%B4%D0%BE%D0%B2)
 - [Template:Statistical software](https://en.wikipedia.org/wiki/Template:Statistical_software)
 - [OpenBUGS](https://en.wikipedia.org/wiki/OpenBUGS)  *is a software application for the Bayesian analysis of complex statistical models using Markov chain Monte Carlo (MCMC) methods.*
+- [Power law](https://en.wikipedia.org/wiki/Power_law)  *is a functional relationship between two quantities, where a relative change in one quantity results in a relative change in the other quantity proportional to a power of the change, independent of the initial size of those quantities: one quantity varies as a power of another.*
 
 # Queueing theory
 
@@ -213,6 +216,7 @@
       - [Символьные вычисления](https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BC%D0%B2%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5_%D0%B2%D1%8B%D1%87%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F)
    - [Computer algebra system](https://en.wikipedia.org/wiki/Computer_algebra_system)
       - [Система компьютерной алгебры](https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0_%D0%BA%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80%D0%BD%D0%BE%D0%B9_%D0%B0%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D1%8B)
+   - [List of computer algebra systems](https://en.wikipedia.org/wiki/List_of_computer_algebra_systems)
    - [Maxima (software)](https://en.wikipedia.org/wiki/Maxima_(software)) *is a computer algebra system (CAS)*
 
 ## Geometric algebra / real Clifford algebra
