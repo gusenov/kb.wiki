@@ -8,6 +8,8 @@
 - [List of open-source codecs](https://en.wikipedia.org/wiki/List_of_open-source_codecs)
 - [MPEG-DASH](https://ru.wikipedia.org/wiki/MPEG-DASH)  *технология адаптивной потоковой передачи данных, предоставляющая возможность доставки потокового мультимедиа-контента через Интернет по протоколу HTTP.*
 
-# Books
+# FFmpeg
 
 - **[Quick Start Guide to FFmpeg. Learn to Use the Open Source Multimedia-Processing Tool like a Pro](https://link.springer.com/book/10.1007/978-1-4842-8701-9)** by *V. Subhash* - 280 pages
+- [FFmpeg Explorer!](https://ffmpeg.lav.io/)
+   - [Hackaday / Explore FFmpeg From The Comfort Of Your Browser](https://hackaday.com/2023/08/27/explore-ffmpeg-from-the-comfort-of-your-browser/)
