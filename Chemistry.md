@@ -21,6 +21,7 @@
 - [Category:Chemical structures](https://en.wikipedia.org/wiki/Category:Chemical_structures)
 - [Category:Computational chemistry](https://en.wikipedia.org/wiki/Category:Computational_chemistry)
 - [Cheminformatics](https://en.wikipedia.org/wiki/Cheminformatics)  *refers to use of physical chemistry theory with computer and information science techniques—so called "in silico" techniques—in application to a range of descriptive and prescriptive problems in the field of chemistry, including in its applications to biology and related molecular fields.*
+- [Template:Chemistry software](https://en.wikipedia.org/wiki/Template:Chemistry_software)
 - [Category:Chemistry software](https://en.wikipedia.org/wiki/Category:Chemistry_software)
 - [List of quantum chemistry and solid-state physics software](https://en.wikipedia.org/wiki/List_of_quantum_chemistry_and_solid-state_physics_software)
 - [Template:Analytical chemistry](https://en.wikipedia.org/wiki/Template:Analytical_chemistry)
@@ -28,6 +29,7 @@
 - [Категория:Химические вещества по алфавиту](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%A5%D0%B8%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5_%D0%B2%D0%B5%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B0_%D0%BF%D0%BE_%D0%B0%D0%BB%D1%84%D0%B0%D0%B2%D0%B8%D1%82%D1%83)
 - [Атом](https://ru.wikipedia.org/wiki/%D0%90%D1%82%D0%BE%D0%BC)  *частица вещества микроскопических размеров и массы, наименьшая часть химического элемента, являющаяся носителем его химических свойств*
 - [Thermodynamic equilibrium](https://en.wikipedia.org/wiki/Thermodynamic_equilibrium)  *is an axiomatic concept of thermodynamics.*
+- [Simplified molecular-input line-entry system](https://en.wikipedia.org/wiki/Simplified_molecular-input_line-entry_system)  *is a specification in the form of a line notation for describing the structure of chemical species using short ASCII strings.*
 
 # Books
 

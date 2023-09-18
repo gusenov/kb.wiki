@@ -85,6 +85,9 @@
 - [Enterprise bookmarking](https://en.wikipedia.org/wiki/Enterprise_bookmarking)  *is a method for Web 2.0 users to tag, organize, store, and search bookmarks of both web pages on the Internet and data resources stored in a distributed database or fileserver.*
 - [Zettelkasten](https://en.wikipedia.org/wiki/Zettelkasten)  *consists of small items of information stored on paper slips or cards that may be linked to each other through subject headings or other metadata such as numbers and tags.*
    - [Цеттелькастен](https://ru.wikipedia.org/wiki/%D0%A6%D0%B5%D1%82%D1%82%D0%B5%D0%BB%D1%8C%D0%BA%D0%B0%D1%81%D1%82%D0%B5%D0%BD)  *«ящики для заметок» — система ведения заметок и управления личными знаниями, используемая в исследованиях и учёбе*
+- [Reference management software](https://en.wikipedia.org/wiki/Reference_management_software)  *is software that stores a database of bibliographic records and produces bibliographic citations (references) for those records, needed in scholarly research.*
+- [Comparison of reference management software](https://en.wikipedia.org/wiki/Comparison_of_reference_management_software)
+- [BibTeX](https://en.wikipedia.org/wiki/BibTeX)  *is reference management software for formatting lists of references.*
 
 # Wiktionary
 
