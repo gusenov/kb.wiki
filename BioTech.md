@@ -10,6 +10,7 @@
 - [Биомедицинский холдинг «Атлас»](https://atlas.ru/)
    - [Блог](https://atlas.ru/blog/)
 - [bioRxiv.org](https://www.biorxiv.org/)  *the preprint server for Biology*
+- [The New York Times / Scientists Created Bacteria With a Synthetic Genome. Is This Artificial Life?](https://www.nytimes.com/2019/05/15/science/synthetic-genome-bacteria.html)
 
 # Wikipedia
 
