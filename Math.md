@@ -77,6 +77,7 @@
 - https://vk.com/the_science_of_quantity
 - https://vk.com/mathematical_analysis
 - freeCodeCamp.org / [120 Free Online Math Courses from the World’s Top Universities](https://www.freecodecamp.org/news/math-online-courses-from-worlds-top-universities/)
+   - [LinkedIn](https://www.linkedin.com/feed/update/activity:7091795553847517184/)
 
 # Community
 
