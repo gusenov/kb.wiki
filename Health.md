@@ -13,6 +13,7 @@
       - [Medical Myths](https://www.bbc.com/future/columns/medical-myths)
       - [Immune Response](https://www.bbc.com/future/columns/immune-response/)
       - [The Health Gap](https://www.bbc.com/future/columns/health-gap/)
+- [Euronews / Next / Health](https://www.euronews.com/next/health)
 - Аргументы и Факты / [Здоровье](https://aif.ru/health)
 - Live Science
    - [Health](https://www.livescience.com/health)
