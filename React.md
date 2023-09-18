@@ -14,3 +14,8 @@
 # Wikipedia
 
 - [Next.js](https://ru.wikipedia.org/wiki/Next.js)
+
+# GitHub
+
+- [enaqx/awesome-react](https://github.com/enaqx/awesome-react)  *A collection of awesome things regarding React ecosystem*
+- [brillout/awesome-react-components](https://github.com/brillout/awesome-react-components)  *Curated List of React Components & Libraries.*
