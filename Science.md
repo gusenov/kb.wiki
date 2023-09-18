@@ -17,7 +17,10 @@
 - [**Google Scholar** provides a simple way to broadly search for scholarly literature.](https://scholar.google.com/)
 - [IEEE Xplore](https://ieeexplore.ieee.org/Xplore/home.jsp)
 - [Semantic Scholar | AI-Powered Research Tool](https://www.semanticscholar.org/)
-
+- [Perplexity AI](https://www.perplexity.ai/)  *AI research assistant*
+   - [Literature research is much better with a tool like Perplexity](https://www.chemistryworld.com/careers/how-to-use-large-language-models-in-chemistry/4017899.article)
+      - You can ask questions like “[how could I manufacture carbon nanotubes at a realistic scale?](https://www.perplexity.ai/search/e7834a62-d4d9-4c3c-94fb-b23bb1ffdc17?s=c)”, and it pulls up articles that talk about how to do scale up for carbon nanotubes
+   
 # Wikipedia
 
 - [Style guide](https://en.wikipedia.org/wiki/Style_guide)
