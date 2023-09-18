@@ -7,6 +7,7 @@
    - Цикл статей по рассмотрению проблемы управления знаниями в Obsidian
       - [Часть 1. Управление знаниями в Obsidian. Обработка информации. Рабочий процесс. Источники информации. Работа с заметками](https://habr.com/ru/post/710508/)
    - [Как писать конспекты на компьютере быстрее, чем от руки, при помощи VS Code](https://habr.com/ru/post/711830/)
+- [iXBT Live / Обзор Obsidian: софт для заметок, который создаёт второй мозг](https://www.ixbt.com/live/sw/obzor-obsidian-soft-dlya-zametok-kotoryy-sozdaet-vtoroy-mozg.html)
 
 # Wikipedia
 
