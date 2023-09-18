@@ -1,3 +1,5 @@
+- [No-code-разработка: как сделать мобильное приложение без навыков программирования](https://journal.tinkoff.ru/list/nocode/)
+
 # Wikipedia
 
 - [Low-code development platform](https://en.wikipedia.org/wiki/Low-code_development_platform)
