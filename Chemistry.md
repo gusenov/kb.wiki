@@ -3,6 +3,13 @@
    - Free Resources
       - [HSC Physics](https://scienceready.com.au/pages/hsc-physics)
       - [HSC Chemistry](https://scienceready.com.au/pages/hsc-chemistry)
+- [How to use large language models in chemistry](https://www.chemistryworld.com/careers/how-to-use-large-language-models-in-chemistry/4017899.article)
+   - Research assistance
+      - Generative AI tools such as ChatGPT and Perplexity are powerful search engines and can be extremely helpful for identifying relevant sources and generating a list of potential research topics. They can also provide summaries of key articles and research papers and answer technical questions about the content, helping you understand the main points without having to read them in their entirety.
+      - Instead of reading three articles you could potentially copy and paste all the content there and ask it questions about them, which is extremely useful in any field, not only chemistry
+   - Science communication (particularly if English is not your native language)
+      - ‘I can write my manuscript in Japanese and GPT can translate to English very efficiently, as if I was a native speaker,’
+      - ‘something like, “how can I improve this paragraph to sound like a native English speaker? Please explain all the edits.” Things like that really help you learn.’
 
 # Wikipedia
 
