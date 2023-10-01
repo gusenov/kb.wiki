@@ -1,3 +1,5 @@
+- Stephen Wolfram Writings / [Expression Evaluation and Fundamental Physics](https://writings.stephenwolfram.com/2023/09/expression-evaluation-and-fundamental-physics/)
+
 # Wikipedia
 
 - [Well-formed formula (WFF)](https://en.wikipedia.org/wiki/Well-formed_formula)  *often simply formula, is a finite sequence of symbols from a given alphabet that is part of a formal language.*
