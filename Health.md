@@ -34,6 +34,7 @@
 # Wikipedia
 
 - [Category:Health video games](https://en.wikipedia.org/wiki/Category:Health_video_games)
+- [Template:Longevity](https://en.wikipedia.org/wiki/Template:Longevity)
 
 # GitHub
 
