@@ -15,6 +15,7 @@
 - **Sequency Theory. Foundations and Applications** by *Henning F. Harmuth*
    - Теория секвентного анализа. Основы и применения (Х.Хармут)
 - [Topology in condensed matter: tying quantum knots](https://topocondmat.org/index.html)
+- **[Learn Physics with Functional Programming. A Hands-on Guide to Exploring Physics with Haskell](https://nostarch.com/learn-physics-functional-programming)** by *Scott N. Walck* - 648 pages
 
 # Wikipedia
 

@@ -131,6 +131,10 @@
 - **[C++ Software Interoperability for Windows Programmers. Connecting to C#, R, and Python Clients](https://link.springer.com/book/10.1007/978-1-4842-7966-3)** by *Adam Gladstone* - 225 pages
    - software interoperability deals with how software components written in one language may be connected to other components written in other languages
    - connect a C++ codebase (our starting point) to client software written in three different languages: C#, R, and Python
+- **[Building Low Latency Applications with C++](https://www.packtpub.com/product/building-low-latency-applications-with-c/9781837639359)** by *Sourav Ghosh* - 506 pages
+- **[C++ Cookbook](https://www.oreilly.com/library/view/c-cookbook/0596007612/)** by *D. Ryan Stephens, Christopher Diggins, Jonathan Turkanis, Jeff Cogswell* - 594 pages
+- **[Embracing Modern C++ Safely](http://emcpps.com)** by *John Lakos, Vittorio Romeo, Rostislav Khlebnikov, Alisdair Meredith* - 1376 pages
+- **[Hands-On Design Patterns with C++](https://www.packtpub.com/product/hands-on-design-patterns-with-c/9781788832564)** by *Fedor G. Pikus* - 512 pages
 
 # C++17
 
@@ -208,6 +212,7 @@
 # System Programming
 
 - **[Hands-On System Programming with C++. Build performant and concurrent Unix and Linux systems with C++17](https://www.packtpub.com/product/hands-on-system-programming-with-c/9781789137880)** by *Dr. Rian Quinn* - 552 pages
+- **[C++ Programming for Linux Systems](https://www.packtpub.com/product/c-programming-for-linux-systems/9781805129004)** by *Desislav Andreev , Stanimir Lukanov* - 288 pages
 
 # Web
 

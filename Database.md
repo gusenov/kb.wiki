@@ -2,6 +2,10 @@
 - [wiki.c2.com/?TableOrientedProgramming](https://wiki.c2.com/?TableOrientedProgramming)
 - [Behind the scenes: Optimizing high-throughput applications by reducing resource leaks and tuning database connections](https://blogs.oracle.com/cloud-infrastructure/post/bts-optimizing-high-throughput-applications)
 
+# Books
+
+- **[Beginning Database Design Solutions: Understanding and Implementing Database Design Concepts for the Cloud and Beyond](https://www.wiley.com/en-gb/Beginning+Database+Design+Solutions%3A+Understanding+and+Implementing+Database+Design+Concepts+for+the+Cloud+and+Beyond%2C+2nd+Edition-p-9781394155835)** by *Rod Stephens* - 736 pages
+
 # Wikipedia
 
 - [Category:Free database management systems](https://en.wikipedia.org/wiki/Category:Free_database_management_systems)

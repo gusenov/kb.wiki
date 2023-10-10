@@ -14,3 +14,6 @@
 - **[Top coding interview problems asked in Google with solutions: Algorithmic Approach](https://www.amazon.com/stores/Lin-Quan/author/B00BZCWZAU?ref=ap_rdr&store_ref=ap_rdr&isDramIntegrated=true&shoppingPortalEnabled=true)** by *Lin Quan* - 162 pages
 - **[Elements of Programming Interviews](https://elementsofprogramminginterviews.com/)** by *Adnan Aziz, Tsung-Hsien Lee, Amit Prakash*
    - [adnanaziz/EPIJudge](https://github.com/adnanaziz/EPIJudge)
+- **[Coding Interview Questions](https://web.archive.org/web/20230425030355/http://careermonk.com/)** by [Narasimha Karumanchi](https://www.amazon.com/stores/author/B004S7ZXQM/allbooks) - 520 pages
+- **[Ace the Programming Interview. 160 Questions and Answers for Success](https://www.oreilly.com/library/view/ace-the-programming/9781118757963/)** by *Edward Guiness* - 448 pages
+- **[The Recursive Book of Recursion. Ace the Coding Interview with Python and JavaScript](https://inventwithpython.com/recursion/)** by *Al Sweigart* - 328 pages

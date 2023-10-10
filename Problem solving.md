@@ -11,6 +11,7 @@
 - **How to Solve It** by mathematician *George Pólya*
    - [Wikipedia](https://en.wikipedia.org/wiki/How_to_Solve_It)
       - [The book contains a dictionary-style set of heuristics](https://en.wikipedia.org/wiki/How_to_Solve_It#Heuristics)
+- **[Daily Coding Problem]()** by *Alex Miller and Lawrence Wu* - 299 pages
 
 # Wikipedia
 

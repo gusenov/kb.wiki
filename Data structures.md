@@ -1,5 +1,6 @@
 - [Simplilearn / Data Structure Tutorial](https://www.simplilearn.com/tutorials/data-structure-tutorial)
 - [Quora / Which is the most amazing data structure?](https://www.quora.com/Which-is-the-most-amazing-data-structure)
+- **[Bloom Filter. A Data Structure for Computer Networking, Big Data, Cloud Computing, Internet of Things, Bioinformatics and Beyond](https://shop.elsevier.com/books/bloom-filter/patgiri/978-0-12-823520-1)** by *Ripon Patgiri, Sabuzima Nayak, Naresh Babu Muppalaneni* - 228 pages
 
 # Wikipedia
 

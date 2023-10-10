@@ -81,6 +81,11 @@
    - **[Professional Cloud Architect – Google Cloud Certification Guide. Build a solid foundation in Google Cloud Platform to achieve the most lucrative IT certification](https://www.packtpub.com/product/professional-cloud-architect-google-cloud-certification-guide-second-edition/9781801812290)** by *Konrad Cłapa, Brian Gerrard* - 664 pages
    - **[Google Cloud Certified Associate Cloud Engineer Study Guide](https://www.wiley.com/en-ie/Google+Cloud+Certified+Associate+Cloud+Engineer+Study+Guide,+2nd+Edition-p-9781119871446)** by *Dan Sullivan* - 576 pages
 
+# Microsoft
+
+- Books
+   - **[Beginning Azure Functions. Building Scalable and Serverless Apps](https://link.springer.com/book/10.1007/978-1-4842-9203-7)** by *Rahul Sawhney , Kalyan Chanumolu* - 179 pages
+
 # Oracle
 
 - [Oracle Cloud Infrastructure (OCI) Documentation](https://docs.oracle.com/en-us/iaas/Content/home.htm)

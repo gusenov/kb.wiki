@@ -10,6 +10,7 @@
 - **[The Road to React](http://leanpub.com/the-road-to-learn-react)** by *Robin Wieruch* - 291 pages
 - **[React Application Architecture for Production](https://www.packtpub.com/product/react-application-architecture-for-production/9781801070539)** by *Alan Alickovic* - 230 pages
 - **[Simplifying State Management in React Native](https://www.packtpub.com/product/simplifying-state-management-in-react-native/9781803235035)** by *Aleksandra Desmurs-Linczewska* - 202 pages
+- **[Test-Driven Development with React and TypeScript. Building Maintainable React Applications](https://link.springer.com/book/10.1007/978-1-4842-9648-6)** by *Juntao Qiu* - 263 pages
 
 # Wikipedia
 

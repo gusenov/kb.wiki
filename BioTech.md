@@ -64,3 +64,9 @@
 
 - NVIDIA Blog
    - [NVIDIA, Evozyne Create AI Model for Proteins](https://blogs.nvidia.com/blog/2023/01/12/generative-ai-proteins-evozyne/)  *Scientists use NVIDIA BioNeMo for large language models that generate high-quality proteins that can speed drug design and help create a more sustainable environment.*
+
+# Bioinformatics
+
+- **[Bioinformatics with Python Cookbook. Learn how to use modern Python bioinformatics libraries and applications to do cutting-edge research in computational biology](https://www.packtpub.com/product/bioinformatics-with-python-cookbook-third-edition/9781803236421)** by *Tiago Antao* - 360 pages
+- **[Bioinformatics. An Introductory Textbook](https://link.springer.com/book/10.1007/978-3-662-65036-3)** by *Thomas Dandekar, Meik Kunz* - 357 pages
+- **[Bioinformatics An Introduction](https://link.springer.com/book/10.1007/978-3-030-45607-8)** by *Jeremy Ramsden* - 404 pages

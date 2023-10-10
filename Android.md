@@ -12,3 +12,5 @@
 - **Android Software Internals Quick Reference. A Field Manual and Security Reference Guide to Java-based Android Components** by *James Stevenson*
 - [**Android Animations by Tutorials**](https://www.raywenderlich.com/books/android-animations-by-tutorials/v1.0) by *Filip Babić, Prateek Prasad & Alex Sullivan* - 221 pages
 - **[Android UI Development with Jetpack Compose. Bring declarative and native UIs to life quickly and easily on Android using Jetpack Compose](https://www.packtpub.com/product/android-ui-development-with-jetpack-compose/9781801812160)** by *Thomas Künneth* - 248 pages
+- **[Processing for Android. Create Mobile, Sensor-aware, and XR Applications Using Processing](https://www.springerprofessional.de/en/processing-for-android/26110152)** by *Andrés Colubri* - 429 pages
+   - *Write apps and live wallpapers for smartphones and tablets*
