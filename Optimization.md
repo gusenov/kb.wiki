@@ -29,6 +29,8 @@
 - [Template:Compiler optimizations - Wikipedia](https://en.wikipedia.org/wiki/Template:Compiler_optimizations)
 - [Partial evaluation](https://en.wikipedia.org/wiki/Partial_evaluation)  *is a technique for several different types of program optimization by specialization. The most straightforward application is to produce new programs that run faster than the originals while being guaranteed to behave in the same way.*
 - [Inline expansion](https://en.wikipedia.org/wiki/Inline_expansion)  *is a manual or compiler optimization that replaces a function call site with the body of the called function.*
+- [Zero-copy](https://en.wikipedia.org/wiki/Zero-copy)  *describes computer operations in which the CPU does not perform the task of copying data from one memory area to another or in which unnecessary data copies are avoided.*
+- [Cache-oblivious algorithm](https://en.wikipedia.org/wiki/Cache-oblivious_algorithm)  *(or cache-transcendent algorithm) is an algorithm designed to take advantage of a processor cache without having the size of the cache (or the length of the cache lines, etc.) as an explicit parameter.*
 
 # Mechanical Sympathy
 

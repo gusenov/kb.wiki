@@ -19,3 +19,4 @@
 - [Dynamic microsimulation pension model](https://en.wikipedia.org/wiki/Dynamic_microsimulation_pension_model)  *is a type of a pension model projecting a pension system by means of a microsimulation and generating the complete history of each individual in a data set.*
 - [Simulations and games in economics education](https://en.wikipedia.org/wiki/Simulations_and_games_in_economics_education)
 - [Category:Economic simulation board games](https://en.wikipedia.org/wiki/Category:Economic_simulation_board_games)
+- [Tragedy of the commons](https://en.wikipedia.org/wiki/Tragedy_of_the_commons)  *is a metaphoric label for a concept that is widely discussed in economics, ecology and other sciences.*

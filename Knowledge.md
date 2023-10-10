@@ -90,6 +90,7 @@
 - [Reference management software](https://en.wikipedia.org/wiki/Reference_management_software)  *is software that stores a database of bibliographic records and produces bibliographic citations (references) for those records, needed in scholarly research.*
 - [Comparison of reference management software](https://en.wikipedia.org/wiki/Comparison_of_reference_management_software)
 - [BibTeX](https://en.wikipedia.org/wiki/BibTeX)  *is reference management software for formatting lists of references.*
+- [Classification scheme (information science)](https://en.wikipedia.org/wiki/Classification_scheme_(information_science))  *is the product of arranging things into kinds of things (classes) or into groups of classes; this bears similarity to categorization, but with perhaps a more theoretical bent, as classification can be applied over a wide semantic spectrum.*
 
 # Wiktionary
 

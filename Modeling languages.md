@@ -81,6 +81,8 @@
 - [Grey box model](https://en.wikipedia.org/wiki/Grey_box_model)  *combines a partial theoretical structure with data to complete the model.*
 - [Parameter space](https://en.wikipedia.org/wiki/Parameter_space)  *is the space of possible parameter values that define a particular mathematical model, often a subset of finite-dimensional Euclidean space.*
 - [Category:Cognitive modeling](https://en.wikipedia.org/wiki/Category:Cognitive_modeling)
+- [Template:Computer modeling](https://en.wikipedia.org/wiki/Template:Computer_modeling)
+- [Document modelling](https://en.wikipedia.org/wiki/Document_modelling)  *looks at the inherent structure in documents.*
 
 # MBSE
 

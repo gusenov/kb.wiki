@@ -71,6 +71,10 @@
 - [Схема функциональной целостности](https://ru.wikipedia.org/wiki/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0_%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9_%D1%86%D0%B5%D0%BB%D0%BE%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B8)  *это логически универсальное графическое средство структурного представления исследуемых свойств системных объектов.*
 - [Attractor](https://en.wikipedia.org/wiki/Attractor)  *is a set of states toward which a system tends to evolve, for a wide variety of starting conditions of the system.*
    - [Аттрактор](https://ru.wikipedia.org/wiki/%D0%90%D1%82%D1%82%D1%80%D0%B0%D0%BA%D1%82%D0%BE%D1%80)  *компактное подмножество фазового пространства динамической системы, все траектории из некоторой окрестности которого стремятся к нему при времени, стремящемся к бесконечности.*
+- [Principle of least astonishment](https://en.wikipedia.org/wiki/Principle_of_least_astonishment)  *proposes that a component of a system should behave in a way that most users will expect it to behave, and therefore not astonish or surprise users.*
+- [System prevalence](https://en.wikipedia.org/wiki/System_prevalence)  *is a simple software architectural pattern that combines system images (snapshots) and transaction journaling to provide speed, performance scalability, transparent persistence and transparent live mirroring of computer system state.*
+- [Reliability engineering](https://en.wikipedia.org/wiki/Reliability_engineering)  *is a sub-discipline of systems engineering that emphasizes the ability of equipment to function without failure.*
+   - [Теория надёжности](https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F_%D0%BD%D0%B0%D0%B4%D1%91%D0%B6%D0%BD%D0%BE%D1%81%D1%82%D0%B8)  *наука, изучающая закономерности распределения отказов технических устройств и конструкций, причины и модели их возникновения.*
 
 # Interview
 

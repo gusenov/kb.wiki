@@ -30,6 +30,10 @@
 - [Database design](https://en.wikipedia.org/wiki/Database_design)  *is the organization of data according to a database model.*
 - [Lossless join decomposition](https://en.wikipedia.org/wiki/Lossless_join_decomposition)
 - [Relational database](https://en.wikipedia.org/wiki/Relational_database)  *is a (most commonly digital) database based on the relational model of data*
+- [Functional dependency](https://en.wikipedia.org/wiki/Functional_dependency)  *is a constraint between two sets of attributes in a relation from a database.*
+- [Propagation constraint](https://en.wikipedia.org/wiki/Propagation_constraint)  *"details what should happen to a related table when we update a row or rows of a target table"*
+- [Entity integrity](https://en.wikipedia.org/wiki/Entity_integrity)  *is concerned with ensuring that each row of a table has a unique and non-null primary key value; this is the same as saying that each row in a table represents a single instance of the entity type modelled by the table.*
+- [Anchor modeling](https://en.wikipedia.org/wiki/Anchor_modeling)  *is an agile database modeling technique suited for information that changes over time both in structure and content.*
 
 # IMDB (in-memory database)
 

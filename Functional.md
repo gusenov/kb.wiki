@@ -23,3 +23,4 @@
 - [Map (higher-order function)](https://en.wikipedia.org/wiki/Map_(higher-order_function))  *is the name of a higher-order function that applies a given function to each element of a collection, e.g. a list or set, returning the results in a collection of the same type.*
 - [Higher-order function](https://en.wikipedia.org/wiki/Higher-order_function)  *takes one or more functions as arguments AND/OR returns a function as its result*
 - [Pure function](https://en.wikipedia.org/wiki/Pure_function)  *is a computational analogue of a mathematical function.*
+- [Idris (programming language)](https://en.wikipedia.org/wiki/Idris_(programming_language))  *is a purely-functional programming language with dependent types, optional lazy evaluation, and features such as a totality checker.*

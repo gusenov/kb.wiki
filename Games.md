@@ -79,6 +79,7 @@
 - [Surviving Mars](https://en.wikipedia.org/wiki/Surviving_Mars)  *is a city building survival video game*
 - [Dyson Sphere Program](https://en.wikipedia.org/wiki/Dyson_Sphere_Program)  *is a factory simulation game*
 - [Zeus: Master of Olympus](https://en.wikipedia.org/wiki/Zeus:_Master_of_Olympus)  *is a single-player strategy game*
+- [List of video game crowdfunding projects](https://en.wikipedia.org/wiki/List_of_video_game_crowdfunding_projects)
 
 # Подборки
 

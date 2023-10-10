@@ -38,6 +38,9 @@
 - [List of unsolved problems in fair division](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_fair_division)
 - [Fields Medal](https://en.wikipedia.org/wiki/Fields_Medal)
 - [Template:Matrix classes](https://en.wikipedia.org/wiki/Template:Matrix_classes)
+- [Matrix normal distribution](https://en.wikipedia.org/wiki/Matrix_normal_distribution)  *is a probability distribution that is a generalization of the multivariate normal distribution to matrix-valued random variables.*
+- [Matrix t-distribution](https://en.wikipedia.org/wiki/Matrix_t-distribution)  *is the generalization of the multivariate t-distribution from vectors to matrices.*
+- [Транспонированная матрица](https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%B0%D0%BD%D1%81%D0%BF%D0%BE%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F_%D0%BC%D0%B0%D1%82%D1%80%D0%B8%D1%86%D0%B0)  *матрица, полученная из исходной матрицы заменой строк на столбцы.*
 - [Invariant (mathematics)](https://en.wikipedia.org/wiki/Invariant_(mathematics))
 - [Sigmoid function](https://en.wikipedia.org/wiki/Sigmoid_function)
 - [Шаблон:Векторы и матрицы](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%92%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D1%8B_%D0%B8_%D0%BC%D0%B0%D1%82%D1%80%D0%B8%D1%86%D1%8B)
@@ -233,6 +236,7 @@
 - Wikipedia
    - [Template:Mathematical optimization software](https://en.wikipedia.org/wiki/Template:Mathematical_optimization_software)
    - [List of optimization software](https://en.wikipedia.org/wiki/List_of_optimization_software)
+   - [Comparison of optimization software](https://en.wikipedia.org/wiki/Comparison_of_optimization_software)
 - [**Mathematical Optimization and Economic Analysis**](https://link.springer.com/book/10.1007/978-0-387-89552-9) by *Mikulás Luptácik* - 294 pages
 - **[Building and Solving Mathematical Programming Models. 50 Practical Examples](https://link.springer.com/book/10.1007/978-3-030-97626-2)** by *José Manuel García Sánchez* - 401 pages
    - *The book presents the construction and resolution of 50 optimization problems, divided into five levels of difficulty, although assigning a level of difficulty is subjective in some cases. The first levels are dedicated toward problems oriented to learning the model construction methodology. The difficulty increases with the levels, up to the complex optimization environments presented in the last level. Despite this, understanding all the problems, including the last levels, is feasible after knowing the modeling methodology and progressing with analysis of the problems from the beginning.*

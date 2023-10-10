@@ -70,6 +70,9 @@
    - *a system is described as stateful if it is designed to remember preceding events or user interactions; the remembered information is called the state of the system.*
 - [Category:Philosophy of computer science](https://en.wikipedia.org/wiki/Category:Philosophy_of_computer_science)
 - [Template:Informatics](https://en.wikipedia.org/wiki/Template:Informatics)
+- [ACM Computing Classification System](https://en.wikipedia.org/wiki/ACM_Computing_Classification_System)  *is a subject classification system for computing devised by the Association for Computing Machinery (ACM).*
+- [Circuit (computer science)](https://en.wikipedia.org/wiki/Circuit_(computer_science))  *is a model of computation in which input values proceed through a sequence of gates, each of which computes a function.*
+   - Circuits of this kind provide a generalization of [Boolean circuits](https://en.wikipedia.org/wiki/Boolean_circuit) and a mathematical model for [digital logic](https://en.wikipedia.org/wiki/Logic_gate) circuits.
 
 # Books
 
