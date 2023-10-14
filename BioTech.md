@@ -11,6 +11,9 @@
    - [Блог](https://atlas.ru/blog/)
 - [bioRxiv.org](https://www.biorxiv.org/)  *the preprint server for Biology*
 - [The New York Times / Scientists Created Bacteria With a Synthetic Genome. Is This Artificial Life?](https://www.nytimes.com/2019/05/15/science/synthetic-genome-bacteria.html)
+- WSJ / [AI Accelerates Ability to Program Biology Like Software](https://www.wsj.com/articles/ai-accelerates-ability-to-program-biology-like-software-9962a975)
+   - *Synthetic biology, a broad term, is often used to describe the practice of taking existing proteins or biological material and reprogramming or repurposing them to achieve a new function or goal.*
+   - *With a better understanding of the DNA composition and functions of cells of specific types, scientists can manipulate and redesign those cells to drive a particular outcome, from biofuels to disease-resistant plants.*
 
 # Wikipedia
 
