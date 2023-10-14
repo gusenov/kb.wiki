@@ -1,4 +1,5 @@
 - [musicforprogramming.net](https://musicforprogramming.net/)
+- [Curated Music For Coding By JetBrains](https://www.youtube.com/@JetBrainsTV/playlists?view=50&sort=dd&shelf_id=10)
 - [coffitivity.com](https://coffitivity.com/)
 - [Glicol](https://glicol.org/)
    - [chaosprint/glicol: Graph-oriented live coding language and music DSP library written in Rust](https://github.com/chaosprint/glicol)

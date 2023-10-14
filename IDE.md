@@ -48,6 +48,11 @@
 - [JetBrains Product Documentation](https://www.jetbrains.com/help/)
    - [CLion](https://www.jetbrains.com/help/clion)
       - [Performance tuning tips](https://www.jetbrains.com/help/clion/performance-tuning-tips.html)
+- [YouTube](https://www.youtube.com/@JetBrainsTV)
+   - playlist
+      - [CLion](https://www.youtube.com/playlist?list=PLQ176FUIyIUb_J7ZEi2IDe9132-dq_vQL)
+      - [CLion Essentials](https://www.youtube.com/playlist?list=PLQ176FUIyIUZtuh8zmT0lmcjsImnrDSmG)
+      - [CLion Debugger](https://www.youtube.com/playlist?list=PLQ176FUIyIUawCufBKmmWkRq2t5sl1xsM)
 
 # Vi and Vim
 

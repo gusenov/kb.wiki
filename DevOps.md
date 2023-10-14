@@ -50,3 +50,18 @@
    - [Common formats](https://en.wikipedia.org/wiki/Package_format#Common_formats)
 - [Software repository](https://en.wikipedia.org/wiki/Software_repository)  *is a storage location for software packages.*
    - [Selected repositories](https://en.wikipedia.org/wiki/Software_repository#Selected_repositories)
+
+# TeamCity
+
+- YouTube / [JetBrains](https://www.youtube.com/@JetBrainsTV)
+   - playlist
+      - [TeamCity User Guide](https://www.youtube.com/playlist?list=PLQ176FUIyIUZK6_TOTRRlc4w53xjuQlnf)
+      - [TeamCity Demos & Screencasts](https://www.youtube.com/playlist?list=PLQ176FUIyIUZGrzpC-C_jwXpsa22XKXdt)
+      - [TeamCity Webinars](https://www.youtube.com/playlist?list=PLQ176FUIyIUYQZne3PBbfdScGY7sEFxuN)
+      - [TeamCity](https://www.youtube.com/playlist?list=PLQ176FUIyIUZYwvmi81qloBtZGi40C05m)
+      - [Getting Started with TeamCity](https://www.youtube.com/playlist?list=PLQ176FUIyIUbqxhNJKIck4V_J2yDLbnb2)
+      - [TeamCity Technology Day](https://www.youtube.com/playlist?list=PLQ176FUIyIUal1FCy2F8KUgVU1ol0O9sU)
+      - [TeamCity Cloud Launch Event](https://www.youtube.com/playlist?list=PLQ176FUIyIUYKymnmoMnzwjyA7jEc39nJ)
+      - [TeamCity – 15 years of CI](https://www.youtube.com/playlist?list=PLQ176FUIyIUYEM7bZwjzblZgZSnryYcYg)
+      - [TeamCity Tutorials](https://www.youtube.com/playlist?list=PLQ176FUIyIUZVX0oSnlZh3mfqE3ZWDEZh)
+      - [TeamCity Kotlin DSL tutorials](https://www.youtube.com/playlist?list=PLQ176FUIyIUaW-RqAJLbSZe59l6r7t8wp)

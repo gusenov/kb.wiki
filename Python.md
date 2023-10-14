@@ -38,6 +38,7 @@
 - [**Decoupled Django: Understand and Build Decoupled Django Architectures for JavaScript Front-ends**](https://link.springer.com/book/10.1007/978-1-4842-7144-5#about) by *Valentino Gagliardi* - 236 pages
 - [**Building Versatile Mobile Apps with Python and REST. RESTful Web Services with Django and React**](https://link.springer.com/book/10.1007/978-1-4842-6333-4#about) by *Art Yudin* - 348 pages
 - **[Building SPAs with Django and HTML Over the Wire. Learn to build real-time single page applications with Python](https://www.packtpub.com/product/building-spas-with-django-and-html-over-the-wire/9781803240190)** by *Andros Fenollosa* - 264 pages
+- [JetBrains](https://www.youtube.com/@JetBrainsTV) / [Working with Django in PyCharm Professional Edition](https://www.youtube.com/playlist?list=PLQ176FUIyIUaa3jJ2LJFg05-xlO5bdEsK)
 
 # Test
 

@@ -11,6 +11,7 @@
          - [Git LFS - large file storage](https://www.atlassian.com/git/tutorials/git-lfs)
 - [Блог HTML Academy / Как склеить коммиты и зачем это нужно](https://htmlacademy.ru/blog/boost/tools/how-to-squash-commits-and-why-it-is-needed)
 - [Monorepo Explained](https://monorepo.tools/)
+- [JetBrains](https://www.youtube.com/@JetBrainsTV) / [Git Questions](https://www.youtube.com/playlist?list=PLQ176FUIyIUYAqyemhES9dczHQetbQbyH)
 
 # Branching model
 

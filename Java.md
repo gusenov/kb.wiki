@@ -76,6 +76,10 @@
 - **[Spring REST. Building Java Microservices and Cloud Applications](https://link.springer.com/book/10.1007/978-1-4842-7477-4#about)** by *Balaji Varanasi, Maxim Bartkov* - 243 pages
 - **[Java Persistence with Spring Data and Hibernate](https://www.manning.com/books/java-persistence-with-spring-data-and-hibernate)** by *Cătălin Tudose* - 616 pages
 - **[Spring 5 Design Patterns](https://www.packtpub.com/product/spring-5-design-patterns/9781788299459)** by *Dinesh Rajput* - 396 pages
+- [JetBrains](https://www.youtube.com/@JetBrainsTV)
+   - playlist
+      - [Tutorial: Reactive Spring Boot](https://www.youtube.com/playlist?list=PLQ176FUIyIUbyly9kfmbxFk1U6dV-Y_kY)
+      - [JetBrains Spring Seminar in Seoul 2017](https://www.youtube.com/playlist?list=PLQ176FUIyIUbm3X1Sq0OCVwAenohgN0vd)
 
 # Coding Interview
 

@@ -520,6 +520,7 @@
 - [unrealcommunity.wiki](https://unrealcommunity.wiki/)
 - [Epic MegaGrants](https://www.unrealengine.com/en-US/megagrants)  *Apply For Funding to Enhance the UE Open Source Community*
 - [UE Marketplace - Store of UE Assets for Games and 3D Rendering](https://www.unrealengine.com/marketplace/en-US/store)
+- [JetBrains](https://www.youtube.com/@JetBrainsTV) / [Unreal Engine](https://www.youtube.com/playlist?list=PLQ176FUIyIUZhmCUKcooR_HTcQLve5ofB)
 
 ### 4
 
@@ -1064,6 +1065,14 @@
 - [Twitter / Intel Gaming (@IntelGaming)](https://twitter.com/IntelGaming)
 - [Game Development](https://www.intel.com/content/www/us/en/developer/topic-technology/gamedev/overview.html)
 - [GameDev Technical Library](https://www.intel.com/content/www/us/en/developer/topic-technology/gamedev/documentation.html?s=Newest)
+
+# JetBrains
+
+- YouTube / [JetBrains](https://www.youtube.com/@JetBrainsTV)
+   - playlist
+      - [Game Development](https://www.youtube.com/playlist?list=PLQ176FUIyIUY4fBbJcEIYe18iqBpalbNo)
+      - [JetBrains GameDev Day Online 2022](https://www.youtube.com/playlist?list=PLQ176FUIyIUbWpW83t8IUGojnBaTDbmr4)
+      - [Three Webinars on Game Development](https://www.youtube.com/playlist?list=PLQ176FUIyIUaPYkKK0aGv3kmhYmGZTOe7)
 
 # Amazon
 

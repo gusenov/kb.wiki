@@ -1,6 +1,4 @@
 - [martinfowler.com/bliki/DomainSpecificLanguage.html](https://www.martinfowler.com/bliki/DomainSpecificLanguage.html)
-- [MPS: The Domain-Specific Language Creator by JetBrains](https://www.jetbrains.com/mps/)
-   - [GitHub](https://github.com/JetBrains/MPS)
 - [Eclipse Modeling Project](https://www.eclipse.org/modeling/)
 - [Embedded Domain Specific Language](http://wiki.c2.com/?EmbeddedDomainSpecificLanguage) *inherits the generic language constructs of its host language - sequencing, conditionals, iteration, functions, etc. - and adds domain-specific primitives that allow programmers to work at a much higher level of abstraction.*
 
@@ -44,3 +42,16 @@
 # C++
 
 - [Boost.Proto](https://www.boost.org/doc/libs/release/libs/proto/) *Expression template library and compiler construction toolkit for domain-specific embedded languages.*
+
+# MPS
+
+- [MPS: The Domain-Specific Language Creator](https://www.jetbrains.com/mps/)
+- [GitHub](https://github.com/JetBrains/MPS)
+- [YouTube](https://www.youtube.com/@JetBrainsTV)
+   - playlist
+      - [Introduction to JetBrains MPS](https://www.youtube.com/playlist?list=PLQ176FUIyIUY9rAcAH6MNOxJqGfau0Jb1)
+      - [MPS Community Meetup 2018](https://www.youtube.com/playlist?list=PLQ176FUIyIUZXibX-WXeiBAM8VnuohJZQ)
+      - [MPS](https://www.youtube.com/playlist?list=PLQ176FUIyIUYWfVn1BulLIJXILHUI8t9_)
+      - [MPS Community Meetup 2019](https://www.youtube.com/playlist?list=PLQ176FUIyIUZkYM943mWBVgAvjgFLkvAP)
+      - [MPS Talk Series 2021](https://www.youtube.com/playlist?list=PLQ176FUIyIUZCpalgMpVS3Dm7xbaWCM_w)
+      - [MPS Community Meetup 2023](https://www.youtube.com/playlist?list=PLQ176FUIyIUZ6e7lGYfyzYlnNkZiB2n9v)

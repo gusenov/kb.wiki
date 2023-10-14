@@ -1,6 +1,18 @@
 - [Kotlin Docs | Kotlin](https://kotlinlang.org/docs/home.html)
    - API reference
       - [Standard library (stdlib)](https://kotlinlang.org/api/latest/jvm/stdlib/)
+- YouTube / [JetBrains](https://www.youtube.com/@JetBrainsTV)
+   - playlist
+      - [KotlinConf 2017](https://www.youtube.com/playlist?list=PLQ176FUIyIUY6UK1cgVsbdPYA3X5WLam5)
+      - [KotlinConf 2018 - All Sessions](https://www.youtube.com/playlist?list=PLQ176FUIyIUbVvFMqDc2jhxS-t562uytr)
+      - [Kotlin Meetup Seoul 2019](https://www.youtube.com/playlist?list=PLQ176FUIyIUYg5T9uRt5YMev9s1yAOHYA)
+      - [Kotlin](https://www.youtube.com/playlist?list=PLQ176FUIyIUa6SChjajjVc-LMzxWiz6dy)
+      - [Kotlin hands-on](https://www.youtube.com/playlist?list=PLQ176FUIyIUbkS1brTQGtLrS_CBVG0-9Q)
+      - [Kotlin/Everywhere 'Namma' Bengaluru - June 22, 2019](https://www.youtube.com/playlist?list=PLQ176FUIyIUaGo4LInr-M4pDDBfXX70kd)
+      - [KotlinConf 2019](https://www.youtube.com/playlist?list=PLQ176FUIyIUY6SKGl3Cj9yeYibBuRr3Hl)
+      - [Kotlin 1.4 Online Event](https://www.youtube.com/playlist?list=PLQ176FUIyIUankIQrXKNfXaOxOPx04D8V)
+      - [Server-side with Kotlin Webinar Series](https://www.youtube.com/playlist?list=PLQ176FUIyIUbxAHiN_LpP3JUqgZeDGR1C)
+      - [TeamCity Kotlin DSL tutorials](https://www.youtube.com/playlist?list=PLQ176FUIyIUaW-RqAJLbSZe59l6r7t8wp)
 
 # Books
 
