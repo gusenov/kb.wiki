@@ -46,6 +46,7 @@
 
 # Wikipedia
 
+- [Category:Medical lists](https://en.wikipedia.org/wiki/Category:Medical_lists)
 - [WHO Model List of Essential Medicines](https://en.wikipedia.org/wiki/WHO_Model_List_of_Essential_Medicines)
    - [Примерный перечень ВОЗ основных лекарственных средств](https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C_%D0%92%D0%9E%D0%97_%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D1%8B%D1%85_%D0%BB%D0%B5%D0%BA%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D1%85_%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2)
 - [List of unsolved problems in medicine](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_medicine)

@@ -15,3 +15,11 @@
 # GitHub
 
 - [neheller/awesome-abdomen](https://github.com/neheller/awesome-abdomen)  *A curated list of anatomical features in the human abdomen and relevant open datasets.*
+
+# Wikipedia
+
+- [Category:Human anatomy](https://en.wikipedia.org/wiki/Category:Human_anatomy)
+- [List of human anatomical features](https://en.wikipedia.org/wiki/List_of_human_anatomical_features)
+- [Category:Lists of human anatomical features](https://en.wikipedia.org/wiki/Category:Lists_of_human_anatomical_features)
+- [List of human anatomical regions](https://en.wikipedia.org/wiki/List_of_human_anatomical_regions)
+- [List of veins of the human body](https://en.wikipedia.org/wiki/List_of_veins_of_the_human_body)
