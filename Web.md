@@ -24,3 +24,17 @@
    - [Микроформат](https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BA%D1%80%D0%BE%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82)  *это наделение тегов HTML или XHTML альтернативным смыслом или превращение тегов с помощью параметров тегов в поля базы данных и метатэги.*
 - [Microdata (HTML)](https://en.wikipedia.org/wiki/Microdata_(HTML))  *is a WHATWG HTML specification used to nest metadata within existing content on web pages.*
    - [Микроданные](https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BA%D1%80%D0%BE%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5)  *способ семантически размечать сведения о событиях, организациях, людях, товарах на веб-страницах, используя стандартные элементы языка HTML.*
+
+# Responsive Web Design (RWD)
+
+- [What DevOps Teams Need to Know About Responsive Web Design](https://devops.com/what-devops-teams-need-to-know-about-responsive-web-design/)
+   - Principles of Responsive Web Design
+      - **Fluid Grid Layouts**  *allows your website layout to resize dynamically to fit the screen on which it is viewed.*
+      - **Flexible Images and Media**  *images and media files should be able to resize automatically to fit the screen size.*
+      - **Mobile-First Design Philosophy**  *designing your website primarily for mobile devices and scaling it up for larger screens.*
+      - **Progressive Enhancement**  *starting with a basic layer that works on all devices and then adding more features and functionalities for devices with advanced capabilities.*
+   - Application Development and Deployment
+      - **Unified Codebase**  *a single codebase that works across all platforms.*
+      - **Development and Testing Process**  *involves checking your application on different devices and screen sizes*
+      - **User Interface Design**  *requires you to design intuitive navigation and interaction elements that work well on touchscreens and desktop interfaces.*
+      - **Deployment and Updates**  *deploy and update a single version of your application for all devices.*
