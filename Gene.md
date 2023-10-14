@@ -14,3 +14,10 @@
 - [RNA](https://en.wikipedia.org/wiki/RNA)  *is a polymeric molecule essential in various biological roles in coding, decoding, regulation and expression of genes. RNA and deoxyribonucleic acid (DNA) are nucleic acids.*
 - [List of RNA structure prediction software](https://en.wikipedia.org/wiki/List_of_RNA_structure_prediction_software)  *software tools and web portals used for RNA structure prediction.*
 - [List of gene prediction software](https://en.wikipedia.org/wiki/List_of_gene_prediction_software)
+
+# Genome engineering
+
+- Chemistry World / [’This is just the beginning’: RNA editing set to democratise viral engineering](https://www.chemistryworld.com/news/this-is-just-the-beginning-rna-editing-set-to-democratise-viral-engineering/4018149.article)
+   - *Crispr is famed for its precision and efficiency in editing DNA. It’s a dual system that uses repeat sequences of guide RNA (Crispr) to lock onto a target piece of DNA, which is then cut by a Crispr-associated (Cas) protein. It is a strategy that archaea and bacteria deploy to recognise and slice up foreign DNA from viral enemies.*
+- Mirage News / [Genesis of CRISPR's Molecular Scissors](https://www.miragenews.com/genesis-of-crisprs-molecular-scissors-1093126/)
+   - *how thousands of newly discovered DNA scissors work and how they might be engineered into new genome engineering technologies.*
