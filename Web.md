@@ -1,6 +1,8 @@
 - [MetaLamp / Обучение front-end и back-end разработке](https://www.metalamp.io/education)
 - YouTube
    - [Сайт на Jekyll](https://www.youtube.com/watch?v=MwFxU_JO-mg&list=PLiQQbsp51_qRqVEsKWXnG2WjhimnKcgOU)
+- [Frameworkless Movement](https://www.frameworklessmovement.org/)
+   - [resources about the Frameworkless approach](https://github.com/frameworkless-movement/awesome-frameworkless)
 
 # Books
 
