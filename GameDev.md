@@ -40,6 +40,10 @@
       - [SlideShare](https://www.slideshare.net/godfat/20100209-reactor-pattern-event-driven-programming)
    - [Reactor Pattern & Event-Driven Programming 2](https://www.godfat.org/slide/2010-04-13-reactor-pattern-and-2.pdf)
       - [SlideShare](https://www.slideshare.net/godfat/20100413-reactor-pattern-event-driven-programming)
+- Stack Overflow
+   - Tags
+      - [game-loop](https://stackoverflow.com/questions/tagged/game-loop)
+      - [frame-rate](https://stackoverflow.com/questions/tagged/frame-rate)
 
 # Animation
 
