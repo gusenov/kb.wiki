@@ -1,3 +1,4 @@
+- [Making Molecules: Dot Structures and Ionic Compounds](https://elearning.cpp.edu/learning-objects/making-molecules/)
 - MIT News / [Learning the language of molecules to predict their properties](https://news.mit.edu/2023/learning-language-molecules-predict-properties-0707)
    - *to predict molecular properties, which could speed up drug discovery and material development.*
    - *system has an underlying understanding of the rules that dictate how building blocks combine to produce valid molecules.*
