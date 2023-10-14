@@ -192,6 +192,13 @@
    - [DTF / DSP Motion позволяет рисовать звуковые эффекты для ваших анимаций](https://dtf.ru/s/gamedevnews/185268-dsp-motion-pozvolyaet-risovat-zvukovye-effekty-dlya-vashih-animaciy)
 - DTF
    - [Как быстро, легко и бесплатно создать музыку для своей игры](https://dtf.ru/gamedev/246888-kak-bystro-legko-i-besplatno-sozdat-muzyku-dlya-svoey-igry)
+- [Video Game Audio](https://www.videogameaudio.com/) by *Leonard J. Paul*
+- Game Developer / [Procedural Audio in Unity](https://www.gamedeveloper.com/audio/procedural-audio-in-unity)
+- [Yarsa Labs Devblog](https://blog.yarsalabs.com/)
+   - [Unity](https://blog.yarsalabs.com/tag/unity/)
+      - [Procedural Sound Generation in Unity](https://blog.yarsalabs.com/creating-procedural-sound-in-unity/)
+- [Realtime Procedural Audio and Synthesized Piano in Unity 3D](https://shahriyarshahrabi.medium.com/realtime-procedural-audio-and-synthesized-piano-in-unity-3d-a98496a6df5e) by *Shahriar Shahrabi*
+- GDC Vault / [Procedural Audio for Video Games: Are we there yet?](https://www.gdcvault.com/play/1012645/Procedural-Audio-for-Video-Games) by *Nicolas Fournel*
 
 # Visual
 

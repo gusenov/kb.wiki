@@ -1,5 +1,13 @@
 - [LilyPond – Music notation for everyone](http://lilypond.org/)
    - [LilyPond Learning Manual: 4.6.3 Real music example](http://lilypond.org/doc/Documentation/learning/real-music-example)
+- [Csound](https://github.com/csound/)  *A sound and music computing system.*
+- The New Yorker / [What a Dinosaur’s Mating Scream Sounds Like](https://www.newyorker.com/tech/annals-of-technology/what-a-dragons-mating-scream-sounds-like)
+- [Engine Simulator](https://www.engine-sim.parts/)  *is a real-time internal combustion engine simulation designed specifically to produce engine audio and simulate engine response characteristics. It is NOT a scientific tool and cannot be expected to provide accurate figures for the purposes of engineering or engine tuning.*
+   - [GitHub](https://github.com/ange-yaghi/engine-sim)
+   - [YouTube](https://www.youtube.com/@angethegreat)
+- [Perry R. Cook](https://www.cs.princeton.edu/~prc/)
+   - [Spring09](https://www.cs.princeton.edu/~prc/indexSpring09.html)
+- [Practical Synthetic Sound Design](https://web.archive.org/web/20151223215124/http://www.obiwannabe.co.uk/tutorials/html/tutorials_main.html) by *Andy Farnell*
 
 # Wikipedia
 
@@ -15,3 +23,13 @@
 # Books
 
 - **[Designing Sound](https://mitpress.mit.edu/9780262014410/designing-sound/)** by *Andy Farnell*
+
+# Language
+
+- [ChucK](https://chuck.cs.princeton.edu/)  *A Strongly-Timed Music Programming Language*
+- [SuperCollider](https://sourceforge.net/projects/supercollider/)  *Real-time audio synthesis engine and music programming language*
+
+# Procedural
+
+- [Nemisindo](https://nemisindo.com/)  *offers sound design services based on our innovative procedural audio technology.*
+- Procedural Foley Sound Design: [1](http://tsugi-studio.com/blog/2022/05/24/procedural-foley-sound-design-1/), [2](http://tsugi-studio.com/blog/2022/05/31/procedural-foley-sound-design-2/)
