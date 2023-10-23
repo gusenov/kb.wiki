@@ -266,6 +266,8 @@
       - [Clone](https://www.freecodecamp.org/news/search/?query=Clone)
    - [YouTube](https://www.youtube.com/@freecodecamp)
       - [Clone](https://www.youtube.com/@freecodecamp/search?query=Clone)
+- [Clone Wars](https://gourav.io/clone-wars)  *Open source clones of popular sites*
+   - [GitHub](https://github.com/GorvGoyl/Clone-Wars)
 - [Meta](https://www.meta.com/)  *VR Headsets, Smart Displays & AR Glasses*
    - [Help Center](https://www.meta.com/help/)
       - [Ray-Ban Stories](https://www.meta.com/help/ray-ban-stories/)
