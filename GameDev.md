@@ -62,6 +62,10 @@
 - [unrealengine.com/en-US/feed/all/animation](https://www.unrealengine.com/en-US/feed/all/animation)
    - [Break into 3D animation with our free starter course](https://www.unrealengine.com/en-US/blog/break-into-3d-animation-with-our-free-starter-course)
 - GameDeveloper.com / [Improved Lerp Smoothing](https://www.gamedeveloper.com/programming/improved-lerp-smoothing-)
+- Alan Zucconi
+   - [An Introduction to Procedural Animations](https://www.alanzucconi.com/2017/04/17/procedural-animations/)
+   - [Inverse Kinematics in 2D - Part 1](https://www.alanzucconi.com/2018/05/02/ik-2d-1/)
+   - [Inverse Kinematics in 3D](https://www.alanzucconi.com/2020/09/14/inverse-kinematics-in-3d/)
 
 # Procedural Generation
 
@@ -155,6 +159,10 @@
       - [Math for Game Devs [2022]](https://www.youtube.com/playlist?list=PLImQaTpSAdsArRFFj8bIfqMk2X7Vlf3XF)
 - [3D Math Primer for Graphics and Game Development](https://gamemath.com/book/)
 - **[Mathematics for Game Programming and Computer Graphics. Explore the essential mathematics for creating, rendering, and manipulating 3D virtual environments](https://www.packtpub.com/product/mathematics-for-game-programming-and-computer-graphics/9781801077330)** by *Penny de Byl* - 444 pages
+- [Alan Zucconi](https://www.alanzucconi.com/)
+   - [A Gentle Primer on 2D Rotations](https://www.alanzucconi.com/2016/02/03/2d-rotations/)
+   - [The Transformation Matrix](https://www.alanzucconi.com/2016/02/10/tranfsormation-matrix/)
+   - [Linear Interpolation](https://www.alanzucconi.com/2021/01/24/linear-interpolation/)
 
 # Physics
 

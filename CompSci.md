@@ -27,6 +27,7 @@
 - [Let me first explain something about math on a computer. The memory space of a float or double value is limited, so some values cannot be represented. For example, 0.1 cannot be represented binary, and therefore is rounded when stored in a double. This itself is not dramatic, but the consequences are.](https://dewitters.com/dewitters-gameloop/)
 - [Visualizing floating point precision loss, or "why #gamedev stuff behaves badly far from the origin"](https://twitter.com/D_M_Gregory/status/1044008750162604032)
 - [How to store an arbitrary 22-bit payload into a NaN-value in floats](https://gist.github.com/Erkaman/9b8376000eee75761bbaa270b897cf7f)
+- [An Introduction to Floating-Point Arithmetic](https://www.alanzucconi.com/2020/08/03/floating-point-arithmetic/) by *Alan Zucconi*
 
 # Courses
 
