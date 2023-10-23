@@ -40,6 +40,11 @@
 - Stack Exchange
    - Stack Overflow
       - [java - Generate sample Json output from Json Schema](https://stackoverflow.com/questions/21894873/generate-sample-json-output-from-json-schema)
+- [JSONata](https://jsonata.org/)  *JSON query and transformation language*
+   - [GitHub](https://github.com/jsonata-js/jsonata)
+- GitHub
+   - [schibsted/jslt](https://github.com/schibsted/jslt)  *JSON query and transformation language*
+   - [SelectTransform/st.js](https://github.com/SelectTransform/st.js)  *JSON template over JSON*
 
 # Playbook
 
