@@ -167,6 +167,8 @@
 - **[Problems Solving in Data Structures & Algorithms using C++](https://www.amazon.com/Problems-Solving-Structures-Algorithms-using/dp/9356273170)** by [Hemant Jain](https://www.amazon.com/stores/author/B06XDCB2KQ/allbooks) - 588 pages
    - [GitHub](https://github.com/Hemant-Jain-Author/Problem-Solving-in-Data-Structures-and-Algorithms-using-Cpp)
 - **[Data Structures and Algorithms in C++](https://web.archive.org/web/20210425173523/http://www.mathcs.duq.edu/drozdek/DSinCpp/)** by [Adam Drozdek](https://www.duq.edu/faculty-and-staff/adam-drozdek.php) - 784 pages
+- **CS 225** *Introduction to Data Structures and Algorithms with C++*
+   - [fa2022](https://courses.engr.illinois.edu/cs225/fa2022/)
 
 # Concurrency
 
