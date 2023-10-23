@@ -4,6 +4,7 @@
    - [Learn Why Competitive Programming for competitive programming for free](https://www.codingninjas.com/free-content/competitive-programming-course)
 - [Codeforces](https://codeforces.com/)
    - [Трансляции](https://codeforces.com/streams)
+- Академия Яндекса / [Олимпиадное программирование для школьников](https://academy.yandex.ru/kruzhok)
 
 # Books
 
