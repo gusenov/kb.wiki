@@ -12,3 +12,8 @@
 - [Navigation system](https://en.wikipedia.org/wiki/Navigation_system)
 - [Spatial thinking](https://en.wikipedia.org/wiki/Spatial_thinking)
 - [Spatial ability or visuo-spatial ability](https://en.wikipedia.org/wiki/Spatial_ability)  *is the capacity to understand, reason, and remember the visual and spatial relations among objects or space.*
+
+# Courses
+
+- Открытое образование
+   - [Геоинформационные системы](https://openedu.ru/course/mipt/GIS/)

@@ -121,6 +121,15 @@
 
 - Wikipedia
    - [Barycentric coordinate system](https://en.wikipedia.org/wiki/Barycentric_coordinate_system)  *location of a point is specified by reference to a simplex (a triangle for points in a plane, a tetrahedron for points in three-dimensional space, etc.)*
+- Courses
+   - Открытое образование
+      - [Геометрия и группы](https://openedu.ru/course/mipt/GEOMGR/)  *понимание сути математики - то есть её геометрического воплощения. И в первую очередь это изучение свойств фигур, инвариантных относительно действия некоторой группы преобразований.*
+
+## Analytic geometry
+
+- Courses
+   - Открытое образование
+      - [Аналитическая геометрия](https://openedu.ru/course/mipt/AN_GEOM/)
 
 ## Computational geometry
 
@@ -145,26 +154,50 @@
 - YouTube
    - [Уроки Шаталова / Тригонометрия](https://www.youtube.com/playlist?list=PLQelkEOscFG-m50VZjkErP_Tx3C01YgV3)
 
-# Calculus
+# Mathematical analysis
 
+- Wikipedia
+   - [Major topics in mathematical analysis](https://en.wikipedia.org/wiki/Template:Analysis-footer)
 - Calculus Made Easy, by Silvanus P. Thompson, 1910
    - [Twitter / How a book written in 1910 could teach you calculus better than several books of today](https://twitter.com/Rainmaker1973/status/1550843176851841031)
    - [PDF](http://djm.cc/library/Calculus_Made_Easy_Thompson.pdf)
    - [with the table of contents](http://calculusmadeeasy.org/)
 - [**Calculus. A Guide to Developing Lasting Intuition**](https://betterexplained.com/calculus-complete/calculus-better-explained.pdf) by *Kalid Azad*
 - Зорич «Математический анализ»
+- Courses
+   - Открытое образование
+      - [Введение в математический анализ для поступающих в магистратуру](https://openedu.ru/course/mipt/MA1/)
+      - [Высшая математика. Математический анализ](https://openedu.ru/course/mipt/MATAN/)
 
-# Probability theory
+## Integration
 
-- Wikipedia
-   - [Rule of succession](https://en.wikipedia.org/wiki/Rule_of_succession)  *used, particularly to estimate underlying probabilities when there are few observations or events that have not been observed to occur at all in (finite) sample data.*
-- Боровков А.А. Теория вероятностей
+- Courses
+   - Открытое образование
+      - [Многомерный анализ, интегралы и ряды для поступающих в магистратуру](https://openedu.ru/course/mipt/MA2/)
+      - [Кратные интегралы и гармонический анализ для поступающих в магистратуру](https://openedu.ru/course/mipt/MA3/)
+
+## Differential equations
+
+- Courses
+   - Открытое образование
+      - [Дифференциальные уравнения: простейшие типы, линейные уравнения и системы, задачи Коши](https://openedu.ru/course/mipt/DIFF_EQ1/)
+      - [Дифференциальные уравнения: продолжимость решений, линейные уравнения II-го порядка с переменным коэффициентами, элементы вариационного исчисления](https://openedu.ru/course/mipt/DIFF_EQ2/)
 
 # Теория вероятностей и математическая статистика
 
 - Ю.В. Прохоров, Л.С. Пономаренко, Лекции по теории вероятностей и математической статистике
 - Гмурман В.Е. Теория вероятностей и математическая статистика
 - [Introduction to Probability, Statistics, and Random Processes](https://www.probabilitycourse.com/) by *Hossein Pishro-Nik*
+
+## Probability theory
+
+- Wikipedia
+   - [Rule of succession](https://en.wikipedia.org/wiki/Rule_of_succession)  *used, particularly to estimate underlying probabilities when there are few observations or events that have not been observed to occur at all in (finite) sample data.*
+- Боровков А.А. Теория вероятностей
+- Courses
+   - Открытое образование
+      - [Введение в теорию вероятностей](https://openedu.ru/course/mipt/PROBTH/)
+      - [Случайные процессы](https://openedu.ru/course/mipt/STOCH/)
 
 ## Statistics
 
@@ -206,6 +239,10 @@
    - [Householder transformation](https://en.wikipedia.org/wiki/Householder_transformation)  *is a linear transformation that describes a reflection about a plane or hyperplane containing the origin.*
 - [Devpractice Team. Линейная алгебра на Python](https://devpractice.ru/book-linalg-python/) - 114 страниц
 - [Immersive Math](http://immersivemath.com/ila/index.html)  *This is a nice interactive free textbook on linear algebra*
+- Courses
+   - Открытое образование
+      - [Линейная алгебра](https://openedu.ru/course/mipt/LINALG/)
+      - [Высшая математика. Линейная алгебра и элементы топологии](https://openedu.ru/course/mipt/HIGHMATH2/)
 
 ### Numerical linear algebra / applied linear algebra
 
@@ -224,6 +261,9 @@
       - [Система компьютерной алгебры](https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0_%D0%BA%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80%D0%BD%D0%BE%D0%B9_%D0%B0%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D1%8B)
    - [List of computer algebra systems](https://en.wikipedia.org/wiki/List_of_computer_algebra_systems)
    - [Maxima (software)](https://en.wikipedia.org/wiki/Maxima_(software)) *is a computer algebra system (CAS)*
+- Courses
+   - Открытое образование
+      - [Wolfram: система компьютерной алгебры](https://openedu.ru/course/mipt/WOLFRAM/)
 
 ## Geometric algebra / real Clifford algebra
 
@@ -279,6 +319,9 @@
    - [Радио-Т Подкаст](https://radio-t.com/p/2022/04/02/podcast-800/)
 - Wikipedia
    - [Template:Game theory](https://en.wikipedia.org/wiki/Template:Game_theory)
+- Courses
+   - Открытое образование
+      - [Теория игр](https://openedu.ru/course/mipt/GAMETH/)
 
 # Combinatorics
 
@@ -286,6 +329,9 @@
    - [Комбинаторика](https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0)
    - [Комбинаторное мышление](https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%BE%D0%B5_%D0%BC%D1%8B%D1%88%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5)
 - **[Problem-Solving Methods in Combinatorics. An Approach to Olympiad Problems](https://link.springer.com/book/10.1007/978-3-0348-0597-1)** by *Pablo Soberón* - 174 pages
+- Courses
+   - Открытое образование
+      - [Основы комбинаторики](https://openedu.ru/course/mipt/COMB/)
 
 # Mathematical logic
 
@@ -299,6 +345,9 @@
    - [vprover/vampire: The Vampire Theorem Prover](https://github.com/vprover/vampire)
 - [Communications of the ACM / April 2014 / Formally Verified Mathematics](https://cacm.acm.org/magazines/2014/4/173219-formally-verified-mathematics/abstract)
    - *one of the most significant advances in mathematical logic around the turn of the 20th century was the realization that ordinary mathematical arguments can be represented in formal axiomatic systems in such a way their correctness can be verified mechanically, at least in principle*
+- Courses
+   - Открытое образование
+      - [Математическая логика](https://openedu.ru/course/mipt/MLTA/)
 
 # Numerical analysis
 

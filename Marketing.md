@@ -8,3 +8,9 @@
 
 - [Omnichannel](https://en.wikipedia.org/wiki/Omnichannel) * "seamless and effortless, high-quality customer experiences that occur within and between contact channels"*
 - [Marketing simulation game](https://en.wikipedia.org/wiki/Marketing_simulation_game)  *provide participants with an interactive method of testing out marketing decisions in an environment which is virtual or which has game characteristics.*
+
+# Courses
+
+- Открытое образование
+   - [Маркетинг инновационных продуктов](https://openedu.ru/course/mipt/PRODMARKETING/)
+   - [Брендинг в инновациях - новая коммуникационная реальность](https://openedu.ru/course/mipt/BRANDING/)

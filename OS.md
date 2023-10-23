@@ -34,3 +34,8 @@
 - [POSIX (Portable Operating System Interface)](https://en.wikipedia.org/wiki/POSIX)  *is a family of standards specified by the IEEE Computer Society for maintaining compatibility between operating systems.*
    - [„позикс“ (переносимый интерфейс операционных систем)](https://ru.wikipedia.org/wiki/POSIX)  *набор стандартов, описывающих интерфейсы между операционной системой и прикладной программой (системный API), библиотеку языка C и набор приложений и их интерфейсов.*
 - [Шаблон:Сигналы POSIX](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%A1%D0%B8%D0%B3%D0%BD%D0%B0%D0%BB%D1%8B)
+
+# Courses
+
+- Открытое образование
+   - [Основы операционных систем](https://openedu.ru/course/mipt/OP_SYSTEMS/)

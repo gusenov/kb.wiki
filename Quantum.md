@@ -33,3 +33,8 @@
 
 - [Marketplace / Inside the high stakes of the quantum computing race](https://www.marketplace.org/shows/marketplace-tech/inside-the-high-stakes-of-the-quantum-computing-race/)\
 - [The New Yorker / The World-Changing Race to Develop the Quantum Computer](https://www.newyorker.com/magazine/2022/12/19/the-world-changing-race-to-develop-the-quantum-computer)
+
+# Courses
+
+- Открытое образование
+   - [Введение в квантовую физику](https://openedu.ru/course/mipt/QNTPHYS/)

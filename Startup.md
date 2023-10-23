@@ -28,3 +28,8 @@
 # Books
 
 - **Hatching Twitter: A True Story of Money, Power, Friendship, and Betrayal** by *Nick Bilton*
+
+# Courses
+
+- Открытое образование
+   - [Структура презентации технологических и инвестиционных проектов](https://openedu.ru/course/mipt/PROJECTS_PRESENT/)

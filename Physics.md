@@ -96,3 +96,13 @@
 
 - [Big Think / The physics of entropy and the origin of life](https://bigthink.com/series/great-question/entropy-origin-of-life/)
 - **[A Student’s Guide to Entropy](https://www.cambridge.org/core/books/students-guide-to-entropy/105B3C2DA0A2DB3F5332ECD773FA5524)** by *DON S. LEMONS* - 200 pages
+
+# Courses
+
+- Открытое образование
+   - [Основы механики](https://openedu.ru/course/mipt/MECHAN/)
+   - [Теоретическая механика для инженеров и исследователей](https://openedu.ru/course/mipt/THMECH/)
+   - [Электричество и магнетизм](https://openedu.ru/course/mipt/ELEC/)
+   - [Оптика](https://openedu.ru/course/mipt/OPTICS/)
+   - [Физическая оптика](https://openedu.ru/course/mipt/PHYSOPTICS/)
+   - [Термодинамика и молекулярная физика](https://openedu.ru/course/mipt/TERMDY/)

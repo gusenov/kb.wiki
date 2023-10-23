@@ -52,3 +52,7 @@
    - [Наноассемблер](https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D0%BD%D0%BE%D0%B0%D1%81%D1%81%D0%B5%D0%BC%D0%B1%D0%BB%D0%B5%D1%80)  *это разрабатываемое устройство наноразмеров, способное собирать из отдельных атомов или молекул сколь угодно сложные конструкции по вводимому в них плану.*
 - [GROMACS](https://en.wikipedia.org/wiki/GROMACS)  *is a molecular dynamics package mainly designed for simulations of proteins, lipids, and nucleic acids.*
 - [CHARMM](https://en.wikipedia.org/wiki/CHARMM)  *is the name of a widely used set of force fields for molecular dynamics, and the name for the molecular dynamics simulation and analysis computer software package associated with them.*
+
+# Courses
+
+- Stepik / [Введение в молекулярную биологию и биомедицину](https://stepik.org/course/549/promo)

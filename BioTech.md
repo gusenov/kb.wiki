@@ -14,6 +14,7 @@
 - WSJ / [AI Accelerates Ability to Program Biology Like Software](https://www.wsj.com/articles/ai-accelerates-ability-to-program-biology-like-software-9962a975)
    - *Synthetic biology, a broad term, is often used to describe the practice of taking existing proteins or biological material and reprogramming or repurposing them to achieve a new function or goal.*
    - *With a better understanding of the DNA composition and functions of cells of specific types, scientists can manipulate and redesign those cells to drive a particular outcome, from biofuels to disease-resistant plants.*
+- МФТИ / [Физтех-школа биологической и медицинской физики](https://mipt.ru/dbmp/)
 
 # Wikipedia
 
@@ -91,3 +92,8 @@
 - **[Bioinformatics with Python Cookbook. Learn how to use modern Python bioinformatics libraries and applications to do cutting-edge research in computational biology](https://www.packtpub.com/product/bioinformatics-with-python-cookbook-third-edition/9781803236421)** by *Tiago Antao* - 360 pages
 - **[Bioinformatics. An Introductory Textbook](https://link.springer.com/book/10.1007/978-3-662-65036-3)** by *Thomas Dandekar, Meik Kunz* - 357 pages
 - **[Bioinformatics An Introduction](https://link.springer.com/book/10.1007/978-3-030-45607-8)** by *Jeremy Ramsden* - 404 pages
+
+# Courses
+
+- Открытое образование
+   - [Современные синхротроны и области их практического применения в материаловедении и структурной биологии](https://openedu.ru/course/mipt/synchrotron/)

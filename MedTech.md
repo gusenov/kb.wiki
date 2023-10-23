@@ -55,3 +55,10 @@
       - *Digital biomarkers are quantitative, objective measures of physiological and behavioral data. They are collected and measured using digital devices that better represent free-living activity in contrast to a highly structured in-clinic setting. This approach generates large amounts of data that requires processing.*
       - The original architecture combined [AWS S3](https://aws.amazon.com/s3/) for storage, [AWS ECS](https://aws.amazon.com/ecs/) for executing data processing logic, and [Lambda functions](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html) for S3 event subscriptions and data aggregation.
       - The improved solution leverages S3 for storing files and [DynamoDB](https://aws.amazon.com/dynamodb/) for storing metadata, AWS Step Functions for process orchestration, [AWS Batch](https://aws.amazon.com/batch/) with [Fargate](https://aws.amazon.com/fargate/) for executing data processing logic, and [AWS SQS](https://aws.amazon.com/sqs/) for messaging.
+
+# Courses
+
+- Открытое образование
+   - [Введение в телемедицину. Общие вопросы](https://openedu.ru/course/mipt/telemedicine1/)
+   - [Применение телемедицинских технологий. Частные вопросы](https://openedu.ru/course/mipt/telemedicine2/)
+   - [Юридические и экономические вопросы телемедицины](https://openedu.ru/course/mipt/telemedicine3/)

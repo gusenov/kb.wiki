@@ -46,3 +46,8 @@
 # Stack Exchange
 
 - [Project Management Stack Exchange](https://pm.stackexchange.com/)
+
+# Courses
+
+- Открытое образование
+   - [Гибкие методологии разработки высокотехнологичных продуктов](https://openedu.ru/course/mipt/AGILE_/)

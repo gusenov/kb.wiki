@@ -26,3 +26,9 @@
 # Math
 
 - **[Practical Linear Algebra for Data Science. From Core Concepts to Applications Using Python](https://www.oreilly.com/library/view/practical-linear-algebra/9781098120603/)** by *Mike X Cohen* - 326 pages
+
+# Courses
+
+- Открытое образование
+   - [Статистическое мышление](https://openedu.ru/course/mipt/STAT_THINK/)
+   - [Анализ данных на практике](https://openedu.ru/course/mipt/DATA_AN/)

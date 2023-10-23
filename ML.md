@@ -92,6 +92,7 @@
    - [NVIDIA/DeepLearningExamples](https://github.com/NVIDIA/DeepLearningExamples)  *State-of-the-Art Deep Learning scripts organized by models - easy to train and deploy with reproducible accuracy and performance on enterprise-grade infrastructure.*
 - **[3D Deep Learning with Python](https://www.packtpub.com/product/3d-deep-learning-with-python/9781803247823)** by *Xudong Ma , Vishakh Hegde , Lilit Yolyan* - 236 pages
 - [Python Deep Learning Tutorial](https://www.tutorialspoint.com/python_deep_learning/)
+- Stepik / [Школа глубокого обучения МФТИ](https://stepik.org/org/dlschool)
 
 # Transformers
 

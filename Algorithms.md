@@ -70,6 +70,8 @@
 
 # Courses
 
+- Открытое образование
+   - [Сложность вычислений](https://openedu.ru/course/mipt/COMPLEX/)
 - [OpenDSA](https://opendsa-server.cs.vt.edu/)
    - [CS3 Data Structures & Algorithms](https://opendsa-server.cs.vt.edu/ODSA/Books/CS3/html/index.html)
 - University of Illinois Urbana-Champaign

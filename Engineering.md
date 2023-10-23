@@ -28,3 +28,8 @@
 - [Reliability engineering](https://en.wikipedia.org/wiki/Reliability_engineering)
 - [Model-driven engineering](https://en.wikipedia.org/wiki/Model-driven_engineering)  *is a software development methodology that focuses on creating and exploiting domain models, which are conceptual models of all the topics related to a specific problem.*
 - [Category:Engineering concepts](https://en.wikipedia.org/wiki/Category:Engineering_concepts)
+
+# Courses
+
+- Открытое образование
+   - [Модели и методы вычислительной гидродинамики. Моделирование течений сплошных сред](https://openedu.ru/course/mipt/MMVG_1/)  *Задачи вычислительной гидродинамики встают перед инженером проектировщиком при разработке и доводке практически любых устройств: автомобилей, самолетов, гидроэлектростанций, сотовых телефонов и даже утюгов с пылесосами.*

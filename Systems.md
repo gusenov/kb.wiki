@@ -86,6 +86,9 @@
 
 # Courses
 
+- Открытое образование
+   - [Системное мышление](https://openedu.ru/course/mipt/SYSTEM_THINK/)
+   - [Инженерия и управление требованиями](https://openedu.ru/course/mipt/ING_UPR/)
 - [OTUS / Курс «Системный аналитик. Basic»](https://otus.ru/lessons/system_analyst_basic/)
 - [freeCodeCamp](https://www.freecodecamp.org/)
    - [system design](https://www.freecodecamp.org/news/tag/system-design/)

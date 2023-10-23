@@ -62,3 +62,12 @@
 # GitHub
 
 - [Fedex100/awesome-network-analysis](https://github.com/Fedex100/awesome-network-analysis)
+
+# Courses
+
+- Открытое образование
+   - [Теория графов](https://openedu.ru/course/mipt/GRAPHTH/)
+   - [Продвинутые графы](https://openedu.ru/course/mipt/ADV_GRAPHS/)
+   - [Веб-графы и методы работы с ними](https://openedu.ru/course/mipt/WEBGRAPH/)
+   - [Случайные графы](https://openedu.ru/course/mipt/GRAPHS1/)
+   - [Дополнительные главы теории случайных графов](https://openedu.ru/course/mipt/ADDRANDGRAPHS/)

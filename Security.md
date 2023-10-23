@@ -3,6 +3,11 @@
    - [joernio/joern](https://github.com/joernio/joern)  *Open-source code analysis platform for C/C++/Java/Binary/Javascript/Python/Kotlin based on code property graphs.*
 - [Kali Linux Tools](https://www.kali.org/tools/)
 
+# Courses
+
+- Открытое образование
+   - [Меры и средства защиты информации от несанкционированного доступа](https://openedu.ru/course/mipt/ISMMAUA/)
+
 # Google
 
 - [Google Online Security Blog](https://security.googleblog.com/)
