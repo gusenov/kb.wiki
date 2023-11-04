@@ -163,6 +163,12 @@
    - [A Gentle Primer on 2D Rotations](https://www.alanzucconi.com/2016/02/03/2d-rotations/)
    - [The Transformation Matrix](https://www.alanzucconi.com/2016/02/10/tranfsormation-matrix/)
    - [Linear Interpolation](https://www.alanzucconi.com/2021/01/24/linear-interpolation/)
+- [Amit Patel](https://theory.stanford.edu/~amitp/)  *interactive explanations of math and computer science topics*
+   - [Game Programming](http://www-cs-students.stanford.edu/~amitp/gameprog.html)
+   - [A*](https://theory.stanford.edu/~amitp/GameProgramming/)
+      - [Introduction to A*](http://theory.stanford.edu/~amitp/GameProgramming/AStarComparison.html)
+- [Red Blob Games](https://www.redblobgames.com/)  *interactive visual explanations of math and algorithms, using motivating examples from computer games.*
+- [Game-related blog](https://simblob.blogspot.com/) by *Amit Patel*
 
 # Physics
 
