@@ -706,6 +706,7 @@
 
 - [Wikipedia](https://en.wikipedia.org/wiki/Pygame)
 - [GitHub](https://github.com/pygame/pygame/)
+- Real Python / [Make a 2D Side-Scroller Game With PyGame](https://realpython.com/courses/pygame-primer/)
 
 ## [jMonkeyEngine](https://jmonkeyengine.org/)  *(is a game engine for developing 3D games written in Java.)*
 
