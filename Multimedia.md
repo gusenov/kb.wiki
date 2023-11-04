@@ -1,3 +1,5 @@
+- [Pure Data](http://puredata.info/)  *is an open source visual programming language for multimedia.*
+
 # Wikipedia
 
 - [Simple DirectMedia Layer](https://en.wikipedia.org/wiki/Simple_DirectMedia_Layer)
