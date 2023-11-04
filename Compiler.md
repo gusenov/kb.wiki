@@ -27,6 +27,8 @@
 
 # LLVM
 
+- [Clang](https://clang.llvm.org/)  *a C language family frontend for LLVM*
+   - [JSON Compilation Database](https://clang.llvm.org/docs/JSONCompilationDatabase.html)  *[Один из способов представления структуры C++ проекта. Это файл, в котором записаны параметры компиляции, необходимые для создания объектных файлов из исходного кода проекта. Обычно он имеет имя 'compile_commands.json'. База данных компиляции в JSON-формате состоит из массива "командных объектов", где каждый объект определяет один из способов компиляции единицы трансляции в проекте. Файл 'compile_commands.json' может использоваться для компиляции проекта или для анализа сторонними утилитами.](https://pvs-studio.ru/ru/docs/manual/6557/)*
 - [clangd](https://clangd.llvm.org/)  *understands your C++ code and adds smart features to your editor: code completion, compile errors, go-to-definition and more.*
 - [Clang Static Analyzer](https://clang-analyzer.llvm.org/)
 - [documentation](https://llvm.org/docs/)
