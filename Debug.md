@@ -1,4 +1,6 @@
 - Rosetta Code / [Print debugging statement](https://rosettacode.org/wiki/Print_debugging_statement)
+- [HyperDbg Debugger](https://hyperdbg.org/)  *State-of-the-art native debugging tool*
+   - [GitHub](https://github.com/HyperDbg/HyperDbg)
 
 # Wikipedia
 
