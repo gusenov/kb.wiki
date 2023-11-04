@@ -528,6 +528,8 @@
    
 ## [Unreal Engine](https://www.unrealengine.com/)
 
+- [Tech Blogs](https://www.unrealengine.com/en-US/feed/tech-blog)
+   - [Procedural music generation with Quartz](https://www.unrealengine.com/en-US/tech-blog/procedural-music-generation-with-quartz)
 - Wikipedia
    - [Category:Unreal Engine games](https://en.wikipedia.org/wiki/Category:Unreal_Engine_games)
    - [Epic Games Store](https://en.wikipedia.org/wiki/Epic_Games_Store)
