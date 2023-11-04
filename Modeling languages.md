@@ -11,6 +11,10 @@
    - [Сущность (информатика)](https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D1%89%D0%BD%D0%BE%D1%81%D1%82%D1%8C_(%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0))
    - [Associative entity](https://en.wikipedia.org/wiki/Associative_entity)
 
+# DFD
+
+- [Диаграмма потоков данных DFD: что это, элементы и уровни - как построить DFD диаграмму, правила и примеры](https://practicum.yandex.ru/blog/diagramma-potokov-dannyh-dfd/)
+
 # Wikipedia
 
 - [Model](https://en.wikipedia.org/wiki/Model)  *is an informative representation of an object, person or system.*
