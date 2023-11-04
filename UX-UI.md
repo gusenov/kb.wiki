@@ -59,3 +59,5 @@
 
 - [Visual Designer for DHTMLX JavaScript Library](https://dhtmlx.com/docs/products/visualDesigner/)
    - [Use Designer Online](https://dhtmlx.com/docs/products/visualDesigner/live/)
+- [amCharts Editor](https://www.amcharts.com/chart-editor/)
+   - [Launch editor demo](https://editor4.amcharts.com/am4editor/)
