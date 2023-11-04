@@ -1,3 +1,5 @@
+- [WebKit](https://webkit.org/)  *is the web browser engine used by Safari, Mail, App Store, and many other apps on macOS, iOS, and Linux.*
+
 # Wikipedia
 
 - [Browser engine](https://en.wikipedia.org/wiki/Browser_engine)
