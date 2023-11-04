@@ -27,6 +27,7 @@
 
 # LLVM
 
+- [clangd](https://clangd.llvm.org/)  *understands your C++ code and adds smart features to your editor: code completion, compile errors, go-to-definition and more.*
 - [Clang Static Analyzer](https://clang-analyzer.llvm.org/)
 - [documentation](https://llvm.org/docs/)
    - XRay
