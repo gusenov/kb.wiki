@@ -3,6 +3,7 @@
 
 # Entity–relationship model (ER model)
 
+- [ER-диаграммы: что это, применение, нотации - как создать ER-диаграмму, примеры](https://practicum.yandex.ru/blog/chto-takoe-er-diagramma/)
 - Информационное моделирование в ERwin
    - [November 24, 2007](https://web.archive.org/web/20071124210642/http://www.xakep.ru/magazine/xs/052/028/1.asp)
    - [January 29, 2013](https://web.archive.org/web/20130129055842/http://www.xakep.ru/magazine/xs/052/028/1.asp)
