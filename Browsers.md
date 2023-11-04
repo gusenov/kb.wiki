@@ -9,6 +9,7 @@
 
 # [Chrome](https://www.google.com/chrome/)
 
+- [The Chromium Projects](https://www.chromium.org/chromium-projects/)  *include Chromium and Chromium OS, the open-source projects behind the Google Chrome browser and Google Chrome OS, respectively.*
 - [Chrome Developers](https://developer.chrome.com/)
    - [Chrome DevTools](https://developer.chrome.com/docs/devtools/) *is a set of web developer tools built directly into the Google Chrome browser.*
       - [GitHub](https://github.com/ChromeDevTools)
