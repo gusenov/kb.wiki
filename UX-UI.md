@@ -54,3 +54,8 @@
 - [Brad A. Myers](https://www.cs.cmu.edu/~bam/)
    - [Courses](https://www.cs.cmu.edu/~bam/#courses)
 - [CSE340: Interaction Programming](https://courses.cs.washington.edu/courses/cse340/)  *Covers key topics and programming paradigms for interactive systems, such as event handling; graphical layout, design, and widgets; undo; accessibility; and context awareness.*
+
+# Visual
+
+- [Visual Designer for DHTMLX JavaScript Library](https://dhtmlx.com/docs/products/visualDesigner/)
+   - [Use Designer Online](https://dhtmlx.com/docs/products/visualDesigner/live/)
