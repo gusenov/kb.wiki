@@ -307,6 +307,12 @@
    - [Faster Compilation with Ccache 4.0](https://pspdfkit.com/blog/2020/faster-compilation-with-ccache/)
 - [FASTBuild](https://fastbuild.org/)  *High performance build system for Windows, OSX and Linux. Supporting caching, network distribution and more.*
    - [GitHub](https://github.com/fastbuild/fastbuild)
+- [MSYS2](https://www.msys2.org/)  *It consists of a command line terminal called mintty, bash, version control systems like git and subversion, tools like tar and awk and even build systems like autotools, all based on a modified version of Cygwin. MSYS2 provides up-to-date native builds for GCC, mingw-w64, CPython, CMake, Meson, OpenSSL, FFmpeg, Rust, Ruby, just to name a few.*
+- [Ccache](https://ccache.dev/)  *Compiler cache*
+   - [GitHub](https://github.com/ccache/ccache/)
+- [mozilla/sccache](https://github.com/mozilla/sccache)  *sccache is ccache with cloud storage*
+- [distcc](https://www.distcc.org/)  *a fast, free distributed C/C++ compiler*
+   - [GitHub](https://github.com/distcc/distcc)
 
 ## IWYU
 
