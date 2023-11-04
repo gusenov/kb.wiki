@@ -1,3 +1,5 @@
+- [Компьютерное зрение: что это, где применяется - задачи и технологии компьютерного зрения](https://practicum.yandex.ru/blog/chto-takoe-kompyuternoe-zrenie/)
+
 # Wikipedia
 
 - [Region Based Convolutional Neural Networks (R-CNN)](https://en.wikipedia.org/wiki/Region_Based_Convolutional_Neural_Networks)  *are a family of machine learning models for computer vision and specifically object detection.*
