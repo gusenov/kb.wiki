@@ -1,3 +1,4 @@
+- [UML: что за язык моделирования, преимущества использования - типы UML-диаграмм, как их создать, примеры](https://practicum.yandex.ru/blog/uml-diagrammy/)
 - [creately.com/blog/tag/uml](https://creately.com/blog/tag/uml/)
    - [Class Diagram Relationships in UML Explained with Examples](https://creately.com/blog/diagrams/class-diagram-relationships/)
 - [OurOwnJava.com/uml](https://ourownjava.com/uml/)
