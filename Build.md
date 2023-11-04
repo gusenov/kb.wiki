@@ -1,4 +1,7 @@
 - [xmake](https://xmake.io/#/)  *A cross-platform build utility based on Lua*
+- [SCons](https://scons.org/)  *improved, cross-platform substitute for the classic Make utility with integrated functionality similar to autoconf/automake and compiler caches such as ccache.*
+   - [GitHub](https://github.com/SCons/scons)
+
 # Books
 
 - **[AUTOTOOLS. A Practitioner’s Guide to GNU Autoconf, Automake, and Libtool](https://nostarch.com/autotools.htm)** by *John Calcote* - 360 pages
