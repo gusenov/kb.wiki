@@ -895,6 +895,7 @@
    - [Как создать игру самостоятельно? С чего начать? Как планировать?](https://coremission.net/gamedev/kak-sozdat-igru/)
    - [Шаблон диздока для инди-разработчика](https://coremission.net/gamedev/gdd-dlya-indie/)
    - [Поведение врагов в 2D играх. Конструктор разработчика](https://coremission.net/gamedev/povedenie-vragov-v-2d-igrah/)
+- YouTube / [DTF](https://www.youtube.com/@DTFru) / [Дизайн боевок](https://www.youtube.com/watch?v=MoS3ngI8_L8)
 
 ## Platformers
 
