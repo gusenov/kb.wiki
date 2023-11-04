@@ -546,6 +546,7 @@
 - [Epic MegaGrants](https://www.unrealengine.com/en-US/megagrants)  *Apply For Funding to Enhance the UE Open Source Community*
 - [UE Marketplace - Store of UE Assets for Games and 3D Rendering](https://www.unrealengine.com/marketplace/en-US/store)
 - [JetBrains](https://www.youtube.com/@JetBrainsTV) / [Unreal Engine](https://www.youtube.com/playlist?list=PLQ176FUIyIUZhmCUKcooR_HTcQLve5ofB)
+- [The Game Dev Channel](https://www.youtube.com/@thegamedevchannel3063) / [Unreal City Building Game](https://www.youtube.com/playlist?list=PLFYGCCDpMHmHJwhIRY6qNumAts--W8bTy)
 
 ### 4
 
