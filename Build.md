@@ -1,3 +1,4 @@
+- [xmake](https://xmake.io/#/)  *A cross-platform build utility based on Lua*
 # Books
 
 - **[AUTOTOOLS. A Practitioner’s Guide to GNU Autoconf, Automake, and Libtool](https://nostarch.com/autotools.htm)** by *John Calcote* - 360 pages
