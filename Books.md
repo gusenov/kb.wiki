@@ -1,6 +1,11 @@
 - [Всенаука / Бесплатные книги](https://vsenauka.ru/knigi/besplatnyie-knigi.html)
 - [AlternativeTo / News & Books Apps](https://alternativeto.net/category/books--news/)
 - [Книжный клуб «Элементов»: лучшие научно-популярные новинки](https://elementy.ru/bookclub/)
+- [Всенаука](https://vsenauka.ru/)
+   - [Проекты](https://vsenauka.ru/proekty/)
+      - [Дигитека](https://vsenauka.ru/proekty/digiteka/chto-takoe-digiteka.html)  *цифровая коллекция научно-популярных книг [по самым важным темам](https://vsenauka.ru/proekty/minimaks/o-minimax.html).*
+   - Книги
+      - [Бесплатно научно-популярные книги](https://vsenauka.ru/knigi/besplatnyie-knigi.html)
 
 # Сервисы для чтения книг
 
