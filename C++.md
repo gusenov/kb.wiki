@@ -215,6 +215,7 @@
 
 - **[Hands-On System Programming with C++. Build performant and concurrent Unix and Linux systems with C++17](https://www.packtpub.com/product/hands-on-system-programming-with-c/9781789137880)** by *Dr. Rian Quinn* - 552 pages
 - **[C++ Programming for Linux Systems](https://www.packtpub.com/product/c-programming-for-linux-systems/9781805129004)** by *Desislav Andreev , Stanimir Lukanov* - 288 pages
+- Udemy / [Linux System Programming using C and C++ (Practical Approach)](https://www.udemy.com/course/linux-system-programming/)
 
 # Web
 
