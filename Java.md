@@ -119,3 +119,7 @@
 # Test
 
 - [pholser/junit-quickcheck: Property-based testing, JUnit-style](https://github.com/pholser/junit-quickcheck)
+
+# Courses
+
+- [Introduction to Programming Using Java](https://math.hws.edu/eck/cs124/javanotes5/index.html) by *David J. Eck*
