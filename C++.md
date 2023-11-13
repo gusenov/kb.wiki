@@ -36,8 +36,10 @@
 - [CodeProject / C++](https://www.codeproject.com/Tags/Cplusplus)
 - [Хендбуки Академии Яндекса / Основы С++](https://academy.yandex.ru/handbook/cpp)
 - [PVS‑Studio is a solution to enhance code quality, security (SAST), and safety](https://pvs-studio.com/en/)
+   - [A course on developing 64-bit C/C++ applications](https://pvs-studio.com/en/blog/lessons/)
    - [Posts: C++](https://pvs-studio.com/en/blog/posts/cpp/)
       - [Speeding up the Build of C and C++ Projects](https://pvs-studio.com/en/blog/posts/cpp/0549/)
+      - [60 terrible tips for a C++ developer](https://pvs-studio.com/en/blog/posts/cpp/1053/)
 - [Practical Guide to Bare Metal C++](https://arobenko.github.io/bare_metal_cpp/)
    - [arobenko/bare_metal_cpp_src](https://github.com/arobenko/bare_metal_cpp_src)  *source repository*
    - [GitBook)
@@ -47,6 +49,7 @@
 - [yet another insignificant Programming Notes](https://www3.ntu.edu.sg/home/ehchua/programming/index.html)
    - [C/C++ Programming](https://www3.ntu.edu.sg/home/ehchua/programming/index.html#Cpp)
 - [C++ notes](https://www.dcs.bbk.ac.uk/~roger/cpp/) by *Roger Mitton*
+- Red Hat Developer / [Compare tools for C and C++ error checking](https://developers.redhat.com/blog/2021/05/05/memory-error-checking-in-c-and-c-comparing-sanitizers-and-valgrind)
 
 # Standards
 
@@ -523,7 +526,9 @@
 
 # Tutorials
 
-- [learncpp.com](https://www.learncpp.com/)
+- [Learn C++](https://www.learncpp.com/)
+   - [Introduction to constructors](https://www.learncpp.com/cpp-tutorial/introduction-to-constructors/)
+   - [Uncaught exceptions and catch-all handlers](https://www.learncpp.com/cpp-tutorial/uncaught-exceptions-catch-all-handlers/)
 
 # Reactive
 
