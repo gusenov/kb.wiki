@@ -207,6 +207,7 @@
 - **Linux Sound Programming** by *Jan Newmarch*
 - [**Game Audio Implementation. A Practical Guide Using the Unreal Engine**](http://www.gameaudioimplementation.com/) by *Richard Stevens and Dave Raybould* - 486 pages
 - **[Music for Film and Game Soundtracks with FL Studio](https://www.packtpub.com/product/music-for-film-and-game-soundtracks-with-fl-studio/9781803233291)** by *Joshua Au-Yeung* - 266 pages
+- [Web Audio API: Advanced Sound for Games and Interactive Apps](https://webaudioapi.com/book/Web_Audio_API_Boris_Smus_html/toc.html) by *Boris Smus*
 - DSP Motion
    - [DSP Motion. *Draw* sounds for your games and animations](https://twitter.com/tsugistudio/status/1544225968013066241)
    - [DTF / DSP Motion позволяет рисовать звуковые эффекты для ваших анимаций](https://dtf.ru/s/gamedevnews/185268-dsp-motion-pozvolyaet-risovat-zvukovye-effekty-dlya-vashih-animaciy)
@@ -219,6 +220,7 @@
       - [Procedural Sound Generation in Unity](https://blog.yarsalabs.com/creating-procedural-sound-in-unity/)
 - [Realtime Procedural Audio and Synthesized Piano in Unity 3D](https://shahriyarshahrabi.medium.com/realtime-procedural-audio-and-synthesized-piano-in-unity-3d-a98496a6df5e) by *Shahriar Shahrabi*
 - GDC Vault / [Procedural Audio for Video Games: Are we there yet?](https://www.gdcvault.com/play/1012645/Procedural-Audio-for-Video-Games) by *Nicolas Fournel*
+- [What’s The Deal With Procedural Game Audio?](https://designingsound.org/2014/10/31/whats-the-deal-with-procedural-game-audio/)
 
 # Visual
 
