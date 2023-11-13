@@ -25,6 +25,7 @@
 - reddit
    - [r/programming](https://www.reddit.com/r/programming/)
       - [Edit Your C++ Code while Debugging with Hot Reload in Visual Studio 2022](https://www.reddit.com/r/programming/comments/ov08l1/edit_your_c_code_while_debugging_with_hot_reload/)
+- [Clang Power Tools](https://clangpowertools.com/)  *Bringing clang-tidy magic to Visual Studio C++ developers*
 
 # Visual Studio Code
 

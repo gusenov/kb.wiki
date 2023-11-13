@@ -37,6 +37,7 @@
 - [Хендбуки Академии Яндекса / Основы С++](https://academy.yandex.ru/handbook/cpp)
 - [PVS‑Studio is a solution to enhance code quality, security (SAST), and safety](https://pvs-studio.com/en/)
    - [Posts: C++](https://pvs-studio.com/en/blog/posts/cpp/)
+      - [Speeding up the Build of C and C++ Projects](https://pvs-studio.com/en/blog/posts/cpp/0549/)
 - [Practical Guide to Bare Metal C++](https://arobenko.github.io/bare_metal_cpp/)
    - [arobenko/bare_metal_cpp_src](https://github.com/arobenko/bare_metal_cpp_src)  *source repository*
    - [GitBook)
@@ -301,10 +302,18 @@
 # Build
 
 - [Makefile Tutorial By Example](https://theicfire.github.io/makefiletutorial)
+- [Red Hat Developer / 2 tips to make your C++ projects compile 3 times faster](https://developers.redhat.com/blog/2019/05/15/2-tips-to-make-your-c-projects-compile-3-times-faster#)
 - PSPDFKit
    - [Using Ccache for Fun and Profit](https://pspdfkit.com/blog/2015/ccache-for-fun-and-profit/)
    - [Super Fast Builds Using distcc](https://pspdfkit.com/blog/2017/crazy-fast-builds-using-distcc/)
    - [Faster Compilation with Ccache 4.0](https://pspdfkit.com/blog/2020/faster-compilation-with-ccache/)
+- [Fast distributed compilation and testing of large C++ projects](https://cds.cern.ch/record/2699544/files/Matev_distributed_compilation%2005.11.pdf) by *Rosen Matev (CERN)*
+- [Distributed C/C++ Compilation service](https://indico.cern.ch/event/92498/contributions/1278963/attachments/1099550/1568598/kelemen-2010-hepix-lxdistcc.pdf) by *Ian Richard BAKER*
+- [CppDepend / The Importance of C++ Distributed Build Systems](https://cppdepend.com/blog/importance-of-cpp-distributed-build-systems/)
+- YouTube / [cpponsea](https://www.youtube.com/@cpponsea2834) / [The Hitchhiker's Guide to Faster Builds](https://www.youtube.com/watch?v=anbOy47fBYI) by *Viktor Kirilov*
+   - [Slides](https://slides.com/onqtam/faster_builds)
+- YouTube / [SwedenCpp](https://www.youtube.com/@SwedenCpp) / [Compiling C++ is slow - let's go faster](https://www.youtube.com/watch?v=X4pyOtawqjg) by *Tobias Hieta*
+- [Bits'n'Bites / Faster C++ builds](https://www.bitsnbites.eu/faster-c-builds/)
 - [FASTBuild](https://fastbuild.org/)  *High performance build system for Windows, OSX and Linux. Supporting caching, network distribution and more.*
    - [GitHub](https://github.com/fastbuild/fastbuild)
 - [MSYS2](https://www.msys2.org/)  *It consists of a command line terminal called mintty, bash, version control systems like git and subversion, tools like tar and awk and even build systems like autotools, all based on a modified version of Cygwin. MSYS2 provides up-to-date native builds for GCC, mingw-w64, CPython, CMake, Meson, OpenSSL, FFmpeg, Rust, Ruby, just to name a few.*
@@ -313,6 +322,7 @@
 - [mozilla/sccache](https://github.com/mozilla/sccache)  *sccache is ccache with cloud storage*
 - [distcc](https://www.distcc.org/)  *a fast, free distributed C/C++ compiler*
    - [GitHub](https://github.com/distcc/distcc)
+- [yrnkrn/zapcc](https://github.com/yrnkrn/zapcc)  *is a caching C++ compiler based on clang, designed to perform faster compilations*
 
 ## IWYU
 
@@ -334,6 +344,7 @@
 - [**CMake Cookbook** by *By Radovan Bast, Roberto Di Remigio*](https://www.packtpub.com/product/cmake-cookbook/9781788470711)
 - **[Modern CMake for C++. Discover a better approach to building, testing, and packaging your software](https://www.packtpub.com/product/modern-cmake-for-c/9781801070058)** by *Rafał Świdziński* - 460 pages
 - **[CMake Best Practices. Discover proven techniques for creating and maintaining programming projects with CMake](https://www.packtpub.com/product/cmake-best-practices/9781803239729)** by *Dominik Berner, Mustafa Kemal Gilor* - 406 pages
+- [UNITY_BUILD](https://cmake.org/cmake/help/latest/prop_tgt/UNITY_BUILD.html)  *the target source files will be combined into batches for faster compilation*
 
 ## Linking
 

@@ -108,6 +108,8 @@
    - [How to support network robustness by handling loss, delay, congestion, and unexpected inputs](https://cs61.seas.harvard.edu/site/2019/NetworkPong/)
 - [github.com/Caerind/AwesomeCppGameDev](https://github.com/Caerind/AwesomeCppGameDev)
 - [PVS‑Studio / #GameDev](https://pvs-studio.com/en/blog/posts/?tag=GameDev)
+- [Single Module Builds – The Fastest Heresy in Town](https://accu.org/journals/overload/25/138/thomason_2360/)
+   - *In the games industry, many large engines use ‘unity builds’. A unity build reduces the number of modules in a compilation and has a significant impact on build time.*
 
 ## Python
 
@@ -549,6 +551,7 @@
 - [UE Marketplace - Store of UE Assets for Games and 3D Rendering](https://www.unrealengine.com/marketplace/en-US/store)
 - [JetBrains](https://www.youtube.com/@JetBrainsTV) / [Unreal Engine](https://www.youtube.com/playlist?list=PLQ176FUIyIUZhmCUKcooR_HTcQLve5ofB)
 - [The Game Dev Channel](https://www.youtube.com/@thegamedevchannel3063) / [Unreal City Building Game](https://www.youtube.com/playlist?list=PLFYGCCDpMHmHJwhIRY6qNumAts--W8bTy)
+- YouTube / [Microsoft Visual Studio](https://www.youtube.com/@visualstudio) / [Build Unreal Engine Games In C++ Faster](https://www.youtube.com/watch?v=c4gUOLbD7kU&ab_channel=MicrosoftVisualStudio)
 
 ### 4
 
