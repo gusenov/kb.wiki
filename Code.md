@@ -6,6 +6,19 @@
 - [Stevey's Blog Rants](http://steve-yegge.blogspot.com/)
    - [Portrait of a N00b](http://steve-yegge.blogspot.com/2008/02/portrait-of-n00b.html)  *на тему оформления кода*
 
+# Code ownership
+
+- [CodeOwnership](https://martinfowler.com/bliki/CodeOwnership.html) by *Martin Fowler*
+- Engineering at Meta / [Engineering Culture: Code ownership](https://engineering.fb.com/2014/10/28/culture/engineering-culture-code-ownership/)
+- [wiki.c2.com/?CodeOwnership](https://wiki.c2.com/?CodeOwnership)
+- GitHub
+   - The GitHub Blog / [Introducing code owners](https://github.blog/2017-07-06-introducing-code-owners/)
+   - GitHub Docs / [About code owners](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners)
+- Хабр / [О важности владения кодом](https://habr.com/ru/articles/710166/)
+- freeCodeCamp.org / [Why code ownership sucks and you should never work somewhere that practices it](https://www.freecodecamp.org/news/why-code-ownership-sucks-and-you-should-never-work-somewhere-that-practices-it-b8fc1c694074/)
+- Software Engineering Stack Exchange / [development process - Is code ownership a code smell?](https://softwareengineering.stackexchange.com/questions/85235/is-code-ownership-a-code-smell)
+- r/learnprogramming / [What does code ownership means?](https://www.reddit.com/r/learnprogramming/comments/r89fj0/what_does_code_ownership_means/)
+
 # Wikipedia
 
 - [Category:Source code](https://en.wikipedia.org/wiki/Category:Source_code)
