@@ -32,6 +32,7 @@
 - [Columbia University Department of Surgery](https://columbiasurgery.org/)
    - [Pancreas](https://columbiasurgery.org/pancreas)
 - [справочник MSD](https://www.msdmanuals.com/)
+- Тинькофф Журнал / [История болезни](https://journal.tinkoff.ru/flows/case-history/)
 
 # Education
 
