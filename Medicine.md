@@ -33,6 +33,11 @@
    - [Pancreas](https://columbiasurgery.org/pancreas)
 - [справочник MSD](https://www.msdmanuals.com/)
 
+# Education
+
+- [Камчатский медицинский колледж / Учебная деятельность](https://kammedcolledge.ru/student/uchebnaya_deyatelnost/)
+   - [Реабилитация](https://kammedcolledge.ru/student/uchebnaya_deyatelnost/gigiena1/)
+
 # Clinic
 
 - [клиника Майо](https://www.mayoclinic.org/)
