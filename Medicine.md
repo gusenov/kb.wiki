@@ -151,6 +151,7 @@
 
 - [СпросиВрача](https://sprosivracha.com/)  *консультации врачей*
 - [03 Онлайн](https://03online.com/)  *медицинские консультации в режиме онлайн*
+- [Гастроэнтерологический центр ЭКСПЕРТЪ](https://gastroe.ru/) / [Вопросы к гастроэнтерологу](https://gastroe.ru/poleznaya-informatsya/voprosy-gastroehnterologu/)
 - [Форум хирурга-колопроктолога](https://proctolog81.ru/forum/)
 - [Здоровье Mail.ru](https://health.mail.ru/) / [Консультации](https://health.mail.ru/consultation/)
 
