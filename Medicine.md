@@ -144,12 +144,14 @@
 - [Справочник Видаль «Лекарственные препараты в России»](https://www.vidal.ru/)
 - [Apteka.ru](https://apteka.ru/)
 - Комсомольская Правда / [Доктор](https://www.kp.ru/doctor/) / [Лекарственные препараты](https://www.kp.ru/doctor/preparaty/)
+- [Здоровье Mail.ru](https://health.mail.ru/) / [Лекарства](https://health.mail.ru/drug/)
 
 # Advisement
 
 - [СпросиВрача](https://sprosivracha.com/)  *консультации врачей*
 - [03 Онлайн](https://03online.com/)  *медицинские консультации в режиме онлайн*
 - [Форум хирурга-колопроктолога](https://proctolog81.ru/forum/)
+- [Здоровье Mail.ru](https://health.mail.ru/) / [Консультации](https://health.mail.ru/consultation/)
 
 # Laboratory
 
