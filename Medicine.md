@@ -143,6 +143,7 @@
 - [Indicator.ru / Чем нас лечат](https://indicator.ru/label/chem-nas-lechat)  *обзоры самых продаваемых, согласно статистике, лекарств*
 - [Справочник Видаль «Лекарственные препараты в России»](https://www.vidal.ru/)
 - [Apteka.ru](https://apteka.ru/)
+- Комсомольская Правда / [Доктор](https://www.kp.ru/doctor/) / [Лекарственные препараты](https://www.kp.ru/doctor/preparaty/)
 
 # Advisement
 
