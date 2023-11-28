@@ -24,3 +24,4 @@
 - [Category:Lists of human anatomical features](https://en.wikipedia.org/wiki/Category:Lists_of_human_anatomical_features)
 - [List of human anatomical regions](https://en.wikipedia.org/wiki/List_of_human_anatomical_regions)
 - [List of veins of the human body](https://en.wikipedia.org/wiki/List_of_veins_of_the_human_body)
+- [Template:Human surface anatomy and regions](https://en.wikipedia.org/wiki/Template:Human_surface_anatomy_and_regions)

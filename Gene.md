@@ -14,6 +14,10 @@
 - [RNA](https://en.wikipedia.org/wiki/RNA)  *is a polymeric molecule essential in various biological roles in coding, decoding, regulation and expression of genes. RNA and deoxyribonucleic acid (DNA) are nucleic acids.*
 - [List of RNA structure prediction software](https://en.wikipedia.org/wiki/List_of_RNA_structure_prediction_software)  *software tools and web portals used for RNA structure prediction.*
 - [List of gene prediction software](https://en.wikipedia.org/wiki/List_of_gene_prediction_software)
+- [Template:Genetic engineering](https://en.wikipedia.org/wiki/Template:Genetic_engineering)
+- [Gene knockout](https://en.wikipedia.org/wiki/Gene_knockout)  *Речь идет о выключении генов, ответственных за различные процессы. Нокаутируя ген, по сути, прекращая процесс, ученые оценивают его роль в работе органа.*
+- [Gene knockdown](https://en.wikipedia.org/wiki/Gene_knockdown)  *Ген отключается лишь на время, а главное не нужно ничего менять в геноме. Эта технология появилась около 20 лет назад, а в 2006 году ее авторы были удостоены Нобелевской премии.*
+- [Category:Genetics techniques](https://en.wikipedia.org/wiki/Category:Genetics_techniques)
 
 # Genome engineering
 
