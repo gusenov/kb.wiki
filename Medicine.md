@@ -33,6 +33,7 @@
    - [Pancreas](https://columbiasurgery.org/pancreas)
 - [справочник MSD](https://www.msdmanuals.com/)
 - Тинькофф Журнал / [История болезни](https://journal.tinkoff.ru/flows/case-history/)
+- [Educational site of the Radiological Society of the Netherlands](https://radiologyassistant.nl/)
 
 # Education
 
