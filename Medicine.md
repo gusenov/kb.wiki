@@ -163,6 +163,7 @@
 - [Гастроэнтерологический центр ЭКСПЕРТЪ](https://gastroe.ru/) / [Вопросы к гастроэнтерологу](https://gastroe.ru/poleznaya-informatsya/voprosy-gastroehnterologu/)
 - [Форум хирурга-колопроктолога](https://proctolog81.ru/forum/)
 - [Здоровье Mail.ru](https://health.mail.ru/) / [Консультации](https://health.mail.ru/consultation/)
+- PillsMan.org / [Вопросы и ответы](https://pillsman.org/questions-and-answers/)
 
 # Laboratory
 
