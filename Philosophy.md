@@ -34,3 +34,5 @@
       - [Subhan Allah](https://en.wikipedia.org/wiki/Tasbih)
          - The phrase translates to "Glory be to God" but a more literal translation is, "God is above [all things]".
          - "God is above that which they describe".
+      - [Mashallah](https://en.wikipedia.org/wiki/Mashallah)  *literally translates to 'God has willed it', implying that something has happened.*
+- [Mandala](https://en.wikipedia.org/wiki/Mandala)  *a spiritual guidance tool, for establishing a sacred space and as an aid to meditation and trance induction.*

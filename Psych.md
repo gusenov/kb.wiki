@@ -31,3 +31,4 @@
 - [Category:Emotion](https://en.wikipedia.org/wiki/Category:Emotion)  *are subjective experiences, often associated with mood, temperament, personality, and disposition.*
 - [Region-beta paradox](https://en.wikipedia.org/wiki/Region-beta_paradox)  *is the phenomenon that people can sometimes recover more quickly from more distressing experiences than from less distressing ones.*
 - [Object relations theory](https://en.wikipedia.org/wiki/Object_relations_theory)  *is a school of thought in psychoanalytic theory and psychoanalysis centered around theories of stages of ego development.*
+- [Мандала](https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BD%D0%B4%D0%B0%D0%BB%D0%B0)  *используется в психотерапии в качестве средства достижения полноты понимания собственного «я».*
