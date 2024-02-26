@@ -6,6 +6,23 @@
 - [vc.ru / Директор по продукту Spotify: «Наше преимущество в том, что мы работаем только над одним продуктом»](https://vc.ru/story/147467-direktor-po-produktu-spotify-nashe-preimushchestvo-v-tom-chto-my-rabotaem-tolko-nad-odnim-produktom)
 - [Эссе Пола Грэма на русском](https://www.ivankapcov.ru/paulgraham/)
    - [Хабр / Все эссе Пола Грэма на русском](https://habr.com/ru/post/709412/)
+- Y Combinator
+   - [Requests for Startups](https://www.ycombinator.com/rfs)
+      - Wayback Machine
+         - [2014-07-01 17:55:50](https://web.archive.org/web/20140701175550/http://www.ycombinator.com/rfs/)
+   - [YC Blog](https://www.ycombinator.com/blog)
+      - [RFS](https://www.ycombinator.com/blog/tag/rfs)
+         - [YC's latest Request for Startups](https://www.ycombinator.com/blog/ycs-latest-request-for-startups) by *Dalton Caldwell* (2/14/2024)
+         - [Request for Startups: Climate Tech](https://www.ycombinator.com/blog/rfs-climatetech) by *Y Combinator* (12/15/2022)
+         - [Responding to COVID-19](https://www.ycombinator.com/blog/responding-to-covid-19) by *Jared Friedman* (3/25/2020)
+         - [Request for Startups: Government 2.0](https://www.ycombinator.com/blog/request-for-startups-government-2-0) by *Michael Seibel* (5/21/2019)
+         - [Frontier Carbon Removal Technologies](https://www.ycombinator.com/blog/frontier-carbon-removal-technologies) by *Sam Altman* (10/23/2018)
+         - [Updated Request for Startups](https://www.ycombinator.com/blog/updated-request-for-startups) by *Kat Mañalac* (3/6/2018)
+         - [Request for Education Startups](https://www.ycombinator.com/blog/request-for-education-startups) by *Karen Lien* (9/19/2017)
+         - [Request for Startups: News, Jobs, and Democracy](https://www.ycombinator.com/blog/rfs-news-jobs-and-democracy) by *Y Combinator* (1/31/2017)
+         - [Request for Startups: Water](https://www.ycombinator.com/blog/request-for-startups-water) by *Y Combinator* (1/3/2017)
+         - [New Requests for Startups](https://www.ycombinator.com/blog/new-requests-for-startups) by *Sam Altman* (9/12/2014)
+         - [New RFS: One Million Jobs](https://www.ycombinator.com/blog/new-rfs-one-million-jobs) by *Sam Altman* (7/2/2014)
 
 # Side Hustle
 
