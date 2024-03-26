@@ -5,6 +5,7 @@
 - [The Feynman Lectures on Physics](https://www.feynmanlectures.caltech.edu/)
 - [Physics-based Deep Learning](https://physicsbaseddeeplearning.org/). *introduction to deep learning for physical systems*
 - [Observer-dependent Models](https://www.researchgate.net/publication/346955430_Observer-dependent_Models) by [Bradly ALICEA](https://www.researchgate.net/profile/Bradly-Alicea)
+- Фокcфорд.Учебник / [Физика](https://foxford.ru/wiki/fizika)
 
 # Books
 

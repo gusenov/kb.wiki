@@ -14,6 +14,7 @@
 - [Visualizing Equalities](https://www.jettelly.com/books/visualizing-equalities/) by [Fabrizio Espindola (The Unity Shaders Bible author)](https://www.linkedin.com/feed/update/activity:7072343717499604993)
    - *explains some math equations by developing tools in Unity*
 - [Encyclopedia of Mathematics](https://encyclopediaofmath.org/wiki/Main_Page)
+- Фокcфорд.Учебник / [Математика](https://foxford.ru/wiki/matematika)
 
 # for Programmers
 

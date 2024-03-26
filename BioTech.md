@@ -15,6 +15,7 @@
    - *Synthetic biology, a broad term, is often used to describe the practice of taking existing proteins or biological material and reprogramming or repurposing them to achieve a new function or goal.*
    - *With a better understanding of the DNA composition and functions of cells of specific types, scientists can manipulate and redesign those cells to drive a particular outcome, from biofuels to disease-resistant plants.*
 - МФТИ / [Физтех-школа биологической и медицинской физики](https://mipt.ru/dbmp/)
+- Фокcфорд.Учебник / [Биология](https://foxford.ru/wiki/biologiya)
 
 # Wikipedia
 

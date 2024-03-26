@@ -11,6 +11,7 @@
 - [Stanford CS Theory](https://theory.stanford.edu/main/index.shtml)
 - YouTube
    - [CS50](https://www.youtube.com/cs50)  *Harvard University's introduction to the intellectual enterprises of computer science and the art of programming.*
+- Фокcфорд.Учебник / [Информатика](https://foxford.ru/wiki/informatika)
 
 # Blogs
 

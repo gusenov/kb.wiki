@@ -10,6 +10,7 @@
    - Science communication (particularly if English is not your native language)
       - ‘I can write my manuscript in Japanese and GPT can translate to English very efficiently, as if I was a native speaker,’
       - ‘something like, “how can I improve this paragraph to sound like a native English speaker? Please explain all the edits.” Things like that really help you learn.’
+- Фокcфорд.Учебник / [Химия](https://foxford.ru/wiki/himiya)
 
 # Wikipedia
 
