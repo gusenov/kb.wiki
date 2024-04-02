@@ -143,6 +143,8 @@
 - British Herbal Compendium
    - [Volume 1](https://bhma.info/product/british-herbal-compendium-volume-1/)
    - [Volume 2](https://bhma.info/product/british-herbal-compendium-volume-2/)
+- [herbal-organic.com](https://www.herbal-organic.com/) 
+   - [Herbal Map](https://www.herbal-organic.com/en/identify)
 
 # Drugs
 
