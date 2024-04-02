@@ -145,6 +145,7 @@
    - [Volume 2](https://bhma.info/product/british-herbal-compendium-volume-2/)
 - [herbal-organic.com](https://www.herbal-organic.com/) 
    - [Herbal Map](https://www.herbal-organic.com/en/identify)
+- welleum.com / [HERB GUIDE](https://www.welleum.com/herbs/)
 
 # Drugs
 
