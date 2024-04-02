@@ -209,6 +209,7 @@
 
 - [SCCM](https://www.sccm.org/)  *Society of Critical Care Medicine (Общество медицины неотложных состояний)* 
 - [ASCRS](https://fascrs.org/)  *American Society of Colon and Rectal Surgeons*
+- [ATA](https://www.thyroid.org/)  *American Thyroid Association (Американская тиреоидная ассоциация)*
 
 # GitHub
 
