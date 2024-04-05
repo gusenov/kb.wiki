@@ -162,6 +162,7 @@
 - [Apteka.ru](https://apteka.ru/)
 - Комсомольская Правда / [Доктор](https://www.kp.ru/doctor/) / [Лекарственные препараты](https://www.kp.ru/doctor/preparaty/)
 - [Здоровье Mail.ru](https://health.mail.ru/) / [Лекарства](https://health.mail.ru/drug/)
+- [PubChem](https://pubchem.ncbi.nlm.nih.gov/)  *Quickly find chemical information from authoritative sources* 
 
 # Advisement
 

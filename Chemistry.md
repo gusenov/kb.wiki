@@ -11,6 +11,7 @@
       - ‘I can write my manuscript in Japanese and GPT can translate to English very efficiently, as if I was a native speaker,’
       - ‘something like, “how can I improve this paragraph to sound like a native English speaker? Please explain all the edits.” Things like that really help you learn.’
 - Фокcфорд.Учебник / [Химия](https://foxford.ru/wiki/himiya)
+- [PubChem](https://pubchem.ncbi.nlm.nih.gov/)  *Quickly find chemical information from authoritative sources* 
 
 # Wikipedia
 
