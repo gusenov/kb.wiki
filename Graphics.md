@@ -230,6 +230,13 @@
    - [YouTube / Lecture videos for the introductory Computer Graphics class at Carnegie Mellon University.](https://www.youtube.com/playlist?list=PL9_jI1bdZmz2emSh0UQ5iOdT2xRHFHL7E)
 - [Notes on the introduction to Visual Computing in the Master of Science in Informatics (Mosig) at Grenoble university](https://morpheo.inrialpes.fr/people/Boyer/Teaching/Mosig/)
 - [CG Master Academy - Online Courses in Art, Games & VFX](https://www.cgmasteracademy.com/)
+- [CSE557: Computer Graphics](https://courses.cs.washington.edu/courses/cse557/)
+   - [Winter Quarter 1997](https://courses.cs.washington.edu/courses/cse557/97wi/)
+      - [Student notes](https://courses.cs.washington.edu/courses/cse557/97wi/notes/)
+         - [Geometric Transformations](https://courses.cs.washington.edu/courses/cse557/97wi/notes/xforms/)
+            - The Fundamental Problem of Computer Graphics
+               - Given: A mathematical description of a 2D or 3D scene and a viewing position.
+               - Find: A value for each pixel in the frame buffer such that the image on the screen is a reasonably accurate picture of what an imaginary viewer at that position would see.
 
 # Conferences
 
