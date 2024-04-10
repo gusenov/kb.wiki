@@ -6,6 +6,11 @@
 - [Stack Overflow Insights](https://insights.stackoverflow.com/survey)
 - [TechCrunch – Startup and Technology News](https://techcrunch.com/)
 - [Яндекс Практикум](https://practicum.yandex.ru/) / [Блог](https://practicum.yandex.ru/blog) / [Тренды](https://practicum.yandex.ru/blog/trends/)
+- LinkedIn / Udacity / [Which emerging tech excites you the most?](https://www.linkedin.com/posts/udacity_tech-technology-technologycareers-ugcPost-7161100236214439936-UsIU/)
+   - AI & ML advancements
+   - Quantum Computing
+   - VR & AR
+   - Biotech/Genetic Engineering
 
 # Wikipedia
 
