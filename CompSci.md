@@ -12,6 +12,7 @@
 - YouTube
    - [CS50](https://www.youtube.com/cs50)  *Harvard University's introduction to the intellectual enterprises of computer science and the art of programming.*
 - Фокcфорд.Учебник / [Информатика](https://foxford.ru/wiki/informatika)
+- [ossu/computer-science](https://github.com/ossu/computer-science)  *Path to a free self-taught education in Computer Science!*
 
 # Blogs
 
