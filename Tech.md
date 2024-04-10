@@ -255,6 +255,17 @@
       - [US](https://www2.deloitte.com/us/en/insights/focus/tech-trends.html)
          - [Deloitte’s 13th annual Tech Trends report](https://www2.deloitte.com/content/dam/insights/articles/US164706_Tech-trends-2022/DI_Tech-trends-2022.pdf)
 
+# InfoQ.com
+
+- [Trends Report](https://www.infoq.com/infoq-trends-report/)
+   - Software Architecture and Design Trends Report
+      - [April 2024](https://www.infoq.com/articles/architecture-trends-2024/)
+      - [April 2023](https://www.infoq.com/articles/architecture-trends-2023/)
+      - [April 2022](https://www.infoq.com/articles/architecture-trends-2022/)
+      - [April 2021](https://www.infoq.com/articles/architecture-trends-2021/)
+      - [April 2020](https://www.infoq.com/articles/architecture-trends-2020/)
+      - [January 2019](https://www.infoq.com/articles/architecture-trends-2019/)
+
 # Tech Stacks
 
 - Wikipedia
