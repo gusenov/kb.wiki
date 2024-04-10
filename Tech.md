@@ -203,6 +203,26 @@
          - In the world of a complete metaverse all processes from development to design and testing can be executed in a virtual environment
          - IoT
 
+# nature.com
+
+- Technologies to watch
+   - [Technology to watch in 2018](https://www.nature.com/articles/d41586-018-01021-5)
+      - [PDF](https://media.nature.com/original/magazine-assets/d41586-018-01021-5/d41586-018-01021-5.pdf)
+   - [Technologies to watch in 2019](https://www.nature.com/articles/d41586-019-00218-6)
+      - [PDF](https://media.nature.com/original/magazine-assets/d41586-019-00218-6/d41586-019-00218-6.pdf)
+   - [Technologies to watch in 2020](https://www.nature.com/articles/d41586-020-00114-4)
+      - [PDF](https://media.nature.com/original/magazine-assets/d41586-020-00114-4/d41586-020-00114-4.pdf)
+- Seven technologies to watch
+   - [Seven technologies to watch in 2021](https://www.nature.com/articles/d41586-021-00191-z)
+      - [PDF](https://media.nature.com/original/magazine-assets/d41586-021-00191-z/d41586-021-00191-z.pdf)
+   - [Seven technologies to watch in 2022](https://www.nature.com/articles/d41586-022-00163-x)
+      - [PDF](https://media.nature.com/original/magazine-assets/d41586-022-00163-x/d41586-022-00163-x.pdf)
+   - [Seven technologies to watch in 2023](https://www.nature.com/articles/d41586-023-00178-y)
+      - [PDF](https://media.nature.com/original/magazine-assets/d41586-023-00178-y/d41586-023-00178-y.pdf)
+   - [Seven technologies to watch in 2024](https://www.nature.com/articles/d41586-024-00173-x)
+      - [PDF](https://media.nature.com/original/magazine-assets/d41586-024-00173-x/d41586-024-00173-x.pdf)
+   - [Seven science technologies to watch in 2024 according to Nature](https://partnerships.nature.com/blog/seven-science-technologies-to-watch-in-2024-according-to-nature/)
+
 # Gartner
 
 - Top Strategic Technology Trends
