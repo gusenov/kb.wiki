@@ -2,6 +2,7 @@
 - ИНТУИТ
    - Программы
       - [Инженерия программного обеспечения](https://intuit.ru/studies/higher_education/3406/info)
+- [Software Recommendations Stack Exchange](https://softwarerecs.stackexchange.com/)
 
 # Books
 
