@@ -50,6 +50,9 @@
 - [VK Образование](https://education.vk.company/)
    - [Бесплатное образование в сфере IT и digital для специалистов](https://education.vk.company/professionals)
 - YouTube / [Fireship](https://www.youtube.com/@Fireship) / [100 Seconds of Code](https://www.youtube.com/playlist?list=PL0vfts4VzfNiI1BsIK5u7LpPaIDKMJIDN)
+- [Университет ИТМО](https://itmo.ru/)
+   - [Электронная информационно-образовательная среда](https://de.ifmo.ru/)
+      - [Электронные учебники](https://de.ifmo.ru/bk_netra/select.php)
 
 # University
 
