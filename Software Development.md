@@ -111,4 +111,5 @@
 
 # GitHub
 
+- LinkedIn / GitHub / [As a developer, if you wanted to impress me, you should _____________.](https://www.linkedin.com/posts/github_as-a-developer-if-you-wanted-to-impress-activity-7166117376344666112-7gXQ/)
 - [charlax/professional-programming](https://github.com/charlax/professional-programming)  *A collection of learning resources for curious software engineers*
