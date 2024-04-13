@@ -1,3 +1,6 @@
+- [Ösim](https://jusan.kz/business/osim)  *журнал о бизнесе в Казахстане*
+   - [Статьи о бизнесе](https://jusan.kz/business/osim/articles)  *как открыть и вести бизнес, искать финансирование и решать возникающие проблемы*
+
 # Wikipedia
 
 - [Business architecture](https://en.wikipedia.org/wiki/Business_architecture)  *"represents holistic, multidimensional business views of: capabilities, end‐to‐end value delivery, information, and organizational structure; and the relationships among these business views and strategies, products, policies, initiatives, and stakeholders."*
