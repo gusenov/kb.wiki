@@ -6,6 +6,8 @@
 - [OpenReview.net](https://openreview.net/)  *aims to promote openness in scientific communication, particularly the peer review process*
 - [CORE.ac.uk](https://core.ac.uk/)  *Aggregating the world’s open access research papers*
 - [Как и где срочно опубликовать научную статью](https://journal.tinkoff.ru/scientific-article/)
+- [Телеканал «Наука»](https://naukatv.ru/)
+   - [Наука против природы](https://naukatv.ru/tags/nauka_protiv_prirody)
 
 # Patents
 
