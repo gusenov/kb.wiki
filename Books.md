@@ -6,7 +6,11 @@
       - [Дигитека](https://vsenauka.ru/proekty/digiteka/chto-takoe-digiteka.html)  *цифровая коллекция научно-популярных книг [по самым важным темам](https://vsenauka.ru/proekty/minimaks/o-minimax.html).*
    - Книги
       - [Бесплатно научно-популярные книги](https://vsenauka.ru/knigi/besplatnyie-knigi.html)
+
+# Литература
+
 - Фокcфорд.Учебник / [Литература](https://foxford.ru/wiki/literatura)
+- [«Обязательный минимум» классической литературы по версии Габриэля Гарсии Маркеса](https://www.bbc.com/russian/articles/c51ne105dr4o)
 
 # Сервисы для чтения книг
 
