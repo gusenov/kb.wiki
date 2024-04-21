@@ -4,6 +4,10 @@
 
 # Books
 
+- [“Data Science Handbook”](https://stanforddatascience.github.io/best-practices/index.html) by *Stanford*
+   - *Topics range from how to design a study and create an analytic plan to how to do data visualization, summarization, and analysis.*
+- [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/)
+- [Think Stats](https://greenteapress.com/thinkstats2/thinkstats2.pdf)
 - **[Data Science Solutions with Python. Fast and Scalable Models Using Keras, PySpark MLlib, H2O, XGBoost, and Scikit-Learn](https://link.springer.com/book/10.1007/978-1-4842-7762-1?noAccess=true)** by *Tshepo Chris Nokeri* - 119 pages
 - **Data Science at the Command Line: Obtain, Scrub, Explore, and Model Data with Unix Power Tools** by *Jeroen Janssens*
 - *Mahmoud Parsian*
@@ -29,6 +33,8 @@
 
 # Courses
 
+- [Stanford Online’s playlist for Statistics and Data Science](https://www.youtube.com/watch?v=SpZalI7nT0Q&list=PLoROMvodv4rO5jY6RA1eFVcLVY2kJU_EL)
+   - [How to be a Statistical Detective](https://youtu.be/JG_gCIGFaQI?si=5MwsiahLyp3Sda-j)
 - Открытое образование
    - [Статистическое мышление](https://openedu.ru/course/mipt/STAT_THINK/)
    - [Анализ данных на практике](https://openedu.ru/course/mipt/DATA_AN/)
