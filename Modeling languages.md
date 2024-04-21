@@ -88,6 +88,8 @@
 - [Category:Cognitive modeling](https://en.wikipedia.org/wiki/Category:Cognitive_modeling)
 - [Template:Computer modeling](https://en.wikipedia.org/wiki/Template:Computer_modeling)
 - [Document modelling](https://en.wikipedia.org/wiki/Document_modelling)  *looks at the inherent structure in documents.*
+- [Anchor modeling](https://en.wikipedia.org/wiki/Anchor_modeling)  *is an agile database modeling technique suited for information that changes over time both in structure and content.*
+   - [Якорная модель](https://ru.wikipedia.org/wiki/%D0%AF%D0%BA%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C)  *технология моделирования хранилищ данных, подходящая для информации, которая со временем изменяется как по структуре, так и по содержанию.*
 
 # MBSE
 
