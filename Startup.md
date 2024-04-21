@@ -7,6 +7,7 @@
 - [Эссе Пола Грэма на русском](https://www.ivankapcov.ru/paulgraham/)
    - [Хабр / Все эссе Пола Грэма на русском](https://habr.com/ru/post/709412/)
 - Y Combinator
+   - Hacker News / [Show](https://news.ycombinator.com/show)  *is for something you've made that other people can play with.*
    - [Requests for Startups](https://www.ycombinator.com/rfs)
       - Wayback Machine
          - [2014-07-01 17:55:50](https://web.archive.org/web/20140701175550/http://www.ycombinator.com/rfs/)
