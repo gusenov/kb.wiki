@@ -71,6 +71,8 @@
    - [Папоротник Барнсли](https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D1%82%D0%BD%D0%B8%D0%BA_%D0%91%D0%B0%D1%80%D0%BD%D1%81%D0%BB%D0%B8)
 - [Linear map](https://en.wikipedia.org/wiki/Linear_map)  *is a mapping V → W between two vector spaces that preserves the operations of vector addition and scalar multiplication.*
 - [Quaternary numeral system](https://en.wikipedia.org/wiki/Quaternary_numeral_system)
+- [MATLAB](https://en.wikipedia.org/wiki/MATLAB)  *is a proprietary multi-paradigm programming language and numeric computing environment*
+- [GNU Octave](https://en.wikipedia.org/wiki/GNU_Octave)  *is a scientific programming language for scientific computing and numerical computation.*
 
 # Коллекции
 
