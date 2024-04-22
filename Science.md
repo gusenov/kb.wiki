@@ -56,3 +56,7 @@
 - Открытое образование
    - [Основы научного исследования](https://openedu.ru/course/mipt/SRF/)
    - [Коммерциализация результатов НИОКР](https://openedu.ru/course/mipt/COMMER_NIOKR/)
+
+# LOLZ
+
+- [All Theories Proven With One Graph](https://web.archive.org/web/20190928214938/http://jir.com/graph_contest/index.html#OneGraph)
