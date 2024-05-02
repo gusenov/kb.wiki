@@ -33,3 +33,7 @@
 # Books
 
 - [Anatomy & Physiology](https://open.oregonstate.education/aandp/) is adapted from [Anatomy and Physiology](https://openstax.org/details/books/anatomy-and-physiology-2e) by [OpenStax](https://openstax.org/)
+- [Medicine LibreTexts](https://med.libretexts.org/)
+   - [Bookshelves](https://med.libretexts.org/Bookshelves)
+      - [Anatomy and Physiology](https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology)
+         - [Anatomy and Physiology (Boundless)](https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_(Boundless))
