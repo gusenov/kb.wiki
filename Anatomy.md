@@ -25,6 +25,7 @@
 - [List of human anatomical features](https://en.wikipedia.org/wiki/List_of_human_anatomical_features)
 - [Category:Lists of human anatomical features](https://en.wikipedia.org/wiki/Category:Lists_of_human_anatomical_features)
 - [List of human anatomical regions](https://en.wikipedia.org/wiki/List_of_human_anatomical_regions)
+- [Template:Human regional anatomy](https://en.wikipedia.org/wiki/Template:Human_regional_anatomy)
 - [List of veins of the human body](https://en.wikipedia.org/wiki/List_of_veins_of_the_human_body)
 - [Template:Human surface anatomy and regions](https://en.wikipedia.org/wiki/Template:Human_surface_anatomy_and_regions)
 - [Эндокринные железы](https://ru.wikipedia.org/wiki/%D0%AD%D0%BD%D0%B4%D0%BE%D0%BA%D1%80%D0%B8%D0%BD%D0%BD%D1%8B%D0%B5_%D0%B6%D0%B5%D0%BB%D0%B5%D0%B7%D1%8B)  *синтезирующие гормоны, которые выделяются в кровеносные (венозные) или лимфатические капилляры*
