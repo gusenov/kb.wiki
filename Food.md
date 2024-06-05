@@ -6,3 +6,8 @@
 - [Category:Vegetarianism](https://en.wikipedia.org/wiki/Category:Vegetarianism)
 - [abillion](https://en.wikipedia.org/wiki/Abillion)  *is a mobile application helping users to find vegan and sustainable products.*
 
+# Подсчёт калорий
+
+- [FatSecret](https://www.fatsecret.ru/)  *приложения для подсчёта калорий*
+- [Таблица калорийности](https://www.tablicakalorijnosti.ru/)
+- [Calorie table, Food Diary, Food Database](https://fddb.info/db/en/index.html)
