@@ -39,6 +39,7 @@
 - [Атом](https://ru.wikipedia.org/wiki/%D0%90%D1%82%D0%BE%D0%BC)  *частица вещества микроскопических размеров и массы, наименьшая часть химического элемента, являющаяся носителем его химических свойств*
 - [Thermodynamic equilibrium](https://en.wikipedia.org/wiki/Thermodynamic_equilibrium)  *is an axiomatic concept of thermodynamics.*
 - [Simplified molecular-input line-entry system](https://en.wikipedia.org/wiki/Simplified_molecular-input_line-entry_system)  *is a specification in the form of a line notation for describing the structure of chemical species using short ASCII strings.*
+- [Биологически значимые элементы](https://ru.wikipedia.org/wiki/%D0%91%D0%B8%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8_%D0%B7%D0%BD%D0%B0%D1%87%D0%B8%D0%BC%D1%8B%D0%B5_%D1%8D%D0%BB%D0%B5%D0%BC%D0%B5%D0%BD%D1%82%D1%8B)
 
 # Books
 
