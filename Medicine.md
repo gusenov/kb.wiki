@@ -164,6 +164,11 @@
 - [Здоровье Mail.ru](https://health.mail.ru/) / [Лекарства](https://health.mail.ru/drug/)
 - [PubChem](https://pubchem.ncbi.nlm.nih.gov/)  *Quickly find chemical information from authoritative sources* 
 
+## KZ
+
+- [ИПС "Әділет" / Об утверждении Казахстанского национального лекарственного формуляра](https://adilet.zan.kz/rus/docs/V1700016141)
+- [Национальный центр экспертизы лекарственных средств и медицинских изделий](https://www.ndda.kz/)
+
 # Advisement
 
 - [СпросиВрача](https://sprosivracha.com/)  *консультации врачей*
