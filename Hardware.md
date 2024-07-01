@@ -80,6 +80,14 @@
 - [Microarchitecture simulation](https://en.wikipedia.org/wiki/Microarchitecture_simulation)  *is an important technique in computer architecture research and computer science education.*
    - [Examples](https://en.wikipedia.org/wiki/Microarchitecture_simulation#Examples)
 - [SYCL](https://en.wikipedia.org/wiki/SYCL)  *is a higher-level programming model to improve programming productivity on various hardware accelerators.*
+- [Ivan Mikhailov](https://qdiv.dev/)
+   - Discrete logic IC computer:
+      - [Discrete logic IC CPU](https://qdiv.dev/posts/ccpu/)
+      - [Building a new discrete logic ALU](https://qdiv.dev/posts/alu/)
+      - [Discrete logic chips VGA video card](https://qdiv.dev/posts/vga/)
+      - [Ethernet transceiver](https://qdiv.dev/posts/eth-to-spi/)
+      - [Discrete logic network card](https://qdiv.dev/posts/eth2/)
+         - [Создаём сетевую карту на дискретной логике](https://habr.com/ru/companies/beeline_tech/articles/825342/)
 
 # Hardware description language
 
