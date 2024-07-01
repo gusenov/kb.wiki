@@ -24,6 +24,24 @@
 - [RecipeBlocks](https://uxdesign.cc/a-new-recipe-format-for-cooking-53d22d8657e8)  *is a new visual recipe format that aims to make recipes easier to follow and cooking more enjoyable.*
 - [3 Recipe Writing Tips: How to Write Recipes Like A Pro](https://goodfoodstudioza.com/recipe-writing-tips)
 
+## Cookbooks
+
+- [Проект Роспотребнадзора «Здоровое питание»](https://xn----8sbehgcimb3cfabqj3b.xn--p1ai/recipes/)
+- [Комсомольская правда](https://www.kp.ru/family/eda/retsepty/)
+- [РИА Новости](https://ria.ru/category_retsepty/)
+- [РБК LIFE](https://www.rbc.ru/life/tag/recipes)
+- [Лайфхакер](https://lifehacker.ru/recipes/)
+- [Тинькофф Журнал](https://journal.tinkoff.ru/flows/recipes/)
+- [Чемпионат.com](https://www.championat.com/tags/31177-recepty/)
+- [УНИАН](https://www.unian.net/recipes)
+- [Elementaree](https://elementaree.ru/recipes/)
+- [ВкусВилл](https://vkusvill.ru/media/recipes/)
+- [Calorizator.ru](https://calorizator.ru/recipes)
+- [Магги®](https://www.maggi.ru/recipes)
+- [Samsung РОССИЯ](https://www.samsung.com/ru/cooking-appliances/recipes/)
+- [BORK.kz](https://www.bork.kz/recipes/)
+- [NUR.KZ](https://www.nur.kz/food/recipes/)
+
 # Подсчёт калорий
 
 - [FatSecret](https://www.fatsecret.ru/)  *приложения для подсчёта калорий*
