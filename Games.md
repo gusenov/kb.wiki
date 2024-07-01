@@ -65,6 +65,8 @@
 - [List of PlayStation VR games](https://en.wikipedia.org/wiki/List_of_PlayStation_VR_games)
 - [History of video games](https://en.wikipedia.org/wiki/History_of_video_games)
 - [Category:Video games with available source code](https://en.wikipedia.org/wiki/Category:Video_games_with_available_source_code)
+- [List of commercial video games with available source code](https://en.wikipedia.org/wiki/List_of_commercial_video_games_with_available_source_code)
+- [List of commercial video games with later released source code](https://en.wikipedia.org/wiki/List_of_commercial_video_games_with_later_released_source_code)
 - [Ultimate Epic Battle Simulator (UEBS)](https://en.wikipedia.org/wiki/Ultimate_Epic_Battle_Simulator)
    - [компьютерная инди-игра в жанре симулятора массовых сражений с элементами стратегии](https://ru.wikipedia.org/wiki/Ultimate_Epic_Battle_Simulator)
 - [City-building game](https://en.wikipedia.org/wiki/City-building_game)  *is a genre of simulation video game where players act as the overall planner and leader of a city or town, looking down on it from above, and being responsible for its growth and management strategy.*

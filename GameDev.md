@@ -1,3 +1,4 @@
+- [FronkonGames/Awesome-Gamedev](https://github.com/FronkonGames/Awesome-Gamedev)  *A curated collection of resources to game development.*
 - [**Software Engineering and Computer Games**](https://www.rudyrucker.com/computergames/) by *Rudy Rucker* - 648 pages
 
 # Device
@@ -95,6 +96,12 @@
    - [Learn](https://bevyengine.org/learn/)
 - [Are we game yet?](https://arewegameyet.rs/)
    - [GitHub](https://github.com/rust-gamedev/arewegameyet)
+- [Leaving Rust gamedev after 3 years](https://loglog.games/blog/leaving-rust-gamedev/)
+   - Хабр
+      - [часть 1](https://habr.com/ru/articles/811163/)
+      - [часть 2](https://habr.com/ru/articles/812661/)
+      - [часть 3](https://habr.com/ru/articles/813139/)
+      - [часть 4](https://habr.com/ru/articles/813597/)
 
 ## C++
 
@@ -610,6 +617,7 @@
 - [Makaka Games](https://makaka.org/) / [Unity Tutorials](https://makaka.org/unity-tutorials)
    - [Unity Optimization Tips: Mobile & Desktop](https://makaka.org/unity-tutorials/optimization)
    - [Best Game Assets in Store](https://makaka.org/unity-tutorials/best-unity-assets)
+- [Using finite state machines to build scalable player controllers](https://michaelbitzos.com/devblog/fsm-player-controllers) by *Michael Bitzos*
 
 ## Godot
 
@@ -624,6 +632,9 @@
 - Books
    - **[Game Development with Blender and Godot. Leverage the combined power of Blender and Godot for building a point-and-click adventure game](https://www.packtpub.com/product/game-development-with-blender-and-godot/9781801816021)** by *Kumsal Obuz* - 330 pages
    - **[Procedural Generation in Godot. Learn to Generate Enjoyable Content for Your Games](https://link.springer.com/book/10.1007/978-1-4842-8795-8)** by *Christopher Pitt* - 253 pages
+- freeCodeCamp.org / [#GODOT](https://www.freecodecamp.org/news/tag/godot/)
+   - [Learn to Create a 3D RPG Game with Godot](https://www.freecodecamp.org/news/learn-to-create-a-3d-rpg-game-with-godot/)
+      - [LinkedIn](https://www.linkedin.com/posts/free-code-camp_learn-to-create-a-3d-rpg-game-with-godot-activity-7209918837935210496-0gMc/)
 
 ## [The Mirror](https://www.themirror.space/)
 
@@ -633,6 +644,7 @@
 
 - **Coding Roblox Games Made Easy. The ultimate guide to creating games with Roblox Studio and Lua programming** by *Zander Brumbaugh*
 - **[Mastering Roblox Coding](https://www.packtpub.com/product/mastering-roblox-coding/9781801814041)** by *Mark Kiepe* - 424 pages
+- [С 11 лет разрабатывает игры. Его игры посещают миллионы пользователей по всему миру.](https://www.tiktok.com/@adilet_nogoibaev_/video/7337686047020698888)
 
 ## Amazon Lumberyard
 
@@ -733,6 +745,8 @@
 ## [Defold](https://defold.com/)  *(Cross platform game engine)*
 
 - [GitHub](https://github.com/defold)
+- [What do I think about Lua after shipping a project with 60,000 lines of code?](https://blog.luden.io/what-do-i-think-about-lua-after-shipping-a-project-with-60-000-lines-of-code-bf72a1328733) by *Oleg Chumakov*
+   - [Хабр / Что я думаю о Lua после релиза проекта на 60,000 строчек кода?](https://habr.com/ru/articles/823370/)
 
 ## Permafrost Engine *(OpenGL 3.3 Real Time Strategy game engine written in C)*
 
@@ -1008,6 +1022,7 @@
 - [How to pitch your indie game to publishers, press, youtubers, or your](https://www.tinybuild.com/how-to-pitch-your-game)
 - Трейлеры
    - [Трейлер игры Citizens: Far Lands на русском языке](https://pikabu.ru/story/ya_polyak_no_ya_zapisal_treyler_nashey_igryi_na_russkom_yazyike_9057423)
+- [Инди-разработчик случайно отправил Valve хомячьи системные требования. Для запуска Bat to the Heavens просят подключить грызунов](https://ixbt.games/news/2024/06/30/indi-razrabotcik-slucaino-otpravil-valve-xomyaci-sistemnye-trebovaniya-dlya-zapuska-bat-to-the-heave.html)
 
 # Careers
 
@@ -1059,6 +1074,12 @@
 - [SOSCSRPG – Scott's Open-Source C# Role-Playing Game](https://soscsrpg.com/)
    - [GitHub](https://github.com/SOSCSRPG/SOSCSRPG)
 - [Phoenix Code Editor / HTML-игры](https://github.com/phcode-dev/phoenix/tree/main/src/assets/sample-projects/explore)
+- Wikipedia
+   - [List of commercial video games with available source code](https://en.wikipedia.org/wiki/List_of_commercial_video_games_with_available_source_code)
+   - [List of commercial video games with later released source code](https://en.wikipedia.org/wiki/List_of_commercial_video_games_with_later_released_source_code)
+- [opengaming/osgameclones](https://github.com/opengaming/osgameclones)  *Open Source Clones of Popular Games*
+   - [osgameclones.com](https://osgameclones.com/)
+      - [Interstate '76](https://osgameclones.com/interstate-76/)
 
 # 3D
 
