@@ -8,6 +8,22 @@
 - [Category:Vegetarianism](https://en.wikipedia.org/wiki/Category:Vegetarianism)
 - [abillion](https://en.wikipedia.org/wiki/Abillion)  *is a mobile application helping users to find vegan and sustainable products.*
 
+# Recipes
+
+- [Digital Recipe Formats Part 1: The Search For A Format](https://scottmmjackson.com/digital-recipe-formats) by *Scott Jackson*
+- [Recipe cards: a brief history](https://slate.com/human-interest/2011/12/recipe-cards-a-brief-history.html)
+- [RecipeML Specification](http://www.formatdata.com/recipeml/spec/recipeml-spec.html)  *means to represent food preparation recipes*
+- [Pesto language specification](https://6xq.net/pesto/)  *Cooking recipe description language*
+- [cnstoll/Grocery-Recipe-Format](https://github.com/cnstoll/Grocery-Recipe-Format)  *Markdown Recipe Format used by Grocery*
+- [Cooklang](https://cooklang.org/)  *recipe markup language*
+- [The USENET Cookbook: an experiment in electronic publishing](http://bitsavers.trailing-edge.com/pdf/dec/tech_reports/WRL-87-7.pdf) by *Brian K. Reid*
+- [Open Recipe Format](https://open-recipe-format.readthedocs.io/en/latest/)
+- r/it / [Is there a describing language for cooking recipes or even an RFC?](https://www.reddit.com/r/it/comments/17w6vee/is_there_a_describing_language_for_cooking/)
+- [Food Recipe Alternation and Generation with Natural Language Processing Techniques](https://ieeexplore.ieee.org/document/9094119)  *choose alternative ingredients/recipes and build language models -N-gram and neural network model to generate new recipes with authentic flavor of certain cuisine style.*
+- Udemy / [How to Write a Successful Digital Recipe Cookbook](https://www.udemy.com/course/write-a-digital-cookbook/)  *Learn how to turn all your favourite recipes into a digital cookbook product that you can sell online*
+- [RecipeBlocks](https://uxdesign.cc/a-new-recipe-format-for-cooking-53d22d8657e8)  *is a new visual recipe format that aims to make recipes easier to follow and cooking more enjoyable.*
+- [3 Recipe Writing Tips: How to Write Recipes Like A Pro](https://goodfoodstudioza.com/recipe-writing-tips)
+
 # Подсчёт калорий
 
 - [FatSecret](https://www.fatsecret.ru/)  *приложения для подсчёта калорий*
