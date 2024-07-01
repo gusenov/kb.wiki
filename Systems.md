@@ -75,6 +75,8 @@
 - [System prevalence](https://en.wikipedia.org/wiki/System_prevalence)  *is a simple software architectural pattern that combines system images (snapshots) and transaction journaling to provide speed, performance scalability, transparent persistence and transparent live mirroring of computer system state.*
 - [Reliability engineering](https://en.wikipedia.org/wiki/Reliability_engineering)  *is a sub-discipline of systems engineering that emphasizes the ability of equipment to function without failure.*
    - [Теория надёжности](https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F_%D0%BD%D0%B0%D0%B4%D1%91%D0%B6%D0%BD%D0%BE%D1%81%D1%82%D0%B8)  *наука, изучающая закономерности распределения отказов технических устройств и конструкций, причины и модели их возникновения.*
+- [Homeostasis](https://en.wikipedia.org/wiki/Homeostasis)  *is the state of steady internal physical and chemical conditions maintained by living systems.*
+   - [Гомеостаз](https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D0%BC%D0%B5%D0%BE%D1%81%D1%82%D0%B0%D0%B7)  *саморегуляция, способность открытой системы сохранять постоянство своего внутреннего состояния посредством скоординированных реакций, направленных на поддержание динамического равновесия.*
 
 # Interview
 
