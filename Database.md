@@ -81,3 +81,10 @@
 - [Oracle Essentials: Oracle9i, Oracle8i and Oracle8](https://www.oreilly.com/library/view/oracle-essentials-oracle9i/0596001797/)
    - [Data Structures](https://www.oreilly.com/library/view/oracle-essentials-oracle9i/0596001797/ch04.html)
       - [Basic Data Structures](https://www.oreilly.com/library/view/oracle-essentials-oracle9i/0596001797/ch04s02.html)
+
+# SQLite
+
+- [cstack/db_tutorial](https://github.com/cstack/db_tutorial)  *Writing a sqlite clone from scratch in C*
+   - [Let’s Build a Simple Database](https://cstack.github.io/db_tutorial/)
+      - [Part 1 - Introduction and Setting up the REPL](https://cstack.github.io/db_tutorial/parts/part1.html)
+         - [Хабр / Создаем свой аналог sqlite c нуля. Часть #1](https://habr.com/ru/articles/807607/)
