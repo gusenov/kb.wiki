@@ -73,3 +73,7 @@
 
 - Wikipedia
    - [Template:Eclipse plugins](https://en.wikipedia.org/wiki/Template:Eclipse_plugins)
+
+# Zed
+
+- [Zed](https://zed.dev/)  *is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.*
