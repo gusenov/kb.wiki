@@ -5,6 +5,7 @@
 - [Google Style Guides](https://google.github.io/styleguide/)
 - [Stevey's Blog Rants](http://steve-yegge.blogspot.com/)
    - [Portrait of a N00b](http://steve-yegge.blogspot.com/2008/02/portrait-of-n00b.html)  *на тему оформления кода*
+- [Top Code Katas](https://www.youtube.com/playlist?list=PL7GpAlmbnHyBZR4GA2JfnUxBLiY1-stMf) by *Emily Bache*
 
 # Code ownership
 
