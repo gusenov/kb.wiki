@@ -97,3 +97,8 @@
          - *Между субъективным и объективным не пролегает непроходимая пропасть: они, в конце концов, лишь два аспекта одного отношения к бытию.*
          - *Магическая теория происхождения искусства выводит его из магического обряда.*
          - *искусство есть продукт человеческой свободы, средство свободного самовыражения человека*
+
+# Cinema
+
+- [Austin Film Society](https://www.austinfilm.org/)
+   - [Exclusive: Watch A Restored Cult Animated Short from Marcell Jankovics](https://www.austinfilm.org/2020/08/exclusive-watch-a-restored-cult-animated-short-from-marcell-jankovics/)
