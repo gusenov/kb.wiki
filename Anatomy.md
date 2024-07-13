@@ -6,6 +6,11 @@
    - [Institute of Human Anatomy](https://www.youtube.com/@TheAnatomyLab)
    - [Sam Webster](https://www.youtube.com/@SamWebster)  *human anatomy*
 - [TeachMeAnatomy.info](https://teachmeanatomy.info/)
+- [МедУнивер.com](https://meduniver.com/)
+   - [Анатомия человека](https://meduniver.com/Medical/Anatom/)
+      - [Анатомия нервной системы человека - неврология](https://meduniver.com/Medical/Anatom/7.html)
+         - Анатомия вегетативной нервной системы (ВНС)
+            - [Иннервация желудочно-кишечного тракта (кишечника до сигмовидной кишки). Иннервация поджелудочной железы. Иннервация печени.](https://meduniver.com/Medical/Anatom/500.html)
 
 # Apps
 
