@@ -51,3 +51,7 @@
 
 - Открытое образование
    - [Структура презентации технологических и инвестиционных проектов](https://openedu.ru/course/mipt/PROJECTS_PRESENT/)
+
+# Podcasts
+
+- [Indie Bites](https://indiebites.com/)  *Short, bite-sized conversations (15 mins) with indie hackers that have started small, profitable and bootstrapped businesses.*
