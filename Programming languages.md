@@ -9,6 +9,8 @@
       - *In practice, the most common approach is to write tests, which means that you are writing more code to test your original code. However, these tests can only detect problems in specific cases. As Edsger Dijkstra noted, “testing shows the presence, not the absence of bugs.”*
       - *A less common approach is to find a proof of correctness for your code. A software proof of correctness is a logical proof that the software is functioning according to given specifications. With valid proofs, you can cover all possible cases and be more confident that the code does exactly what it was intended to do.*
 - [Val](https://www.val-lang.dev/) is a research programming language to explore the concepts of mutable value semantics and generic programming for high-level systems programming.
+- [To Learn a New Language, Read Its Standard Library](https://patshaughnessy.net/2021/10/23/to-learn-a-new-language-read-its-standard-library) by *Pat Shaughnessy*
+   - [Hacker News](https://news.ycombinator.com/item?id=28975453)
 
 # Wikipedia
 
