@@ -78,11 +78,17 @@
 - [An infinite, procedurally generated city, assembled out of blocks using the Wave Function Collapse algorithm](https://marian42.itch.io/wfc)
 - Game Development Stack Exchange
    - [random - What is the difference between “dynamic generation” and “procedural generation”?](https://gamedev.stackexchange.com/questions/105685/what-is-the-difference-between-dynamic-generation-and-procedural-generation)
+- Ars Technica / [A dev trained robots to generate “garbage” slot machine games—and made $50K](https://arstechnica.com/gaming/2019/03/a-dev-trained-robots-to-generate-garbage-slot-machine-games-and-made-50k/)
+   - Хабр / [Как разработчики процедурно создали кучу «мусорных» мобильных игр и заработали 50 тысяч долларов](https://habr.com/ru/articles/444970/)
 
 # Generative AI
 
 - [WIRED / Generative AI Won’t Revolutionize Game Development Just Yet](https://www.wired.com/story/generative-ai-video-game-development/)
 - [Andreessen Horowitz / The Generative AI Revolution in Games](https://a16z.com/2022/11/17/the-generative-ai-revolution-in-games/)
+- DTF / [У бедной инди-корпорации не хватило денег на художников, арты божеств в Age of Mythology Retold похоже нарисованы нейросетями](https://dtf.ru/u/304430-thesimplyzero/2776482-u-bednoi-indi-korporacii-ne-hvatilo-deneg-na-hudozhnikov-arty-bozhestv-v-age-of-mythology-retold-pohozhe-narisovany-neirosetyami)
+- Хабр
+   - [Создаем изометрические уровни игры с помощью Stable Diffusion](https://habr.com/ru/articles/806573/)
+   - [Midjourney научился генерировать одинаковых персонажей](https://habr.com/ru/companies/cloud4y/news/799887/)
 
 # Languages
 
@@ -125,10 +131,24 @@
    - [Squirrel Eat Squirrel](https://inventwithpython.com/pygame/chapter8.html)
 - **[Human-Computer Interaction in Game Development with Python. Design and Develop a Game Interface Using HCI Technologies and Techniques](https://link.springer.com/book/10.1007/978-1-4842-8182-6)** by *Joseph Thachil George, Meghna Joseph George* - 323 pages
 
+## Go
+
+- [Making Games in Go for Absolute Beginners](https://threedots.tech/post/making-games-in-go/) by *Miłosz Smółka*
+
 ## JavaScript
 
 - **Making Games with JavaScript** by *Christopher Pitt*
 - [JavaScript for Games](https://jsforgames.com/)
+- freeCodeCamp.org
+   - [JavaScript GameDev with Kaboom.js](https://www.freecodecamp.org/news/javascript-gamedev-with-kaboomjs/)
+   - [Create an Animated Physics Game with JavaScript](https://www.freecodecamp.org/news/create-an-animated-physics-game-with-javascript/)
+      - [LinkedIn](https://www.linkedin.com/posts/free-code-camp_create-an-animated-physics-game-with-javascript-activity-7188930565247496192-cGSd/)
+
+## C#
+
+- [Building a self-contained game in C# under 2 kilobytes](https://migeel.sk/blog/2024/01/02/building-a-self-contained-game-in-csharp-under-2-kilobytes/) by *Michal Strehovsky*
+   - Хабр / [Собираем автономную игру на C# в 2 килобайтах](https://habr.com/ru/companies/ruvds/articles/784776/)
+- YouTube / [Building the Smallest C# Game That Doesn’t Need .NET](https://www.youtube.com/watch?v=iHIh5WoIvks)
 
 ## GDL
 
@@ -231,6 +251,7 @@
 
 # Visual
 
+- Overclockers.ru / [Эволюция графики в видеоиграх - от пикселей до реализма](https://overclockers.ru/blog/Dante/show/167453/Evoljuciya-grafiki-v-videoigrah-ot-pikselej-do-realizma)  *От примитивных пикселей до фотореалистичного будущего: как индустрия видеоигр эволюционировала, удивляя геймеров новыми технологиями. Что нас ждет дальше и как искусственный интеллект изменит мир игр.*
 - Wikipedia
    - [Delta timing](https://en.wikipedia.org/wiki/Delta_timing)  *is a concept used amongst programmers in relation to hardware and network responsiveness.*
    - [Isometric video game graphics](https://en.wikipedia.org/wiki/Isometric_video_game_graphics)  *are graphics employed in video games and pixel art that use a parallel projection, but which angle the viewpoint to reveal facets of the environment that would otherwise not be visible from a top-down perspective or side view, thereby producing a three-dimensional (3D) effect.*
@@ -239,6 +260,10 @@
    - [Tiled](https://ru.wikipedia.org/wiki/Tiled)  *кроссплатформенный открытый редактор тайловых карт для игр.*
 - DTF
    - [Эффекты для игр](https://dtf.ru/gamedev/1582863-ya-u-mamy-veefykser)  *с чего начать?*
+
+# Pixel Art
+
+- Udemy / [Make Amazing Pixel Art for Games (Techniques + Principles)](https://www.udemy.com/course/learn-to-create-pixel-art-for-your-game/?couponCode=LETSLEARNNOW)
 
 # AI
 
@@ -600,6 +625,7 @@
    - [Twitter (@ushadersbible)](https://twitter.com/ushadersbible)
 - [GitHub / Unity Technologies](https://github.com/Unity-Technologies)
    - [Unity DOTS (Data Oriented Tech Stack) Samples repository](https://github.com/Unity-Technologies/EntityComponentSystemSamples)
+- [DOTS Bootcamp](https://unity.com/campaign/data-oriented-design-bootcamp)  *maximize your game’s performance.*
 - Reports
    - [Unity Releases 2020 Gaming Benchmark Report, Revealing How the Pandemic Changed Player Behaviors](https://investors.unity.com/news/news-details/2021/Unity-Releases-2020-Gaming-Benchmark-Report-Revealing-How-the-Pandemic-Changed-Player-Behaviors/default.aspx)
    - [The 2020 Mobile Game Monetization Report](https://create.unity.com/2020-mobile-game-monetization-report)
@@ -618,6 +644,11 @@
    - [Unity Optimization Tips: Mobile & Desktop](https://makaka.org/unity-tutorials/optimization)
    - [Best Game Assets in Store](https://makaka.org/unity-tutorials/best-unity-assets)
 - [Using finite state machines to build scalable player controllers](https://michaelbitzos.com/devblog/fsm-player-controllers) by *Michael Bitzos*
+- Хабр / [Unity](https://habr.com/ru/hubs/unity/articles/)
+   - [Кликер на Unity с использованием нейросети для генерации графики](https://habr.com/ru/articles/823684/)
+- 80.lv
+   - [Unity Launches Megacity Metro, A New Multiplayer Game Sample](https://80.lv/articles/unity-launches-megacity-metro-a-new-multiplayer-game-sample/)  *Learn how to build multiplayer experiences with ECS and Unity Gaming Services by downloading the company's new game sample.*
+- [trained an AI to manipulate a ragdoll and walk. It then confronts the player through a sword fight](https://paulbellon-serre.fr/project/aitournament)
 
 ## Godot
 
@@ -635,6 +666,7 @@
 - freeCodeCamp.org / [#GODOT](https://www.freecodecamp.org/news/tag/godot/)
    - [Learn to Create a 3D RPG Game with Godot](https://www.freecodecamp.org/news/learn-to-create-a-3d-rpg-game-with-godot/)
       - [LinkedIn](https://www.linkedin.com/posts/free-code-camp_learn-to-create-a-3d-rpg-game-with-godot-activity-7209918837935210496-0gMc/)
+- Phoronix / [Proposed "LibGodot" Lets You Embed Godot Game Engine Into Other Apps](https://www.phoronix.com/news/LibGodot-Proposed-Embed-Game)
 
 ## [The Mirror](https://www.themirror.space/)
 
@@ -726,7 +758,13 @@
 
 - [Wikipedia](https://en.wikipedia.org/wiki/Pygame)
 - [GitHub](https://github.com/pygame/pygame/)
-- Real Python / [Make a 2D Side-Scroller Game With PyGame](https://realpython.com/courses/pygame-primer/)
+- Real Python
+   - [Make a 2D Side-Scroller Game With PyGame](https://realpython.com/courses/pygame-primer/)
+      - [Make a 2D Side-Scroller Game With PyGame (Overview) (Video)](https://realpython.com/lessons/pygame-primer-overview/)
+         - [LinkedIn](https://www.linkedin.com/posts/realpython-com_pygame-a-primer-on-game-programming-in-python-activity-7185441728940621824-SfJ8/)
+- freeCodeCamp.org
+   - [PyGame Tutorial – How to Build a Bouncing Ball Game](https://www.freecodecamp.org/news/pygame-tutorial-build-a-bouncing-game/)
+      - [LinkedIn](https://www.linkedin.com/posts/free-code-camp_pygame-tutorial-how-to-build-a-bouncing-activity-7190410550642704385-67aE/)
 
 ## [jMonkeyEngine](https://jmonkeyengine.org/)  *(is a game engine for developing 3D games written in Java.)*
 
@@ -917,6 +955,11 @@
    - [Шаблон диздока для инди-разработчика](https://coremission.net/gamedev/gdd-dlya-indie/)
    - [Поведение врагов в 2D играх. Конструктор разработчика](https://coremission.net/gamedev/povedenie-vragov-v-2d-igrah/)
 - YouTube / [DTF](https://www.youtube.com/@DTFru) / [Дизайн боевок](https://www.youtube.com/watch?v=MoS3ngI8_L8)
+- [Грабить корованы](https://wikireality.ru/wiki/%D0%93%D1%80%D0%B0%D0%B1%D0%B8%D1%82%D1%8C_%D0%BA%D0%BE%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D1%8B)
+   - *Здраствуйте. Я, Кирилл. Хотел бы чтобы вы сделали игру, 3Д-экшон суть такова... Пользователь может играть лесными эльфами, охраной дворца и злодеем. И если пользователь играет эльфами то эльфы в лесу, домики деревяные набигают солдаты дворца и злодеи. Можно грабить корованы... И эльфу раз лесные то сделать так что там густой лес...*
+- ixbt.games
+   - [Игроки ничего не понимают в разработке игр и оторваны от реалий в своих ожиданиях, считает дизайн-директор Starfield](https://ixbt.games/news/2023/12/14/igroki-nicego-ne-ponimayut-v-razrabotke-igr-i-otorvany-ot-realii-v-svoix-ozidaniyax-scitaet-dizain-d.html)
+      - *«Есть идеальная игра, которую вы ХОТИТЕ создать... и есть игра, которую вы МОЖЕТЕ создать. Иногда, если небеса вам благоволят, эти две игры оказываются очень близки друг к другу».*
 
 ## Platformers
 
@@ -1022,7 +1065,9 @@
 - [How to pitch your indie game to publishers, press, youtubers, or your](https://www.tinybuild.com/how-to-pitch-your-game)
 - Трейлеры
    - [Трейлер игры Citizens: Far Lands на русском языке](https://pikabu.ru/story/ya_polyak_no_ya_zapisal_treyler_nashey_igryi_na_russkom_yazyike_9057423)
-- [Инди-разработчик случайно отправил Valve хомячьи системные требования. Для запуска Bat to the Heavens просят подключить грызунов](https://ixbt.games/news/2024/06/30/indi-razrabotcik-slucaino-otpravil-valve-xomyaci-sistemnye-trebovaniya-dlya-zapuska-bat-to-the-heave.html)
+- ixbt.games
+   - [Инди-разработчик случайно отправил Valve хомячьи системные требования. Для запуска Bat to the Heavens просят подключить грызунов](https://ixbt.games/news/2024/06/30/indi-razrabotcik-slucaino-otpravil-valve-xomyaci-sistemnye-trebovaniya-dlya-zapuska-bat-to-the-heave.html)
+   - [Инди-разработчица 10 лет делала игру, которая утонула в новых релизах в Steam. Она пожаловалась на EA и продажи поползли вверх](https://ixbt.games/news/2024/03/11/indi-razrabotcica-delala-10-let-igru-utonuvsuyu-v-novyx-relizax-v-steam-ona-pozalovalas-na-ea-i-prod.html)
 
 # Careers
 
@@ -1063,6 +1108,7 @@
    - [Video game monetization](https://en.wikipedia.org/wiki/Video_game_monetization)
    - [Category:Video games by monetization approach](https://en.wikipedia.org/wiki/Category:Video_games_by_monetization_approach)
    - [Category:Virtual economies](https://en.wikipedia.org/wiki/Category:Virtual_economies)
+- [1 000 000 $ на мобильных играх: 5 способов начать зарабатывать в геймдеве](https://secrets.tinkoff.ru/blogi-kompanij/kak-zarabotat-v-gejmdeve/)  *Как предприниматель без знаний в программировании и опыта работы в игровой индустрии смог успешно развить геймдев-студию с оборотом 80 000 $ в месяц*
 
 # Open Source
 
@@ -1201,3 +1247,11 @@
 # Blockchain
 
 - **[Building Games with Ethereum Smart Contracts. Intermediate Projects for Solidity Developers](https://www.oreilly.com/library/view/building-games-with/9781484234921/)** by *Kedar Iyer, Chris Dannen* - 287 pages
+
+# Indie
+
+- DTF
+   - [Инди](https://dtf.ru/indie)  *Истории из жизни инди-разработчиков.*
+      - [Как я подписал издательский контракт с разработчиком Crypt of the Necrodancer и лишился его за две недели до релиза](https://dtf.ru/indie/2756711-kak-ya-podpisal-izdatelskii-kontrakt-s-razrabotchikom-crypt-of-the-necrodancer-i-lishilsya-ego-za-dve-nedeli-do-reliza)
+- iXBT.com / [Взлёт инди-игр или парадокс соврменной игровой индустрии](https://www.ixbt.com/live/games/vzlet-indi-igr-ili-paradoks-sovrmennoy-igrovoy-industrii.html)
+

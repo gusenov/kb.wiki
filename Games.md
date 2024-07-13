@@ -149,6 +149,8 @@
 
 ## Doom
 
+- Хабр
+   - [К 30-летнему юбилею DOOM: как два садиста, психопат и мормон создали одну из величайших игр в истории?](https://habr.com/ru/companies/ruvds/articles/780374/)
 - Wikipedia
    - [Doom (franchise)](https://en.wikipedia.org/wiki/Doom_(franchise))
 - [ZDoom](https://zdoom.org/index)
@@ -157,6 +159,9 @@
 - Project Brutality
    - [Mod DB](https://www.moddb.com/mods/project-brutality)
    - [GitHub](https://github.com/pa1nki113r/Project_Brutality)
+- YouTube / [Code a DOOM-like game engine from scratch in C [PART I]](https://www.youtube.com/watch?v=p7f9p9nDsmc)
+   - [jeuxdemains/DOOM-like-game-engine-part-I](https://github.com/jeuxdemains/DOOM-like-game-engine-part-I)  *The source code of part I of the video tutorial on coding a DOOM-like game engine from scratch.*
+   - Shazoo / [Вы можете написать свой движок в стиле DOOM с нуля на C при помощи этого руководства](https://shazoo.ru/2024/07/06/158350/vy-mozete-napisat-svoi-dvizok-v-stile-doom-s-nulia-na-c-pri-pomoshhi-etogo-rukovodstva)
 
 # Arkane Studios
 
@@ -280,3 +285,9 @@
    - [Ремейк Caesar III: математическая модель города](https://habr.com/ru/articles/235813/)
    - [Caesar III: game loop](https://habr.com/ru/articles/239013/)
    - [Caesar3 все таки open](https://habr.com/ru/articles/341974/)
+
+# Prince of Persia
+
+- [Jordan Mechner](https://www.jordanmechner.com/en/)
+- [jmechner/Prince-of-Persia-Apple-II](https://github.com/jmechner/Prince-of-Persia-Apple-II)  *A running-jumping-swordfighting game I made on the Apple II from 1985-89*
+- Видео на DTF / [Как создавалась анимация персонажей в Prince of Persia (1989)](https://dtf.ru/avi/71124-kak-sozdavalas-animaciya-personazhei-v-prince-of-persia-1989)
