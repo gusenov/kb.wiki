@@ -16,6 +16,8 @@
    - *With a better understanding of the DNA composition and functions of cells of specific types, scientists can manipulate and redesign those cells to drive a particular outcome, from biofuels to disease-resistant plants.*
 - МФТИ / [Физтех-школа биологической и медицинской физики](https://mipt.ru/dbmp/)
 - Фокcфорд.Учебник / [Биология](https://foxford.ru/wiki/biologiya)
+- Хабр
+   - [Cello — язык программирования живой клетки](https://habr.com/ru/companies/icover/articles/392725/)
 
 # Wikipedia
 
