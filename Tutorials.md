@@ -25,6 +25,7 @@
 
 # RU
 
+- [Электронные учебники](https://de.ifmo.ru/bk_netra/select.php)  *Департамент открытого образования Университета ИТМО*
 - [ЦИТ Форум](http://citforum.ru/)
 - [METANIT.COM](https://metanit.com/)
 - [Ravesli](https://ravesli.com/)
