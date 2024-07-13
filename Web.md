@@ -3,6 +3,8 @@
    - [Сайт на Jekyll](https://www.youtube.com/watch?v=MwFxU_JO-mg&list=PLiQQbsp51_qRqVEsKWXnG2WjhimnKcgOU)
 - [Frameworkless Movement](https://www.frameworklessmovement.org/)
    - [resources about the Frameworkless approach](https://github.com/frameworkless-movement/awesome-frameworkless)
+- MIT Technology Review / [Inside the US government’s brilliantly boring websites](https://www.technologyreview.com/2024/06/26/1093656/us-government-website-design-accessibility/)
+   - [LinkedIn](https://www.linkedin.com/posts/mit-technology-review_inside-the-us-governments-brilliantly-boring-activity-7215662047303208960-eDkW/)
 
 # Books
 
