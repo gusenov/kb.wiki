@@ -35,6 +35,7 @@
 - Тинькофф Журнал / [История болезни](https://journal.tinkoff.ru/flows/case-history/)
 - [Educational site of the Radiological Society of the Netherlands](https://radiologyassistant.nl/)
 - [Искусственный медицинский интеллект Киберис](https://kiberis.ru)
+- [The Vaccine Makers Project (VMP)](https://vaccinemakers.org/)  *is committed to public education about vaccine science via scientifically supported, historically accurate, and emotionally compelling content.*
 
 # Education
 
@@ -163,6 +164,8 @@
 - Комсомольская Правда / [Доктор](https://www.kp.ru/doctor/) / [Лекарственные препараты](https://www.kp.ru/doctor/preparaty/)
 - [Здоровье Mail.ru](https://health.mail.ru/) / [Лекарства](https://health.mail.ru/drug/)
 - [PubChem](https://pubchem.ncbi.nlm.nih.gov/)  *Quickly find chemical information from authoritative sources* 
+- [Drugs.com](https://www.drugs.com/)  *Prescription Drug Information*
+   - [Drug Interaction Checker](https://www.drugs.com/drug_interactions.html)
 
 ## KZ
 
@@ -222,3 +225,9 @@
 
 - [fahadshamshad/awesome-transformers-in-medical-imaging](https://github.com/fahadshamshad/awesome-transformers-in-medical-imaging)  *A collection of resources on applications of Transformers in Medical Imaging.*
 - [Finspire13/Awesome-Surgical-Video-Analysis](https://github.com/Finspire13/Awesome-Surgical-Video-Analysis)  *Papers of ComputerVision x Surgery*
+
+# Blogs
+
+- [Доктор Вялов Сергей](https://www.vyalov.com/)  *врач гастроэнтеролог, гепатолог*
+   - [Блог](https://www.vyalov.com/blog)
+- [Страничка гастроэнтеролога](https://dzen.ru/id/6382565e362fec1171d4e95d)  *Канал о здоровье, медицине, пищеварительной системе и питании понятным языком.*

@@ -40,3 +40,17 @@
 
 - [kakoni/awesome-healthcare](https://github.com/kakoni/awesome-healthcare)  *Curated list of awesome open source healthcare software, libraries, tools and resources.*
 - [prabhic/awesome-health](https://github.com/prabhic/awesome-health)  *A curated list of health resources*
+
+# Blogs
+
+- Антон Шахманов  *инструктор йоги, йогатерапевт, висцеральный массажист.*
+   - [YouTube](https://www.youtube.com/@MajjjoR42)
+      - [Shorts](https://www.youtube.com/@MajjjoR42/shorts)
+   - [Дзен](https://dzen.ru/national_health)
+
+# Books
+
+- Борис Болотов
+   - [Литрес](https://www.litres.ru/author/boris-bolotov/)
+- Константин Заболотный
+   - [Литрес](https://www.litres.ru/author/konstantin-zabolotnyy-15328866/)
