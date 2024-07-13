@@ -8,6 +8,7 @@
 - [Как и где срочно опубликовать научную статью](https://journal.tinkoff.ru/scientific-article/)
 - [Телеканал «Наука»](https://naukatv.ru/)
    - [Наука против природы](https://naukatv.ru/tags/nauka_protiv_prirody)
+- [Science Learning Hub](https://www.sciencelearn.org.nz/)  *New Zealand science education resources*
 
 # Patents
 
