@@ -1,3 +1,5 @@
+- Хабр / [Релиз открытого инструментария для изучения логики LogiCola 3.0](https://habr.com/ru/news/813507/)
+
 # Wikipedia
 
 - [Exclusive or](https://en.wikipedia.org/wiki/Exclusive_or)
