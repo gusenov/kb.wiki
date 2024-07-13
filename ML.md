@@ -117,3 +117,7 @@
 - [Tutorials on Bayesian Nonparametrics](http://www.gatsby.ucl.ac.uk/~porbanz/npb-tutorial.html) by *Peter Orbanz*
 - [Non-parametric Bayesian Models](https://mlg.eng.cam.ac.uk/zoubin/nonparam.html) by *Zoubin Ghahramani*
 - [Bayesian Nonparametrics](https://people.eecs.berkeley.edu/~jordan/bnp.html) by *Michael I. Jordan*
+
+# Neural networks
+
+- [implement Neural Networks entirely from scratch](https://www.linkedin.com/posts/raj-abhijit-dandekar-67a33118a_if-you-want-to-master-neural-networks-don-activity-7213497662262714368-imLv/)
