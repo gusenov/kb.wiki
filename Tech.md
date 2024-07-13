@@ -11,6 +11,7 @@
    - Quantum Computing
    - VR & AR
    - Biotech/Genetic Engineering
+- [GitHub Next](https://githubnext.com/)  *investigates the future of software development.*
 
 # Wikipedia
 
