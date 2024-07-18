@@ -25,3 +25,7 @@
    - *Crispr is famed for its precision and efficiency in editing DNA. It’s a dual system that uses repeat sequences of guide RNA (Crispr) to lock onto a target piece of DNA, which is then cut by a Crispr-associated (Cas) protein. It is a strategy that archaea and bacteria deploy to recognise and slice up foreign DNA from viral enemies.*
 - Mirage News / [Genesis of CRISPR's Molecular Scissors](https://www.miragenews.com/genesis-of-crisprs-molecular-scissors-1093126/)
    - *how thousands of newly discovered DNA scissors work and how they might be engineered into new genome engineering technologies.*
+
+# CRISPR
+
+- Stanford Report / [What is CRISPR? A bioengineer explains](https://news.stanford.edu/stories/2024/06/stanford-explainer-crispr-gene-editing-and-beyond)
