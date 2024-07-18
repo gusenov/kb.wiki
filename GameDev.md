@@ -960,6 +960,7 @@
 - ixbt.games
    - [Игроки ничего не понимают в разработке игр и оторваны от реалий в своих ожиданиях, считает дизайн-директор Starfield](https://ixbt.games/news/2023/12/14/igroki-nicego-ne-ponimayut-v-razrabotke-igr-i-otorvany-ot-realii-v-svoix-ozidaniyax-scitaet-dizain-d.html)
       - *«Есть идеальная игра, которую вы ХОТИТЕ создать... и есть игра, которую вы МОЖЕТЕ создать. Иногда, если небеса вам благоволят, эти две игры оказываются очень близки друг к другу».*
+- [how to never finish your indie game? try to make it perfect.](https://www.linkedin.com/posts/farrukh-sajjad_gamedev-activity-7217385898215145474-L-r9/)
 
 ## Platformers
 
