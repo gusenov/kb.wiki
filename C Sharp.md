@@ -7,3 +7,7 @@
 - [**C# 10 Quick Syntax Reference. A Pocket Guide to the Language, APIs, and Library**](https://link.springer.com/book/10.1007/978-1-4842-7981-6#about) by *Mikael Olsson* - 196 pages
 - [**C# 10 Pocket Reference. Instant Help for C# 10 Programmers**](https://www.oreilly.com/library/view/c-10-pocket/9781098122034/) by *Joseph Albahari and Ben Albahari* - 228 pages
 - [**C# 10 in a Nutshell. The Definitive Reference**](https://www.oreilly.com/library/view/c-10-in/9781098121945/) by *Joseph Albahari* - 1116 pages
+
+# from scratch
+
+- [@dotnet](https://www.youtube.com/@dotnet) / [Writing async/await from scratch in C# with Stephen Toub](https://www.youtube.com/watch?v=R-z2Hv-7nxk)
