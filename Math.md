@@ -234,6 +234,8 @@
 
 - [freeCodeCamp.org / Free College Algebra Course (with Python Code!)](https://www.freecodecamp.org/news/college-algebra-course-with-python-code/)
    - [YouTube](https://www.youtube.com/watch?v=i7vOAcUo5iA)
+- YouTube / [@TheMathSorcerer](https://www.youtube.com/@TheMathSorcerer) / [Super Hardcore Algebra](https://www.youtube.com/watch?v=psQJ6mlwTLY)
+- [The Grammar of Algebra](https://www.jstor.org/stable/3029270) by *E. Justin Hills*
 
 ## Linear algebra
 
@@ -248,6 +250,8 @@
       - [Высшая математика. Линейная алгебра и элементы топологии](https://openedu.ru/course/mipt/HIGHMATH2/)
    - freeCodeCamp.org
       - [Linear Algebra Crash Course - Mathematics for Machine Learning and Generative AI](https://www.freecodecamp.org/news/linear-algebra-crash-course-mathematics-for-machine-learning-and-generative-ai/)
+- YouTube / [@TheMathSorcerer](https://www.youtube.com/@TheMathSorcerer) / [Linear Algebra in 4 Weeks](https://www.youtube.com/watch?v=kMMjSMPjP6Q)
+- [A “Grammar Lesson” for Linear Algebra](https://math.hawaii.edu/~lee/linear/grammar.pdf) by *E. L. Lady*
 
 ### Numerical linear algebra / applied linear algebra
 
