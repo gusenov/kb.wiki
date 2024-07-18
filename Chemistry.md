@@ -12,6 +12,7 @@
       - ‘something like, “how can I improve this paragraph to sound like a native English speaker? Please explain all the edits.” Things like that really help you learn.’
 - Фокcфорд.Учебник / [Химия](https://foxford.ru/wiki/himiya)
 - [PubChem](https://pubchem.ncbi.nlm.nih.gov/)  *Quickly find chemical information from authoritative sources* 
+- Пикабу / [Альтернативы привычной нам таблицы "Менделеева"](https://pikabu.ru/story/alternativyi_privyichnoy_nam_tablitsyi_mendeleeva_11598176)
 
 # Wikipedia
 
