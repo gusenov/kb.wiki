@@ -44,6 +44,7 @@
 
 # Books
 
+- Хабр / [Летнее чтение на английском: список книг по уровням и советы методистов](https://habr.com/ru/companies/yandex_praktikum/articles/829108/)
 - https://vk.com/english_language_books
 
 # Коллекции
