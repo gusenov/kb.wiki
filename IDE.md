@@ -74,6 +74,10 @@
 - Wikipedia
    - [Template:Eclipse plugins](https://en.wikipedia.org/wiki/Template:Eclipse_plugins)
 
+# [Theia](https://theia-ide.org/)  *Cloud and Desktop IDE Platform*
+
+- InfoWorld / [Theia IDE: Eclipse's answer to Visual Studio Code](https://www.infoworld.com/article/2515117/theia-ide-eclipses-answer-to-visual-studio-code.html)
+
 # Zed
 
 - [Zed](https://zed.dev/)  *is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.*
