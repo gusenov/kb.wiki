@@ -1,6 +1,7 @@
 - [**ASIC Design and Synthesis. RTL Design Using Verilog**](https://link.springer.com/book/10.1007/978-981-33-4642-0#about) by *Vaibbhav Taraate* - 330 pages
 - YouTube
    - [Explaining Desktop PC Hardware](https://www.youtube.com/watch?v=nTtdEYRh8WI) by *[ExplainingComputers](https://www.youtube.com/@ExplainingComputers)*
+- [The-OpenROAD-Project/OpenLane](https://github.com/The-OpenROAD-Project/OpenLane)  *is an automated RTL to GDSII flow based on several components including OpenROAD, Yosys, Magic, Netgen and custom methodology scripts for design exploration and optimization.*
 
 # Semiconductors
 
@@ -31,6 +32,9 @@
    - [Jim Keller: Arm vs x86 vs RISC-V - Does it Matter?](https://www.youtube.com/watch?v=yTMRGERZrQE)
    - [Design Your Own CPU Instruction Set](https://www.youtube.com/watch?v=wjHlvQfo5uI) by *[Gary Explains](https://www.youtube.com/@GaryExplains)*
    - [Все успехи и провалы AMD. История конкуренции, развития продукции и людей.](https://www.youtube.com/watch?v=YRvGX_Wziqw)
+
+## RISC-V
+
 - [RISC-V: стандарт, изменивший мир микропроцессоров](https://www.osp.ru/os/2020/02/13055471)
 - CNews / [Создатель Linux обещает плохое: RISC-V повторит все ошибки х86 по вине инженеров и программистов](https://www.cnews.ru/news/top/2024-07-16_sozdatel_linux_risc-v_obrechena)
 
