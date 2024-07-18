@@ -12,6 +12,7 @@
 - [Error Prone](https://errorprone.info/)
    - [google/error-prone](https://github.com/google/error-prone)  *Catch common Java mistakes as compile-time errors*
    - [google/Refaster](https://github.com/google/Refaster)
+- The IntelliJ IDEA Blog / [Top Tools for Java Developers in 2024](https://blog.jetbrains.com/idea/2024/07/top-tools-for-java-developers-in-2024/)
 
 # Test-Driven Development (TDD)
 
