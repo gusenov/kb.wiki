@@ -44,6 +44,8 @@
 
 # Math
 
+- freeCodeCamp.org
+   - [Linear Algebra Crash Course - Mathematics for Machine Learning and Generative AI](https://www.freecodecamp.org/news/linear-algebra-crash-course-mathematics-for-machine-learning-and-generative-ai/)
 - **[MATH FOR DEEP LEARNING. What You Need to Know to Understand Neural Networks](https://nostarch.com/math-deep-learning)** by *Ronald T. Kneusel* - 344 p.
 - [Algebra, Topology, Differential Calculus, and Optimization Theory For Computer Science and Machine Learning](https://www.cis.upenn.edu/~jean/math-deep.pdf) by *[Jean Gallier](https://www.cis.upenn.edu/~jean/) and Jocelyn Quaintance, Department of Computer and Information Science, University of Pennsylvania*
 

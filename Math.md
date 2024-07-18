@@ -246,6 +246,8 @@
    - Открытое образование
       - [Линейная алгебра](https://openedu.ru/course/mipt/LINALG/)
       - [Высшая математика. Линейная алгебра и элементы топологии](https://openedu.ru/course/mipt/HIGHMATH2/)
+   - freeCodeCamp.org
+      - [Linear Algebra Crash Course - Mathematics for Machine Learning and Generative AI](https://www.freecodecamp.org/news/linear-algebra-crash-course-mathematics-for-machine-learning-and-generative-ai/)
 
 ### Numerical linear algebra / applied linear algebra
 
