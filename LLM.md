@@ -1,0 +1,1 @@
+- [Cake](https://github.com/evilsocket/cake)  *is a Rust framework for distributed inference of large models like LLama3 based on Candle.*
