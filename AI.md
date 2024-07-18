@@ -154,3 +154,7 @@
    - [Generative AI with Large Language Models](https://www.coursera.org/learn/generative-ai-with-llms)
 - freeCodeCamp.org
    - [Intro to Generative AI – 10 Free Courses by Google](https://www.freecodecamp.org/news/intro-to-generative-ai-10-free-courses-by-google/)
+
+# Пузырь
+
+- CNews / [Британский макроэкономист: ИИ бесполезен, это пузырь, который сильно напоминает доткомы, и последствия будут такими же](https://www.cnews.ru/news/top/2024-07-15_hajp_vokrug_ii_chrevat_krahom)
