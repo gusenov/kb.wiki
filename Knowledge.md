@@ -152,3 +152,9 @@
 
 - [Apache Jena](https://jena.apache.org/)  *A free and open source Java framework for building [Semantic Web](https://www.w3.org/standards/semanticweb/) and [Linked Data](https://www.w3.org/standards/semanticweb/data) applications.*
 - [dotNetRDF](https://dotnetrdf.org/)  *An Open Source .NET Library for RDF*
+
+# [Notion](https://www.notion.so/)  *Your connected workspace for wiki, docs & projects*
+
+- [Notion Blog](https://www.notion.so/blog)
+   - [Building and scaling Notion’s data lake](https://www.notion.so/blog/building-and-scaling-notions-data-lake)
+      - Хабр / [Как Notion проектировал свой data lake, чтобы успевать за быстрым ростом](https://habr.com/ru/companies/wunderfund/articles/828906/)
