@@ -1,0 +1,3 @@
+- [NVDA](https://github.com/readme/featured/nvda-coding-accessibility-software-blind)  *the open source project that’s empowered blind and low-vision developers.*
+- Хабр / [Как программировать без мыши, без монитора, без зрения…](https://habr.com/ru/companies/beeline_cloud/articles/821617/)
+- [Accessibility in Computing: Trends, Challenges, and Opportunities](https://www.linkedin.com/posts/association-for-computing-machinery_acm-accessibility-inclusivedesign-activity-7212166905166499840-jgLi/)
