@@ -29,3 +29,7 @@
 # CRISPR
 
 - Stanford Report / [What is CRISPR? A bioengineer explains](https://news.stanford.edu/stories/2024/06/stanford-explainer-crispr-gene-editing-and-beyond)
+
+# Транспозоны
+
+- [Word для ДНК: ученые нашли способ безопасного редактирования генома](https://www.securitylab.ru/news/550151.php)  *Ни единого разрыва - новый инструмент обещает стать точнее и безопаснее CRISPR.*
