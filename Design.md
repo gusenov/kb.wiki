@@ -1,2 +1,6 @@
 - [**Drawing from the Model: Fundamentals of Digital Drawing, 3D Modeling, and Visual Programming in Architectural Design**](https://www.wiley.com/en-us/Drawing+from+the+Model%3A+Fundamentals+of+Digital+Drawing%2C+3D+Modeling%2C+and+Visual+Programming+in+Architectural+Design-p-9781119115625) by *Frank Melendez* - 352 pages
 - [**Structure in Nature is a Strategy for Design**](https://mitpress.mit.edu/books/structure-nature-strategy-design-1) by *Peter Pearce* - 264 pages
+
+# Wikipedia
+
+- [Abstract: The Art of Design](https://en.wikipedia.org/wiki/Abstract:_The_Art_of_Design)  *is a Netflix original documentary series highlighting artists in the field of design.*
