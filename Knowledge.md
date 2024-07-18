@@ -9,6 +9,7 @@
    - [Как писать конспекты на компьютере быстрее, чем от руки, при помощи VS Code](https://habr.com/ru/post/711830/)
 - [iXBT Live / Обзор Obsidian: софт для заметок, который создаёт второй мозг](https://www.ixbt.com/live/sw/obzor-obsidian-soft-dlya-zametok-kotoryy-sozdaet-vtoroy-mozg.html)
 - [The Verge / Why note-taking apps don’t make us smarter](https://www.theverge.com/2023/8/25/23845590/note-taking-apps-ai-chat-distractions-notion-roam-mem-obsidian)
+- freeCodeCamp.org / [Full Stack Project Tutorial – Create A Notes App Using React and Node.js](https://www.freecodecamp.org/news/full-stack-project-tutorial-create-a-notes-app-using-react-and-node-js/)
 
 # Wikipedia
 

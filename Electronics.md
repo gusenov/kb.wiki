@@ -31,6 +31,10 @@
 
 - **[Raspberry Pi Pico DIY Workshop. Build exciting projects in home automation, personal health, gardening, and citizen science](https://www.packtpub.com/product/raspberry-pi-pico-diy-workshop/9781801814812)** by *Sai Yamanoor, Srihari Yamanoor* - 376 pages
 
+# Arduino
+
+- freeCodeCamp.org / [Arduino for Everybody](https://www.freecodecamp.org/news/arduino-for-everybody/)
+
 # YouTube
 
 - [4RSTSIM](https://www.youtube.com/user/4RSTSIM)
