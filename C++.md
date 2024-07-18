@@ -207,6 +207,8 @@
 - [**Optimized C++**](https://www.oreilly.com/library/view/optimized-c/9781491922057/) by *Kurt Guntheroth* - 388 pages
 - [**The Art of Writing Efficient Programs. An advanced programmer's guide to efficient hardware utilization and compiler optimizations using C++ examples**](https://www.packtpub.com/product/the-art-of-writing-efficient-programs/9781800208117) by *Fedor G. Pikus* - 464 pages
 - [**C++ High Performance. Master the art of optimizing the functioning of your C++ code**](https://www.packtpub.com/product/c-high-performance-second-edition/9781839216541) by *Björn Andrist, Viktor Sehr* - 540 pages
+- Hackaday / [C++ Design Patterns For Low-Latency Applications](https://hackaday.com/2024/07/13/c-design-patterns-for-low-latency-applications/)
+- [C++ для высокочастотного трейдинга: простые шаги к оптимизации кода](https://www.securitylab.ru/news/550112.php)
 
 # Embedded
 
@@ -602,6 +604,10 @@
 # Twitter
 
 - [@mattgodbolt](https://twitter.com/mattgodbolt)
+
+# Mathematics
+
+- YouTube / CppCon 2023 / [std::linalg: Linear Algebra Coming to Standard C++](https://www.youtube.com/watch?v=-UXHMlAMXNk) by *Mark Hoemmen*
 
 # LOLZ
 
