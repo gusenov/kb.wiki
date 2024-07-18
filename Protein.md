@@ -89,6 +89,8 @@
 
 # AlphaFold
 
+- [The Keyword](https://blog.google/)  *Google Product and Technology News and Stories*
+   - [How we built AlphaFold 3 to predict the structure and interaction of all of life’s molecules](https://blog.google/technology/ai/how-we-built-alphafold-3/)
 - WIRED
    - [DeepMind wants to use its AI to cure neglected diseases](https://www.wired.co.uk/article/deepmind-alphafold-protein-diseases)
 - Forbes
