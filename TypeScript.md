@@ -1,4 +1,5 @@
 - freeCodeCamp.org / [Learn TypeScript – The Ultimate Beginners Guide](https://www.freecodecamp.org/news/learn-typescript-beginners-guide/)
+- [Is TypeScript Just A Linter?](https://www.totaltypescript.com/is-typescript-just-a-linter) by *Matt Pocock*
 
 # Books
 
