@@ -12,6 +12,9 @@
 - [To Learn a New Language, Read Its Standard Library](https://patshaughnessy.net/2021/10/23/to-learn-a-new-language-read-its-standard-library) by *Pat Shaughnessy*
    - [Hacker News](https://news.ycombinator.com/item?id=28975453)
 - [Designing Libraries Like Languages](https://pavpanchekha.com/blog/library-design.html) by *Pavel Panchekha*
+- [The Hare programming language](https://harelang.org/)  *is a systems programming language designed to be simple, stable, and robust. Hare uses a static type system, manual memory management, and a minimal runtime.*
+- [White House Recommends Memory-Safe Programming Languages and Security-by-Design](https://www.techrepublic.com/article/white-house-report-memory-safe-programming-languages/)
+   - *Python, Java, C#, Go, Delphi/Object Pascal, Swift, Ruby, Rust and Ada are some memory-safe programming languages*
 
 # Wikipedia
 
