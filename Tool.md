@@ -1,1 +1,2 @@
 - [Uses This](https://usesthis.com/)  *is a collection of nerdy interviews asking people from all walks of life what they use to get the job done.*
+- LinkedIn / TED Conferences / [What’s one tool or resource you couldn’t do your job without?](https://www.linkedin.com/posts/ted-conferences_whats-one-tool-or-resource-you-couldnt-activity-7219392943827152896-I8h2/)
