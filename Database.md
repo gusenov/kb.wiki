@@ -89,6 +89,10 @@
       - [Part 1 - Introduction and Setting up the REPL](https://cstack.github.io/db_tutorial/parts/part1.html)
          - [Хабр / Создаем свой аналог sqlite c нуля. Часть #1](https://habr.com/ru/articles/807607/)
 
+# ODBMS
+
+- Издательство «Открытые системы» / [Объектно-ориентированные базы данных: достижения и проблемы](https://www.osp.ru/os/2004/03/184042)
+
 ## Object Algebras
 
 - [Object Algebras: What is Wrong?](https://www.researchgate.net/publication/2255217_Object_Algebras_What_is_Wrong) by *Kazimierz Subieta, Yahiko Kambayashi, Jacek Leszczylowski, Kazumasa Yokota*
