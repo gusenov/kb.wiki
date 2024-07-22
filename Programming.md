@@ -44,6 +44,7 @@
 - [Code property graph (CPG)](https://en.wikipedia.org/wiki/Code_property_graph)  *is a computer program representation that captures syntactic structure, control flow, and data dependencies in a property graph.*
 - [Control-flow graph (CFG)](https://en.wikipedia.org/wiki/Control-flow_graph)  *is a representation, using graph notation, of all paths that might be traversed through a program during its execution.*
 - [Program dependence graph (PDG)](https://en.wikipedia.org/wiki/Program_dependence_graph)  *is a representation, using graph notation, that makes data dependencies and control dependencies explicit.*
+- [Feature-oriented programming](https://en.wikipedia.org/wiki/Feature-oriented_programming)  *is a programming paradigm for program generation in software product lines (SPLs) and for incremental development of programs.*
 
 # Books
 

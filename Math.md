@@ -73,6 +73,8 @@
 - [Quaternary numeral system](https://en.wikipedia.org/wiki/Quaternary_numeral_system)
 - [MATLAB](https://en.wikipedia.org/wiki/MATLAB)  *is a proprietary multi-paradigm programming language and numeric computing environment*
 - [GNU Octave](https://en.wikipedia.org/wiki/GNU_Octave)  *is a scientific programming language for scientific computing and numerical computation.*
+- [Structuralism (philosophy of mathematics)](https://en.wikipedia.org/wiki/Structuralism_(philosophy_of_mathematics))  *is a theory in the philosophy of mathematics that holds that mathematical theories describe structures of mathematical objects.*
+- [Mathematical object](https://en.wikipedia.org/wiki/Mathematical_object)  *is an abstract concept arising in mathematics.*
 
 # Коллекции
 
@@ -236,6 +238,8 @@
    - [YouTube](https://www.youtube.com/watch?v=i7vOAcUo5iA)
 - YouTube / [@TheMathSorcerer](https://www.youtube.com/@TheMathSorcerer) / [Super Hardcore Algebra](https://www.youtube.com/watch?v=psQJ6mlwTLY)
 - [The Grammar of Algebra](https://www.jstor.org/stable/3029270) by *E. Justin Hills*
+- Wikipedia
+   - [Algebraic structure](https://en.wikipedia.org/wiki/Algebraic_structure)
 
 ## Linear algebra
 

@@ -25,6 +25,8 @@
 - [Mixin](https://en.wikipedia.org/wiki/Mixin)  *is a class that contains methods for use by other classes without having to be the parent class of those other classes.*
 - [Fragile base class](https://en.wikipedia.org/wiki/Fragile_base_class)  *is a fundamental architectural problem of object-oriented programming systems where base classes (superclasses) are considered "fragile" because seemingly safe modifications to a base class, when inherited by the derived classes, may cause the derived classes to malfunction.*
 - [Immutable object](https://en.wikipedia.org/wiki/Immutable_object)
+- [Expression problem](https://en.wikipedia.org/wiki/Expression_problem)  *is a challenging problem in programming languages that concerns the extensibility and modularity of statically typed data abstractions.*
+- [Monkey patch](https://en.wikipedia.org/wiki/Monkey_patch)  *is a technique used to dynamically update the behavior of a piece of code at run-time.*
 
 # Коллекции
 
