@@ -21,6 +21,7 @@
    - [Wikipedia](https://en.wikipedia.org/wiki/World_of_Guns:_Gun_Disassembly)
 - [Boss Fight Books * Great Books on Classic Video Games * Zelda WoW FF6](https://bossfightbooks.com/)
 - [Каталог старых игр на Old-Games.RU](https://www.old-games.ru/catalog/)
+- StopGame / [Как PS3 вернула мне любовь к играм](https://stopgame.ru/blogs/topic/115989/kak_ps3_vernula_mne_lyubov_k_igram)
 
 # Genres
 
