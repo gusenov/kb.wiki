@@ -2,6 +2,7 @@
    - [clickable specification](https://cpg.joern.io/)
    - [joernio/joern](https://github.com/joernio/joern)  *Open-source code analysis platform for C/C++/Java/Binary/Javascript/Python/Kotlin based on code property graphs.*
 - [Kali Linux Tools](https://www.kali.org/tools/)
+- [Uses This / Andrew Huang](https://usesthis.com/interviews/andrew.huang/)
 
 # Courses
 
