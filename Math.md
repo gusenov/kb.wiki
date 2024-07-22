@@ -437,3 +437,8 @@
       - [Men of Modern Mathematics](https://www.eamesoffice.com/the-work/men-of-modern-mathematics/)  *The Eames Office produced the 12-foot timeline for IBM, who, for decades, distributed the teaching tool to schools across the nation.*
       - [Vintage Men of Modern Mathematics](https://www.eamesoffice.com/product/vintage-men-of-modern-mathematics/)  *A 1960s timeline of the math that shapes our world.*
    - [Charles Eames Graphic Time Line on the History of Mathematicians -- Prepared For IBM](https://www.raremaps.com/gallery/detail/63350) (Barry Lawrence Ruderman Antique Maps Inc.)
+
+# Blogs
+
+- [The n-Category Café](https://golem.ph.utexas.edu/category/)
+   - [Structure-Like Stuff](https://golem.ph.utexas.edu/category/2010/10/structurelike_stuff.html)
