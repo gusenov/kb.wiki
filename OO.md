@@ -1,5 +1,6 @@
 - [Oo Is Anthropomorphic](https://wiki.c2.com/?OoIsAnthropomorphic)
 - [Pitfalls of Object Oriented Programming](https://drive.google.com/file/d/1SbmKU0Ev9UjyIpNMOQu7aEMhZBifZkw6/view?pli=1)
+- r/math / [OOP and Algebra](https://www.reddit.com/r/math/comments/j7e5ml/oop_and_algebra/)
 
 # Wikipedia
 
@@ -28,3 +29,29 @@
 # Коллекции
 
 - https://vk.com/object_oriented_programming
+
+# Object Algebras
+
+- [The Expression Problem](https://homepages.inf.ed.ac.uk/wadler/papers/expression/expression.txt) by [Philip Wadler](https://homepages.inf.ed.ac.uk/wadler/)
+- [Extensibility for the Masses: Practical Extensibility with Object Algebras](https://www.cs.utexas.edu/~wcook/Drafts/2012/ecoop2012.pdf) by ***Bruno C. d. S. Oliveira** and William R. Cook*
+   - [Hacker News](https://news.ycombinator.com/item?id=24344341)
+   - [ECOOP 2012 best paper award](http://lambda-the-ultimate.org/node/4572)
+      - *The basic idea is that you create a family of objects via an Abstract Factory. You can add new objects to the family by extending the factory as per usual, but the twist is you can also add new operations by overriding the factory methods to do other things, like evaluation or pretty printing.*
+      - [sample implementations](https://web.archive.org/web/20210928204728/https://i.cs.hku.hk/~bruno/oa/)
+- Compositional Programming by *Weixin Zhang, Yaozhu Sun, and **Bruno C. d. S. Oliveira**.*
+   - [paper](https://yzsun.me/files/CP-paper.pdf)
+   - [slides](https://yzsun.me/files/CP-slides.pdf)
+   - [code](https://github.com/wxzh/CP)
+- Хабр / [Expression Problem и Объектные алгебры](https://habr.com/ru/articles/828922/)
+- [Java: The Expression Problem & Object Algebras](https://majiehong.com/post/2019-04-22_java_expression_problem/)
+- [Scrap Your Boilerplate with Object Algebras](https://blog.acolyer.org/2015/11/13/scrap-your-boilerplate-with-object-algebras/) by *Adrian Colyer*
+- [Generalised factories for extensibility](https://nicolasurquiola.ar/blog/2024-01-15-generalised-factories-for-extensibility)  *An exploration of extensibility with object algebras in TypeScript and its relation to visitors and typed tagless final interpreters in Haskell.*
+- Who's afraid of Object Algebras?
+   - [national research institute for mathematics and computer science in the Netherlands](https://web.archive.org/web/20231004233725/https://www.cwi.nl/en/news/whos-afraid-of-object-algebras/)
+      - *Object algebras are a simple technique that solves a long-standing problem of extensibility in programming languages, called the expression problem.*
+      - *The [concept of Object Algebras](https://www.cs.utexas.edu/~wcook/Drafts/2012/ecoop2012.pdf) was invented by **Bruno C. d. S. Oliveira** of the University of Hong Kong and William R. Cook of the University of Texas at Austin.* 
+   - InfoQ / [Who's Afraid of Object Algebras?](https://www.infoq.com/presentations/object-algebras/) by *Tijs van der Storm*
+      - *object algebras as a solution to the expression problem – the inability to extend functional programming languages.*
+- [Feature-Oriented Programming with Object Algebras](https://www.cs.utexas.edu/~wcook/Drafts/2012/FOPwOA.pdf) by ***Bruno C. d. S. Oliveira**, Tijs van der Storm, Alex Loh & William R. Cook*
+- [Scrap your boilerplate with object algebras](https://i.cs.hku.hk/~bruno/papers/oopsla2015.pdf) by *Haoyuan Zhang, Zewei Chu, **Bruno C. d. S. Oliveira**, and Tijs van der StormAuthors Info & Claims*
+- [Streams à la carte: Extensible Pipelines with Object Algebras](https://yanniss.github.io/algebras-ecoop15.pdf) by *Aggelos Biboudis, Nick Palladinos, George Fourtounis, and Yannis Smaragdakis*

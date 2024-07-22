@@ -88,3 +88,10 @@
    - [Let’s Build a Simple Database](https://cstack.github.io/db_tutorial/)
       - [Part 1 - Introduction and Setting up the REPL](https://cstack.github.io/db_tutorial/parts/part1.html)
          - [Хабр / Создаем свой аналог sqlite c нуля. Часть #1](https://habr.com/ru/articles/807607/)
+
+## Object Algebras
+
+- [Object Algebras: What is Wrong?](https://www.researchgate.net/publication/2255217_Object_Algebras_What_is_Wrong) by *Kazimierz Subieta, Yahiko Kambayashi, Jacek Leszczylowski, Kazumasa Yokota*
+- [A Critique of Object Algebras](https://www.researchgate.net/publication/2755557_A_Critique_of_Object_Algebras) by *Kazimierz Subieta, Yahiko Kambayashi, Jacek Leszczylowski, Kazumasa Yokota*
+- [An object algebra for object-oriented database systems](https://dl.acm.org/doi/10.1145/173798.173800) by *Reda Alhajj and M. Erol Arkun*
+- [Object algebra and views for multi-objectbases](https://kops.uni-konstanz.de/entities/publication/2590b1eb-a4d0-4b10-a64b-7802676b46a6) by *Marc H. Scholl, Hans-J. Schek*

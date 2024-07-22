@@ -1,6 +1,7 @@
 - [nealford.com • Functional Thinking](https://nealford.com/functionalthinking.html)
    - [Functional thinking: Thinking functionally, Part 1](https://web.archive.org/web/20110507083848/http://www.ibm.com/developerworks/java/library/j-ft1/index.html)
       - [Хабр / Functional thinking: Thinking functionally, Часть 1](https://habr.com/ru/post/128063/)
+- [Algebras for the Masses!](https://www.habla.dev/blog/2017/02/20/algebras-for-the-masses/)
 
 # Books
 

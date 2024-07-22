@@ -99,6 +99,11 @@
 - [Category:Free compilers and interpreters](https://en.wikipedia.org/wiki/Category:Free_compilers_and_interpreters)
 - [MLIR (software)](https://en.wikipedia.org/wiki/MLIR_(software))  *is a framework for compiler development. The project belongs to the LLVM ecosystem and aims to abstract intermediate representations through the concept of dialects.*
 
+# Grammars
+
+- [From Object Algebras to Attribute Grammars](https://www.informatik.uni-marburg.de/~rendel/oa2ag/rendel14object.pdf)
+   - [Slides](https://ps.informatik.uni-tuebingen.de/2014/10/23/presentation-at-oopsla/slides.pdf)
+
 # Python
 
 - [Python Documentation](https://docs.python.org/)
@@ -111,3 +116,12 @@
 - zupzup
    - [Basic AST Traversal](https://zupzup.org/go-ast-traversal/)
    - [Basic AST Manipulation](https://www.zupzup.org/ast-manipulation-go/)
+
+# Object Algebras
+
+- [From Object Algebras to Finally Tagless Interpreters](https://web.archive.org/web/20230525084828/https://oleksandrmanzyuk.wordpress.com/2014/06/18/from-object-algebras-to-finally-tagless-interpreters-2/) by *Oleksandr Manzyuk*
+   - [slides](https://web.archive.org/web/20181207135940/http://kievfprog.net/talks/oleksandr-manzyuk.pdf)
+   - [r/ProgrammingLanguages](https://www.reddit.com/r/ProgrammingLanguages/comments/7w7ew3/from_object_algebras_to_finally_tagless/)
+- [Modular Interpreters for the Masses: Implicit Context Propagation using Object Algebras](https://pure.rug.nl/ws/portalfiles/portal/121025855/2814204.2814209.pdf) by *Inostroza, Pablo; van der Storm, Tijs*
+- [Extensible Language Implementation with Object Algebras (Short Paper)](https://homepages.cwi.nl/~storm/publications/eli-oalg-gpce14.pdf) by *Maria Gouseti, Chiel Peters, Tijs van der Storm*
+- [Evolving Languages with Object Algebras](https://inria.hal.science/hal-01110869) by *Pablo Inostroza, Tijs van Der Storm*

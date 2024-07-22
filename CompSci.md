@@ -20,6 +20,7 @@
    - [What every computer science major should know](https://matt.might.net/articles/what-cs-majors-should-know/)
       - [PDF](what-cs-majors-should-know.pdf)
 - [Adrian Colyer’s (voted one of the top 100 young innovators in the world in 2004 by MIT Technology Review) morning paper](https://blog.acolyer.org/)
+   - [Scrap Your Boilerplate with Object Algebras](https://blog.acolyer.org/2015/11/13/scrap-your-boilerplate-with-object-algebras/) by *Adrian Colyer*
 
 # Float
 

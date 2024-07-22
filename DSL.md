@@ -1,6 +1,8 @@
 - [martinfowler.com/bliki/DomainSpecificLanguage.html](https://www.martinfowler.com/bliki/DomainSpecificLanguage.html)
 - [Eclipse Modeling Project](https://www.eclipse.org/modeling/)
 - [Embedded Domain Specific Language](http://wiki.c2.com/?EmbeddedDomainSpecificLanguage) *inherits the generic language constructs of its host language - sequencing, conditionals, iteration, functions, etc. - and adds domain-specific primitives that allow programmers to work at a much higher level of abstraction.*
+- [okmij.org/ftp](https://okmij.org/ftp/)
+   - [Tagless-Final Style](https://okmij.org/ftp/tagless-final/index.html)  *is a method of embedding domain-specific languages (DSLs) in a typed functional host language such as Haskell, OCaml, Scala or Coq.*
 
 # Wikipedia
 
@@ -55,3 +57,10 @@
       - [MPS Community Meetup 2019](https://www.youtube.com/playlist?list=PLQ176FUIyIUZkYM943mWBVgAvjgFLkvAP)
       - [MPS Talk Series 2021](https://www.youtube.com/playlist?list=PLQ176FUIyIUZCpalgMpVS3Dm7xbaWCM_w)
       - [MPS Community Meetup 2023](https://www.youtube.com/playlist?list=PLQ176FUIyIUZ6e7lGYfyzYlnNkZiB2n9v)
+
+# Object Algebras
+
+- [Using Object Algebras To Design Embedded Domain Specific Languages](https://www.curry-on.org/2016/sessions/using-object-algebras-to-design-embedded-dsls.html) by *Julien Richard-Foy*
+   - *Object algebras have very interesting properties and are yet underused for defining embedded DSLs. Object algebras allow the developer to define embedded DSLs in an extensible and modular way: DSLs can be broken down into independent pieces and can have several independent interpretations. Furthermore, with object algebras it is easy to define families of DSLs, that is, DSLs that specialize other DSLs. Finally, the cost of interpretation is cheap because there is no intermediate representation. This talk shows how to design such DSLs in Scala, and exercises the aforementioned features on a practical example: a DSL describing HTTP APIs in which one can derive clients, servers and documentation.*
+   - [YouTube](https://www.youtube.com/watch?v=snbsYyBS4Bs) 
+- [Object Algebras Composition](https://mleduc.xyz/scala/object/2016/10/20/object-algebra-composition.html) by *Manuel Leduc*

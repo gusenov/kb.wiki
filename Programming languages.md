@@ -71,3 +71,9 @@
    - [reference request - Books on programming language semantics](https://cstheory.stackexchange.com/questions/3533/books-on-programming-language-semantics)
 - Stack Overflow
    - [java - How to deal with history-sensitivity?](https://stackoverflow.com/questions/47572524/how-to-deal-with-history-sensitivity)
+
+# Courses
+
+- [Programming Languages I Lecture Notes](https://ps-tuebingen-courses.github.io/pl1-lecture-notes/) by *University Tübingen*
+   - Miscellaneous
+      - [Object Algebras](https://ps-tuebingen-courses.github.io/pl1-lecture-notes/14-object-algebras/object-algebras.html)
