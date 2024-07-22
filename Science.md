@@ -9,6 +9,7 @@
 - [Телеканал «Наука»](https://naukatv.ru/)
    - [Наука против природы](https://naukatv.ru/tags/nauka_protiv_prirody)
 - [Science Learning Hub](https://www.sciencelearn.org.nz/)  *New Zealand science education resources*
+- [HAL](https://hal.science/)  *is a multidisciplinary open archive for the sharing of published and unpublished research.*
 
 # Patents
 
