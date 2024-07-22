@@ -1,3 +1,5 @@
+- [nLab](https://ncatlab.org/nlab/show/HomePage) / [philosophy](https://ncatlab.org/nlab/show/philosophy)
+
 # Courses
 
 - Открытое образование

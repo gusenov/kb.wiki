@@ -15,6 +15,9 @@
    - *explains some math equations by developing tools in Unity*
 - [Encyclopedia of Mathematics](https://encyclopediaofmath.org/wiki/Main_Page)
 - Фокcфорд.Учебник / [Математика](https://foxford.ru/wiki/matematika)
+- [nLab](https://ncatlab.org/nlab/show/HomePage) / [mathematics](https://ncatlab.org/nlab/show/mathematics)
+   - [stuff, structure, property](https://ncatlab.org/nlab/show/stuff,+structure,+property)
+   - [internalization](https://ncatlab.org/nlab/show/internalization)
 
 # for Programmers
 
@@ -240,6 +243,8 @@
 - [The Grammar of Algebra](https://www.jstor.org/stable/3029270) by *E. Justin Hills*
 - Wikipedia
    - [Algebraic structure](https://en.wikipedia.org/wiki/Algebraic_structure)
+- nLab
+   - [algebra](https://ncatlab.org/nlab/show/algebra)
 
 ## Linear algebra
 
