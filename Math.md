@@ -79,6 +79,10 @@
 - [Structuralism (philosophy of mathematics)](https://en.wikipedia.org/wiki/Structuralism_(philosophy_of_mathematics))  *is a theory in the philosophy of mathematics that holds that mathematical theories describe structures of mathematical objects.*
 - [Mathematical object](https://en.wikipedia.org/wiki/Mathematical_object)  *is an abstract concept arising in mathematics.*
 
+# Courses
+
+- [ossu/math](https://github.com/ossu/math)  *Path to a free self-taught education in Mathematics*
+
 # Коллекции
 
 - How to Become a Pure Mathematician
