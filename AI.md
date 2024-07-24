@@ -28,6 +28,8 @@
    - Wikipedia
       - [DeepMind](https://en.wikipedia.org/wiki/DeepMind)
          - [AlphaCode](https://en.wikipedia.org/wiki/DeepMind#AlphaCode) *AI-powered coding engine that creates computer programs*
+- [LAION](https://laion.ai/)  *Large-scale Artificial Intelligence Open Network*
+   - [LAION-5B](https://laion.ai/blog/laion-5b/)  *A dataset consisting of 5.85 billion multilingual CLIP-filtered image-text pairs.*
 
 # Wikipedia
 
