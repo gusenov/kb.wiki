@@ -38,3 +38,4 @@
 - Открытое образование
    - [Статистическое мышление](https://openedu.ru/course/mipt/STAT_THINK/)
    - [Анализ данных на практике](https://openedu.ru/course/mipt/DATA_AN/)
+- [ossu/data-science](https://github.com/ossu/data-science)  *Path to a free self-taught education in Data Science*
