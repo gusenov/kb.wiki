@@ -3,6 +3,7 @@
 - [Atlassian / Agile Coach](https://www.atlassian.com/ru/agile)
 - [Яндекс Практикум](https://practicum.yandex.ru/) / [Блог](https://practicum.yandex.ru/blog) / [Менеджмент](https://practicum.yandex.ru/blog/managment/)
 - [MIT Sloan Management Review](https://sloanreview.mit.edu/)  *explore how leadership and management are transforming in a disruptive world.*
+- LinkedIn / Upwork / [What’s one book or podcast that has had a significant impact on your leadership style at work?](https://www.linkedin.com/posts/upwork_whats-one-book-or-podcast-that-has-had-a-activity-7213568327061757953-eqna/)
 
 # Wikipedia
 
