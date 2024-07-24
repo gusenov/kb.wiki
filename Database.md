@@ -3,6 +3,7 @@
 - [Behind the scenes: Optimizing high-throughput applications by reducing resource leaks and tuning database connections](https://blogs.oracle.com/cloud-infrastructure/post/bts-optimizing-high-throughput-applications)
 - [Transitional Modeling Intro](https://www.anchormodeling.com/transitional/colorfulTransitional.html)
    - [Хабр / Восхитительная теория [якорных] баз данных от Ларса Рённбека](https://habr.com/ru/articles/808191/)
+- [The IntelliJ IDEA Blog / Application vs. Database: Who Actually Owns Your Data Model?](https://blog.jetbrains.com/idea/2024/06/new-livestream-java-22-and-intellij-ideanew-livestream-4/)
 
 # Books
 
