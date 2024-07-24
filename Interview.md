@@ -1,5 +1,6 @@
 - [interviewing.io](https://interviewing.io/recordings)
 - [Tproger / Материалы для подготовки к собеседованию и разборы распространенных задач](https://tproger.ru/tag/job-interview/)
+- [data engineer interview](https://www.linkedin.com/posts/eczachly_dataengineering-activity-7220217725929893889-rTGo/) by *Zach Wilson*
 
 # Books
 
