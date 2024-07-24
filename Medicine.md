@@ -36,6 +36,7 @@
 - [Educational site of the Radiological Society of the Netherlands](https://radiologyassistant.nl/)
 - [Искусственный медицинский интеллект Киберис](https://kiberis.ru)
 - [The Vaccine Makers Project (VMP)](https://vaccinemakers.org/)  *is committed to public education about vaccine science via scientifically supported, historically accurate, and emotionally compelling content.*
+- YouTube / [Профессор В.Изранов](https://www.youtube.com/@vladimirizranov)  *Лекции для начинающих врачей ультразвуковой диагностики.*
 
 # Education
 
