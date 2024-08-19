@@ -303,6 +303,7 @@
 # IDE
 
 - [MaskRay/ccls](https://github.com/MaskRay/ccls)  *C/C++/ObjC language server supporting cross references, hierarchies, completion and semantic highlighting*
+- C++ Team Blog / [GitHub Copilot Extensions for C++ developers and beyond now available in VS Code](https://devblogs.microsoft.com/cppblog/github-copilot-extensions-for-c-developers-and-beyond-now-available-in-vs-code/)
 
 # Build
 
