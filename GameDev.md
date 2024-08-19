@@ -13,6 +13,8 @@
    - Wikipedia
       - [Template:Valve](https://en.wikipedia.org/wiki/Template:Valve)
       - [Gaben](https://en.wikipedia.org/wiki/Gabe_Newell)
+- CD Projekt Red
+   - Игры на DTF / [История CD Projekt Red. Как продавцы пиратских дисков стали королями игровой индустрии?](https://dtf.ru/games/2922282-istoriya-cd-projekt-red-kak-prodavcy-piratskih-diskov-stali-korolyami-igrovoi-industrii)
 
 # Patterns
 
@@ -90,6 +92,7 @@
    - [Создаем изометрические уровни игры с помощью Stable Diffusion](https://habr.com/ru/articles/806573/)
    - [Midjourney научился генерировать одинаковых персонажей](https://habr.com/ru/companies/cloud4y/news/799887/)
    - [В социальной сети X рассказали историю создания мобильной игры, которую полностью разработали с помощью нейросетей](https://habr.com/ru/news/829624/)
+- Пикабу / [Использование нейросетей и процедурной генерации в играх. Хорошо или плохо?](https://pikabu.ru/story/ispolzovanie_neyrosetey_i_protsedurnoy_generatsii_v_igrakh_khorosho_ili_plokho_11716606)
 
 # Languages
 
@@ -144,6 +147,7 @@
    - [JavaScript GameDev with Kaboom.js](https://www.freecodecamp.org/news/javascript-gamedev-with-kaboomjs/)
    - [Create an Animated Physics Game with JavaScript](https://www.freecodecamp.org/news/create-an-animated-physics-game-with-javascript/)
       - [LinkedIn](https://www.linkedin.com/posts/free-code-camp_create-an-animated-physics-game-with-javascript-activity-7188930565247496192-cGSd/)
+- [proyecto26/awesome-jsgames](https://github.com/proyecto26/awesome-jsgames)  *A curated list of awesome JavaScript Games*
 
 ## C#
 
@@ -1070,6 +1074,8 @@
 - ixbt.games
    - [Инди-разработчик случайно отправил Valve хомячьи системные требования. Для запуска Bat to the Heavens просят подключить грызунов](https://ixbt.games/news/2024/06/30/indi-razrabotcik-slucaino-otpravil-valve-xomyaci-sistemnye-trebovaniya-dlya-zapuska-bat-to-the-heave.html)
    - [Инди-разработчица 10 лет делала игру, которая утонула в новых релизах в Steam. Она пожаловалась на EA и продажи поползли вверх](https://ixbt.games/news/2024/03/11/indi-razrabotcica-delala-10-let-igru-utonuvsuyu-v-novyx-relizax-v-steam-ona-pozalovalas-na-ea-i-prod.html)
+   - [Издатель Manor Lords объяснил, почему многие игры проваливаются и упрекнул коллег по индустрии](https://ixbt.games/news/2024/08/19/izdatel-manor-lords-obyasnil-pocemu-mnogi-igry-provalivayutsya-i-upreknul-kolleg-po-industrii.html)
+      - *ошибки, которые, как я вижу, часто совершают издатели, а именно: при продвижении игры на рынке пытаться выдать её за что-то другое, что не совсем соответствует игре…*
 
 # Careers
 
@@ -1128,6 +1134,7 @@
 - [opengaming/osgameclones](https://github.com/opengaming/osgameclones)  *Open Source Clones of Popular Games*
    - [osgameclones.com](https://osgameclones.com/)
       - [Interstate '76](https://osgameclones.com/interstate-76/)
+- [201flaviosilva-labs/Open-Source-Games](https://github.com/201flaviosilva-labs/Open-Source-Games)  *A list of popular/awesome video games. Any genre. Any platform. Any engine.*
 
 # 3D
 

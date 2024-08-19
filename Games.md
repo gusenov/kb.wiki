@@ -21,7 +21,13 @@
    - [Wikipedia](https://en.wikipedia.org/wiki/World_of_Guns:_Gun_Disassembly)
 - [Boss Fight Books * Great Books on Classic Video Games * Zelda WoW FF6](https://bossfightbooks.com/)
 - [Каталог старых игр на Old-Games.RU](https://www.old-games.ru/catalog/)
+- Офтоп на DTF / [Разочаровался в играх](https://dtf.ru/flood/2919810-razocharovalsya-v-igrah)
 - StopGame / [Как PS3 вернула мне любовь к играм](https://stopgame.ru/blogs/topic/115989/kak_ps3_vernula_mne_lyubov_k_igram)
+- 4PDA / [Игрок в World of Warcraft 15 лет хранит в инвентаре последнее письмо…](https://4pda.to/2024/08/18/431458/do_slyoz_igrok_v_world_of_warcraft_15_let_khranit_v_inventare_poslednee_pismo_pokojnogo_ottsa/)
+- YouTube / PBS Game/Show / [Can Video Games Be A Spiritual Experience?](https://www.youtube.com/watch?v=vK91LAiMOio)
+- Хабр
+   - [Игрок продолжает соревноваться…](https://habr.com/ru/articles/231859/)
+   - [«Второй игрок». Продолжение истории о «призраке»…](https://habr.com/ru/articles/393355/)
 
 # Genres
 
