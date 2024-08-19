@@ -30,6 +30,7 @@
          - [AlphaCode](https://en.wikipedia.org/wiki/DeepMind#AlphaCode) *AI-powered coding engine that creates computer programs*
 - [LAION](https://laion.ai/)  *Large-scale Artificial Intelligence Open Network*
    - [LAION-5B](https://laion.ai/blog/laion-5b/)  *A dataset consisting of 5.85 billion multilingual CLIP-filtered image-text pairs.*
+- MIT Technology Review / [A short history of AI, and what it is (and isn’t)](https://www.technologyreview.com/2024/07/16/1095001/a-short-history-of-ai-and-what-it-is-and-isnt/)
 
 # Wikipedia
 
