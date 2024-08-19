@@ -8,6 +8,7 @@
       - [Бесплатно научно-популярные книги](https://vsenauka.ru/knigi/besplatnyie-knigi.html)
 - [Harvard University](https://www.harvard.edu/) / [In Focus](https://www.harvard.edu/in-focus/) / [Book Recommendations](https://www.harvard.edu/in-focus/book-recommendations/)
    - LinkedIn / Harvard University / [Get reading this summer with classic must-reads, titles from faculty authors, and favorites from across the Harvard community](https://www.linkedin.com/posts/harvard-university_get-reading-this-summer-with-classic-must-reads-activity-7218469589498671104-Fl-Q/)
+- LinkedIn / [ACM Books](https://www.linkedin.com/company/acm-books/)
 
 # Литература
 
