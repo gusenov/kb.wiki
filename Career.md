@@ -23,3 +23,7 @@
    - there are various don’ts to keep in mind: Don’t misspell words. Don’t go over two pages. Don’t write a list of vague skills without providing proof you’ve actually accrued them.
    - “The No. 1 thing I don’t want to see on a resume is probably text bricks,” he says, which is to say “endless streams of text that have a lot of words but not a lot of content.”
    - Below each job title should be a series of one-line bullets. Instead, people will write “three to four sentences per bullet.”
+
+# Portfolio
+
+- freeCodeCamp.org / [How to Create an Interactive Terminal-Based Portfolio Website](https://www.freecodecamp.org/news/how-to-create-interactive-terminal-based-portfolio/)
