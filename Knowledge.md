@@ -4,12 +4,13 @@
    - [Glamorous Toolkit is a knowledge management system](https://gtoolkit.com/)
 - [DokuWiki](https://www.dokuwiki.org/dokuwiki)
 - Хабр
-   - Цикл статей по рассмотрению проблемы управления знаниями в Obsidian
-      - [Часть 1. Управление знаниями в Obsidian. Обработка информации. Рабочий процесс. Источники информации. Работа с заметками](https://habr.com/ru/post/710508/)
    - [Как писать конспекты на компьютере быстрее, чем от руки, при помощи VS Code](https://habr.com/ru/post/711830/)
-- [iXBT Live / Обзор Obsidian: софт для заметок, который создаёт второй мозг](https://www.ixbt.com/live/sw/obzor-obsidian-soft-dlya-zametok-kotoryy-sozdaet-vtoroy-mozg.html)
+- iXBT Live
+   - [В чем смысл ведения цеттелькастен в Obsidian, Logseq, Notion и подобных программах?](https://www.ixbt.com/live/offtopic/v-chem-smysl-vedeniya-cettelkasten-v-obsidian-logseq-notion-i-podobnyh-programmah.html)
 - [The Verge / Why note-taking apps don’t make us smarter](https://www.theverge.com/2023/8/25/23845590/note-taking-apps-ai-chat-distractions-notion-roam-mem-obsidian)
-- freeCodeCamp.org / [Full Stack Project Tutorial – Create A Notes App Using React and Node.js](https://www.freecodecamp.org/news/full-stack-project-tutorial-create-a-notes-app-using-react-and-node-js/)
+- freeCodeCamp.org
+   - [Full Stack Project Tutorial – Create A Notes App Using React and Node.js](https://www.freecodecamp.org/news/full-stack-project-tutorial-create-a-notes-app-using-react-and-node-js/)
+   - [Build a Sticky Notes App with React and Appwrite](https://www.freecodecamp.org/news/build-a-sticky-notes-app-with-react-and-appwrite/)
 
 # Wikipedia
 
@@ -107,6 +108,10 @@
 - **MediaWiki 1.1 Beginner’s Guide** by *Mizanur Rahman* and *Jeffrey T. Orloff*
 - [Working with MediaWiki](https://workingwithmediawiki.com/)
 
+# TiddlyWiki
+
+- The New Stack / [TiddlyWiki: An Open Source Alternative to Notion or Obsidian](https://thenewstack.io/tiddlywiki-an-open-source-alternative-to-notion-or-obsidian/)
+
 # [Pandoc](https://pandoc.org/)
 
 - [Introducing Markdown and Pandoc](https://www.apress.com/gp/book/9781484251485)
@@ -158,3 +163,35 @@
 - [Notion Blog](https://www.notion.so/blog)
    - [Building and scaling Notion’s data lake](https://www.notion.so/blog/building-and-scaling-notions-data-lake)
       - Хабр / [Как Notion проектировал свой data lake, чтобы успевать за быстрым ростом](https://habr.com/ru/companies/wunderfund/articles/828906/)
+- [Notion API](https://developers.notion.com/)
+- MIT Technology Review / [Meet the people using Notion to plan their whole lives](https://www.technologyreview.com/2023/04/25/1072148/meet-the-people-using-notion-to-plan-their-whole-lives/)
+- [Why I use Notion to organize my PhD research](https://www.nature.com/articles/d41586-023-03323-9)
+
+# Obsidian
+
+- WIRED / [How to Use Obsidian for Writing and Productivity](https://www.wired.com/story/how-to-use-obsidian-writing-productivity-markdown/)
+- Хабр
+   - Цикл статей по рассмотрению проблемы управления знаниями в Obsidian
+      - [Часть 1. Управление знаниями в Obsidian. Обработка информации. Рабочий процесс. Источники информации. Работа с заметками](https://habr.com/ru/post/710508/)
+   - [Ошибки ведения личной базы знаний: почему я удалил 1500 из 4500 заметок в Obsidian](https://habr.com/ru/articles/820669/)
+   - [4 тысячи заметок?! Как я веду личную базу знаний в Obsidian](https://habr.com/ru/articles/833550/)
+- iXBT Live
+   - [Обзор Obsidian: софт для заметок, который создаёт второй мозг](https://www.ixbt.com/live/sw/obzor-obsidian-soft-dlya-zametok-kotoryy-sozdaet-vtoroy-mozg.html)
+- XDA
+   - [How to use Obsidian to create a Personal Knowledge Management system](https://www.xda-developers.com/how-to-use-obsidian-to-create-a-personal-knowledge-management-system/)
+   - [Here are some Markdown tips and tricks to improve your note taking in Obsidian](https://www.xda-developers.com/here-are-some-markdown-tips-and-tricks-to-improve-your-note-taking-in-obsidian/)
+- LifeHacker.com / [The Best Obsidian Plugins to Organize Your Notes (and Your Life)](https://lifehacker.com/tech/best-obsidian-plugins)
+- [The Ultimate Beginner's Guide to Obsidian](https://www.dsebastien.net/the-ultimate-beginners-guide-to-obsidian/) by *Sebastien Dubois*
+
+# OneNote
+
+- AndroidPolice.com / [How to use Microsoft OneNote like a pro](https://www.androidpolice.com/microsoft-onenote-user-guide/)
+- HowToGeek.com / [You Only Need One App: How to Organize Everything in OneNote](https://www.howtogeek.com/you-only-need-one-app-how-to-organize-everything-in-onenote/)
+- XDA
+   - [5 reasons I keep coming back to OneNote](https://www.xda-developers.com/reasons-i-keep-coming-back-to-onenote/)
+
+# Versus
+
+- XDA
+   - [OneNote vs. Obsidian: Which note-taking app is better?](https://www.xda-developers.com/onenote-vs-obsidian-which-note-taking-app-is-better/)
+   - [OneNote vs Evernote: Which note-taking app is better?](https://www.xda-developers.com/onenote-vs-evernote-which-note-taking-app-is-better/)
