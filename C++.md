@@ -542,6 +542,23 @@
 
 - [**Software Development with C++: Maximizing Reuse with Object Technology**](https://books.google.com/books/about/Software_Development_with_C++.html?id=OuRbAwAAQBAJ) by *Kjell Nielsen* - 474 pages
 
+# ORM
+
+- LibHunt / [C++ ORM libraries](https://cpp.libhunt.com/libs/orm)
+- [fnc12/sqlite_orm](https://github.com/fnc12/sqlite_orm)  *SQLite ORM light header only library for modern C++*
+- [paulftw/hiberlite](https://github.com/paulftw/hiberlite)  *C++ ORM for SQLite*
+- [BrainlessLabs/bun](https://github.com/BrainlessLabs/bun)  *Bun is a simple to use C++ Object Database, Object Relational Mapper (ORM) and key-value library*
+- [TinyORM](https://www.tinyorm.org/)  *is a modern c++ ORM library that makes interacting with a database extremely simple.*
+- [edwig/CXHibernate](https://github.com/edwig/CXHibernate)  *C++ Hibernate ORM Framework*
+- ODB
+   - [ODB - C++ Object-Relational Mapping (ORM)](https://www.codesynthesis.com/products/odb/)
+   - [Пару слов об ODB ORM](https://a-khakimov.github.io/posts/about-odb-orm/)
+
+# SQL
+
+- [rbock/sqlpp11](https://github.com/rbock/sqlpp11)  *A type safe SQL template library for C++*
+- [SRombauts/SQLiteCpp](https://github.com/SRombauts/SQLiteCpp)  *SQLiteC++ (SQLiteCpp) is a smart and easy to use C++ SQLite3 wrapper.*
+
 # Live
 
 - GitHub

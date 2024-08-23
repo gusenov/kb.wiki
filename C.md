@@ -8,6 +8,7 @@
       - [jart/cosmopolitan: build-once run-anywhere c library](https://github.com/jart/cosmopolitan)
    - [Debugging C With Cosmopolitan Libc](https://ahgamut.github.io/2022/10/23/debugging-c-with-cosmo/)
       - [Hacker News](https://news.ycombinator.com/item?id=33312012)
+- [musl libc](https://musl.libc.org/)  *is an implementation of the C standard library built on top of the Linux system call API, including interfaces defined in the base language standard, POSIX, and widely agreed-upon extensions.*
 
 # Books
 
