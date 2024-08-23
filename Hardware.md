@@ -32,6 +32,7 @@
    - [Jim Keller: Arm vs x86 vs RISC-V - Does it Matter?](https://www.youtube.com/watch?v=yTMRGERZrQE)
    - [Design Your Own CPU Instruction Set](https://www.youtube.com/watch?v=wjHlvQfo5uI) by *[Gary Explains](https://www.youtube.com/@GaryExplains)*
    - [Все успехи и провалы AMD. История конкуренции, развития продукции и людей.](https://www.youtube.com/watch?v=YRvGX_Wziqw)
+- [uops.info](https://uops.info/index.html)  *provides more than 700,000 pages with detailed latency, throughput, and port usage data for most instructions on many recent x86 microarchitectures.*
 
 ## RISC-V
 
