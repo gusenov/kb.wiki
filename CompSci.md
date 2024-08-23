@@ -134,4 +134,7 @@
 
 # Papers
 
+- [Papers We Love](https://paperswelove.org/)
+   - [is a repository of academic computer science papers](https://github.com/papers-we-love/papers-we-love)
+   - [YouTube](https://www.youtube.com/@PapersWeLove)
 - [Exact Computation of the Number of Accepting Paths of an NTM (nondeterministic Turing machine)](https://link.springer.com/chapter/10.1007/978-3-319-74180-2_9) by *Subrahmanyam Kalyanasundaram Kenneth W. Regan*
