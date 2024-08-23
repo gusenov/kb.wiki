@@ -1,6 +1,12 @@
 - Rosetta Code / [Print debugging statement](https://rosettacode.org/wiki/Print_debugging_statement)
 - [HyperDbg Debugger](https://hyperdbg.org/)  *State-of-the-art native debugging tool*
    - [GitHub](https://github.com/HyperDbg/HyperDbg)
+- [Sun Studio 11 Product Library Documentation](https://docs.oracle.com/cd/E19422-01/)
+   - Sun Studio 11 Collection
+      - [Debugging a Program With dbx](https://docs.oracle.com/cd/E19422-01/819-3683/)  *HTML*
+         - [7. Using the Call Stack](https://docs.oracle.com/cd/E19422-01/819-3683/call_stack.html)
+            - The call stack represents all currently active routines--routines that have been called but have not yet returned to their respective caller. A stack frame is a section to the call stack allocated for use by a single function.
+            - Because the call stack grows from higher memory (larger addresses) to lower memory, **up** means going toward the caller's frame (and eventually ```main()```) and **down** means going toward the frame of the called function (and eventually the current function). The frame for the routine executing when the program stopped at a breakpoint, after a single-step, or when a fault occurs and produces a core file, is in lower memory. A caller routine, such as ```main()```, is located in higher memory.
 
 # Wikipedia
 
