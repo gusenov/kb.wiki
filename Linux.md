@@ -3,6 +3,7 @@
    - [people.kernel.org](https://people.kernel.org/read)  *is a collection of individual blogs authored by Linux kernel developers.*
 - [LKML.ORG](https://lkml.org/)  *(unofficial) Linux Kernel Mailing List archive*
 - [Ubuntu Manpage](https://manpages.ubuntu.com/manpages/)
+- [YutaroHayakawa/ipftrace2](https://github.com/YutaroHayakawa/ipftrace2)  *A packet oriented Linux kernel function call tracer*
 
 # Wikipedia
 
