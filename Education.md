@@ -8,3 +8,7 @@
    - [Непрерывное образование](https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BF%D1%80%D0%B5%D1%80%D1%8B%D0%B2%D0%BD%D0%BE%D0%B5_%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5)
 - [Continuing education](https://en.wikipedia.org/wiki/Continuing_education)
 - [Category:Learning methods](https://en.wikipedia.org/wiki/Category:Learning_methods)
+- [Template:Classroom management software](https://en.wikipedia.org/wiki/Template:Classroom_management_software)
+- [Moodle](https://en.wikipedia.org/wiki/Moodle)  *is a free and open-source learning management system*
+- [List of learning management systems](https://en.wikipedia.org/wiki/List_of_learning_management_systems)
+- [Category:Learning management systems](https://en.wikipedia.org/wiki/Category:Learning_management_systems)

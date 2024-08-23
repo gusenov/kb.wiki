@@ -56,6 +56,8 @@
 - [Category:Software comparisons](https://en.wikipedia.org/wiki/Category:Software_comparisons)
 - [List of GNU packages](https://en.wikipedia.org/wiki/List_of_GNU_packages)
 - [List of free and open-source software packages](https://en.wikipedia.org/wiki/List_of_free_and_open-source_software_packages)
+   - [Education](https://en.wikipedia.org/wiki/List_of_free_and_open-source_software_packages#Education)
+- [Template:FOSS](https://en.wikipedia.org/wiki/Template:FOSS)
 - [KDE Applications](https://en.wikipedia.org/wiki/KDE_Applications)
 - [GNOME Core Applications](https://en.wikipedia.org/wiki/GNOME_Core_Applications)
 - [Template:Apache Software Foundation](https://en.wikipedia.org/wiki/Template:Apache_Software_Foundation)
