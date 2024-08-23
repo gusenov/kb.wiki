@@ -6,6 +6,22 @@
 - [Stevey's Blog Rants](http://steve-yegge.blogspot.com/)
    - [Portrait of a N00b](http://steve-yegge.blogspot.com/2008/02/portrait-of-n00b.html)  *на тему оформления кода*
 - [Top Code Katas](https://www.youtube.com/playlist?list=PL7GpAlmbnHyBZR4GA2JfnUxBLiY1-stMf) by *Emily Bache*
+- Google / [Kythe](https://www.kythe.io/)  *A pluggable, (mostly) language-agnostic ecosystem for building tools that work with code.*
+   - [Wikipedia](https://en.wikipedia.org/wiki/Google_Kythe)
+
+# Search
+
+- Oracle / [{OpenGrok](https://oracle.github.io/opengrok/)  *is a fast and usable source code search and cross reference engine.*
+   - [Wikipedia](https://en.wikipedia.org/wiki/OpenGrok)
+- Atlassian / [Fisheye](https://www.atlassian.com/software/fisheye)  *Code search and diff tool for SVN, Git and more*
+   - [Wikipedia](https://en.wikipedia.org/wiki/FishEye_(software))
+- Google Code Search
+- [google/codesearch: Fast, indexed regexp search over large file trees](https://github.com/google/codesearch)  *is a tool for indexing and then performing regular expression searches over large bodies of source code.*
+   - [Regular Expression Matching with a Trigram Index or How Google Code Search Worked](https://swtch.com/~rsc/regexp/regexp4.html)
+   - [Wikipedia](https://en.wikipedia.org/wiki/Google_Code_Search) by *Alexander Neubeck and Ben St. John, Lisa Carey*
+   - [Code Search](https://abseil.io/resources/swe-book/html/ch17.html)
+- Etsy / [hound-search/hound: Lightning fast code searching made easy](https://github.com/hound-search/hound)  *is an extremely fast source code search engine.*
+- [Semantic Designs: Source Code Search Engine](http://www.semanticdesigns.com/Products/SearchEngine/)
 
 # Code ownership
 
@@ -44,7 +60,11 @@
 - [Ctags](https://en.wikipedia.org/wiki/Ctags)  *is a programming tool that generates an index (or tag) file of names found in source and header files of various programming languages to aid code comprehension.*
 - [cscope](https://en.wikipedia.org/wiki/Cscope)  *is a programming tool which works in console mode, text-based interface, that allows computer programmers or software developers to search source code of the programming language C, with some support for C++ and Java.*
 
-# Static code analysis
+# Code analysis
+
+- [CodeQL](https://codeql.github.com/)  *semantic code analysis engine. CodeQL lets you query code as though it were data.*
+
+## Static code analysis
 
 - [Klocwork](https://www.perforce.com/products/klocwork) *static code analysis and SAST tool for C, C++, C#, Java, JavaScript, Python, and Kotlin identifies software security, quality, and reliability issues helping to enforce compliance with standards.*
 
