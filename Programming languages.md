@@ -1,7 +1,57 @@
+- [[Go|Golang]]
+- [[C|C]]
+   - [[C++|C++]]
+      - [[Rust|Rust]] ([promising replacement for C and C++, particularly for systems-level programming, infrastructure projects, embedded software development](https://www.zdnet.com/article/programming-languages-its-time-to-stop-using-c-and-c-for-new-projects-says-microsoft-azure-cto/))
+- [[Java|Java]]
+   - Groovy
+   - [[Scala|Scala]]
+   - [[Kotlin|Kotlin]] (считается преемником Java)
+- [[C#|C Sharp]]
+- [[Python|Python]]
+- [[JavaScript|JavaScript]]
+   - [[TypeScript|TypeScript]] (способен полностью заменить JavaScript)
+- [[R|R]]
+- MATLAB
+   - [[Octave|Octave]]
+- [[Objective-C|Objective-C]]
+   - [[Swift|Swift]] (преемник Objective-C)
+- [[Ruby|Ruby]]
+- [[PHP|PHP]]
+- [[SQL|SQL]]
+   - PL/SQL
+   - Transact-SQL
+- [[Bourne shell|bash]]
+- [[PowerShell|PowerShell]]
+- [[Haskell|Haskell]]
+- [[Lisp|Lisp]]
+   - [[Clojure|Clojure]]
+   - [[Racket|Racket]]
+- [[OCaml|OCaml]]
+   - F#
+- [[Erlang|Erlang]]
+- [[Prolog|Prolog]]
+- D
+- [[Perl|Perl]]
+- [[Pascal|Pascal]]
+   - Object Pascal
+      - [[Delphi|Delphi]]
+- [[BASIC|BASIC]]
+   - Visual Basic
+      - Visual Basic .NET
+- [[Assembly language|Assembly]]
+- [[Ada|Ada]]
+- [[COBOL|COBOL]]
+- [[Zig|Zig]]
+- [[Gleam|Gleam]]
+
+# misc.
+
 - [Hyperpolyglot](https://hyperpolyglot.org/)
 - [Learn X in Y Minutes: Scenic Programming Language Tours](https://learnxinyminutes.com/)
 - [Rosetta Code](https://rosettacode.org/wiki/Rosetta_Code)
-- [Everything Isa](https://wiki.c2.com/?EverythingIsa)
+- wiki.c2.com
+   - [Everything Isa](https://wiki.c2.com/?EverythingIsa)
+   - [Large And Small Languages](https://wiki.c2.com/?LargeAndSmallLanguages)
 - [Larry Wall: 5 Programming Languages Everyone Should Know](https://www.youtube.com/watch?v=LR8fQiskYII)
 - [**Introducing Software Verification with Dafny Language. Proving Program Correctness**](https://link.springer.com/book/10.1007/978-1-4842-7978-6#about) by *Boro Sitnikovski* - 131 pages
 - **[Introduction to Dependent Types with Idris. Encoding Program Proofs in Types](https://link.springer.com/book/10.1007/978-1-4842-9259-4)** by *Boro Sitnikovski* - 157 pages
@@ -15,6 +65,11 @@
 - [The Hare programming language](https://harelang.org/)  *is a systems programming language designed to be simple, stable, and robust. Hare uses a static type system, manual memory management, and a minimal runtime.*
 - [White House Recommends Memory-Safe Programming Languages and Security-by-Design](https://www.techrepublic.com/article/white-house-report-memory-safe-programming-languages/)
    - *Python, Java, C#, Go, Delphi/Object Pascal, Swift, Ruby, Rust and Ada are some memory-safe programming languages*
+- [Programming languages ranked by expressiveness](https://redmonk.com/dberkholz/2013/03/25/programming-languages-ranked-by-expressiveness/) by *Donnie Berkholz*
+   - [Hacker News](https://news.ycombinator.com/item?id=5438755)
+   - InfoQ / [Study: Clojure, CoffeeScript and Haskell Are the Most Expressive General-purpose Languages](https://www.infoq.com/news/2013/03/Language-Expressiveness/)
+- YouTube / PapersWeLove / [On the Expressive Power of Programming Languages](https://www.youtube.com/watch?v=43XaZEn2aLc) by Shriram Krishnamurthi
+- The GitHub Blog / [How to use AI coding tools to learn a new programming language](https://github.blog/developer-skills/programming-languages-and-frameworks/how-to-use-ai-coding-tools-to-learn-a-new-programming-language/)
 
 # Wikipedia
 
@@ -77,3 +132,7 @@
 - [Programming Languages I Lecture Notes](https://ps-tuebingen-courses.github.io/pl1-lecture-notes/) by *University Tübingen*
    - Miscellaneous
       - [Object Algebras](https://ps-tuebingen-courses.github.io/pl1-lecture-notes/14-object-algebras/object-algebras.html)
+
+# GitHub
+
+- [ChessMax/awesome-programming-languages](https://github.com/ChessMax/awesome-programming-languages)  *The list of awesome programming languages that you might be interested in.*

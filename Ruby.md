@@ -1,1 +1,2 @@
 - [rantly-rb/rantly: Ruby Imperative Random Data Generator and Quickcheck](https://github.com/rantly-rb/rantly)
+- [Can Ruby Survive as the ‘Human-First’ Programming Language?](https://analyticsindiamag.com/ai-insights-analysis/can-ruby-survive-as-the-human-first-programming-language/)

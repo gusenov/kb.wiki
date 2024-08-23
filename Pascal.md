@@ -1,3 +1,11 @@
+- Hackaday / [Compiling And Running Turbo Pascal In The Browser](https://hackaday.com/2024/04/17/compiling-and-running-turbo-pascal-in-the-browser/)
+
+# History
+
+- The Register / [40 years of Turbo Pascal](https://www.theregister.com/2023/12/04/40_years_of_turbo_pascal/)
+- WSJ / [Niklaus Wirth, Who Inspired a Generation of Computer Programmers, Dies at 89](https://www.wsj.com/tech/personal-tech/niklaus-wirth-computer-programmers-dies-at-89-6817b134)
+- BBC News Русская служба / [Умер создатель языка программирования Pascal Никлаус Вирт](https://www.bbc.com/russian/articles/c13y5pvp035o)
+
 # Wikipedia
 
 - [p-code machine](https://en.wikipedia.org/wiki/P-code_machine)

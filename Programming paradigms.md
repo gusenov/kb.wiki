@@ -1,4 +1,5 @@
 - [Jakob Jenkov / Programming Paradigms](https://jenkov.com/tutorials/dev-essentials/programming-paradigms.html)
+- Fluent C++ / [Which Programming Paradigm Gives the Most Expressive Code?](https://www.fluentcpp.com/2022/01/24/programming-paradigm-gives-expressive-code/)
 
 - Императивная
     - [[Объектно-ориентированная парадигма|OO]]

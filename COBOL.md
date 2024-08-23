@@ -1,0 +1,2 @@
+- [The 65-year-old computer system at the heart of American business](https://www.marketplace.org/shows/marketplace-tech/the-65-year-old-computer-system-at-the-heart-of-american-business/)
+- The New Stack / [20 Years in the Making, GnuCOBOL Is Ready for Industry](https://thenewstack.io/20-years-in-the-making-gnucobol-is-ready-for-industry/)

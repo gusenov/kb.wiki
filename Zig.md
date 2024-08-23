@@ -1,0 +1,6 @@
+- InfoWorld / [Fast-growing Zig tops Stack Overflow survey for highest-paid programming language](https://www.infoworld.com/article/2336177/fast-growing-zig-tops-stack-overflow-survey-for-highest-paid-programming-language.html)
+- SecurityLab.ru
+   - [Сенсация этого года: Zig бьёт все рекорды по зарплате в сфере разработки](https://www.securitylab.ru/news/546236.php)
+   - [От неизвестности к богатству: почему разработчики Zig получают шестизначные зарплаты](https://www.securitylab.ru/news/549517.php)
+- Хабр
+   - [Zig — что это за язык программирования и для чего он создан?](https://habr.com/ru/companies/ru_mts/articles/826094/)

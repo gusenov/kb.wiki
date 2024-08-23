@@ -16,6 +16,8 @@
 - [Grammar: The language of languages (BNF, EBNF, ABNF and more)](https://matt.might.net/articles/grammars-bnf-ebnf/)
 - [GCC MELT](https://web.archive.org/web/20180326182201/http://gcc-melt.org/)  *is a high-level domain specific language for extending or customizing the Gnu Compiler Collection (i.e. gcc, g++, gfortran, gnat, gccgo, gobjc, ...).*
    - [bstarynk/bismon: persistent monitor (for static source code analysis, GCC based)](https://github.com/bstarynk/bismon)  *might later become a successor to GCC MELT*
+- [You should make a new programming language](https://ntietz.com/blog/you-should-make-a-new-terrible-programming-language/)
+   - Хабр / [Вам следует написать новый (ужасный) язык программирования](https://habr.com/ru/companies/ruvds/articles/835974/)
 
 # Books
 

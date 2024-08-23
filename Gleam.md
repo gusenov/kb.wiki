@@ -1,0 +1,2 @@
+- [Gleam](https://gleam.run/)  *is a friendly language for building type-safe systems that scale!*
+- The New Stack / [Introduction to Gleam, a New Functional Programming Language](https://thenewstack.io/introduction-to-gleam-a-new-functional-programming-language/)
