@@ -1,6 +1,7 @@
 - [Oo Is Anthropomorphic](https://wiki.c2.com/?OoIsAnthropomorphic)
 - [Pitfalls of Object Oriented Programming](https://drive.google.com/file/d/1SbmKU0Ev9UjyIpNMOQu7aEMhZBifZkw6/view?pli=1)
 - r/math / [OOP and Algebra](https://www.reddit.com/r/math/comments/j7e5ml/oop_and_algebra/)
+- [Object-Oriented Analysis](https://www.cs.sjsu.edu/~pearce/modules/lectures/ooa/)
 
 # Wikipedia
 
