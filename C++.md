@@ -361,6 +361,7 @@
 ## Mangling
 
 - [gchatelet/gcc_cpp_mangling_documentation](https://github.com/gchatelet/gcc_cpp_mangling_documentation)  *Reverse engineering of Linux/OSX gcc C++ name mangling*
+- Wikiversity / [Visual C++ name mangling](https://en.wikiversity.org/wiki/Visual_C%2B%2B_name_mangling)
 
 # Interpreter
 
