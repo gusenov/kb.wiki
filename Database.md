@@ -85,6 +85,7 @@
 
 # SQLite
 
+- [SQLite: Single File Database](https://www.sqlite.org/onefile.html)
 - [cstack/db_tutorial](https://github.com/cstack/db_tutorial)  *Writing a sqlite clone from scratch in C*
    - [Let’s Build a Simple Database](https://cstack.github.io/db_tutorial/)
       - [Part 1 - Introduction and Setting up the REPL](https://cstack.github.io/db_tutorial/parts/part1.html)
