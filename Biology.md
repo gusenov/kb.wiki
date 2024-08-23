@@ -4,6 +4,7 @@
 
 - [Concepts of Biology](https://opentextbc.ca/biology/) by *Charles Molnar and Jane Gair*
 - [BIO 140 - Human Biology I - Textbook](https://guides.hostos.cuny.edu/bio140)
+- [Рождение сложности](https://vsenauka.ru/knigi/vsenauchnyie-knigi/book-details.html?id=1029) (Александр Марков)
 
 # Wikipedia
 
