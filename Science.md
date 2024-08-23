@@ -11,6 +11,10 @@
 - [Science Learning Hub](https://www.sciencelearn.org.nz/)  *New Zealand science education resources*
 - [HAL](https://hal.science/)  *is a multidisciplinary open archive for the sharing of published and unpublished research.*
 
+# Books
+
+- [A New Kind of Science](https://www.wolframscience.com/nks/) by *Stephen Wolfram*
+
 # Patents
 
 - [Ask Patents](https://patents.stackexchange.com/)
