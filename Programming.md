@@ -80,6 +80,7 @@
    - [HWS Department of Mathematics and Computer Science](https://math.hws.edu/)
       - [CPSC 225: Intermediate Programming, Spring 2019](https://math.hws.edu/eck/cs225/)
          - [s10/lab3/SimpleRandomSentences.java](https://math.hws.edu/eck/cs225/s10/lab3/SimpleRandomSentences.java)
+- [CPSC 124: Introduction to Programming](https://math.hws.edu/eck/cs124/) by *David J. Eck*
 
 # Стандарты
 
