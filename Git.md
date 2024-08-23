@@ -12,6 +12,7 @@
 - [Блог HTML Academy / Как склеить коммиты и зачем это нужно](https://htmlacademy.ru/blog/boost/tools/how-to-squash-commits-and-why-it-is-needed)
 - [Monorepo Explained](https://monorepo.tools/)
 - [JetBrains](https://www.youtube.com/@JetBrainsTV) / [Git Questions](https://www.youtube.com/playlist?list=PLQ176FUIyIUYAqyemhES9dczHQetbQbyH)
+- [Angular’s Commit Message Guidelines.](https://github.com/angular/angular.js/blob/master/DEVELOPERS.md#commits)  *Even if you don’t use Angular, this is a helpful read.*
 
 # Branching model
 
