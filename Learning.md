@@ -53,6 +53,7 @@
 - [Университет ИТМО](https://itmo.ru/)
    - [Электронная информационно-образовательная среда](https://de.ifmo.ru/)
       - [Электронные учебники](https://de.ifmo.ru/bk_netra/select.php)
+- [Studocu](https://www.studocu.com/en-us)  *Free Study Notes for University & High School*
 
 # University
 
