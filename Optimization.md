@@ -62,6 +62,7 @@
 - [CO 339 – Performance Engineering](https://co339.pages.doc.ic.ac.uk/) by *Holger Pirk*
    - Slides
       - [Performance Tracing & Profiling](https://co339.pages.doc.ic.ac.uk/decks/Profiling.pdf)
+- [Enhancing Program Performance with Logic Models](https://logicmodel.extension.wisc.edu/)
 
 # I/O
 
