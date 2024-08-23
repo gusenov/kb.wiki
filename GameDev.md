@@ -1018,6 +1018,7 @@
    - [Продвижение игр](https://habr.com/ru/hub/game_promotion/)
    - [Киберспорт](https://habr.com/ru/hub/cybersport/)
 - [Пикабу / Лига Разработчиков Видеоигр](https://pikabu.ru/community/Gamedev)
+- Двач / [Gamedev](https://2ch.hk/gd/)
 
 # Conferences
 
