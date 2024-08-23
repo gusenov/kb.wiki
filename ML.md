@@ -18,6 +18,8 @@
 - [Хендбуки Академии Яндекса / Учебник по машинному обучению](https://academy.yandex.ru/handbook/ml)
 - [Neural networks and deep learning](http://neuralnetworksanddeeplearning.com/index.html) by *[Michael Nielsen](https://michaelnielsen.org/)*
 - [PapersWithCode.com](https://paperswithcode.com/)
+- [What’s Really Going On in Machine Learning? Some Minimal Models](https://writings.stephenwolfram.com/2024/08/whats-really-going-on-in-machine-learning-some-minimal-models/) by *Stephen Wolfram*
+   - [LinkedIn](https://www.linkedin.com/posts/stephenwolfram_whats-really-going-on-in-machine-learning-activity-7232457828085497856-oOht)
 
 # GitHub
 
