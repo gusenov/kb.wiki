@@ -124,3 +124,7 @@
 # Courses
 
 - [Introduction to Programming Using Java](https://math.hws.edu/eck/cs124/javanotes5/index.html) by *David J. Eck*
+
+# Expert commentary
+
+- ["There are heavier-weight object-oriented languages and the elephant in the room is sort of Java, you can't really make a list of modern languages without talking about it. Java is sort of the COBOL of the 21st century, I think. It's kind of heavyweight, verbose, and everyone loves to hate it, though not everyone will admit that. But managers kind of like it because it looks like you're getting a lot done, you know, if 100 lines of Java code accomplish a task, then it looks like you've written 100 lines, even though in a different language, it might only take 5 lines. You know, it's like, you know, you can eat a 1-pound steak or you can eat, you know, 100 pounds of shoe leather and you feel a greater sense of accomplishment after the shoe leather, but, you know, maybe they're some downsides."](https://www.youtube.com/watch?v=LR8fQiskYII) (Larry Wall)

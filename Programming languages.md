@@ -52,7 +52,6 @@
 - wiki.c2.com
    - [Everything Isa](https://wiki.c2.com/?EverythingIsa)
    - [Large And Small Languages](https://wiki.c2.com/?LargeAndSmallLanguages)
-- [Larry Wall: 5 Programming Languages Everyone Should Know](https://www.youtube.com/watch?v=LR8fQiskYII)
 - [**Introducing Software Verification with Dafny Language. Proving Program Correctness**](https://link.springer.com/book/10.1007/978-1-4842-7978-6#about) by *Boro Sitnikovski* - 131 pages
 - **[Introduction to Dependent Types with Idris. Encoding Program Proofs in Types](https://link.springer.com/book/10.1007/978-1-4842-9259-4)** by *Boro Sitnikovski* - 157 pages
    - *Writing correct code in software engineering is a complex and expensive task, and too often our written code produces inaccurate or unexpected results. There are several ways to deal with this problem.* 
@@ -136,3 +135,7 @@
 # GitHub
 
 - [ChessMax/awesome-programming-languages](https://github.com/ChessMax/awesome-programming-languages)  *The list of awesome programming languages that you might be interested in.*
+
+# Expert commentary
+
+- [Larry Wall: 5 Programming Languages Everyone Should Know](https://www.youtube.com/watch?v=LR8fQiskYII)

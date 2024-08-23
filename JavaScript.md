@@ -24,3 +24,7 @@
 
 - **[Multithreaded JavaScript](https://www.oreilly.com/library/view/multithreaded-javascript/9781098104429/)** by *Thomas Hunter II and Bryan English* - 214 pages
 - **[JavaScript from Frontend to Backend. Learn full stack JavaScript development using the MEVN stack with quick and easy steps](https://www.packtpub.com/product/javascript-from-frontend-to-backend/9781801070317)** by *Eric Sarrion* - 336 pages
+
+# Expert commentary
+
+- ["These days, it might be more important for you to know JavaScript, even if the only reason you know that is that you know whether or not to click the "enable JavaScript" button in your browser. But JavaScript is a nice, lightweight, object-oriented language and that's why it can fit in a browser and do these things such as run little programs that help you input your data and then send it off to a web server somewhere."](https://www.youtube.com/watch?v=LR8fQiskYII) (Larry Wall)
