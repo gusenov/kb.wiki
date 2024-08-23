@@ -14,6 +14,7 @@
 - [**Testing JavaScript Applications**](https://www.manning.com/books/testing-javascript-applications) by *Lucas da Costa* - 512 pages
 - [Хекслет / Курс «JS: Продвинутое тестирование»](https://ru.hexlet.io/courses/js-advanced-testing)
    - [Property-based тестирование](https://ru.hexlet.io/courses/js-advanced-testing/lessons/property-based-testing/theory_unit)
+- freeCodeCamp.org / [Test-Driven Development Tutorial – How to Test Your JavaScript and ReactJS Applications](https://www.freecodecamp.org/news/test-driven-development-tutorial-how-to-test-javascript-and-reactjs-app/)
 
 # Style
 
