@@ -7,6 +7,7 @@
    - [Jetpack Compose Crash course for Android with Kotlin](https://www.udemy.com/course/jetpack-compose-masterclass/)
 - freeCodeCamp.org
    - [How to Work on a Multi-Library Project in Android – Locally and Remotely](https://www.freecodecamp.org/news/working-on-a-multiple-library-project-in-android/)
+- KDAB / [Reverse Engineering Android Apps](https://www.kdab.com/reverse-engineering-android-apps/)
 
 # Books
 
