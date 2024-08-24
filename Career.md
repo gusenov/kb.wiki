@@ -4,6 +4,8 @@
 - [YouTube / Публичные собеседования на Хабр Карьере](https://www.youtube.com/playlist?list=PLiBYz3OQubLoC99cMtRsnO2CCCbj_A2VN)
 - [Яндекс Практикум](https://practicum.yandex.ru/) / [Блог](https://practicum.yandex.ru/blog) / [Карьера](https://practicum.yandex.ru/blog/career/)
 - [Книга нормального фрилансера](https://normfreelancer.ru/) (Егор Камелев)
+- Хабр
+   - [Программист заработал $500 тыс. в Amazon, не выполнив за полтора года ни одной задачи](https://habr.com/ru/news/838104/)
 
 # Wikipedia
 
