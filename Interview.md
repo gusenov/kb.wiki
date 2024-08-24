@@ -1,6 +1,7 @@
 - [interviewing.io](https://interviewing.io/recordings)
 - [Tproger / Материалы для подготовки к собеседованию и разборы распространенных задач](https://tproger.ru/tag/job-interview/)
 - [data engineer interview](https://www.linkedin.com/posts/eczachly_dataengineering-activity-7220217725929893889-rTGo/) by *Zach Wilson*
+- LinkedIn / [Recommended materials to crack your next tech interview](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7229875799460298753-6kaq/) by *Alex Xu*
 
 # Books
 
