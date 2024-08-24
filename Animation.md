@@ -4,6 +4,7 @@
    - [microsoft/Microsoft-3D-Movie-Maker](https://github.com/microsoft/Microsoft-3D-Movie-Maker)
 - [Understanding Linear Interpolation in UI Animation](https://www.freecodecamp.org/news/understanding-linear-interpolation-in-ui-animations-74701eb9957c/)
 - [12 principles (Gif)](https://twitter.com/KaiokenBlast/status/1314967191717117958)
+- KDAB / [What makes for good animation?](https://www.kdab.com/makes-good-animation/)
 
 # Solutions
 
