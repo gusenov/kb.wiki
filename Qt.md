@@ -21,6 +21,7 @@
 - [Furkanzmc/QML-Coding-Guide: A collection of good practices when writing QML code](https://github.com/Furkanzmc/QML-Coding-Guide)
 - [Often in User Interface (UI) development you need to edit the placement or animations to provide the user experience the design team envisions. This process of trial and error is tedious with the classic *edit-save-run-exit* cycle. QML Live makes this cycle more effective: whenever a file changes, the scene reloads automatically.](https://doc.qt.io/QMLLive/qmllive-index.html)
 - KDAB
+   - [The Top 100 QML Resources for Developers](https://www.kdab.com/top-100-qml-resources-kdab/)
    - QML Engine Internals
       - [Part 1: QML File Loading](https://www.kdab.com/qml-engine-internals-part-1-qml-file-loading/)
       - [Part 2: Bindings](https://www.kdab.com/qml-engine-internals-part-2-bindings/)
