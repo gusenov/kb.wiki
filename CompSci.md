@@ -13,6 +13,8 @@
    - [CS50](https://www.youtube.com/cs50)  *Harvard University's introduction to the intellectual enterprises of computer science and the art of programming.*
 - Фокcфорд.Учебник / [Информатика](https://foxford.ru/wiki/informatika)
 - [ossu/computer-science](https://github.com/ossu/computer-science)  *Path to a free self-taught education in Computer Science!*
+- WIRED / [Everything You See Is a Computational Process, If You Know How to Look](https://www.wired.com/story/everything-you-see-is-a-computational-process-if-you-know-how-to-look/)
+   - [LinkedIn](https://www.linkedin.com/posts/association-for-computing-machinery_everything-you-see-is-a-computational-process-activity-7228769989837701121-5k6W/)
 
 # Blogs
 
