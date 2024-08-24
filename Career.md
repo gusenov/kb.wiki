@@ -4,8 +4,12 @@
 - [YouTube / Публичные собеседования на Хабр Карьере](https://www.youtube.com/playlist?list=PLiBYz3OQubLoC99cMtRsnO2CCCbj_A2VN)
 - [Яндекс Практикум](https://practicum.yandex.ru/) / [Блог](https://practicum.yandex.ru/blog) / [Карьера](https://practicum.yandex.ru/blog/career/)
 - [Книга нормального фрилансера](https://normfreelancer.ru/) (Егор Камелев)
+- Stack Overflow / [How to succeed as a data engineer without the burnout](https://stackoverflow.blog/2024/04/15/how-to-succeed-as-a-data-engineer-without-the-burnout/)
+- Т—Ж
+   - [«Буквально научился на своих неудачах»: как я 8 месяцев искал работу в ИТ за границей](https://journal.tinkoff.ru/ml-engineer-in-georgia/)
+   - [«Ковать железо, пока горячо»: как я совмещаю работу аналитика и преподавателя по программированию](https://journal.tinkoff.ru/rabota-analitik-i-prepodavatel/)
 - Хабр
-   - [Программист заработал $500 тыс. в Amazon, не выполнив за полтора года ни одной задачи](https://habr.com/ru/news/838104/)
+   - [От перфокарт до облаков: Как оставаться востребованным в IT в любом возрасте](https://habr.com/ru/articles/835882/)
 
 # Wikipedia
 
@@ -18,6 +22,7 @@
 # LinkedIn
 
 - [How to display self-employed on LinkedIn experience](https://webapps.stackexchange.com/questions/30897/how-to-display-self-employed-on-linkedin-experience)
+- freeCodeCamp.org / [LinkedIn Profile Optimization – A Web Developer's Guide to Attract Opportunity](https://www.freecodecamp.org/news/linkedin-profile-optimization/)
 
 # Resume
 
@@ -25,7 +30,35 @@
    - there are various don’ts to keep in mind: Don’t misspell words. Don’t go over two pages. Don’t write a list of vague skills without providing proof you’ve actually accrued them.
    - “The No. 1 thing I don’t want to see on a resume is probably text bricks,” he says, which is to say “endless streams of text that have a lot of words but not a lot of content.”
    - Below each job title should be a series of one-line bullets. Instead, people will write “three to four sentences per bullet.”
+- Business Insider / [The Résumé That Landed a Google Employee His $300,000 Job](https://www.businessinsider.com/resume-tips-google-software-engineer-skills-experience-careers-software-tech-2024-3)
 
 # Portfolio
 
 - freeCodeCamp.org / [How to Create an Interactive Terminal-Based Portfolio Website](https://www.freecodecamp.org/news/how-to-create-interactive-terminal-based-portfolio/)
+
+# Salaries
+
+- [Зарплата в $1 млн: как IT-компании борются за специалистов в области ИИ](https://kz.kursiv.media/2024-04-14/lksl-speczialisti-v-oblasti-iskusstvennogo-intellekta/)
+- Overclockers
+   - [Инженеры OpenAI получают $67 000 в месяц и $800 000 в год](https://overclockers.ru/blog/RoadToKnowledge/show/127768/Inzhenery-OpenAI-poluchajut-67-000-v-mesyac-i-800-000-v-god)
+   - [Сотрудник NVIDIA, проработавший в компании 18 лет, ушёл на пенсию с состоянием в $62 миллиона](https://overclockers.ru/blog/cool-gadgets/show/151949/Sotrudnik-NVIDIA-prorabotavshij-v-kompanii-18-let-ushel-na-pensiju-s-sostoyaniem-v-62-milliona)
+- Т—Ж
+   - [Как я стал инженером-разработчиком и зарабатываю 55 000 $ в месяц](https://journal.tinkoff.ru/career-engineer-55k/)
+      - *на прошлых работах был C++, Java (я молчу про всякий PHP/ActionScript на заре). Сейчас C++/C#. Прошлый опыт сильно помогает. Из области того чем занимаюсь - всякие большие (от нескольких терабайт до сотен петабайт) высоконагруженные (десятки и сотни тысяч запросов в секунду) отказоустойчивые системы хранения данных.*
+- [Levels.fyi](https://www.levels.fyi/)  *Salaries & More*
+   - [Из него, например, видно что условный программист 7 уровня в Google(из 10 возможных) получает в среднем 700+ тысяч в год. 7 уровень это очень сложно, но вполне реально достичь](https://journal.tinkoff.ru/career-engineer-55k/)
+- Хабр
+   - [Как рос мой доход в IT: от 17к до $21000 в месяц](https://habr.com/ru/articles/798253/)
+   - [Страх и ненависть в собеседованиях: от позорного провала до 24-кратного роста ЗП](https://habr.com/ru/articles/809891/)
+   - [Как крысячить и выжить, или крысы бегут первыми с ИТ-корабля](https://habr.com/ru/articles/782706/)
+      - *В школе меня учили истории, в которой говорилось, что рабочих обучали математике и расчету прибыли завода, чтобы они поднялись на революцию, потому что их обманывают работодатели, не соглашаясь повысить зарплату по причине того, что у них большие расходы на аренду, материалы и т.д.*
+
+# Juggling
+
+- The Straits Times / [‘Overemployed’: A look at those who secretly juggle 2 full-time jobs](https://www.straitstimes.com/singapore/overemployed-a-look-at-those-who-secretly-juggle-2-full-time-jobs)
+- [Overemployed](https://overemployed.com/)  *Work Two Remote Jobs, Reach Financial Freedom*
+   - [r/overemployed](https://www.reddit.com/r/overemployed/)
+- Хабр
+   - [Разработчик передал свою работу на аутсорсинг в Китай и проводил время на Reddit](https://habr.com/ru/articles/285528/)
+   - [Программист заработал $500 тыс. в Amazon, не выполнив за полтора года ни одной задачи](https://habr.com/ru/news/838104/)
+- BBC News Русская служба / [Программиста в США уволили за "аутсорсинг" самого себя](https://www.bbc.com/russian/society/2013/01/130116_developer_outsourcing_himselfself_china)
