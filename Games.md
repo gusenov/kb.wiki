@@ -29,6 +29,34 @@
    - [Игрок продолжает соревноваться…](https://habr.com/ru/articles/231859/)
    - [«Второй игрок». Продолжение истории о «призраке»…](https://habr.com/ru/articles/393355/)
 
+# History
+
+- Wikipedia
+   - [History of video games](https://en.wikipedia.org/wiki/History_of_video_games)
+      - [История компьютерных игр](https://ru.wikipedia.org/wiki/%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F_%D0%BA%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80%D0%BD%D1%8B%D1%85_%D0%B8%D0%B3%D1%80)
+- Коммерсантъ / [Компьютерные игры: история и эволюция](https://www.kommersant.ru/amp/4476292)
+- TechInsider.ru / [Первая видеоигра в мире: кто и как ее создал](https://www.techinsider.ru/editorial/766343-kto-sozdal-pervuyu-v-mire-videoigru-i-kakoy-ona-byla/)
+- MenToday.ru / [Какой была первая компьютерная игра?](https://www.mentoday.ru/entertainment/games/kakoy-byla-pervaya-kompyuternaya-igra-vy-rassmeetes-kogda-uvidite-ee/)
+
+# Extremums
+
+- Wikipedia
+   - [List of video games considered the best](https://en.wikipedia.org/wiki/List_of_video_games_considered_the_best)
+   - [List of best-selling video games](https://en.wikipedia.org/wiki/List_of_best-selling_video_games)
+   - [List of video games notable for negative reception](https://en.wikipedia.org/wiki/List_of_video_games_notable_for_negative_reception)
+   - [List of commercial failures in video games](https://en.wikipedia.org/wiki/List_of_commercial_failures_in_video_games)
+   - [List of media notable for being in development hell](https://en.wikipedia.org/wiki/List_of_media_notable_for_being_in_development_hell)
+      - [Video games](https://en.wikipedia.org/wiki/List_of_media_notable_for_being_in_development_hell#Video_games)
+- iXBT Live / [10 игр, которые критики не оценили, но полюбили игроки](https://www.ixbt.com/live/games/10-igr-kotorye-kritiki-ne-ocenili-no-polyubili-igroki.html)
+- PCMag / [The 10 Worst Video Game Consoles Of All Time](https://www.pcmag.com/news/the-worst-video-game-consoles-of-all-time)
+- Канобу
+   - [10 худших эксклюзивов PlayStation — от Godzilla до Mortal Kombat](https://kanobu.ru/articles/10-hudshih-eksklyuzivov-playstation-ot-godzilla-do-mortal-kombat-372250/)
+   - [10 худших эксклюзивов Xbox — от Dino Crisis 3 до Crimson Dragon](https://kanobu.ru/articles/10-hudshih-eksklyuzivov-xbox-ot-dino-crisis-3-do-crimson-dragon-372267/)
+- DTF
+   - [10 худших игр, которые разочаровали геймеров](https://dtf.ru/u/1792608-irongames/2896052-10-hudshih-igr-kotorye-razocharovali-geimerov)
+- r/ItsAllAboutGames / [Worst game ever made? (Any system)](https://www.reddit.com/r/ItsAllAboutGames/comments/1azxuxg/worst_game_ever_made_any_system/)
+- Спорт-Экспресс / [10 худших игр 2023 года: Forspoken, Minecraft Legends, Modern Warfare 3](https://www.sport-express.ru/cybersport/reviews/10-hudshih-igr-2023-goda-forspoken-minecraft-legends-modern-warfare-3-2154504/)
+
 # Genres
 
 - Wikipedia
@@ -89,6 +117,7 @@
 - [Dyson Sphere Program](https://en.wikipedia.org/wiki/Dyson_Sphere_Program)  *is a factory simulation game*
 - [Zeus: Master of Olympus](https://en.wikipedia.org/wiki/Zeus:_Master_of_Olympus)  *is a single-player strategy game*
 - [List of video game crowdfunding projects](https://en.wikipedia.org/wiki/List_of_video_game_crowdfunding_projects)
+- [Shovelware](https://en.wikipedia.org/wiki/Shovelware)  *is a term for individual video games or software bundles known more for the quantity of what is included than for the quality or usefulness.*
 
 # Подборки
 
