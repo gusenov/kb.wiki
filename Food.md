@@ -47,6 +47,13 @@
 - [BORK.kz](https://www.bork.kz/recipes/)
 - [NUR.KZ](https://www.nur.kz/food/recipes/)
 
+# ПП
+
+- [@weightlossrecipes79](https://www.tiktok.com/@weightlossrecipes79)
+- ANJELIKA TEODORESCU
+   - [TikTok](https://www.tiktok.com/@anjelika_teo)
+   - [Instagram](https://www.instagram.com/anjelika_teo/)
+
 # Подсчёт калорий
 
 - [FatSecret](https://www.fatsecret.ru/)  *приложения для подсчёта калорий*
