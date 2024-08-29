@@ -29,6 +29,7 @@
             - Structural Modeling Diagrams
             - Behavioral Modeling Diagrams
                - [Sequence Diagram](https://sparxsystems.com/resources/tutorials/uml2/sequence-diagram.html)
+- [A Cheatsheet for UML Class Diagrams](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7233862094264176641-MZlc/) by *Alex Xu*
 
 # UML-RSDS
 
