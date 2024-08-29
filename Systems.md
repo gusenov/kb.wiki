@@ -3,6 +3,7 @@
 - [ByteByteGo | Ace Your Next System Design Interview](https://bytebytego.com/)
    - [YouTube](https://www.youtube.com/channel/UCZgt6AzoyjslHTC9dz0UoTw)
    - [Twitter](https://twitter.com/bytebytego)
+- Хабр / [Собеседование по System Design: как запроектировать и не потеряться](https://habr.com/ru/companies/yandex_praktikum/articles/834230/)
 
 # Wikipedia
 
