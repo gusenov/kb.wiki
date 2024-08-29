@@ -1,4 +1,6 @@
 - Хабр / [Релиз открытого инструментария для изучения логики LogiCola 3.0](https://habr.com/ru/news/813507/)
+- [24 most common logical fallacies](https://www.pesec.no/24-most-common-logical-fallacies/) by *Bruno Pešec*
+   - Хабр / [Самые распространенные логические ошибки](https://habr.com/ru/companies/otus/articles/747938/)
 
 # Wikipedia
 
