@@ -309,6 +309,10 @@
    - [Игровые движки](https://gcup.ru/load/engines/14)
    - [Библиотеки разработки игр](https://gcup.ru/load/gamedev_lib/21)
    - [Утилиты](https://gcup.ru/load/utilities/4)
+- Хабр
+   - Пилим движок Arcanum
+      - [Урок 01. Начало](https://habr.com/ru/articles/835980/)
+      - [Урок 02. Работа с файлами игры, рисуем первый спрайт](https://habr.com/ru/articles/838118/)
 
 # Job System
 
