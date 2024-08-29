@@ -166,6 +166,10 @@
 - [Notion API](https://developers.notion.com/)
 - MIT Technology Review / [Meet the people using Notion to plan their whole lives](https://www.technologyreview.com/2023/04/25/1072148/meet-the-people-using-notion-to-plan-their-whole-lives/)
 - [Why I use Notion to organize my PhD research](https://www.nature.com/articles/d41586-023-03323-9)
+- Хабр
+   - [Подборка сервисов, которые можно использовать вместо Notion](https://habr.com/ru/companies/skillfactory/articles/839296/)
+- 4PDA / [Альтернативы Notion](https://4pda.to/2024/08/27/431969/notion_otklyuchaet_rossiyan_kak_i_kuda_pereezzhat/)
+- Лайфхакер / [15 лучших аналогов Notion](https://lifehacker.ru/notion-alternatives/)
 
 # Obsidian
 
@@ -175,6 +179,7 @@
       - [Часть 1. Управление знаниями в Obsidian. Обработка информации. Рабочий процесс. Источники информации. Работа с заметками](https://habr.com/ru/post/710508/)
    - [Ошибки ведения личной базы знаний: почему я удалил 1500 из 4500 заметок в Obsidian](https://habr.com/ru/articles/820669/)
    - [4 тысячи заметок?! Как я веду личную базу знаний в Obsidian](https://habr.com/ru/articles/833550/)
+   - [Obsidian — Notion свободного человека](https://habr.com/ru/companies/ozonbank/articles/838990/)
 - iXBT Live
    - [Обзор Obsidian: софт для заметок, который создаёт второй мозг](https://www.ixbt.com/live/sw/obzor-obsidian-soft-dlya-zametok-kotoryy-sozdaet-vtoroy-mozg.html)
 - XDA
