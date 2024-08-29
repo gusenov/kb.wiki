@@ -209,6 +209,7 @@
 - [**C++ High Performance. Master the art of optimizing the functioning of your C++ code**](https://www.packtpub.com/product/c-high-performance-second-edition/9781839216541) by *Björn Andrist, Viktor Sehr* - 540 pages
 - Hackaday / [C++ Design Patterns For Low-Latency Applications](https://hackaday.com/2024/07/13/c-design-patterns-for-low-latency-applications/)
 - [C++ для высокочастотного трейдинга: простые шаги к оптимизации кода](https://www.securitylab.ru/news/550112.php)
+- KDAB / [Improving the speed of C++ applications](https://www.kdab.com/improving-speed-c-applications/)
 
 # Embedded
 
