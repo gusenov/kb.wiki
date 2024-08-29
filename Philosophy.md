@@ -1,4 +1,5 @@
 - [nLab](https://ncatlab.org/nlab/show/HomePage) / [philosophy](https://ncatlab.org/nlab/show/philosophy)
+- Forbes Life / [В поиске новых смыслов: почему на фоне мирового кризиса философия становится «модной»](https://www.forbes.ru/forbeslife/519603-v-poiske-novyh-smyslov-pocemu-na-fone-mirovogo-krizisa-filosofia-stanovitsa-modnoj)
 
 # Courses
 
