@@ -1,5 +1,6 @@
 - [Periodic Table of DevOps Tools](https://digital.ai/periodic-table-of-devops-tools)
 - freeCodeCamp.org / [#DevOps](https://www.freecodecamp.org/news/tag/devops/)
+- [From Code to Production: A Step-by-Step Journey](https://www.linkedin.com/posts/alireza-zabetan_from-code-to-production-a-step-by-step-activity-7232473672731574273-U-SQ/)
 
 # Books
 
