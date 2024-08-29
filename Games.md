@@ -29,6 +29,12 @@
    - [Игрок продолжает соревноваться…](https://habr.com/ru/articles/231859/)
    - [«Второй игрок». Продолжение истории о «призраке»…](https://habr.com/ru/articles/393355/)
 
+# Meditation
+
+- 2x2tv.ru / [10 медитативных игр, чтобы как следует расслабиться](https://media.2x2tv.ru/desyat-meditativnyh-igr/)
+- TheCity.m24.ru / [Когда надо перезагрузиться: топ-5 медитативных игр](https://thecity.m24.ru/amp/articles/4443)
+- Metaratings / [Топ-10 лучших медитативных игр для снятия стресса](https://cybersport.metaratings.ru/amp/articles/top-10-lucsix-meditativnyx-igr-dlya-snyatiya-stressa/)
+
 # History
 
 - Wikipedia
