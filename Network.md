@@ -94,3 +94,10 @@
 
 - [OpenVPN/openvpn](https://github.com/OpenVPN/openvpn)  *OpenVPN is an open source VPN daemon*
 - [strongswan/strongswan](https://github.com/strongswan/strongswan)  *strongSwan - IPsec-based VPN*
+
+# P2P
+
+- ByteByteGo.com / [A Crash Course in P2P](https://blog.bytebytego.com/p/a-crash-course-in-p2p)
+- [Peer-to-Peer (P2P) Networks](https://jenkov.com/tutorials/p2p/index.html) by *Jakob Jenkov*
+   - [P2P Networks Book](https://leanpub.com/p2p-networks)
+   - [P2P Networks Video Playlist](https://youtube.com/playlist?list=PLL8woMHwr36F-1h7BE92ynHHOE3zebGpA)
