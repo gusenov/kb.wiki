@@ -41,8 +41,12 @@
 - [Зарплата в $1 млн: как IT-компании борются за специалистов в области ИИ](https://kz.kursiv.media/2024-04-14/lksl-speczialisti-v-oblasti-iskusstvennogo-intellekta/)
 - Overclockers
    - [Инженеры OpenAI получают $67 000 в месяц и $800 000 в год](https://overclockers.ru/blog/RoadToKnowledge/show/127768/Inzhenery-OpenAI-poluchajut-67-000-v-mesyac-i-800-000-v-god)
-   - [Сотрудник NVIDIA, проработавший в компании 18 лет, ушёл на пенсию с состоянием в $62 миллиона](https://overclockers.ru/blog/cool-gadgets/show/151949/Sotrudnik-NVIDIA-prorabotavshij-v-kompanii-18-let-ushel-na-pensiju-s-sostoyaniem-v-62-milliona)
+   - [Разрыв в зарплатах в Microsoft: ИТ-отдел искусственного интеллекта обошел другие отделы](https://overclockers.ru/blog/Global_Chronicles/show/176295/Razryv-v-zarplatah-v-Microsoft-IT-otdel-iskusstvennogo-intellekta-oboshel-drugie-otdely)
+- NVIDIA
+   - Overclockers.ru / [Сотрудник NVIDIA, проработавший в компании 18 лет, ушёл на пенсию с состоянием в $62 миллиона](https://overclockers.ru/blog/cool-gadgets/show/151949/Sotrudnik-NVIDIA-prorabotavshij-v-kompanii-18-let-ushel-na-pensiju-s-sostoyaniem-v-62-milliona)
+   - 3DNews.ru / [Многие сотрудники Nvidia стали миллионерами, но им всё равно приходится вкалывать до ночи](https://3dnews.ru/1110033/mnogie-sotrudniki-nvidia-stali-millionerami-no-intensivnost-raboti-v-kompanii-popregnemu-ochen-visoka)
 - dev.by / [До $8 тыс лидам в EPAM и Exadel. Сколько готовы платить ИТ-компании в Польше в конце лета?](https://devby.io/news/kogo-ischut-it-kompanii-v-polshe)
+- App2Top.ru / [Cредняя зарплата программиста в русскоязычной игровой индустрии — 2674 долларов](https://app2top.ru/our_research/crednyaya-zarplata-programmista-v-russkoyazy-chnoj-igrovoj-industrii-2674-dollarov-221708.html)
 - Т—Ж
    - [Как я стал инженером-разработчиком и зарабатываю 55 000 $ в месяц](https://journal.tinkoff.ru/career-engineer-55k/)
       - *на прошлых работах был C++, Java (я молчу про всякий PHP/ActionScript на заре). Сейчас C++/C#. Прошлый опыт сильно помогает. Из области того чем занимаюсь - всякие большие (от нескольких терабайт до сотен петабайт) высоконагруженные (десятки и сотни тысяч запросов в секунду) отказоустойчивые системы хранения данных.*
