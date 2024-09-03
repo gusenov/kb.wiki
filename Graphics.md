@@ -107,6 +107,7 @@
 - **[Squeaky Clean Topology in Blender. Create accurate deformations and optimized geometry for characters and hard surface models](https://www.packtpub.com/product/squeaky-clean-topology-in-blender/9781803244082)** by *Michael Steppig* - 248 pages
 - **[Procedural 3D Modeling Using Geometry Nodes in Blender. Discover the professional usage of geometry nodes and develop a creative approach to a node-based workflow](https://www.packtpub.com/product/procedural-3d-modeling-using-geometry-nodes-in-blender/9781804612552)** by *Siemen Lens* - 282 pages
 - Hackaday / [3D Navigator For Blender](https://hackaday.com/2024/04/04/3d-navigator-for-blender/)
+- YouTube / [Aryan](https://www.youtube.com/@ArijanRace) / [How to Visualize Products in Blender and make Money](https://www.youtube.com/watch?v=kIzI-rg4dIc)
 
 ## Simulation
 
