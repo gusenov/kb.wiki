@@ -13,7 +13,12 @@
 - [A Primer on Bézier Curves](https://pomax.github.io/bezierinfo/)
 - [Shadertoy](https://www.shadertoy.com/)
 - [Computer Graphics and Computer Animation: A Retrospective Overview](https://ohiostate.pressbooks.pub/graphicshistory/) by *Wayne E. Carlson*
+
+# 3D
+
 - pikuma / [Learn 3D Computer Graphics Programming from Scratch](https://pikuma.com/courses/learn-3d-computer-graphics-programming)  *learn how a 3D software renderer works by coding a complete 3D rasterizer from scratch in C.*
+- [Making a 3D Modeler, in C, in a Week](https://danielchasehooper.com/posts/shapeup/) by *Daniel Hooper*
+   - Хабр / [Пишем за неделю 3D-редактор на C](https://habr.com/ru/companies/ruvds/articles/832168/)
 
 # Pixar
 
