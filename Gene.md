@@ -7,6 +7,7 @@
    - *технология позволит носимым электронным устройствам напрямую программировать метаболические вмешательства*
 - [Scientists develop Cello, a programming language for bacteria](https://www.zmescience.com/science/biology/programming-language-bacteria-05042016/)
 - НАУЧНАЯ РОССИЯ / [Путешествие вглубь ДНК](https://scientificrussia.ru/articles/putesestvie-vglub-dnk)
+- Quora / [Does any software exist that can generate a three dimensional model of a biological organism from an actual DNA sequence?](https://www.quora.com/Does-any-software-exist-that-can-generate-a-three-dimensional-model-of-a-biological-organism-from-an-actual-DNA-sequence)
 
 # Wikipedia
 
