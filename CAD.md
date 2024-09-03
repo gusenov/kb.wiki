@@ -2,6 +2,7 @@
 - [Shape Interrogation for Computer Aided Design and Manufacturing](https://web.mit.edu/hyperbook/Patrikalakis-Maekawa-Cho/mathe.html)
    - *Shape interrogation is the process of extraction of information from a geometric model.*
 - Хабр / [СМИ: российские девелоперы потеряли доступ к части проектной документации из-за блокировки облачных аккаунтов Autodesk](https://habr.com/ru/news/828830/)
+- [FreeCAD.org](https://www.freecad.org/)  *Your own 3D parametric modeler*
 
 # Tools
 
