@@ -76,6 +76,7 @@
    - Lensa
       - TechCrunch / [Lensa AI, the app making ‘magic avatars,’ raises red flags for artists](https://techcrunch.com/2022/12/05/lensa-ai-app-store-magic-avatars-artists/)
       - [Тинькофф Журнал](https://journal.tinkoff.ru/) / [Фоторедактор Lensa: как скачать и сделать аватарку в разных стилях](https://journal.tinkoff.ru/lensa-avatars/)
+   - VentureBeat / [Exclusive: Stability AI brings advanced 3D and image fine-tuning to Stable Diffusion](https://venturebeat.com/ai/exclusive-stability-ai-brings-advanced-3d-and-image-fine-tuning-to-stable-diffusion/)
 - [Midjourney](https://www.midjourney.com/home/)
    - [Wikipedia](https://en.wikipedia.org/wiki/Midjourney)
    - [Тинькофф Журнал](https://journal.tinkoff.ru/) / [Как обработать фото в Midjourney и сделать аватарку в любом стиле](https://journal.tinkoff.ru/midjourney-avatars/)
@@ -108,9 +109,28 @@
    - DTF
       - [Нейросеть NVIDIA для превращения снимков в 3D-объекты позволяет «заглянуть в зазеркалье»](https://dtf.ru/hard/1156359-neyroset-nvidia-dlya-prevrashcheniya-snimkov-v-3d-obekty-pozvolyaet-zaglyanut-v-zazerkale)
       - [Инженеры показали возможности нейросети NVIDIA Instant NeRF, которую называют «Полароидом будущего»](https://dtf.ru/hard/1272237-inzhenery-pokazali-vozmozhnosti-neyroseti-nvidia-instant-nerf-kotoruyu-nazyvayut-polaroidom-budushchego)
+- XCube (NVIDIA)
+   - [XCube: Large-Scale 3D Generative Modeling using Sparse Voxel Hierarchies](https://research.nvidia.com/labs/toronto-ai/xcube/)
+   - Хабр / [Новая модель от Nvidia для генерации 3D объектов](https://habr.com/ru/articles/838028/)
+- [Masterpiece X – Generate 3D Models With AI](https://www.masterpiecex.com/)
+   - Skillbox Media / [NVIDIA и Masterpiece Studio запустили нейросеть, преобразующую текст в 3D](https://skillbox.ru/media/design/nvidia-i-masterpiece-studio-zapustili-neyroset-preobrazuyushchuyu-tekst-v-3d/)
 - 3D Avatar Diffusion (Microsoft)
    - [Microsoft | 3D Avatar Diffusion](https://3d-avatar-diffusion.microsoft.com/)  *A Generative Model for Sculpting 3D Digital Avatars*
       - [Research Paper](https://arxiv.org/abs/2212.06135)
+- 3D Gen (Meta)
+   - AI at Meta / Research / [Meta 3D Gen](https://ai.meta.com/research/publications/meta-3d-gen/)
+   - [Meta 3D AssetGen](https://assetgen.github.io/)
+   - 3DNews.ru / [Meta выпустила ИИ-генератор 3D-моделей по текстовому описанию](https://3dnews.ru/1107470/meta-vipustila-generator-3dmodeley-po-tekstovomu-opisaniyu)
+- LRM: Large Reconstruction Model for Single Image to 3D (Adobe)
+   - Hi-Tech Mail.ru / [ИИ от Adobe создает 3D-модели из 2D-изображений за 5 секунд](https://hi-tech.mail.ru/news/104021-ii-ot-adobe-sozdaet-3d-modeli-iz-2d-izobrazhenij/)
+- LucidDreamer
+   - [LucidDreamer: Domain-free Generation of 3D Gaussian Splatting Scenes](https://luciddreamer-cvlab.github.io/)
+   - Hackaday / [Generating 3D Scenes From Just One Image](https://hackaday.com/2023/12/29/generating-3d-scenes-from-just-one-image/)
+- [Atlas](https://atlas.design/)
+   - TechCrunch / [3D generative AI platform Atlas emerges from stealth with $6M to accelerate virtual worldbuilding](https://techcrunch.com/2023/11/14/3d-generative-ai-platform-atlas-emerges-stealth-6m-accelerate-virtual-worldbuilding/)
+- 3D-GPT
+   - VentureBeat / [Researchers unveil '3D-GPT', an AI that can generate 3D worlds from simple text commands](https://venturebeat.com/ai/researchers-unveil-3d-gpt-an-ai-that-can-generate-3d-worlds-from-simple-text-commands/)
+   - HuggingFace.co / [3D-GPT: Procedural 3D Modeling with Large Language Models](https://huggingface.co/papers/2310.12945)
 
 # Chat
 
