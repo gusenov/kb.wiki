@@ -14,6 +14,11 @@
    - [google/Refaster](https://github.com/google/Refaster)
 - The IntelliJ IDEA Blog / [Top Tools for Java Developers in 2024](https://blog.jetbrains.com/idea/2024/07/top-tools-for-java-developers-in-2024/)
 
+# History
+
+- Baeldung.com / [A Brief History of the Java Programming Language](https://www.baeldung.com/java-history)
+   - Хабр / [Краткая история Java](https://habr.com/ru/companies/spring_aio/articles/840336/)
+
 # Test-Driven Development (TDD)
 
 - **[Test-Driven Development with Java](https://www.packtpub.com/product/test-driven-development-with-java/9781803236230)** by *Alan Mellor* - 348 pages
