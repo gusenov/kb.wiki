@@ -313,6 +313,9 @@
    - Пилим движок Arcanum
       - [Урок 01. Начало](https://habr.com/ru/articles/835980/)
       - [Урок 02. Работа с файлами игры, рисуем первый спрайт](https://habr.com/ru/articles/838118/)
+   - псевдо3D движок в Mindustry
+      - [Пишем псевдо3D движок в Mindustry](https://habr.com/ru/companies/aeza/articles/817957/)
+      - [Doom в mindustry? Псевдо-3D движок, финал](https://habr.com/ru/companies/aeza/articles/833584/)
 
 # Job System
 
