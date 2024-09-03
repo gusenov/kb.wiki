@@ -19,6 +19,13 @@
 - pikuma / [Learn 3D Computer Graphics Programming from Scratch](https://pikuma.com/courses/learn-3d-computer-graphics-programming)  *learn how a 3D software renderer works by coding a complete 3D rasterizer from scratch in C.*
 - [Making a 3D Modeler, in C, in a Week](https://danielchasehooper.com/posts/shapeup/) by *Daniel Hooper*
    - Хабр / [Пишем за неделю 3D-редактор на C](https://habr.com/ru/companies/ruvds/articles/832168/)
+- РБК / [Лучшие программы для 3D-моделирования](https://www.rbc.ua/ukr/styler/6-naykrashchih-program-3d-modelyuvannya-2024-1722448089.html)
+   - Blender
+   - SketchUp
+   - Autodesk 3ds Max
+   - Autodesk Maya
+   - ZBrush
+   - Rhino
 
 # Pixar
 
