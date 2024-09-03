@@ -3,6 +3,8 @@
    - *Shape interrogation is the process of extraction of information from a geometric model.*
 - Хабр / [СМИ: российские девелоперы потеряли доступ к части проектной документации из-за блокировки облачных аккаунтов Autodesk](https://habr.com/ru/news/828830/)
 - [FreeCAD.org](https://www.freecad.org/)  *Your own 3D parametric modeler*
+- [Theia 2D to 3D](https://spare-parts-3d.com/theia-beta/)
+   - [Французский стартап Spare Parts 3D разработал программу для конвертации «бумажных» чертежей в 3D-модели](https://3dtoday.ru/blogs/news3dtoday/francuzskii-startap-spare-parts-3d-razrabotal-programmu-dlya-konvertacii-bumaznyx-certezei-v-3d-modeli)
 
 # Tools
 
