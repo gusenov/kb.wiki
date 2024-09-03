@@ -265,6 +265,8 @@
    - [Tiled](https://ru.wikipedia.org/wiki/Tiled)  *кроссплатформенный открытый редактор тайловых карт для игр.*
 - DTF
    - [Эффекты для игр](https://dtf.ru/gamedev/1582863-ya-u-mamy-veefykser)  *с чего начать?*
+- Хабр
+   - [Сам написал, сам полетал: как и зачем я разработал 3D-игру с нуля под компьютеры из 90-х в 2024 году?](https://habr.com/ru/companies/timeweb/articles/827116/)
 
 # Pixel Art
 
