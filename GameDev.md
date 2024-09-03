@@ -1087,6 +1087,7 @@
 
 - **Video Game Careers Demystified: Trifecta of Game Makers, Athletes, and Ecosystem in a Thriving Industry** by *Michael Chang*
 - [«Я шла не за деньгами, я шла за мечтой». Белоруска бросила работу с мозаикой ради игр](https://tech.onliner.by/2024/08/23/tekst)
+- Skillbox Media / [«Мне говорили, что денег на играх не заработать»: как в 47 лет начать путь в геймдеве](https://skillbox.ru/media/code/story-martin-shlembert/)
 
 # Competition
 
