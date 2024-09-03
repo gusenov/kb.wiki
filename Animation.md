@@ -6,6 +6,10 @@
 - [12 principles (Gif)](https://twitter.com/KaiokenBlast/status/1314967191717117958)
 - KDAB / [What makes for good animation?](https://www.kdab.com/makes-good-animation/)
 
+# History
+
+- Хабр / [Как гении мультипликации научились зарабатывать на своём творчестве](https://habr.com/ru/articles/839268/)  *о том пути, который проделали в Pixar, прежде чем стали независимой и прибыльной студией.*
+
 # Solutions
 
 - [Rive](https://rive.app/)
