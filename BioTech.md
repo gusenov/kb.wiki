@@ -79,3 +79,12 @@
 
 - Открытое образование
    - [Современные синхротроны и области их практического применения в материаловедении и структурной биологии](https://openedu.ru/course/mipt/synchrotron/)
+
+# 3D printing
+
+- [ENLIGHT project](https://cordis.europa.eu/project/id/964497)
+   - Utrecht University / [New 3D bioprinter to develop a 3D living model of pancreatic tissue](https://www.uu.nl/en/news/new-3d-bioprinter-to-develop-a-3d-living-model-of-pancreatic-tissue)
+   - [ENLIGHT project to develop 3D-printed pancreas for drug testing](https://www.medicaldevice-network.com/news/enlight-project/?cf-view)
+   - 4PDA / [3D-печать живых клеток открывает путь к медицине будущего](https://4pda.to/2024/09/01/431941/3d_pechat_zhivykh_kletok_otkryvaet_put_k_meditsine_buduschego/)
+- PHYS.ORG / [Marriage of synthetic biology and 3D printing produces programmable living materials](https://phys.org/news/2024-05-marriage-synthetic-biology-3d-programmable.html)
+- Habr / [3D-печать органов человека](https://habr.com/ru/amp/publications/194064/)
