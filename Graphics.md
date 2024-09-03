@@ -27,6 +27,13 @@
 - [API Design for C++](https://apibook.com/blog/author)
    - [*Dr. Reddy worked for 6 years at Pixar Animation Studios where he was lead engineer for the studioâ€™s in-house animation system, known as Marionette.*](https://apibook.com/blog/author)
 
+## OpenUSD
+
+- [PixarAnimationStudios/OpenUSD](https://github.com/PixarAnimationStudios/OpenUSD)  *Universal Scene Description*
+- [The Alliance for OpenUSD (AOUSD)](https://aousd.org/)
+   - [Explainer Series: What is OpenUSD?](https://aousd.org/blog/explainer-series-what-is-openusd/)
+   - [Explainer Series for Developers: What Are OpenUSD Schemas?](https://aousd.org/blog/explainer-series-for-developers-what-are-openusd-schemas/)
+
 # OpenGL
 
 - GitHub
