@@ -39,3 +39,10 @@
 
 - Открытое образование
    - [Введение в квантовую физику](https://openedu.ru/course/mipt/QNTPHYS/)
+
+# Problems
+
+- IQOQI Vienna / [Open Quantum Problems](https://oqp.iqoqi.oeaw.ac.at/)
+   - [list of Open Quantum Problems](https://oqp.iqoqi.oeaw.ac.at/open-quantum-problems)
+      - [Maximally entangled mixed states](https://oqp.iqoqi.oeaw.ac.at/maximally-entangled-mixed-states)
+         - PhysicsWorld.com / [Open problem in quantum entanglement theory solved after nearly 25 years](https://physicsworld.com/a/open-problem-in-quantum-entanglement-theory-solved-after-nearly-25-years/)
