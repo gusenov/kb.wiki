@@ -30,6 +30,8 @@
             - Behavioral Modeling Diagrams
                - [Sequence Diagram](https://sparxsystems.com/resources/tutorials/uml2/sequence-diagram.html)
 - [A Cheatsheet for UML Class Diagrams](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7233862094264176641-MZlc/) by *Alex Xu*
+- [Sequence diagrams, the only good thing UML brought to software development](https://www.mermaidchart.com/blog/posts/sequence-diagrams-the-good-thing-uml-brought-to-software-development/) by *Knut Sveidqvist (Creator of MermaidJS)*
+   - Хабр / [Диаграммы последовательности — единственная хорошая вещь, которую UML привнес в разработку ПО](https://habr.com/ru/articles/840890/)
 
 # UML-RSDS
 
