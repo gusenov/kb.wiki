@@ -1,11 +1,17 @@
 - [FronkonGames/Awesome-Gamedev](https://github.com/FronkonGames/Awesome-Gamedev)  *A curated collection of resources to game development.*
 - [**Software Engineering and Computer Games**](https://www.rudyrucker.com/computergames/) by *Rudy Rucker* - 648 pages
 
+# History
+
+- Хабр / [Простой советский геймдев: многокадровый, цветной](https://habr.com/ru/companies/ruvds/articles/835628/)
+
 # Device
 
 - Steam Deck
    - [Wikipedia](https://en.wikipedia.org/wiki/Steam_Deck)
    - *«В моем ПК стоит процессор AMD, видеокарта Nvidia, сам ПК от Falcon Northwest, плюс у меня есть мышь Corsair, клавиатура Logitech и монитор Samsung. Именно эта взаимозаменяемость деталей, совместимость и открытость платформы позволяют нам создавать такие продукты, как Steam Deck» (Габен)*
+- Overclockers.ru / [Valve: геймеры массово переходят с клавиатур на геймпады](https://overclockers.ru/blog/RoadToKnowledge/show/165871/Valve-gejmery-massovo-perehodyat-s-klaviatur-na-gejmpady)
+- GameDeveloper.com / [Designing Game Controls](https://www.gamedeveloper.com/design/designing-game-controls)
 
 # Developers
 
@@ -69,6 +75,7 @@
    - [An Introduction to Procedural Animations](https://www.alanzucconi.com/2017/04/17/procedural-animations/)
    - [Inverse Kinematics in 2D - Part 1](https://www.alanzucconi.com/2018/05/02/ik-2d-1/)
    - [Inverse Kinematics in 3D](https://www.alanzucconi.com/2020/09/14/inverse-kinematics-in-3d/)
+- AshOfGods.com / [Техника ротоскопирования](https://ashofgods.com/ru/news-ru/kickstarter_upd4/)
 
 # Procedural Generation
 
@@ -266,6 +273,7 @@
 - DTF
    - [Эффекты для игр](https://dtf.ru/gamedev/1582863-ya-u-mamy-veefykser)  *с чего начать?*
 - Хабр
+   - [Как работает графика в видеоиграх?](https://habr.com/ru/companies/serverspace/articles/829774/)
    - [Сам написал, сам полетал: как и зачем я разработал 3D-игру с нуля под компьютеры из 90-х в 2024 году?](https://habr.com/ru/companies/timeweb/articles/827116/)
 - r/gamedev / [For 3D modeling mechanical systems for a game would Solidworks be better than 3DS Max?](https://www.reddit.com/r/gamedev/comments/1z9wos/for_3d_modeling_mechanical_systems_for_a_game/)
 - Quora / [Am I insane for using SolidWorks to design 3D objects for my game?](https://www.quora.com/Am-I-insane-for-using-SolidWorks-to-design-3D-objects-for-my-game)
@@ -273,6 +281,12 @@
 # Pixel Art
 
 - Udemy / [Make Amazing Pixel Art for Games (Techniques + Principles)](https://www.udemy.com/course/learn-to-create-pixel-art-for-your-game/?couponCode=LETSLEARNNOW)
+
+# Character controller
+
+- r/unrealengine / [What is the character controller thing?](https://www.reddit.com/r/unrealengine/comments/148aal4/what_is_the_character_controller_thing/)
+- r/gamedev / [Good resources on creating 3D character controllers?](https://www.reddit.com/r/gamedev/comments/ujx5ok/good_resources_on_creating_3d_character/)
+- r/gamedesign / [What makes a good controller ?](https://www.reddit.com/r/gamedesign/comments/mva242/what_makes_a_good_controller/)
 
 # AI
 
@@ -288,38 +302,6 @@
 - **Game Interface Design** by *Brent Fox* - 212 pages
 - Wikipedia
    - [CEGUI](https://en.wikipedia.org/wiki/CEGUI)  *designed for the needs of video games*
-
-# Game Engine
-
-- [FH Vorarlberg / Game Engine Architecture](https://web.archive.org/web/20210317155705/https://homepages.fhv.at/thjo/lecturenotes/sysarch/game-engine-architecture.html)
-- [Game Engine Architecture](https://www.gameenginebook.com/)
-- [**Foundations of Game Engine Development**](https://foundationsofgameenginedev.com/) by *Eric Lengyel*
-   - Volume 1: Mathematics - 200 pages
-   - Volume 2: Rendering - 412 pages
-- [**Multi-Threaded Game Engine Design**](https://dl.acm.org/doi/book/10.5555/1942940) by *Jonathan S. Harbour* - 592 pages
-- IndieGameDev
-   - [Rendering](https://indiegamedev.net/2020/01/13/game-engine-development-for-the-hobby-developer-part-1-rendering/)
-   - [Engine Parts](https://indiegamedev.net/2020/01/15/game-engine-development-for-the-hobby-developer-part-2-engine-parts/)
-   - [Audio](https://indiegamedev.net/2020/01/23/game-engine-development-for-the-hobby-developer-part-3-audio/)
-   - [Utilities](https://indiegamedev.net/2020/02/22/game-engine-development-for-the-hobby-developer-part-4-utilities/)
-- Wikipedia
-   - [List of game engines](https://en.wikipedia.org/wiki/List_of_game_engines)
-   - [Category:Free game engines](https://en.wikipedia.org/wiki/Category:Free_game_engines)
-   - [List of game engine recreations](https://en.wikipedia.org/wiki/List_of_game_engine_recreations)
-   - [Template:Video game engines](https://en.wikipedia.org/wiki/Template:Video_game_engines)
-      - [Шаблон:Игровые движки](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%98%D0%B3%D1%80%D0%BE%D0%B2%D1%8B%D0%B5_%D0%B4%D0%B2%D0%B8%D0%B6%D0%BA%D0%B8)
-- [gcup.ru](https://gcup.ru/)  *Всё о создании игр*
-   - [Конструкторы игр](https://gcup.ru/load/gamemakers/12)
-   - [Игровые движки](https://gcup.ru/load/engines/14)
-   - [Библиотеки разработки игр](https://gcup.ru/load/gamedev_lib/21)
-   - [Утилиты](https://gcup.ru/load/utilities/4)
-- Хабр
-   - Пилим движок Arcanum
-      - [Урок 01. Начало](https://habr.com/ru/articles/835980/)
-      - [Урок 02. Работа с файлами игры, рисуем первый спрайт](https://habr.com/ru/articles/838118/)
-   - псевдо3D движок в Mindustry
-      - [Пишем псевдо3D движок в Mindustry](https://habr.com/ru/companies/aeza/articles/817957/)
-      - [Doom в mindustry? Псевдо-3D движок, финал](https://habr.com/ru/companies/aeza/articles/833584/)
 
 # Job System
 
@@ -483,6 +465,42 @@
 
 # Game engine
 
+- [FH Vorarlberg / Game Engine Architecture](https://web.archive.org/web/20210317155705/https://homepages.fhv.at/thjo/lecturenotes/sysarch/game-engine-architecture.html)
+- [Game Engine Architecture](https://www.gameenginebook.com/)
+- [**Foundations of Game Engine Development**](https://foundationsofgameenginedev.com/) by *Eric Lengyel*
+   - Volume 1: Mathematics - 200 pages
+   - Volume 2: Rendering - 412 pages
+- [**Multi-Threaded Game Engine Design**](https://dl.acm.org/doi/book/10.5555/1942940) by *Jonathan S. Harbour* - 592 pages
+- IndieGameDev
+   - [Rendering](https://indiegamedev.net/2020/01/13/game-engine-development-for-the-hobby-developer-part-1-rendering/)
+   - [Engine Parts](https://indiegamedev.net/2020/01/15/game-engine-development-for-the-hobby-developer-part-2-engine-parts/)
+   - [Audio](https://indiegamedev.net/2020/01/23/game-engine-development-for-the-hobby-developer-part-3-audio/)
+   - [Utilities](https://indiegamedev.net/2020/02/22/game-engine-development-for-the-hobby-developer-part-4-utilities/)
+- Wikipedia
+   - [List of game engines](https://en.wikipedia.org/wiki/List_of_game_engines)
+   - [Category:Free game engines](https://en.wikipedia.org/wiki/Category:Free_game_engines)
+   - [List of game engine recreations](https://en.wikipedia.org/wiki/List_of_game_engine_recreations)
+   - [Template:Video game engines](https://en.wikipedia.org/wiki/Template:Video_game_engines)
+      - [Шаблон:Игровые движки](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%98%D0%B3%D1%80%D0%BE%D0%B2%D1%8B%D0%B5_%D0%B4%D0%B2%D0%B8%D0%B6%D0%BA%D0%B8)
+- [gcup.ru](https://gcup.ru/)  *Всё о создании игр*
+   - [Конструкторы игр](https://gcup.ru/load/gamemakers/12)
+   - [Игровые движки](https://gcup.ru/load/engines/14)
+   - [Библиотеки разработки игр](https://gcup.ru/load/gamedev_lib/21)
+   - [Утилиты](https://gcup.ru/load/utilities/4)
+- Хабр
+   - Пилим движок Arcanum
+      - [Урок 01. Начало](https://habr.com/ru/articles/835980/)
+      - [Урок 02. Работа с файлами игры, рисуем первый спрайт](https://habr.com/ru/articles/838118/)
+   - псевдо3D движок в Mindustry
+      - [Пишем псевдо3D движок в Mindustry](https://habr.com/ru/companies/aeza/articles/817957/)
+      - [Doom в mindustry? Псевдо-3D движок, финал](https://habr.com/ru/companies/aeza/articles/833584/)
+- DTF
+   - [Из теории в практику: как мы создаём движок, который всё изменит](https://dtf.ru/u/1787010-bolmer/2963841-iz-teorii-v-praktiku-kak-my-sozdaem-dvizhok-kotoryi-vse-izmenit)
+      - Модульность
+      - Оптимизация
+      - Интуитивный интерфейс
+      - Адаптивные материалы и шейдеры
+      - Кроссплатформенность
 - Mod DB / [Engines for Games](https://www.moddb.com/engines/)
 - LINUX.ORG.RU
    - [Что движок должен уметь](https://www.linux.org.ru/forum/talks/7195431?cid=7195706)
@@ -602,6 +620,7 @@
 - [JetBrains](https://www.youtube.com/@JetBrainsTV) / [Unreal Engine](https://www.youtube.com/playlist?list=PLQ176FUIyIUZhmCUKcooR_HTcQLve5ofB)
 - [The Game Dev Channel](https://www.youtube.com/@thegamedevchannel3063) / [Unreal City Building Game](https://www.youtube.com/playlist?list=PLFYGCCDpMHmHJwhIRY6qNumAts--W8bTy)
 - YouTube / [Microsoft Visual Studio](https://www.youtube.com/@visualstudio) / [Build Unreal Engine Games In C++ Faster](https://www.youtube.com/watch?v=c4gUOLbD7kU&ab_channel=MicrosoftVisualStudio)
+- DTF / [Unreal Engine 5: Почему его переоценивают и что с ним не так](https://dtf.ru/u/1787010-bolmer/2961185-unreal-engine-5-pochemu-ego-pereocenivayut-i-chto-s-nim-ne-tak)
 
 ### 4
 
@@ -665,6 +684,8 @@
 - 80.lv
    - [Unity Launches Megacity Metro, A New Multiplayer Game Sample](https://80.lv/articles/unity-launches-megacity-metro-a-new-multiplayer-game-sample/)  *Learn how to build multiplayer experiences with ECS and Unity Gaming Services by downloading the company's new game sample.*
 - [trained an AI to manipulate a ragdoll and walk. It then confronts the player through a sword fight](https://paulbellon-serre.fr/project/aitournament)
+- [Unity DOTS Character Controller](https://www.vertexfragment.com/ramblings/unity-dots-character-controller/) by *Steven Sell*
+- [How to Create a Simple Player Controller Using Unity](https://henryegloff.com/how-to-create-a-simple-player-controller-using-unity/) by *Henry Egloff*
 
 ## Godot
 
@@ -683,6 +704,10 @@
    - [Learn to Create a 3D RPG Game with Godot](https://www.freecodecamp.org/news/learn-to-create-a-3d-rpg-game-with-godot/)
       - [LinkedIn](https://www.linkedin.com/posts/free-code-camp_learn-to-create-a-3d-rpg-game-with-godot-activity-7209918837935210496-0gMc/)
 - Phoronix / [Proposed "LibGodot" Lets You Embed Godot Game Engine Into Other Apps](https://www.phoronix.com/news/LibGodot-Proposed-Embed-Game)
+- Google Play
+   - [Godot Editor 3](https://play.google.com/store/apps/details?id=org.godotengine.editor.v3)
+   - [Godot Editor 4](https://play.google.com/store/apps/details?id=org.godotengine.editor.v4)
+- GameDevAcademy.org / [Godot 4 Tutorial - How To Set Up A 2D Player Controller](https://gamedevacademy.org/godot-2d-player-tutorial/)
 
 ## [The Mirror](https://www.themirror.space/)
 
@@ -733,6 +758,13 @@
 - [Apple Developer Documentation / GameplayKit](https://developer.apple.com/documentation/gameplaykit)
    - [GameplayKit Programming Guide: About GameplayKit](https://developer.apple.com/library/archive/documentation/General/Conceptual/GameplayKit_Guide/index.html#//apple_ref/doc/uid/TP40015172)
 
+## Google
+
+- [Google for Games](https://games.withgoogle.com/)
+   - [Solutions](https://games.withgoogle.com/solutions/)
+      - Create great games
+         - [Design](https://games.withgoogle.com/solutions/create-great-games/design/)
+
 ## [SDL (Simple DirectMedia Layer)](https://www.libsdl.org/)  *is a cross-platform development library designed to provide low level access to audio, keyboard, mouse, joystick, and graphics hardware via OpenGL and Direct3D.*
 
 - [Wikipedia](https://en.wikipedia.org/wiki/Simple_DirectMedia_Layer)
@@ -769,6 +801,9 @@
 
 - [Cocos Creator](https://www.cocos.com/en/creator) *is a content creation-focused, scripted, component-based and data-driven game development tool.*
 - [Cocos2dx](https://www.cocos.com/en/cocos2dx) *is the original choice for open-source game developers used by mobile phone, web, and PC game developers for over ten years.*
+- [Cocos Store](https://store.cocos.com/)  *game assets, plugins, and game source codes.*
+- [LinkedIn](https://www.linkedin.com/company/cocos-technologies)
+   - [Did you know that games developed with Cocos Creator can be found across various gaming platforms? App Store, Google Play, WeChat, QQ, Douyin (TikTok China), Facebook, YouTube, Discord, Poki, Armor Games, Gamepix, Y8 Games, and so on.](https://www.linkedin.com/posts/cocos-technologies_did-you-know-that-games-developed-with-cocos-activity-7226234515692642304-N1OQ/)
 
 ## [Pygame](https://www.pygame.org/)  *is a set of Python modules designed for writing video games.*
 
@@ -916,6 +951,11 @@
 
 - [GitHub](https://github.com/castle-engine/)
 
+## [GDevelop](https://gdevelop.io/)  *Free, Fast, Easy Game Engine - No-code, Lightweight*
+
+- Google Play / [GDevelop - 2D/3D game maker](https://play.google.com/store/apps/details?id=io.gdevelop.ide)
+- [How To Make A Game on an Android Phone or Tablet](https://gdevelop.io/page/how-to-make-a-game-on-android)
+
 # Roadmap
 
 - [A Study Path for Game Programmer](https://github.com/miloyip/game-programmer/)
@@ -976,8 +1016,10 @@
 - ixbt.games
    - [Игроки ничего не понимают в разработке игр и оторваны от реалий в своих ожиданиях, считает дизайн-директор Starfield](https://ixbt.games/news/2023/12/14/igroki-nicego-ne-ponimayut-v-razrabotke-igr-i-otorvany-ot-realii-v-svoix-ozidaniyax-scitaet-dizain-d.html)
       - *«Есть идеальная игра, которую вы ХОТИТЕ создать... и есть игра, которую вы МОЖЕТЕ создать. Иногда, если небеса вам благоволят, эти две игры оказываются очень близки друг к другу».*
+   - [Сложность против всех! Что бесит на высокой сложности в играх и как её используют разработчики](https://ixbt.games/articles/2024/06/25/sloznost-protiv-igr-cto-nas-besit-na-vysokoi-sloznosti-v-videoigrax.html)
 - [how to never finish your indie game? try to make it perfect.](https://www.linkedin.com/posts/farrukh-sajjad_gamedev-activity-7217385898215145474-L-r9/)
 - App2Top.ru / [Что поможет в создании медитативной игры?](https://app2top.ru/industry/chto-pomozhet-v-sozdanii-meditativnoj-igry-132677.html)
+- Skillbox Media / [«Поэзия в голове у играющего»: путь и взгляд на профессию геймдизайнера](https://skillbox.ru/media/gamedev/story-artemij-vodnickij/)
 
 ## Platformers
 
@@ -1094,7 +1136,15 @@
 
 - **Video Game Careers Demystified: Trifecta of Game Makers, Athletes, and Ecosystem in a Thriving Industry** by *Michael Chang*
 - [«Я шла не за деньгами, я шла за мечтой». Белоруска бросила работу с мозаикой ради игр](https://tech.onliner.by/2024/08/23/tekst)
+- DigitalBusiness.kz / [Вырос в деревне без света, но пробился в люди и теперь зарабатывает 1 млн тенге](https://digitalbusiness.kz/2024-07-11/-istoriya-parnya-iz-derevni-kotoriy-stal-geym-razrabotchikom/)
 - Skillbox Media / [«Мне говорили, что денег на играх не заработать»: как в 47 лет начать путь в геймдеве](https://skillbox.ru/media/code/story-martin-shlembert/)
+- iXBT / [Средний возраст создателей видеоигр растёт](https://ixbt.games/news/2024/07/25/srednii-vozrast-sozdatelei-videoigr-rastyot.html)
+- [Games Career Prep Roadmap](https://www.linkedin.com/posts/ifyouwillem_gamedev-gamedevelopment-gameindustry-activity-7206322685092511745--4eK/)
+   - The Tech Stack
+   - Small Scale Games
+   - Long Form Games
+   - Build a Portfolio Site
+   - Apply and Network like Crazy
 
 # Competition
 
@@ -1132,6 +1182,10 @@
    - [Category:Video games by monetization approach](https://en.wikipedia.org/wiki/Category:Video_games_by_monetization_approach)
    - [Category:Virtual economies](https://en.wikipedia.org/wiki/Category:Virtual_economies)
 - [1 000 000 $ на мобильных играх: 5 способов начать зарабатывать в геймдеве](https://secrets.tinkoff.ru/blogi-kompanij/kak-zarabotat-v-gejmdeve/)  *Как предприниматель без знаний в программировании и опыта работы в игровой индустрии смог успешно развить геймдев-студию с оборотом 80 000 $ в месяц*
+- iXBT
+   - [Игра Manor Lords принесла "разработчику-одиночке" и его издателю 60 миллионов долларов выручки / Компьютерные и мобильные игры](https://www.ixbt.com/live/games/igra-manor-lords-prinesla-razrabotchiku-odinochke-i-ego-izdatelyu-60-millionov-dollarov-vyruchki.html)
+   - [Россияне стали самыми богатыми разработчиками игр в Великобритании. Их состояние в 16 раз превышает ближайшего конкурента](https://ixbt.games/news/2024/08/18/rossiyane-stali-samymi-bogatymi-razrabotcikami-igr-v-velikobritanii.html)
+- Overclockers.ru / [Сооснователи Rockstar Братья Хаузеры вошли в топ-5 самых богатых разработчиков игр Великобритании](https://overclockers.ru/blog/amogus54/show/175087/Brat-ya-Hauzery-iz-Rockstar-voshli-v-top-5-samyh-bogatyh-razrabotchikov-igr-Velikobritanii)
 
 # Open Source
 
@@ -1159,6 +1213,7 @@
    - [Blender Game Engine](https://en.wikipedia.org/wiki/Blender_Game_Engine)
 - [**Creating Game Environments in Blender 3D. Learn to Create Low Poly Game Environments**](https://link.springer.com/book/10.1007/978-1-4842-6174-3#about) by *Ezra Thess Mendoza Guevarra* - 243 pages
 - [**Building a Game with Unity and Blender. Learn how to build a complete 3D game using the industry-leading Unity game development engine and Blender, the graphics software that gives life to your ideas**](https://www.packtpub.com/product/building-a-game-with-unity-and-blender/9781785282140) by *Lee Zhi Eng* - 250 pages
+- DTF / [Gamedev: как рисовать игры?](https://dtf.ru/gamedev/1308578-gamedev-kak-risovat-igry)
 
 ## Maya
 
@@ -1253,6 +1308,10 @@
 - GitHub
    - [kovidomi/game-reversing: Beginner learning materials on how to reverse engineer video games](https://github.com/kovidomi/game-reversing)
 - LINIX.ORG.RU / [Реверсинг некоторых форматов игр](https://www.linux.org.ru/forum/development/12827151?cid=12827460)
+
+# Optimization
+
+- iXBT / [Почему с оптимизацией современных игр всё настолько плохо](https://www.ixbt.com/live/games/pochemu-s-optimizaciey-sovremennyh-igr-vse-nastolko-ploho.html)
 
 # Profiling
 
