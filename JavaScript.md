@@ -8,6 +8,7 @@
                - [async function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function)
                - [try...catch](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/try...catch)
 - [V8](https://v8.dev/)  *is Google’s open source high-performance JavaScript and WebAssembly engine, written in C++.*
+- The New Stack / [Developers Rail Against JavaScript ‘Merchants of Complexity’](https://thenewstack.io/developers-rail-against-javascript-merchants-of-complexity/)
 
 # Test
 
