@@ -9,6 +9,11 @@
 - [Harvard University](https://www.harvard.edu/) / [In Focus](https://www.harvard.edu/in-focus/) / [Book Recommendations](https://www.harvard.edu/in-focus/book-recommendations/)
    - LinkedIn / Harvard University / [Get reading this summer with classic must-reads, titles from faculty authors, and favorites from across the Harvard community](https://www.linkedin.com/posts/harvard-university_get-reading-this-summer-with-classic-must-reads-activity-7218469589498671104-Fl-Q/)
 - LinkedIn / [ACM Books](https://www.linkedin.com/company/acm-books/)
+- Arzamas
+   - [Книжная полка](https://arzamas.academy/themes/bookshelf)
+      - [Владимир Познер](https://arzamas.academy/mag/890-pozner)
+      - [Андрей Макаревич](https://arzamas.academy/mag/933-makarevich)
+      - [Данила Козловский](https://arzamas.academy/mag/907-kozlovsky)
 
 # Литература
 
