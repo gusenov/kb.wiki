@@ -1,6 +1,7 @@
 - freeCodeCamp.org
    - [Advanced C# Programming Course](https://www.youtube.com/watch?v=YT8s-90oDC0)
 - [Дорожная карта: от Middle C# developer до Senior C#](https://tproger.ru/articles/dorozhnaya-karta-iz-c-middle-razrabotchika-v-senior-c-erid-ljn8kvpnf/)
+- Хабр / [Как на C# написать программу в одно выражение?](https://habr.com/ru/articles/840254/)
 
 # Books
 
