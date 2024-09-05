@@ -54,6 +54,8 @@
    - [Электронная информационно-образовательная среда](https://de.ifmo.ru/)
       - [Электронные учебники](https://de.ifmo.ru/bk_netra/select.php)
 - [Studocu](https://www.studocu.com/en-us)  *Free Study Notes for University & High School*
+- [АКАДЕМИЯ вАЙТИ](https://cloud.beeline.ru/academy-vaiti/)
+   - Хабр / [beeline cloud запустил бесплатную академию «вАЙТИ»](https://habr.com/ru/companies/beeline_tech/news/840854/)
 
 # University
 
