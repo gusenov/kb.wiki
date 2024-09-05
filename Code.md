@@ -1,3 +1,4 @@
+- [Coding is a superpower, if you can code - you can do almost everything](https://www.linkedin.com/posts/anulagarwal_coding-is-a-superpower-if-you-can-code-activity-7235635989702967296-jypD/)
 - [Bloomberg / Paul Ford: What Is Code?](https://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/)
 - [Do I need a State Machine?](https://boost-ext.github.io/sml/)
 - https://vk.com/computer_instructions
