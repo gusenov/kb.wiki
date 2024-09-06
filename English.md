@@ -70,6 +70,7 @@
 
 # Apps
 
+- Forbes.ru / [Почему вы никогда не выучите язык по приложению](https://www.forbes.ru/education/520502-pocemu-vy-nikogda-ne-vyucite-azyk-po-prilozeniu)
 - Приложения в Google Play
    - [BBC Learning English](https://play.google.com/store/apps/details?id=uk.co.bbc.learningenglish)
    - [British Council EnglishScore](https://play.google.com/store/apps/details?id=com.englishscore)
