@@ -674,6 +674,9 @@
    - [HDRP (HIGH DEFINITION RENDER PIPELINE)](https://unity.com/srp/High-Definition-Render-Pipeline)  *provides advanced 3D real-time rendering technologies optimized for PC (Windows/Mac/Linux/VR) and high-end consoles (PlayStation 4/5, Xbox One, Xbox One Series X and S).*
 - [How Shader Graph can be applied to your 2D or 3D game](https://unity.com/features/shader-graph)
 - YouTube
+   - [Unity](https://www.youtube.com/@unity)
+      - [Game Programming Patterns Tutorials](https://www.youtube.com/playlist?list=PLX2vGYjWbI0TmDVbWNA56NbKKUgyUAQ9i)
+         - [Level up your code with game programming patterns: Command pattern | Tutorial](https://www.youtube.com/watch?v=attURV3JWKQ)
    - [Unity 3D Platformer - Learn to Make a 3D Action Platformer!](https://www.youtube.com/playlist?list=PLiyfvmtjWC_V_H-VMGGAZi7n5E0gyhc37)
 - [Free Unity 3D Games Programming Course](https://www.homeandlearn.co.uk/games-programming/3d-games-programming.html)
 - [Makaka Games](https://makaka.org/) / [Unity Tutorials](https://makaka.org/unity-tutorials)
@@ -687,6 +690,7 @@
 - [trained an AI to manipulate a ragdoll and walk. It then confronts the player through a sword fight](https://paulbellon-serre.fr/project/aitournament)
 - [Unity DOTS Character Controller](https://www.vertexfragment.com/ramblings/unity-dots-character-controller/) by *Steven Sell*
 - [How to Create a Simple Player Controller Using Unity](https://henryegloff.com/how-to-create-a-simple-player-controller-using-unity/) by *Henry Egloff*
+- Toptal.com / [Unity MVC Tutorial: Level Up Your Game Development with MVC](https://www.toptal.com/unity-unity3d/unity-with-mvc-how-to-level-up-your-game-development)
 
 ## Godot
 
