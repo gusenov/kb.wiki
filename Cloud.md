@@ -109,3 +109,7 @@
 
 - [VK Cloud Solutions](https://mcs.mail.ru/)
    - [Документация по сервисам](https://mcs.mail.ru/docs)
+
+# critique
+
+- CNews / [Облачные магнаты держат мир в дураках. Облака бесполезны: они отнимают у бизнеса собственную ИТ-инфраструктуру и не экономят ему деньги](https://www.cnews.ru/news/top/2024-09-05_oblachnye_magnaty_derzhat)
