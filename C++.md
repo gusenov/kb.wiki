@@ -209,7 +209,12 @@
 - [**C++ High Performance. Master the art of optimizing the functioning of your C++ code**](https://www.packtpub.com/product/c-high-performance-second-edition/9781839216541) by *Björn Andrist, Viktor Sehr* - 540 pages
 - Hackaday / [C++ Design Patterns For Low-Latency Applications](https://hackaday.com/2024/07/13/c-design-patterns-for-low-latency-applications/)
 - [C++ для высокочастотного трейдинга: простые шаги к оптимизации кода](https://www.securitylab.ru/news/550112.php)
-- KDAB / [Improving the speed of C++ applications](https://www.kdab.com/improving-speed-c-applications/)
+- KDAB
+   - [Improving the speed of C++ applications](https://www.kdab.com/improving-speed-c-applications/)
+   - [Four Habit-Forming Tips to Faster C++](https://www.kdab.com/four-habit-forming-tips-faster-c/)
+- efinancialcareers.com
+   - [Self-taught Jump Trading software engineer's tips for optimizing C++ in HFT](https://www.efinancialcareers.com/news/2023/12/high-frequency-trading-software-engineering-tips-c)
+   - [The expert C++ programming technique you need to know for a HFT interview](https://www.efinancialcareers.com/news/the-expert-c-programming-technique-you-will-need-to-know-for-a-hft-interview)
 
 # Embedded
 
@@ -305,6 +310,7 @@
 
 - [MaskRay/ccls](https://github.com/MaskRay/ccls)  *C/C++/ObjC language server supporting cross references, hierarchies, completion and semantic highlighting*
 - C++ Team Blog / [GitHub Copilot Extensions for C++ developers and beyond now available in VS Code](https://devblogs.microsoft.com/cppblog/github-copilot-extensions-for-c-developers-and-beyond-now-available-in-vs-code/)
+- KDAB / [Improving C++ Development in Visual Studio Code](https://www.kdab.com/improving-cpp-dev-in-vs-code/)
 
 # Build
 
@@ -330,6 +336,7 @@
 - [distcc](https://www.distcc.org/)  *a fast, free distributed C/C++ compiler*
    - [GitHub](https://github.com/distcc/distcc)
 - [yrnkrn/zapcc](https://github.com/yrnkrn/zapcc)  *is a caching C++ compiler based on clang, designed to perform faster compilations*
+- Figma Blog / [Speeding Up C++ Build Times](https://www.figma.com/blog/speeding-up-build-times/)
 
 ## IWYU
 
@@ -394,6 +401,9 @@
 - [В отчете АНБ США говорится о том, что злоумышленники все чаще и чаще начинают использовать уязвимости, связанные с управлением памятью, так как что C и C++ не обеспечивают должный уровень безопасности при работе с ней.](https://www.securitylab.ru/news/534754.php) [PDF](https://media.defense.gov/2022/Nov/10/2003112742/-1/-1/0/CSI_SOFTWARE_MEMORY_SAFETY.PDF)
 - [Have you ever wondered why people bother writing custom allocators?](https://web.archive.org/web/20210228205423/https://slembcke.github.io/2020/10/12/CustomAllocators.html) by [Scott Lembcke](https://twitter.com/slembcke)
 - [DoorDash Engineering Blog / Examining Problematic Memory in C/C++ Applications with BPF, perf, and Memcheck](https://doordash.engineering/2021/04/01/examining-problematic-memory-with-bpf-perf-and-memcheck/)
+- [C++11 Memory Model](https://people.cs.pitt.edu/~xianeizhang/notes/cpp11_mem.html)
+   - Хабр / [Шпаргалка по модели памяти С++11](https://habr.com/ru/companies/otus/articles/763810/)
+- Хабр / [Разгоняем C++ с кастомными аллокаторами](https://habr.com/ru/companies/otus/articles/830104/)
 
 # Serialization
 
@@ -438,6 +448,14 @@
 - **Modern C++ Programming with Test-Driven Development** by *Jeff Langr*
 - **[Test-Driven Development with C++: A simple guide to writing bug-free Agile code](https://books.google.kz/books?id=ZNSYEAAAQBAJ)** by *Abdul Wahid Tanner* ([GitHub](https://github.com/PacktPublishing/Test-Driven-Development-with-CPP))
 
+# Debugging
+
+- KDAB / [C/C++ Debugging Tools](https://www.kdab.com/c-cpp-debugging-tools/)
+
+# Logging
+
+- YouTube / [Minimal Logging Framework in C++20](https://www.youtube.com/watch?v=762owEyCI4o) by *Koen Poppe*
+
 # Profiling
 
 - [NERSC/timemory](https://github.com/NERSC/timemory/)  *Modular C++ Toolkit for Performance Analysis and Logging. Profiling API and Tools for C, C++, CUDA, Fortran, and Python. The C++ template API is essentially a framework to creating tools: it is designed to provide a unifying interface for recording various performance measurements alongside data logging and interfaces to other tools.*
@@ -448,6 +466,7 @@
    - [google/orbit](https://github.com/google/orbit)  *C/C++ Performance Profiler*
 - YouTube / [Google for Developers](https://www.youtube.com/@GoogleDevelopers) / [Performance profiling solutions on Stadia](https://www.youtube.com/watch?v=8V-EPBPGZPs)
 - [morganstanley/Xpedite](https://github.com/morganstanley/Xpedite)  *A non-sampling profiler purpose built to measure and optimize performance of C++ low latency/real time systems*
+- KDAB / [C/C++ Profiling Tools](https://www.kdab.com/c-cpp-profiling-tools/)
 
 # Tracing
 
@@ -578,6 +597,7 @@
 
 # Interview Questions
 
+- Хабр / [«Есть вопросы, на которые не ответит даже наниматель»: три истории о собеседованиях разработчиков на С++](https://habr.com/ru/companies/yadro/articles/772620/)
 - [Udemy / Cracking the C++ Coding Interview](https://www.udemy.com/course/cracking-the-c-coding-interview/)
 - **[Programming Problems. A Primer for The Technical Interview. Volume I: Fundamentals in C++11](https://www.amazon.in/Programming-Problems-Primer-Technical-Interview-ebook/dp/B007QO8SA2/)** by *Bradley Green* - 155 pages
 - [Antonio Gulli](https://www.amazon.com/Antonio-Gulli/e/B00IVUHQX0/) (Eng Director for the Office of the CTO)
@@ -628,6 +648,16 @@
 # Mathematics
 
 - YouTube / CppCon 2023 / [std::linalg: Linear Algebra Coming to Standard C++](https://www.youtube.com/watch?v=-UXHMlAMXNk) by *Mark Hoemmen*
+
+# critique
+
+- CppDepend.com / [Even the White House wants you to abandon C and C++, It's time to focus on C++ safety and join the Bjarne initiative.](https://cppdepend.com/blog/even-the-white-house-wants-you-to-abandon-c-and-c-dont-do-it/)
+- dev.by / [Создатель С++ ответил на критику американских властей](https://devby.io/news/sozdatel-s-otvetil-na-kritiku-amerikanskih-vlastei#google_vignette)
+- Хабр / [Ода хейта C++](https://habr.com/ru/articles/811369/)
+
+# Career
+
+- Skillbox Media / [«У меня началась вторая жизнь»: как Юрий прошёл обучение по C++ и нашёл работу в 66 лет](https://skillbox.ru/media/code/story-uriy-suhoparov/)
 
 # LOLZ
 
