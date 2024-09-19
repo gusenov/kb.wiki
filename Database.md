@@ -84,6 +84,10 @@
    - [Data Structures](https://www.oreilly.com/library/view/oracle-essentials-oracle9i/0596001797/ch04.html)
       - [Basic Data Structures](https://www.oreilly.com/library/view/oracle-essentials-oracle9i/0596001797/ch04s02.html)
 
+# PostgreSQL
+
+- [PGlite](https://pglite.dev/)  *is a WASM Postgres build packaged into a TypeScript/JavaScript client library, that enables you to run Postgres in the browser, Node.js and Bun, with no need to install any other dependencies.*
+
 # SQLite
 
 - [SQLite: Single File Database](https://www.sqlite.org/onefile.html)
