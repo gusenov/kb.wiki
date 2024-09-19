@@ -961,6 +961,13 @@
 - Google Play / [GDevelop - 2D/3D game maker](https://play.google.com/store/apps/details?id=io.gdevelop.ide)
 - [How To Make A Game on an Android Phone or Tablet](https://gdevelop.io/page/how-to-make-a-game-on-android)
 
+## [GameMaker.io](https://gamemaker.io/)  *2D Game engine*
+
+- [Tutorials](https://gamemaker.io/en/tutorials)
+- [Blog](https://gamemaker.io/en/blog)
+   - [Which Platforms Can GameMaker Export To?](https://gamemaker.io/en/blog/export-with-gamemaker)
+- iXBT.games / [В движок Gamemaker добавили функцию специально для разработчиков Deltarune. Автор Undertale рассказал о прогрессе](https://ixbt.games/news/2024/09/16/v-dvizok-gamemaker-dobavili-funkciyu-specialno-dlya-razrabotcikov-deltarune-avtor-undertale-rasskaza.html)
+
 # Roadmap
 
 - [A Study Path for Game Programmer](https://github.com/miloyip/game-programmer/)
