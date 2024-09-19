@@ -1,4 +1,5 @@
-- [The Design Patterns for Distributed Systems Handbook – Key Concepts Every Developer Should Know](https://www.freecodecamp.org/news/design-patterns-for-distributed-systems/)
+- freeCodeCamp.org
+   - [The Design Patterns for Distributed Systems Handbook – Key Concepts Every Developer Should Know](https://www.freecodecamp.org/news/design-patterns-for-distributed-systems/)
 
 # Wikipedia
 

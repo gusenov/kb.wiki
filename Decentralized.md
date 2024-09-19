@@ -3,6 +3,8 @@
    - [Documentation](https://microsoft.github.io/CCF/main/)
       - [Architecture](https://microsoft.github.io/CCF/main/architecture/index.html)
          - [TLA+ Specification](https://microsoft.github.io/CCF/main/architecture/raft_tla.html)
+- freeCodeCamp.org
+   - [Learn How to Build a Decentralized File Storage System with Go](https://www.freecodecamp.org/news/learn-how-to-build-a-decentralized-file-storage-system-with-go/)
 
 # Books
 
