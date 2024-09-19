@@ -4,6 +4,10 @@
 - [Kali Linux Tools](https://www.kali.org/tools/)
 - [Uses This / Andrew Huang](https://usesthis.com/interviews/andrew.huang/)
 
+# GitHub
+
+- [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock)  *Hunt down social media accounts by username across social networks*
+
 # Courses
 
 - Открытое образование
