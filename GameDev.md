@@ -1332,6 +1332,9 @@
 # Optimization
 
 - iXBT / [Почему с оптимизацией современных игр всё настолько плохо](https://www.ixbt.com/live/games/pochemu-s-optimizaciey-sovremennyh-igr-vse-nastolko-ploho.html)
+- [A common video game speed optimization is to only draw on screen *what the player is currently looking at*. Why?](https://www.linkedin.com/posts/gregorysmithdataengineer_a-common-video-game-speed-optimization-is-activity-7240806416041611265-xdgq/)
+   - *Well, the amount of resources necessary to calculate everything, everywhere, all at once in the game state as it exists in the server is ENORMOUS. So, for better performance and lower costs, us developers/engineers only calculate what that player is currently looking at. This method is what allows us to build extremely large, seemingly endless virtual worlds that can be loaded seamlessly on-demand. It works by quickly calculating new state information and accurately displaying it on your screen when your character moves around... much like our brains do when we move around on Earth.*
+   - *Quantum physics & mechanics, "the Observer Effect", is showing to us that our reality works in a very similar way. That reality only exists when there is something there to OBSERVE it. Your perception is everything.*
 
 # Profiling
 
