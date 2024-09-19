@@ -4,6 +4,10 @@
 - **[Shipping Go. Develop, deliver, discuss, design, and go again](https://www.manning.com/books/shipping-go)** by *Joel Holmes* - 248 pages
 - [Learning Go with Simulations: Leveraging Promela and Automata Graphs!](https://www.linkedin.com/feed/update/urn:li:activity:7219229824219758592/)
 - [Uses This / Russ Cox](https://usesthis.com/interviews/russ.cox/)
+- [JetBrains](https://www.jetbrains.com/) / [Guide](https://www.jetbrains.com/guide/) / [Go](https://www.jetbrains.com/guide/go/)
+   - [Tutorials](https://www.jetbrains.com/guide/go/tutorials/)
+      - [Go REST Guide](https://www.jetbrains.com/guide/go/tutorials/rest_api_series/)
+         - [gorilla/mux Router](https://www.jetbrains.com/guide/go/tutorials/rest_api_series/gorilla-mux/)
 
 # Coding Conventions
 

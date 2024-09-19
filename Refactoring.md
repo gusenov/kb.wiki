@@ -1,3 +1,5 @@
+- [JetBrains](https://www.jetbrains.com/) / [Guide](https://www.jetbrains.com/guide/) / [Refactoring](https://www.jetbrains.com/guide/tags/refactoring/)
+
 # Wiki
 
 - [Code refactoring](https://en.wikipedia.org/wiki/Code_refactoring)

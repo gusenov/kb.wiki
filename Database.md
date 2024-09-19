@@ -4,6 +4,7 @@
 - [Transitional Modeling Intro](https://www.anchormodeling.com/transitional/colorfulTransitional.html)
    - [Хабр / Восхитительная теория [якорных] баз данных от Ларса Рённбека](https://habr.com/ru/articles/808191/)
 - [The IntelliJ IDEA Blog / Application vs. Database: Who Actually Owns Your Data Model?](https://blog.jetbrains.com/idea/2024/06/new-livestream-java-22-and-intellij-ideanew-livestream-4/)
+- [JetBrains](https://www.jetbrains.com/) / [Guide](https://www.jetbrains.com/guide/) / [Databases](https://www.jetbrains.com/guide/databases/)
 
 # Books
 

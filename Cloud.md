@@ -67,6 +67,7 @@
    - [**Serverless Architectures on AWS**](https://www.manning.com/books/serverless-architectures-on-aws-second-edition) by *PETER SBARSKI, YAN CUI, AJAY NAIR* - 256 pages
    - **[Developing on AWS with C#. A Comprehensive Guide on Using C# to Build Solutions on the AWS Platform](https://www.oreilly.com/library/view/developing-on-aws/9781492095866/)** by *Noah Gift and James Charlesworth* - 256 pages
    - **[AWS Certified Solutions Architect - Associate Guide](https://www.packtpub.com/product/aws-certified-solutions-architect-associate-guide/9781789130669)** by *Gabriel Ramirez , Stuart Scott* - 626 pages
+- [JetBrains](https://www.jetbrains.com/) / [Guide](https://www.jetbrains.com/guide/) / [Amazon AWS](https://www.jetbrains.com/guide/tags/aws/)
 
 # Google
 
@@ -80,6 +81,7 @@
    - [**Architecting Google Cloud Solutions. Learn to design robust and future-proof solutions with Google Cloud technologies**](https://www.packtpub.com/product/architecting-google-cloud-solutions/9781800563308) by *Victor Dantas* - 472 pages
    - **[Professional Cloud Architect – Google Cloud Certification Guide. Build a solid foundation in Google Cloud Platform to achieve the most lucrative IT certification](https://www.packtpub.com/product/professional-cloud-architect-google-cloud-certification-guide-second-edition/9781801812290)** by *Konrad Cłapa, Brian Gerrard* - 664 pages
    - **[Google Cloud Certified Associate Cloud Engineer Study Guide](https://www.wiley.com/en-ie/Google+Cloud+Certified+Associate+Cloud+Engineer+Study+Guide,+2nd+Edition-p-9781119871446)** by *Dan Sullivan* - 576 pages
+- [JetBrains](https://www.jetbrains.com/) / [Guide](https://www.jetbrains.com/guide/) / [Google Cloud](https://www.jetbrains.com/guide/tags/gcp/)
 
 # Microsoft
 

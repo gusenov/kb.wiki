@@ -13,6 +13,7 @@
 - [Monorepo Explained](https://monorepo.tools/)
 - [JetBrains](https://www.youtube.com/@JetBrainsTV) / [Git Questions](https://www.youtube.com/playlist?list=PLQ176FUIyIUYAqyemhES9dczHQetbQbyH)
 - [Angular’s Commit Message Guidelines.](https://github.com/angular/angular.js/blob/master/DEVELOPERS.md#commits)  *Even if you don’t use Angular, this is a helpful read.*
+- [JetBrains](https://www.jetbrains.com/) / [Guide](https://www.jetbrains.com/guide/) / [Git](https://www.jetbrains.com/guide/tags/git/)
 
 # Branching model
 

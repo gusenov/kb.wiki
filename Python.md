@@ -15,6 +15,9 @@
 - [SciPy](https://scipy.org/)  *Fundamental algorithms for scientific computing in Python*
 - [Matplotlib](https://matplotlib.org/)  *Visualization with Python*
 - [Numba](https://numba.pydata.org/)  *A High Performance Python Compiler*
+- [JetBrains](https://www.jetbrains.com/) / [Guide](https://www.jetbrains.com/guide/)
+   - [Python](https://www.jetbrains.com/guide/python/)
+   - [Django](https://www.jetbrains.com/guide/django/)
 
 # Wikipedia
 

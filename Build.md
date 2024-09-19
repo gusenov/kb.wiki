@@ -22,6 +22,10 @@
 
 - [GitLab / How to use Bazel with GitLab to speed up your builds](https://about.gitlab.com/blog/2020/09/01/using-bazel-to-speed-up-gitlab-ci-builds/)
 
+# Gradle
+
+- [JetBrains](https://www.jetbrains.com/) / [Guide](https://www.jetbrains.com/guide/) / [Gradle](https://www.jetbrains.com/guide/tags/gradle/)
+
 # GitHub
 
 - [jamplus/jamplus](https://github.com/jamplus/jamplus)  *JamPlus is a very fast code and data build system derived from the original Perforce version of Jam*
