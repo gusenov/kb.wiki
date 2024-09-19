@@ -1,4 +1,7 @@
 - [FronkonGames/Awesome-Gamedev](https://github.com/FronkonGames/Awesome-Gamedev)  *A curated collection of resources to game development.*
+
+# Books
+
 - [**Software Engineering and Computer Games**](https://www.rudyrucker.com/computergames/) by *Rudy Rucker* - 648 pages
 
 # History
@@ -19,6 +22,7 @@
    - Wikipedia
       - [Template:Valve](https://en.wikipedia.org/wiki/Template:Valve)
       - [Gaben](https://en.wikipedia.org/wiki/Gabe_Newell)
+   - Хабр / [История игровой компании Valve: как монетизировать творчество фанатов на миллионы долларов](https://habr.com/ru/articles/843328/)
 - CD Projekt Red
    - Игры на DTF / [История CD Projekt Red. Как продавцы пиратских дисков стали королями игровой индустрии?](https://dtf.ru/games/2922282-istoriya-cd-projekt-red-kak-prodavcy-piratskih-diskov-stali-korolyami-igrovoi-industrii)
 
@@ -94,7 +98,9 @@
 
 - [WIRED / Generative AI Won’t Revolutionize Game Development Just Yet](https://www.wired.com/story/generative-ai-video-game-development/)
 - [Andreessen Horowitz / The Generative AI Revolution in Games](https://a16z.com/2022/11/17/the-generative-ai-revolution-in-games/)
-- DTF / [У бедной инди-корпорации не хватило денег на художников, арты божеств в Age of Mythology Retold похоже нарисованы нейросетями](https://dtf.ru/u/304430-thesimplyzero/2776482-u-bednoi-indi-korporacii-ne-hvatilo-deneg-na-hudozhnikov-arty-bozhestv-v-age-of-mythology-retold-pohozhe-narisovany-neirosetyami)
+- DTF
+   - [У бедной инди-корпорации не хватило денег на художников, арты божеств в Age of Mythology Retold похоже нарисованы нейросетями](https://dtf.ru/u/304430-thesimplyzero/2776482-u-bednoi-indi-korporacii-ne-hvatilo-deneg-na-hudozhnikov-arty-bozhestv-v-age-of-mythology-retold-pohozhe-narisovany-neirosetyami)
+   - [Революция! Tencent представили GameGen-O - нейросеть генерирующая игры в открытом мире!](https://dtf.ru/games/2995535-revolyuciya-tencent-predstavili-gamegen-o-neiroset-generiruyushaya-igry-v-otkrytom-mire)
 - Хабр
    - [Создаем изометрические уровни игры с помощью Stable Diffusion](https://habr.com/ru/articles/806573/)
    - [Midjourney научился генерировать одинаковых персонажей](https://habr.com/ru/companies/cloud4y/news/799887/)
@@ -303,6 +309,7 @@
 - **Game Interface Design** by *Brent Fox* - 212 pages
 - Wikipedia
    - [CEGUI](https://en.wikipedia.org/wiki/CEGUI)  *designed for the needs of video games*
+- MY.GAMES / [In-game UI is a huge part of gaming experience. Players interact with interface elements like mini-map or inventory all the time while playing. Which inventory do you prefer: grid, list, or radial?](https://www.linkedin.com/posts/mygames_ui-gamedev-activity-7239539416996691968-2_lJ/)
 
 # Job System
 
@@ -348,6 +355,7 @@
 - **[Networking and Online Games: Understanding and Engineering Multiplayer Internet Games](https://www.wiley.com/en-us/Networking+and+Online+Games%3A+Understanding+and+Engineering+Multiplayer+Internet+Games-p-9780470018576)** by *Grenville Armitage, Mark Claypool, Philip Branch* - 232 pages
 - [Amazon GameLift](https://aws.amazon.com/gamelift/) Enhance session-based multiplayer experiences with dedicated cloud servers
 - [PRISM-games](https://www.prismmodelchecker.org/games/) *is an extension of PRISM for the verification of probabilistic systems that can incorporate competitive or collaborative behaviour, modelled as stochastic multi-player games.*
+- [Going Super Sonic with Asio](https://mmoemulator.com/p/going-super-sonic-with-asio/)
 
 # Security
 
@@ -460,6 +468,10 @@
 # Web
 
 - [MDN / Game development](https://developer.mozilla.org/en-US/docs/Games)
+
+# Qt
+
+- KDAB.com / [A 3D Block Building Game in QML](https://www.kdab.com/3d-block-building-game/)
 
 
 
@@ -643,6 +655,8 @@
    - [Learn How To Create A Souls-Like Game In Unreal Engine 5](https://80.lv/articles/tutorial-full-souls-like-game-in-unreal-engine-5/)
 - YouTube
    - Gorka Games / [How to Create a Souls-Like Game in Unreal Engine 5 - Full Course](https://www.youtube.com/watch?v=Hs2sM7eFf6Q)
+- Udemy
+   - [How To Create A First Person Shooter In Unreal Engine 5](https://www.udemy.com/course/how-to-create-a-first-person-shooter-in-unreal-engine/)
 
 ## Unity
 
@@ -685,6 +699,7 @@
       - [Game Programming Patterns Tutorials](https://www.youtube.com/playlist?list=PLX2vGYjWbI0TmDVbWNA56NbKKUgyUAQ9i)
          - [Level up your code with game programming patterns: Command pattern | Tutorial](https://www.youtube.com/watch?v=attURV3JWKQ)
    - [Unity 3D Platformer - Learn to Make a 3D Action Platformer!](https://www.youtube.com/playlist?list=PLiyfvmtjWC_V_H-VMGGAZi7n5E0gyhc37)
+   - [Create a Minimalist Infinite Defense Shooter Game in Unity](https://www.youtube.com/playlist?list=PLdUCtB5yHM-lxrUbtnprZlBFHLD4tDke9)
 - [Free Unity 3D Games Programming Course](https://www.homeandlearn.co.uk/games-programming/3d-games-programming.html)
 - [Makaka Games](https://makaka.org/) / [Unity Tutorials](https://makaka.org/unity-tutorials)
    - [Unity Optimization Tips: Mobile & Desktop](https://makaka.org/unity-tutorials/optimization)
@@ -816,6 +831,7 @@
 - [Cocos Store](https://store.cocos.com/)  *game assets, plugins, and game source codes.*
 - [LinkedIn](https://www.linkedin.com/company/cocos-technologies)
    - [Did you know that games developed with Cocos Creator can be found across various gaming platforms? App Store, Google Play, WeChat, QQ, Douyin (TikTok China), Facebook, YouTube, Discord, Poki, Armor Games, Gamepix, Y8 Games, and so on.](https://www.linkedin.com/posts/cocos-technologies_did-you-know-that-games-developed-with-cocos-activity-7226234515692642304-N1OQ/)
+   - [3D SLG mini-game developed with Cocos Creator](https://www.linkedin.com/posts/cocos-technologies_amazing-this-3d-slg-mini-game-developed-activity-7242379168632463362-sS0G/)
 
 ## [Pygame](https://www.pygame.org/)  *is a set of Python modules designed for writing video games.*
 
@@ -1003,6 +1019,7 @@
       - **[Final Fantasy VII](https://www.routledge.com/Reverse-Design-Final-Fantasy-VII/Holleman/p/book/9781138324107)** 
       - **[Diablo II](https://www.routledge.com/Reverse-Design-Diablo-II/Holleman/p/book/9781138323278)**
    - **[Exploring Game Mechanics. Principles and Techniques to Make Fun, Engaging Games](https://link.springer.com/book/10.1007/978-1-4842-8873-3)** by *Maithili Dhule* - 193 pages
+   - [How to Make a Video Game All By Yourself](https://valadria.itch.io/how-to-make-a-video-game-all-by-yourself) by *Matt Hackett*
 - [DTF](https://dtf.ru)
    - [Riot games выпустили бесплатный курс по игровому дизайну](https://dtf.ru/gamedev/72760-riot-games-vypustili-besplatnyy-kurs-dlya-geymdizaynerov)
    - [Хидео Кодзима: «Я хочу создать игру, которая меняется в реальном времени»](https://dtf.ru/gameindustry/865243-hideo-kodzima-ya-hochu-sozdat-igru-kotoraya-menyaetsya-v-realnom-vremeni)
@@ -1092,6 +1109,7 @@
    - [Киберспорт](https://habr.com/ru/hub/cybersport/)
 - [Пикабу / Лига Разработчиков Видеоигр](https://pikabu.ru/community/Gamedev)
 - Двач / [Gamedev](https://2ch.hk/gd/)
+- [Valadria: The land of making & selling games](https://www.valadria.com/)  *Join 900+ game devs learning to make & sell games.*
 
 # Conferences
 
@@ -1223,6 +1241,7 @@
    - [osgameclones.com](https://osgameclones.com/)
       - [Interstate '76](https://osgameclones.com/interstate-76/)
 - [201flaviosilva-labs/Open-Source-Games](https://github.com/201flaviosilva-labs/Open-Source-Games)  *A list of popular/awesome video games. Any genre. Any platform. Any engine.*
+- r/gamedev / [Good resource on source code of old games?](https://www.reddit.com/r/gamedev/comments/b4e6ks/good_resource_on_source_code_of_old_games/)
 
 # 3D
 
@@ -1361,3 +1380,6 @@
       - [Как я подписал издательский контракт с разработчиком Crypt of the Necrodancer и лишился его за две недели до релиза](https://dtf.ru/indie/2756711-kak-ya-podpisal-izdatelskii-kontrakt-s-razrabotchikom-crypt-of-the-necrodancer-i-lishilsya-ego-za-dve-nedeli-do-reliza)
 - iXBT.com / [Взлёт инди-игр или парадокс соврменной игровой индустрии](https://www.ixbt.com/live/games/vzlet-indi-igr-ili-paradoks-sovrmennoy-igrovoy-industrii.html)
 
+# LOLZ
+
+- iXBT.games / [Разработчик Overthrown убрал урон от падения из своей игры, чтобы доказать маме, что он может делать «все что угодно», потому что уже взрослый](https://ixbt.games/news/2024/09/17/razrabotcik-overthrown-ubral-uron-ot-padeniya-iz-svoei-igry-ctoby-dokazat-mame-cto-on-mozet-delat-vs.html)
