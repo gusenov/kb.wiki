@@ -622,6 +622,9 @@
 - [The Game Dev Channel](https://www.youtube.com/@thegamedevchannel3063) / [Unreal City Building Game](https://www.youtube.com/playlist?list=PLFYGCCDpMHmHJwhIRY6qNumAts--W8bTy)
 - YouTube / [Microsoft Visual Studio](https://www.youtube.com/@visualstudio) / [Build Unreal Engine Games In C++ Faster](https://www.youtube.com/watch?v=c4gUOLbD7kU&ab_channel=MicrosoftVisualStudio)
 - DTF / [Unreal Engine 5: Почему его переоценивают и что с ним не так](https://dtf.ru/u/1787010-bolmer/2961185-unreal-engine-5-pochemu-ego-pereocenivayut-i-chto-s-nim-ne-tak)
+- Coursera
+   - [Epic Games Game Design Professional Certificate](https://www.coursera.org/professional-certificates/epic-games-game-design-professional-certificate)
+      - App2top.ru / [Epic Games запустила образовательный курс по гейм-дизайну](https://app2top.ru/news/epic-games-zapustila-obrazovatel-ny-j-kurs-po-gejm-dizajnu-222333.html)
 
 ### 4
 
@@ -635,7 +638,11 @@
 - **[Elevating Game Experiences with Unreal Engine 5](https://www.packtpub.com/product/elevating-game-experiences-with-unreal-engine-5-second-edition/9781803239866)** by *Gonçalo Marques, Devin Sherry, David Pereira, Hammad Fozi* - 760 pages
 - [Nanite Teacher’s Guide](https://www.unrealengine.com/en-US/blog/download-the-new-nanite-teacher-s-guide)
    - [PDF](https://cdn2.unrealengine.com/nanite-for-educators-and-students-2-b01ced77f058.pdf)
-- [80 Level Digest: Getting Started with Gamedev in Unreal Engine 5](https://80.lv/articles/80-level-digest-getting-started-with-game-development-in-unreal-engine-5/)
+- 80.lv
+   - [80 Level Digest: Getting Started with Gamedev in Unreal Engine 5](https://80.lv/articles/80-level-digest-getting-started-with-game-development-in-unreal-engine-5/)
+   - [Learn How To Create A Souls-Like Game In Unreal Engine 5](https://80.lv/articles/tutorial-full-souls-like-game-in-unreal-engine-5/)
+- YouTube
+   - Gorka Games / [How to Create a Souls-Like Game in Unreal Engine 5 - Full Course](https://www.youtube.com/watch?v=Hs2sM7eFf6Q)
 
 ## Unity
 
