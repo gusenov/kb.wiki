@@ -66,6 +66,7 @@
 # GitHub
 
 - [cross-platform/dspatch: The Refreshingly Simple Cross-Platform C++ Dataflow / Pipelining / Stream Processing / Reactive Programming Framework](https://github.com/cross-platform/dspatch)
+- [ideos/gloe](https://github.com/ideos/gloe)  *A general-purpose library designed to guide developers in expressing their code as a flow.*
 
 # Stack Exchange
 
