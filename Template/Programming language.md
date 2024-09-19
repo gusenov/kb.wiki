@@ -10,6 +10,8 @@
 
 # Object-oriented (OO)
 
+# ORM
+
 # Design Patterns
 
 # Test-Driven Development (TDD)

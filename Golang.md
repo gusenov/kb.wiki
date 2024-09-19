@@ -4,10 +4,25 @@
 - **[Shipping Go. Develop, deliver, discuss, design, and go again](https://www.manning.com/books/shipping-go)** by *Joel Holmes* - 248 pages
 - [Learning Go with Simulations: Leveraging Promela and Automata Graphs!](https://www.linkedin.com/feed/update/urn:li:activity:7219229824219758592/)
 - [Uses This / Russ Cox](https://usesthis.com/interviews/russ.cox/)
+- [Go is my hammer, and everything is a nail](https://www.maragu.dev/blog/go-is-my-hammer-and-everything-is-a-nail) by *Markus Wüstenberg*
+   - [Радио-Т Подкаст 922](https://radio-t.com/p/2024/08/17/podcast-922/)
 - [JetBrains](https://www.jetbrains.com/) / [Guide](https://www.jetbrains.com/guide/) / [Go](https://www.jetbrains.com/guide/go/)
    - [Tutorials](https://www.jetbrains.com/guide/go/tutorials/)
       - [Go REST Guide](https://www.jetbrains.com/guide/go/tutorials/rest_api_series/)
          - [gorilla/mux Router](https://www.jetbrains.com/guide/go/tutorials/rest_api_series/gorilla-mux/)
+- **REST Servers in Go** by *Eli Bendersky*
+   - [Part 1 - standard library](https://eli.thegreenplace.net/2021/rest-servers-in-go-part-1-standard-library/)
+   - [Part 2 - using a router package](https://eli.thegreenplace.net/2021/rest-servers-in-go-part-2-using-a-router-package/)
+      - Хабр / [Часть 2: применение маршрутизатора gorilla/mux](https://habr.com/ru/companies/ruvds/articles/561108/)
+   - [Part 3 - using a web framework](https://eli.thegreenplace.net/2021/rest-servers-in-go-part-3-using-a-web-framework/)
+   - [Part 4 - using OpenAPI and Swagger](https://eli.thegreenplace.net/2021/rest-servers-in-go-part-4-using-openapi-and-swagger/)
+   - [Part 5 - middleware](https://eli.thegreenplace.net/2021/rest-servers-in-go-part-5-middleware/)
+   - [Part 6 - authentication](https://eli.thegreenplace.net/2021/rest-servers-in-go-part-6-authentication/)
+   - [Part 7 - GraphQL](https://eli.thegreenplace.net/2021/rest-servers-in-go-part-7-graphql/)
+- freeCodeCamp.org
+   - [How Statically and Dynamically Linked Go Binaries Work](https://www.freecodecamp.org/news/golang-statically-and-dynamically-linked-go-binaries/) by *Alex Pliutau*
+      - *One of Go's biggest strengths is its powerful compiler.*
+   - [Learn the Basics of Go by Building a Full Stack Web App with React and Go](https://www.freecodecamp.org/news/learn-the-basics-of-go-by-building-a-full-stack-web-app-with-react-and-go/)  *how to set up the project, build APIs, handle server-side logic*
 
 # Coding Conventions
 
@@ -24,7 +39,9 @@
 # GitHub
 
 - [palantir/stacktrace](https://github.com/palantir/stacktrace/)  *Stack traces for Go errors*
-- [uber-go/fx: A dependency injection based application framework for Go.](https://github.com/uber-go/fx)
+- [uber-go/fx](https://github.com/uber-go/fx)  *A dependency injection based application framework for Go.*
+- [stretchr/testify](https://github.com/stretchr/testify)  *A toolkit with common assertions and mocks that plays nicely with the standard library*
+- [matryer/moq](https://github.com/matryer/moq)  *Interface mocking tool for go generate*
 
 # Test-Driven Development (TDD)
 
@@ -50,4 +67,16 @@
 
 # Concurrency
 
+- [Anatomy of Channels in Go - Concurrency in Go](https://medium.com/rungo/anatomy-of-channels-in-go-concurrency-in-go-1ec336086adb) by *Uday Hiwarale*
+   - Хабр / [Анатомия каналов в Go](https://habr.com/ru/articles/490336/)
 - **[Effective Concurrency in Go](https://www.packtpub.com/product/effective-concurrency-in-go/9781804619070)** by *Burak Serdar* - 212 pages
+
+# Gorilla Mux
+
+- [gorilla/mux](https://github.com/gorilla/mux)  *Package gorilla/mux is a powerful HTTP router and URL matcher for building Go web servers with 🦍*
+- LogRocket Blog / [An intro to routing in Go with Gorilla Mux](https://blog.logrocket.com/routing-go-gorilla-mux/)
+
+# ORM
+
+- LogRocket Blog / [Comparing the 7 best ORM packages in Go](https://blog.logrocket.com/comparing-orm-packages-go/)
+- Alibaba Cloud / [Golang ORM Comparison](https://topic.alibabacloud.com/a/golang-orm-comparison_1_38_30917126.html)
