@@ -1,3 +1,5 @@
+- Хабр / [Как не заблудиться в четырех соснах: выбираем способ найти причинно-следственную связь без экспериментов](https://habr.com/ru/companies/vkusvill/articles/843744/)
+
 # Books
 
 - **[Experimentation for Engineers. From A/B testing to Bayesian optimization](https://www.manning.com/books/experimentation-for-engineers)** by *David Sweet* - 248 pages
