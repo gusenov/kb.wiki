@@ -1,3 +1,15 @@
+# History
+
+- [Language Models were invented over 110+ years ago by Andrey Markov of the Markov probability and Markov chains fame](https://www.linkedin.com/posts/activity-7241775589781573633-0xP_/)
+- IEEE Spectrum
+   - [history of natural language processing](https://spectrum.ieee.org/tag/history-of-natural-language-processing)
+      - [Natural Language Processing Dates Back to Kabbalist Mystics](https://spectrum.ieee.org/natural-language-processing-dates-back-to-kabbalist-mystics)
+      - [In the 17th Century, Leibniz Dreamed of a Machine That Could Calculate Ideas](https://spectrum.ieee.org/in-the-17th-century-leibniz-dreamed-of-a-machine-that-could-calculate-ideas)
+      - [Andrey Markov & Claude Shannon Counted Letters to Build the First Language-Generation Models](https://spectrum.ieee.org/andrey-markov-and-claude-shannon-built-the-first-language-generation-models)
+      - [Why People Demanded Privacy to Confide in the World’s First Chatbot](https://spectrum.ieee.org/why-people-demanded-privacy-to-confide-in-the-worlds-first-chatbot)
+      - [In 2016, Microsoft’s Racist Chatbot Revealed the Dangers of Online Conversation](https://spectrum.ieee.org/in-2016-microsofts-racist-chatbot-revealed-the-dangers-of-online-conversation)
+      - [For Centuries, People Dreamed of a Machine That Could Produce Language. Then OpenAI Made One](https://spectrum.ieee.org/for-centuries-people-dreamed-of-a-machine-that-can-produce-language-then-openai-made-one)
+
 # Virtual assistants
 
 - [Apple / Siri](https://www.apple.com/siri/)
