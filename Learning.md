@@ -56,6 +56,7 @@
 - [Studocu](https://www.studocu.com/en-us)  *Free Study Notes for University & High School*
 - [АКАДЕМИЯ вАЙТИ](https://cloud.beeline.ru/academy-vaiti/)
    - Хабр / [beeline cloud запустил бесплатную академию «вАЙТИ»](https://habr.com/ru/companies/beeline_tech/news/840854/)
+- [ИнженеркаТех](https://inzhenerka.tech/)  *Курсы обучения для инженеров и айтишников*
 
 # University
 
