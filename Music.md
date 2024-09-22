@@ -12,3 +12,7 @@
 # Books
 
 - **[The Music Producer’s Ultimate Guide to FL Studio 20](https://www.packtpub.com/product/the-music-producers-ultimate-guide-to-fl-studio-20/9781800565326)** by *Joshua Au-Yeung* - 336 pages
+
+# AI
+
+- Forbes.ru / [Спорный инструмент: как искусственный интеллект расколол музыкальную индустрию](https://www.forbes.ru/mneniya/521561-spornyj-instrument-kak-iskusstvennyj-intellekt-raskolol-muzykal-nuu-industriu)
