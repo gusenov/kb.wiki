@@ -65,6 +65,8 @@
    - [AWS News Blog / Now in Preview – Amazon CodeWhisperer- ML-Powered Coding Companion](https://aws.amazon.com/blogs/aws/now-in-preview-amazon-codewhisperer-ml-powered-coding-companion/)
 - [Tabnine (Code Faster with AI Code Completions)](https://www.tabnine.com/)
 - [Kite - Free AI Coding Assistant and Code Auto-Complete Plugin](https://www.kite.com/)
+- [Aider.chat](https://aider.chat/)  *is AI pair programming in your terminal*
+   - [paul-gauthier/aider](https://github.com/paul-gauthier/aider)
 
 # Images
 
