@@ -649,11 +649,13 @@
 
 - YouTube / CppCon 2023 / [std::linalg: Linear Algebra Coming to Standard C++](https://www.youtube.com/watch?v=-UXHMlAMXNk) by *Mark Hoemmen*
 
-# critique
+# Critique
 
 - CppDepend.com / [Even the White House wants you to abandon C and C++, It's time to focus on C++ safety and join the Bjarne initiative.](https://cppdepend.com/blog/even-the-white-house-wants-you-to-abandon-c-and-c-dont-do-it/)
 - dev.by / [Создатель С++ ответил на критику американских властей](https://devby.io/news/sozdatel-s-otvetil-na-kritiku-amerikanskih-vlastei#google_vignette)
 - Хабр / [Ода хейта C++](https://habr.com/ru/articles/811369/)
+- [the-good-and-bad-of-cpp-as-a-rust-dev](https://chadnauseam.com/coding/pltd/the-good-and-bad-of-cpp-as-a-rust-dev) by *Chad Nauseam*
+   - Хабр / [C++ с точки зрения Rust-разработчика: достоинства и недостатки](https://habr.com/ru/articles/844988/)
 
 # Career
 

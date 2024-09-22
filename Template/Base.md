@@ -1,11 +1,11 @@
-# history
+# History
 
-# from scratch, reinventing a wheel
+# From scratch, reinventing a wheel
 
-# mistakes
+# Mistakes
 
-# problems, open problems
+# Problems, open problems
 
-# expert commentary, expert pick 
+# Expert commentary, expert pick 
 
-# critique
+# Critique
