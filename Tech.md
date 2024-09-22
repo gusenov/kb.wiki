@@ -249,6 +249,12 @@
       - [Smarter With Gartner](https://www.gartner.com/smarterwithgartner/gartner-top-strategic-technology-trends-for-2021)
    - 2022
       - [Insights](https://www.gartner.com/en/information-technology/insights/top-technology-trends)
+- Капитал / [Ни облаков, ни блокчейнов: аналитики Gartner определили, что будет влиять на человечество](https://kapital.kz/tehnology/129802/ni-oblakov-ni-blokcheynov-analitiki-gartner-opredelili-chto-budet-vliyat-na-chelovechestvo.html)
+   - Трансформация человечества
+      - Экзоскелеты,
+      - специальные перчатки для страдающих болезнью Паркинсона, 
+      - Neuralink, помогающий людям общаться, передавая информацию на девайсы с помощью мысли
+   - Мультимодальный AI
 
 # Deloitte
 
