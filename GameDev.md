@@ -106,6 +106,8 @@
    - [Midjourney научился генерировать одинаковых персонажей](https://habr.com/ru/companies/cloud4y/news/799887/)
    - [В социальной сети X рассказали историю создания мобильной игры, которую полностью разработали с помощью нейросетей](https://habr.com/ru/news/829624/)
 - Пикабу / [Использование нейросетей и процедурной генерации в играх. Хорошо или плохо?](https://pikabu.ru/story/ispolzovanie_neyrosetey_i_protsedurnoy_generatsii_v_igrakh_khorosho_ili_plokho_11716606)
+- MIT Technology Review
+   - [What impact will AI have on video game development?](https://www.technologyreview.com/2024/09/10/1103752/what-impact-will-ai-have-on-video-game-development/)
 
 # Languages
 
