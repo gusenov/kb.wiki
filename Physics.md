@@ -7,6 +7,8 @@
 - [Observer-dependent Models](https://www.researchgate.net/publication/346955430_Observer-dependent_Models) by [Bradly ALICEA](https://www.researchgate.net/profile/Bradly-Alicea)
 - Фокcфорд.Учебник / [Физика](https://foxford.ru/wiki/fizika)
 - [nLab](https://ncatlab.org/nlab/show/HomePage) / [higher category theory and physics](https://ncatlab.org/nlab/show/higher+category+theory+and+physics)
+- Towards Data Science / [Physics Informed Neural Networks (PINNs): An Intuitive Guide](https://towardsdatascience.com/physics-informed-neural-networks-pinns-an-intuitive-guide-fff138069563) by *Ian Henderson*
+   - LinkedIn / [T. Scott ClendanielT](https://www.linkedin.com/posts/tscottclendaniel_machinelearning-activity-7241838361949216771-Ye4I/)
 
 # Books
 
