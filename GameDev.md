@@ -461,6 +461,7 @@
    - [Build games for Android](https://developer.android.com/games/)
    - [Instant play games](https://developer.android.com/topic/google-play-instant/instant-play-games)
       - *Full games that are packaged using Google Play Instant are eligible to be featured prominently on the homepage of the [Google Play Games app](https://play.google.com/store/apps/details?id=com.google.android.play.games). These instant games are full experience games, not trial versions. Players tap on the **Instant play** button to play the full game without needing to install it first.*
+- Хабр / [Flappy Bird на Си для Android весом APK всего 92 Килобайта](https://habr.com/ru/articles/845068/)
 
 ## Linux
 
@@ -816,6 +817,10 @@
 
 - **[Learning Libgdx Game Development](https://www.packtpub.com/product/learning-libgdx-game-development/9781782166047)** by *Andreas Oehlke* - 388 pages
 - [**Learning LibGDX Game Development. Wield the power of the LibGDX framework to create a cross-platform game**](https://www.packtpub.com/product/learning-libgdx-game-development-second-edition/9781783554775) by *Suryakumar B Nair, Andreas Oehlke* - 478 pages
+
+## [raylib](https://www.raylib.com/)  *A simple and easy-to-use library to enjoy videogames programming*
+
+- [raysan5/raylib](https://github.com/raysan5/raylib)  *A simple and easy-to-use library to enjoy videogames programming*
 
 ## Flame engine
 

@@ -574,6 +574,10 @@
    - [ODB - C++ Object-Relational Mapping (ORM)](https://www.codesynthesis.com/products/odb/)
    - [Пару слов об ODB ORM](https://a-khakimov.github.io/posts/about-odb-orm/)
 
+# GUI
+
+- [ocornut/imgui: Dear ImGui](https://github.com/ocornut/imgui/)  *Bloat-free Graphical User interface for C++ with minimal dependencies*
+
 # SQL
 
 - [rbock/sqlpp11](https://github.com/rbock/sqlpp11)  *A type safe SQL template library for C++*

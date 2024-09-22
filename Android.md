@@ -9,6 +9,7 @@
    - [How to Work on a Multi-Library Project in Android – Locally and Remotely](https://www.freecodecamp.org/news/working-on-a-multiple-library-project-in-android/)
 - KDAB / [Reverse Engineering Android Apps](https://www.kdab.com/reverse-engineering-android-apps/)
 - Хабр / [Интересные приёмы, взятые из исходников Android](https://habr.com/ru/companies/ruvds/articles/838330/)
+- [cnlohr/rawdrawandroid](https://github.com/cnlohr/rawdrawandroid)  *Build android apps without any java, entirely in C and Make*
 
 # Books
 
