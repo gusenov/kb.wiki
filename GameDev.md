@@ -366,6 +366,7 @@
    - [**Боты для компьютерных игр**](https://leanpub.com/video-game-bots/read) by *Илья Шпигорь*
 - GitHub
    - [dsasmblr/game-hacking](https://github.com/dsasmblr/game-hacking)  *Tutorials, tools, and more as related to reverse engineering video games.*
+- [Bloomberg: студенты из Сибири «взломали» онлайн-покер и заработали миллионы](https://rtvi.com/news/bloomberg-studenty-iz-sibiri-vzlomali-onlajn-poker-i-zarabotali-milliony/)
 
 # Data-Oriented Design
 
