@@ -6,6 +6,11 @@
 - [The IntelliJ IDEA Blog / Application vs. Database: Who Actually Owns Your Data Model?](https://blog.jetbrains.com/idea/2024/06/new-livestream-java-22-and-intellij-ideanew-livestream-4/)
 - [JetBrains](https://www.jetbrains.com/) / [Guide](https://www.jetbrains.com/guide/) / [Databases](https://www.jetbrains.com/guide/databases/)
 
+# Overview, birdseye view
+
+- [What Goes Around Comes Around... And Around...](https://db.cs.cmu.edu/papers/2024/whatgoesaround-sigmodrec2024.pdf)
+   - Хабр / [Майкл Стоунбрейкер: «Всё новое — это хорошо забытое старое. Продолжение»](https://habr.com/ru/companies/postgrespro/articles/844540/)  *большой обзор всех актуальных технологий систем управления базами данных*
+
 # Books
 
 - **[Beginning Database Design Solutions: Understanding and Implementing Database Design Concepts for the Cloud and Beyond](https://www.wiley.com/en-gb/Beginning+Database+Design+Solutions%3A+Understanding+and+Implementing+Database+Design+Concepts+for+the+Cloud+and+Beyond%2C+2nd+Edition-p-9781394155835)** by *Rod Stephens* - 736 pages

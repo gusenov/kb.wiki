@@ -1,5 +1,7 @@
 # History
 
+# Overview, birdseye view
+
 # From scratch, reinventing a wheel
 
 # Mistakes
