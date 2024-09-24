@@ -161,6 +161,10 @@
 
 - [ForkLog / Город засыпает, просыпаются нейросети: 20 бесплатных ИИ-игр](https://forklog.com/exclusive/ai/gorod-zasypaet-prosypayutsya-nejroseti-20-besplatnyh-igr-s-ii)
 
+# Q&A
+
+- [Perplexity.ai](https://www.perplexity.ai/)  *is a free AI-powered answer engine that provides accurate, trusted, and real-time answers to any question.*
+
 # Conferences
 
 - [re:MARS is Amazon's global AI event for Machine Learning, Automation, Robotics, and Space.](https://remars.amazonevents.com/)
