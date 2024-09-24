@@ -106,6 +106,7 @@
       - [Grow your .onion](https://community.torproject.org/onion-services/)
    - [Tor Metrics](https://metrics.torproject.org/)
       - [Development](https://metrics.torproject.org/development.html)
+- 3ДНьюс / [Немецкие правоохранительные органы взломали Tor](https://3dnews.ru/1111339/nemetskie-pravoohranitelnie-organi-vzlomali-tor)
 
 # rtfm.co.ua / Хранение конфиденциальных данных
 
