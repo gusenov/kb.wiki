@@ -67,6 +67,7 @@
 - [Kite - Free AI Coding Assistant and Code Auto-Complete Plugin](https://www.kite.com/)
 - [Aider.chat](https://aider.chat/)  *is AI pair programming in your terminal*
    - [paul-gauthier/aider](https://github.com/paul-gauthier/aider)
+- [Supermaven](https://supermaven.com/)  *Free AI Code Completion*
 
 # Images
 
