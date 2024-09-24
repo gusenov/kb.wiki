@@ -20,3 +20,7 @@
 # Books
 
 - **[Building Browser Extensions. Create Modern Extensions for Chrome, Safari, Firefox, and Edge](https://buildingbrowserextensions.com/)** by *Matt Frisbie* - 538 pages
+
+# Vivaldi
+
+- CNET / [Ex-Opera CEO composes Vivaldi, a new Web browser](https://www.cnet.com/tech/services-and-software/ex-opera-ceo-launches-new-browser-vivaldi/)
