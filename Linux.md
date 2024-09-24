@@ -4,6 +4,9 @@
 - [LKML.ORG](https://lkml.org/)  *(unofficial) Linux Kernel Mailing List archive*
 - [Ubuntu Manpage](https://manpages.ubuntu.com/manpages/)
 - [YutaroHayakawa/ipftrace2](https://github.com/YutaroHayakawa/ipftrace2)  *A packet oriented Linux kernel function call tracer*
+- freeCodeCamp.org / [Lightweight Linux Distributions For Older PCs](https://www.freecodecamp.org/news/lightweight-linux-distributions-for-your-pc/)
+- [Slowly booting full Linux on the intel 4004 for fun, art, and absolutely no profit](https://dmitry.gr/?r=05.Projects&proj=35.%20Linux4004) by *Dmitry Grinberg*
+- Hackster.io / [A Linux Machine for a Few Bucks](https://www.hackster.io/news/a-linux-machine-for-a-few-bucks-a1106df407c2)
 
 # Wikipedia
 
@@ -47,3 +50,33 @@
 # Distributions
 
 - freeCodeCamp.org / [Lightweight Linux Distributions For Older PCs](https://www.freecodecamp.org/news/lightweight-linux-distributions-for-your-pc/)
+
+# File system
+
+- ZDNET / [The Linux file system structure explained](https://www.zdnet.com/article/the-linux-file-system-structure-explained/)
+
+# Boot
+
+- YouTube / ByteByteGo / [How Does Linux Boot Process Work?](https://www.youtube.com/watch?v=XpFsMB6FoOs)
+
+# systemd
+
+- The Register / [Version 256 of systemd boasts '42% less Unix philosophy'](https://www.theregister.com/2024/06/13/version_256_systemd/)
+- SecurityLab.ru / [Эра перемен в Linux: Systemd 256 ломает каноны и удивляет новыми командами](https://www.securitylab.ru/news/549216.php)
+
+# Arch Linux
+
+- xakep.ru / [Диета для Arch Linux. Запускаем Arch на компьютерах с малым объемом памяти](https://xakep.ru/2024/06/28/arch-lowram/)
+
+# [Alpine Linux](https://www.alpinelinux.org/)
+
+- r/AlpineLinux / [[EXPLANATION] Alpine Linux is built around musl libc and busybox.](https://www.reddit.com/r/AlpineLinux/comments/mfjj5s/explanation_alpine_linux_is_built_around_musl/)
+
+# [Tiny Core Linux](http://tinycorelinux.net/)  *Micro Core Linux, 12MB Linux GUI Desktop, Live, Frugal, Extendable*
+
+- SecurityLab.ru / [Настоящая кроха: Tiny Core Linux 15 занимает всего 24 МБ после установки](https://www.securitylab.ru/news/546489.php)
+- CNews / [Тяжеловесные ОС уже не в моде. Создан полноценный Linux-дистрибутив, который «весит» всего 24 МБ. Видео](https://www.cnews.ru/news/top/2024-03-05_tyazhelovesnye_os_uzhe_ne_v)
+
+# Astra Linux
+
+- CNews / [Владелец Astra Linux заработает на бирже 11,6 миллиарда](https://www.cnews.ru/news/top/2024-04-19_vladelets_astra_linux_zarabotaet)

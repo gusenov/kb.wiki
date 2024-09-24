@@ -20,6 +20,7 @@
 - [PapersWithCode.com](https://paperswithcode.com/)
 - [What’s Really Going On in Machine Learning? Some Minimal Models](https://writings.stephenwolfram.com/2024/08/whats-really-going-on-in-machine-learning-some-minimal-models/) by *Stephen Wolfram*
    - [LinkedIn](https://www.linkedin.com/posts/stephenwolfram_whats-really-going-on-in-machine-learning-activity-7232457828085497856-oOht)
+- Хабр / [Red Hat выпустила дистрибутив Red Hat Enterprise Linux AI для задач машинного обучения](https://habr.com/ru/news/841628/)
 
 # GitHub
 

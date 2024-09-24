@@ -67,3 +67,7 @@
    - [Как рос мой доход в IT: от 17к до $21000 в месяц](https://habr.com/ru/articles/798253/)
    - [Программист заработал $500 тыс. в Amazon, не выполнив за полтора года ни одной задачи](https://habr.com/ru/news/838104/)
 - BBC News Русская служба / [Программиста в США уволили за "аутсорсинг" самого себя](https://www.bbc.com/russian/society/2013/01/130116_developer_outsourcing_himselfself_china)
+
+# Burnout
+
+- dev.by / [Торвальдс высказался по поводу стареющих разработчиков Linux](https://devby.io/news/torvalds-vyskazalsya-po-povodu-stareuschih-razrabotchikov-linux)

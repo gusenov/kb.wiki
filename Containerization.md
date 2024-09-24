@@ -33,6 +33,7 @@
    - [techiescamp/kubernetes-learning-path](https://github.com/techiescamp/kubernetes-learning-path)  *A roadmap to learn Kubernetes from scratch (Beginner to Advanced level)*
       - [Changelog.com](https://changelog.com/news/a-roadmap-to-learn-kubernetes-from-scratch-qMnN)
    - [pixie-io/pixie](https://github.com/pixie-io/pixie)  *Instant Kubernetes-Native Application Observability*
+- [Talos Linux](https://www.talos.dev/)  *The Kubernetes Operating System*
 
 # [Oracle](https://www.oracle.com/)
 
