@@ -21,8 +21,6 @@
    - [Wikipedia](https://en.wikipedia.org/wiki/World_of_Guns:_Gun_Disassembly)
 - [Boss Fight Books * Great Books on Classic Video Games * Zelda WoW FF6](https://bossfightbooks.com/)
 - [Каталог старых игр на Old-Games.RU](https://www.old-games.ru/catalog/)
-- Офтоп на DTF / [Разочаровался в играх](https://dtf.ru/flood/2919810-razocharovalsya-v-igrah)
-- StopGame / [Как PS3 вернула мне любовь к играм](https://stopgame.ru/blogs/topic/115989/kak_ps3_vernula_mne_lyubov_k_igram)
 - 4PDA / [Игрок в World of Warcraft 15 лет хранит в инвентаре последнее письмо…](https://4pda.to/2024/08/18/431458/do_slyoz_igrok_v_world_of_warcraft_15_let_khranit_v_inventare_poslednee_pismo_pokojnogo_ottsa/)
 - YouTube / PBS Game/Show / [Can Video Games Be A Spiritual Experience?](https://www.youtube.com/watch?v=vK91LAiMOio)
 - Хабр
@@ -333,3 +331,9 @@
 - [Jordan Mechner](https://www.jordanmechner.com/en/)
 - [jmechner/Prince-of-Persia-Apple-II](https://github.com/jmechner/Prince-of-Persia-Apple-II)  *A running-jumping-swordfighting game I made on the Apple II from 1985-89*
 - Видео на DTF / [Как создавалась анимация персонажей в Prince of Persia (1989)](https://dtf.ru/avi/71124-kak-sozdavalas-animaciya-personazhei-v-prince-of-persia-1989)
+
+# Burnout
+
+- Офтоп на DTF / [Разочаровался в играх](https://dtf.ru/flood/2919810-razocharovalsya-v-igrah)
+- StopGame / [Как PS3 вернула мне любовь к играм](https://stopgame.ru/blogs/topic/115989/kak_ps3_vernula_mne_lyubov_k_igram)
+- [Shirley Curry, an 88-year-old YouTuber known as Skyrim Grandma, said she would stop making game videos. She said she was tired and bored with it](https://80.lv/articles/shirley-curry-known-as-skyrim-grandma-stops-making-game-videos/)
