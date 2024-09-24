@@ -13,3 +13,7 @@
 # Books
 
 - **[Virtualization Essentials](https://www.wiley.com/en-us/Virtualization+Essentials,+3rd+Edition-p-9781394181575)** by *Matthew Portnoy* - 336 pages
+
+# Proxmox
+
+- [10 useful home projects you should build with Proxmox](https://www.xda-developers.com/useful-home-projects-for-proxmox/)
