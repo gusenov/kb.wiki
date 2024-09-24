@@ -9,6 +9,9 @@
 - [Top Code Katas](https://www.youtube.com/playlist?list=PL7GpAlmbnHyBZR4GA2JfnUxBLiY1-stMf) by *Emily Bache*
 - Google / [Kythe](https://www.kythe.io/)  *A pluggable, (mostly) language-agnostic ecosystem for building tools that work with code.*
    - [Wikipedia](https://en.wikipedia.org/wiki/Google_Kythe)
+- LinkedIn / JetBrains / [How much time do developers spend understanding code?](https://www.linkedin.com/posts/jetbrains_how-much-time-do-developers-spend-understanding-activity-7244033794381332483-WlsN/)
+   - *developers spend 60% to 70% of their time understanding code*
+   - *To make any meaningful change in a codebase, developers first need to build a mental model of the code, which can be particularly challenging for large, complex systems. As codebases grow, so does the cognitive load required to understand them, leading to an increased focus on code comprehension as a critical part of the development process. Respondents to the poll note that understanding code is not an isolated activity. Good code understanding makes other tasks, like debugging and refactoring, easier.*
 
 # Search
 
