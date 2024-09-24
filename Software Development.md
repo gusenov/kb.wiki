@@ -76,6 +76,13 @@
 - [Pluralsight / Refine User Stories and Acceptance Criteria with Agile](https://www.pluralsight.com/guides/refine-user-stories-and-acceptance-criteria-with-agile)
 - [Hatjitsu :: Online Scrum Planning Poker for Agile Projects](https://hatjitsu.toolforge.org/)
 
+### Cross Functional
+
+- MountainGoatSoftware.com / [Cross-Functional Collaboration in Agile: What It Does and Doesn't Mean](https://www.mountaingoatsoftware.com/blog/cross-functional-doesnt-mean-everyone-can-do-everything)
+- [“Cross functional teams are a stupid idea – no one can do everything “](https://medium.com/serious-scrum/cross-functional-teams-are-a-stupid-idea-no-one-can-do-everything-9a744819e830) by *Willem-Jan Ageling*
+- r/agile / [Does everyone has to know about everything?](https://www.reddit.com/r/agile/comments/6d2mtg/does_everyone_has_to_know_about_everything/)
+- Project Management Stack Exchange / [scrum - Does running an agile squad mean that all squad members can do any work, or work should be divided based on skill set?](https://pm.stackexchange.com/questions/34933/does-running-an-agile-squad-mean-that-all-squad-members-can-do-any-work-or-work)
+
 ### Extreme Programming (XP)
 
 - Wikipedia

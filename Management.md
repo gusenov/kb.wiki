@@ -27,6 +27,7 @@
 - [Category:IT risk management](https://en.wikipedia.org/wiki/Category:IT_risk_management)
 - [Information technology audit](https://en.wikipedia.org/wiki/Information_technology_audit)  *is an examination of the management controls within an Information technology (IT) infrastructure and business applications.*
 - [Category:Information technology audit](https://en.wikipedia.org/wiki/Category:Information_technology_audit)
+- [Cross-functional team](https://en.wikipedia.org/wiki/Cross-functional_team)  * a group of people with different functional expertise working toward a common goal.*
 
 # Books
 
