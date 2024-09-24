@@ -13,6 +13,10 @@
 
 - **[The Music Producer’s Ultimate Guide to FL Studio 20](https://www.packtpub.com/product/the-music-producers-ultimate-guide-to-fl-studio-20/9781800565326)** by *Joshua Au-Yeung* - 336 pages
 
+# FL Studio
+
+- freeCodeCamp.org / [How to create music tracks in various styles using FL Studio](https://www.freecodecamp.org/news/learn-music-production-for-beginners/)  *You'll learn about chords, melody, and bass, the arts of mixing and mastering, & more.*
+
 # AI
 
 - [Suno.com](https://suno.com/)  *is building a future where anyone can make great music.*
