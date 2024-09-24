@@ -19,3 +19,7 @@
 # Command-Line
 
 - **[Command-Line Rust. A Project-Based Primer for Writing Rust CLIs](https://www.oreilly.com/library/view/command-line-rust/9781098109424/)** by *Ken Youens-Clark* - 396 pages
+
+# Courses
+
+- Stepik / [Rust 🦀: Начальный уровень](https://stepik.org/course/195449/promo)
