@@ -34,6 +34,7 @@
       - [Changelog.com](https://changelog.com/news/a-roadmap-to-learn-kubernetes-from-scratch-qMnN)
    - [pixie-io/pixie](https://github.com/pixie-io/pixie)  *Instant Kubernetes-Native Application Observability*
 - [Talos Linux](https://www.talos.dev/)  *The Kubernetes Operating System*
+- [No, we don’t use Kubernetes](https://ably.com/blog/no-we-dont-use-kubernetes) by *Maik Zumstrull*
 
 # [Oracle](https://www.oracle.com/)
 
