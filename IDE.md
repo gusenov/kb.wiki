@@ -83,3 +83,6 @@
 # Zed
 
 - [Zed](https://zed.dev/)  *is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.*
+
+# [micro](https://micro-editor.github.io/)  *a modern and intuitive terminal-based text editor*
+
