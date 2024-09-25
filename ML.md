@@ -21,6 +21,12 @@
 - [What’s Really Going On in Machine Learning? Some Minimal Models](https://writings.stephenwolfram.com/2024/08/whats-really-going-on-in-machine-learning-some-minimal-models/) by *Stephen Wolfram*
    - [LinkedIn](https://www.linkedin.com/posts/stephenwolfram_whats-really-going-on-in-machine-learning-activity-7232457828085497856-oOht)
 - Хабр / [Red Hat выпустила дистрибутив Red Hat Enterprise Linux AI для задач машинного обучения](https://habr.com/ru/news/841628/)
+- [Gradio](https://www.gradio.app/)  *is the fastest way to demo your machine learning model with a friendly web interface so that anyone can use it, anywhere!*
+   - [gradio-app/gradio](https://github.com/gradio-app/gradio/)  *Build and share delightful machine learning apps, all in Python.*
+   - LinkedIn 
+      - [SF3D is super-fast image to 3D](https://www.linkedin.com/posts/gradio_sf3d-is-super-fast-image-to-3d-generates-activity-7224839698366480384-52Pd/)
+      - [SF3D - Single Image to 3D Mesh](https://www.linkedin.com/posts/gradio_sf3d-single-image-to-3d-mesh-in-less-than-activity-7225131452760215553-h5ki/)
+      - [A Gradio WebUI of Rodin Gen-1.5 Image-to-3D Geometry Generation🚀](https://www.linkedin.com/posts/gradio_a-gradio-webui-of-rodin-gen-15-image-to-activity-7232695632581312512-HPPx/)
 
 # GitHub
 

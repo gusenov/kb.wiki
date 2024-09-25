@@ -5,6 +5,7 @@
 - [Understanding Linear Interpolation in UI Animation](https://www.freecodecamp.org/news/understanding-linear-interpolation-in-ui-animations-74701eb9957c/)
 - [12 principles (Gif)](https://twitter.com/KaiokenBlast/status/1314967191717117958)
 - KDAB / [What makes for good animation?](https://www.kdab.com/makes-good-animation/)
+- 80.lv / [Bizarre 3D+Live2D Combination That Was Ahead of Its Time](https://80.lv/articles/this-unusual-combination-of-3d-and-live2d-was-ahead-of-its-time/)
 
 # History
 
@@ -29,6 +30,16 @@
 - [Live2D](https://en.wikipedia.org/wiki/Live2D)  *can be used to generate real-time 2D animations, usually anime-style characters, using layered, continuous parts based on an illustration, without the need of frame-by-frame animation or a 3D model.*
 - [Procedural animation](https://en.wikipedia.org/wiki/Procedural_animation)  *is a type of computer animation, used to automatically generate animation in real-time to allow for a more diverse series of actions than could otherwise be created using predefined animations.*
    - [Процедурная анимация](https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%86%D0%B5%D0%B4%D1%83%D1%80%D0%BD%D0%B0%D1%8F_%D0%B0%D0%BD%D0%B8%D0%BC%D0%B0%D1%86%D0%B8%D1%8F)  *вид компьютерной анимации, который автоматически генерирует анимацию в режиме реального времени согласно установленным правилам, законам и ограничениям.*
+- [Live2D](https://en.wikipedia.org/wiki/Live2D)  *is an animation technique used to animate static images—usually anime-style characters—that involves separating an image into parts and animating each part accordingly, without the need of frame-by-frame animation or a 3D model.*
+
+# Rigging
+
+- [Cult of Rig – Rigging by First Principles](http://www.cultofrig.com/)
+   - [IK Explained](http://www.cultofrig.com/2018/01/17/season-01-episode-08-ik-explained/)
+   - [YouTube](https://www.youtube.com/c/CultofRig)
+- 80.lv
+   - [Mobile photogrammetry app KIRI Engine - 3D Scanner can now automatically rig the 3D scans it generates.](https://80.lv/articles/kiri-engine-3-9-can-auto-rig-your-3d-models/)
+   - [Check Out a Smooth Mechanical Hand Rig Made With Blender](https://80.lv/articles/16-year-old-3d-artist-presented-a-fluid-mechanical-hand-rig/)
 
 # Stack Exchange
 

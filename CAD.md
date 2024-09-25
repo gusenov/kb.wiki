@@ -16,3 +16,7 @@
 - [Template:CAD software](https://en.wikipedia.org/wiki/Template:CAD_software)
    - [Шаблон:ПО для САПР и расчёта механики](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%9F%D0%9E_%D0%B4%D0%BB%D1%8F_%D0%A1%D0%90%D0%9F%D0%A0_%D0%B8_%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%D0%B0_%D0%BC%D0%B5%D1%85%D0%B0%D0%BD%D0%B8%D0%BA%D0%B8)
 - [Virtual prototyping](https://en.wikipedia.org/wiki/Virtual_prototyping)  *is a method in the process of product development. It involves using computer-aided design (CAD), computer-automated design (CAutoD) and computer-aided engineering (CAE) software to validate a design before committing to making a physical prototype.*
+
+# [Tinkercad](https://www.tinkercad.com/)  *Create 3D digital designs with online CAD*
+
+- Хабр / [3D-моделирование в TinkerCAD для детей: все о программе и полезные ресурсы](https://habr.com/ru/companies/pixel_study/articles/841756/)

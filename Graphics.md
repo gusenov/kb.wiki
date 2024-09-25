@@ -120,6 +120,13 @@
 - **[Procedural 3D Modeling Using Geometry Nodes in Blender. Discover the professional usage of geometry nodes and develop a creative approach to a node-based workflow](https://www.packtpub.com/product/procedural-3d-modeling-using-geometry-nodes-in-blender/9781804612552)** by *Siemen Lens* - 282 pages
 - Hackaday / [3D Navigator For Blender](https://hackaday.com/2024/04/04/3d-navigator-for-blender/)
 - YouTube / [Aryan](https://www.youtube.com/@ArijanRace) / [How to Visualize Products in Blender and make Money](https://www.youtube.com/watch?v=kIzI-rg4dIc)
+- 80.lv
+   - [This Blender Sculpting Shortcuts Add-on Is Perfect For Pen Tablets](https://80.lv/articles/this-blender-sculpting-shortcuts-add-on-is-perfect-for-pen-tablets/)  *Get rid of the tedious moving fingers across the keyboard process with Fast Sculpt Assistant, a Blender add-on with a one-key circular menu shortcut featuring various sculpting operations, perfect for pen tablet users.*
+   - [the creation process behind a cute 3D anime witch, showing her head gradually turning from a single quad into a complete stylized head model](https://80.lv/articles/mesmerizing-3d-modeling-timelapse-you-can-watch-on-repeat/)
+   - [Hypnotizing 3D Modeling Time-Lapses by Oniku Nanami](https://80.lv/articles/hypnotizing-3d-modeling-time-lapses-by-oniku-nanami/)
+- Blender on a Nokia
+   - 80.lv / [This Madlad Programmer Managed to Run Blender on a Nokia Phone](https://80.lv/articles/this-madlad-programmer-managed-to-run-blender-on-a-nokia-phone/)
+   - LinkedIn / [Blender on a NOKIA](https://www.linkedin.com/posts/hitmarker_blender-on-a-nokia-with-blendersito-by-activity-7208822011882520576-iMul/)
 
 ## Simulation
 
@@ -142,12 +149,6 @@
 # Autodesk 3dsMax
 
 - **[3ds Max Animation with Biped](https://www.oreilly.com/library/view/3ds-max-animation/0321375726/)** by *Michele Bousquet, Michael McCarthy* - 304 pages
-
-# Rigging
-
-- [Cult of Rig – Rigging by First Principles](http://www.cultofrig.com/)
-   - [IK Explained](http://www.cultofrig.com/2018/01/17/season-01-episode-08-ik-explained/)
-   - [YouTube](https://www.youtube.com/c/CultofRig)
 
 # Inkscape
 
@@ -186,6 +187,10 @@
    - [reddit](https://www.reddit.com/r/gamedev/comments/94gxk3/comment/e3ld9o0/?utm_source=share&utm_medium=web2x&context=3)
    - [Physically Based Rendering in Filament](https://google.github.io/filament/Filament.md.html)
 - [Support for animations · Issue #458 · google/filament](https://github.com/google/filament/issues/458)
+
+## Three.js
+
+- freeCodeCamp.org / [Learn Three.js By Building Five Projects](https://www.freecodecamp.org/news/learn-threejs-by-building-five-projects/)  *create the renderer, load & apply textures, work with wireframe geometries*
 
 ## Ray Tracing
 

@@ -661,6 +661,7 @@
    - Gorka Games / [How to Create a Souls-Like Game in Unreal Engine 5 - Full Course](https://www.youtube.com/watch?v=Hs2sM7eFf6Q)
 - Udemy
    - [How To Create A First Person Shooter In Unreal Engine 5](https://www.udemy.com/course/how-to-create-a-first-person-shooter-in-unreal-engine/)
+- [retopology tool for Unreal Engine 5](https://www.linkedin.com/posts/ayattache_retopology-unrealengine-gamedev-ugcPost-7236587794180034560-XlLM/) by *Ayoub Attache*
 
 ## Unity
 

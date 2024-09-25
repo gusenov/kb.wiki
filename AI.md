@@ -125,6 +125,8 @@
    - AI at Meta / Research / [Meta 3D Gen](https://ai.meta.com/research/publications/meta-3d-gen/)
    - [Meta 3D AssetGen](https://assetgen.github.io/)
    - 3DNews.ru / [Meta выпустила ИИ-генератор 3D-моделей по текстовому описанию](https://3dnews.ru/1107470/meta-vipustila-generator-3dmodeley-po-tekstovomu-opisaniyu)
+- VFusion3D (Meta)
+   - Хабр / [Исследователи Meta* выпустили VFusion3D — нейросеть для генерации 3D-моделей по фотографии](https://habr.com/ru/news/835672/)
 - LRM: Large Reconstruction Model for Single Image to 3D (Adobe)
    - Hi-Tech Mail.ru / [ИИ от Adobe создает 3D-модели из 2D-изображений за 5 секунд](https://hi-tech.mail.ru/news/104021-ii-ot-adobe-sozdaet-3d-modeli-iz-2d-izobrazhenij/)
 - LucidDreamer
@@ -135,6 +137,8 @@
 - 3D-GPT
    - VentureBeat / [Researchers unveil '3D-GPT', an AI that can generate 3D worlds from simple text commands](https://venturebeat.com/ai/researchers-unveil-3d-gpt-an-ai-that-can-generate-3d-worlds-from-simple-text-commands/)
    - HuggingFace.co / [3D-GPT: Procedural 3D Modeling with Large Language Models](https://huggingface.co/papers/2310.12945)
+- OpenMask3D
+   - LinkedIn / Google Research / [With OpenMask3D, you can search 3D scenes directly via free-form text queries.](https://www.linkedin.com/posts/googleresearch_iclr2024-activity-7194591699824783360-747q/)
 
 # Chat
 
