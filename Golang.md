@@ -23,6 +23,7 @@
    - [How Statically and Dynamically Linked Go Binaries Work](https://www.freecodecamp.org/news/golang-statically-and-dynamically-linked-go-binaries/) by *Alex Pliutau*
       - *One of Go's biggest strengths is its powerful compiler.*
    - [Learn the Basics of Go by Building a Full Stack Web App with React and Go](https://www.freecodecamp.org/news/learn-the-basics-of-go-by-building-a-full-stack-web-app-with-react-and-go/)  *how to set up the project, build APIs, handle server-side logic*
+   - [How to Write Benchmark Tests for Your Golang Functions](https://www.freecodecamp.org/news/how-to-write-benchmark-tests-for-your-golang-functions/)
 
 # Coding Conventions
 
