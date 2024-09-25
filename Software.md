@@ -70,3 +70,7 @@
 - [Category:Atlassian products](https://en.wikipedia.org/wiki/Category:Atlassian_products)
 - [Category:Fictional software](https://en.wikipedia.org/wiki/Category:Fictional_software)
 - [List of the largest software companies](https://en.wikipedia.org/wiki/List_of_the_largest_software_companies)
+
+# Open source
+
+- ZDNET / [Switzerland federal government requires releasing its software as open source](https://www.zdnet.com/article/switzerland-now-requires-all-government-software-to-be-open-source/)
