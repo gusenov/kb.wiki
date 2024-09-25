@@ -19,3 +19,8 @@
 - **[Coding Interview Questions](https://web.archive.org/web/20230425030355/http://careermonk.com/)** by [Narasimha Karumanchi](https://www.amazon.com/stores/author/B004S7ZXQM/allbooks) - 520 pages
 - **[Ace the Programming Interview. 160 Questions and Answers for Success](https://www.oreilly.com/library/view/ace-the-programming/9781118757963/)** by *Edward Guiness* - 448 pages
 - **[The Recursive Book of Recursion. Ace the Coding Interview with Python and JavaScript](https://inventwithpython.com/recursion/)** by *Al Sweigart* - 328 pages
+
+# Podcasts
+
+- [Радио-Т Подкаст 920](https://radio-t.com/p/2024/07/27/podcast-920/)  *00:38:20*
+   - *Хорошая задача для интервью на Middle+. Есть 2 источника данных. Один файл размером в ТБ. И есть еще 28 файлов поменьше, которые все вместе занимают пару-тройку ТБ. Нужно максимально эффективным IO (другими словами 2 раза по файлу не ходить чтобы терабайты 2 раза не читать) прочитать записи из всех этих файлов, типа параллельно поскольку интересует скорость, и записать результат в сортированный по времени файл и сплитенный по символу (это все биржевые данные). Есть один сортированный файл, есть 28 других сортированных файлов, надо на лету уметь из всех 29 файлов читать, делать это эффективно и гарантированно сортированно записывать в 15 000 новых файлов поскольку там символов 15 000 будет. В память они все не влазят потому что их терабайты.*
