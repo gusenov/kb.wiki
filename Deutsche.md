@@ -1,3 +1,7 @@
+- Deutsche Welle
+   - [LEARN GERMAN](https://learngerman.dw.com/en/)
+   - [УЧИТЬ НЕМЕЦКИЙ](https://learngerman.dw.com/ru/)
+
 # Courses
 
 - Открытое образование
