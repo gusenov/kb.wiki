@@ -86,3 +86,4 @@
 
 # [micro](https://micro-editor.github.io/)  *a modern and intuitive terminal-based text editor*
 
+# [Light Table](http://lighttable.com/)  *The next generation code editor*
