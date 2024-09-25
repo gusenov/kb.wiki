@@ -45,6 +45,7 @@
 - [uber-go/fx](https://github.com/uber-go/fx)  *A dependency injection based application framework for Go.*
 - [stretchr/testify](https://github.com/stretchr/testify)  *A toolkit with common assertions and mocks that plays nicely with the standard library*
 - [matryer/moq](https://github.com/matryer/moq)  *Interface mocking tool for go generate*
+- [labstack/echo](https://github.com/labstack/echo)  *High performance, minimalist Go web framework*
 
 # Test-Driven Development (TDD)
 
