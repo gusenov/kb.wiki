@@ -3,6 +3,7 @@
    - [joernio/joern](https://github.com/joernio/joern)  *Open-source code analysis platform for C/C++/Java/Binary/Javascript/Python/Kotlin based on code property graphs.*
 - [Kali Linux Tools](https://www.kali.org/tools/)
 - [Uses This / Andrew Huang](https://usesthis.com/interviews/andrew.huang/)
+- KnowBe4.com / [How a North Korean Fake IT Worker Tried to Infiltrate Us](https://blog.knowbe4.com/how-a-north-korean-fake-it-worker-tried-to-infiltrate-us)
 
 # GitHub
 
