@@ -40,6 +40,8 @@
    - [for Linux](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-linux.pdf)
    - [for macOS](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-macos.pdf)
 
+# [Haystack](https://haystackeditor.com/)  *An IDE built on top of a canvas, Haystack takes care of the tedious and confusing parts of coding for you*
+
 # CLion
 
 - Keyboard shortcuts
