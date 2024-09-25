@@ -4,4 +4,7 @@
    - *Smalltalk is uniformly object-oriented because everything that the Smalltalkprogrammer deals with is an object, from a number to an entire application.*
 - LG #60 / [Making Smalltalk: Objects, Classes and Other Things](https://linuxgazette.net/issue60/steffler.html) by *Jason Steffler*
 - [Smalltalk Tutorial](https://jcsites.juniata.edu/faculty/rhodes/lt/smlltalktutor.htm)
-- Quora / [If `if` is an object in Smalltalk, how is it defined?](https://www.quora.com/If-if-is-an-object-in-Smalltalk-how-is-it-defined)
+- Quora
+   - [In Smalltalk, everything is an object which means that messages are objects too. So how can somebody distinguish a message object from a non-message object?](https://www.quora.com/In-Smalltalk-everything-is-an-object-which-means-that-messages-are-objects-too-So-how-can-somebody-distinguish-a-message-object-from-a-non-message-object)
+   - [If `if` is an object in Smalltalk, how is it defined?](https://www.quora.com/If-if-is-an-object-in-Smalltalk-how-is-it-defined)
+- [Smalltalk Concepts](https://courses.cs.washington.edu/courses/cse505/99au/oo/smalltalk-concepts.html)

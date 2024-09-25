@@ -43,6 +43,7 @@
 - [[COBOL|COBOL]]
 - [[Zig|Zig]]
 - [[Gleam|Gleam]]
+- [[Smalltalk|Smalltalk]]
 
 # misc.
 
@@ -131,6 +132,7 @@
 - [Programming Languages I Lecture Notes](https://ps-tuebingen-courses.github.io/pl1-lecture-notes/) by *University Tübingen*
    - Miscellaneous
       - [Object Algebras](https://ps-tuebingen-courses.github.io/pl1-lecture-notes/14-object-algebras/object-algebras.html)
+- [CSE505: Concepts of Programming Languages](https://courses.cs.washington.edu/courses/cse505/)
 
 # GitHub
 
