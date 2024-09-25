@@ -10,6 +10,8 @@
    - [«Ковать железо, пока горячо»: как я совмещаю работу аналитика и преподавателя по программированию](https://journal.tinkoff.ru/rabota-analitik-i-prepodavatel/)
 - Хабр
    - [От перфокарт до облаков: Как оставаться востребованным в IT в любом возрасте](https://habr.com/ru/articles/835882/)
+- [Аналитика сферы IT](https://web.archive.org/web/20230128042140/https://itpravda.com/)
+- [О нашем айти](https://web.archive.org/web/20240223155601/https://ebanoe.it/)
 
 # Wikipedia
 
