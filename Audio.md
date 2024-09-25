@@ -8,6 +8,9 @@
 - [Perry R. Cook](https://www.cs.princeton.edu/~prc/)
    - [Spring09](https://www.cs.princeton.edu/~prc/indexSpring09.html)
 - [Practical Synthetic Sound Design](https://web.archive.org/web/20151223215124/http://www.obiwannabe.co.uk/tutorials/html/tutorials_main.html) by *Andy Farnell*
+- [Winamp](https://winamp.com/)
+   - [WinampDesktop/winamp](https://github.com/WinampDesktop/winamp)  *Iconic media player*
+   - Хабр / [Llama Group открыла исходный код Winamp в рамках перевода проекта на модель для совместного развития](https://habr.com/ru/news/845760/)
 
 # Wikipedia
 
