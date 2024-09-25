@@ -1,0 +1,7 @@
+- [Learn Smalltalk in Y Minutes](https://learnxinyminutes.com/docs/smalltalk/)
+   - *Everything is an object*
+- [Smalltalk Object Model](http://www.objs.com/x3h7/smalltalk.htm)
+   - *Smalltalk is uniformly object-oriented because everything that the Smalltalkprogrammer deals with is an object, from a number to an entire application.*
+- LG #60 / [Making Smalltalk: Objects, Classes and Other Things](https://linuxgazette.net/issue60/steffler.html) by *Jason Steffler*
+- [Smalltalk Tutorial](https://jcsites.juniata.edu/faculty/rhodes/lt/smlltalktutor.htm)
+- Quora / [If `if` is an object in Smalltalk, how is it defined?](https://www.quora.com/If-if-is-an-object-in-Smalltalk-how-is-it-defined)
