@@ -101,6 +101,10 @@
       - [Part 1 - Introduction and Setting up the REPL](https://cstack.github.io/db_tutorial/parts/part1.html)
          - [Хабр / Создаем свой аналог sqlite c нуля. Часть #1](https://habr.com/ru/articles/807607/)
 
+# [RocksDB](https://rocksdb.org/)  *A persistent key-value store*
+
+- GitHub / [facebook/rocksdb](https://github.com/facebook/rocksdb/)  *A library that provides an embeddable, persistent key-value store for fast storage.*
+
 # ODBMS
 
 - Издательство «Открытые системы» / [Объектно-ориентированные базы данных: достижения и проблемы](https://www.osp.ru/os/2004/03/184042)
