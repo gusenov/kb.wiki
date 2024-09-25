@@ -24,6 +24,8 @@
       - *One of Go's biggest strengths is its powerful compiler.*
    - [Learn the Basics of Go by Building a Full Stack Web App with React and Go](https://www.freecodecamp.org/news/learn-the-basics-of-go-by-building-a-full-stack-web-app-with-react-and-go/)  *how to set up the project, build APIs, handle server-side logic*
    - [How to Write Benchmark Tests for Your Golang Functions](https://www.freecodecamp.org/news/how-to-write-benchmark-tests-for-your-golang-functions/)
+- Grafana Labs / [How I write HTTP services in Go after 13 years](https://grafana.com/blog/2024/02/09/how-i-write-http-services-in-go-after-13-years/) by *Mat Ryer*
+   - Хабр / [Как я пишу HTTP-сервисы спустя 13 лет работы с Go](https://habr.com/ru/articles/793166/)
 
 # Coding Conventions
 
