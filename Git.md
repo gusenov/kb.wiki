@@ -14,6 +14,7 @@
 - [JetBrains](https://www.youtube.com/@JetBrainsTV) / [Git Questions](https://www.youtube.com/playlist?list=PLQ176FUIyIUYAqyemhES9dczHQetbQbyH)
 - [Angular’s Commit Message Guidelines.](https://github.com/angular/angular.js/blob/master/DEVELOPERS.md#commits)  *Even if you don’t use Angular, this is a helpful read.*
 - [JetBrains](https://www.jetbrains.com/) / [Guide](https://www.jetbrains.com/guide/) / [Git](https://www.jetbrains.com/guide/tags/git/)
+- [𝗠𝗼𝘀𝘁 𝗨𝘀𝗲𝗱 𝗚𝗶𝘁 𝗰𝗼𝗺𝗺𝗮𝗻𝗱𝘀](https://www.linkedin.com/feed/update/urn:li:activity:7245629827775373312/)
 
 # Branching model
 
