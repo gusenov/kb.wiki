@@ -13,6 +13,7 @@
    - *The researchers decoupled the molecular grammar into two parts. The first part, called a metagrammar, is a general, widely applicable grammar they design manually and give the system at the outset. Then it only needs to learn a much smaller, molecule-specific grammar from the domain dataset. This hierarchical approach speeds up the learning process.*
    - *This grammar-based representation is very powerful. And because the grammar itself is a very general representation, it can be deployed to different kinds of graph-form data. We are trying to identify other applications beyond chemistry or material science*
    - *In the future, they also want to extend their current molecular grammar to include the 3D geometry of molecules and polymers, which is key to understanding the interactions between polymer chains. They are also developing an interface that would show a user the learned grammar production rules and solicit feedback to correct rules that may be wrong, boosting the accuracy of the system.*
+- хайтек+ / [Первый искусственный молекулярный мотор крутится на химической энергии](https://hightech.plus/2024/09/22/pervii-iskusstvennii-molekulyarnii-motor-krutitsya-na-himicheskoi-energii)
 
 # Wikipedia
 
