@@ -155,6 +155,10 @@
 - [VALL-E](https://valle-demo.github.io/)  *Neural Codec Language Models are Zero-Shot Text to Speech Synthesizers*
    - [IXBT.COM / Искусственный интеллект Microsoft VALL-E может имитировать любой человеческий голос, послушав оригинал всего три секунды](https://www.ixbt.com/news/2023/01/10/microsoft-vall-e.html)
 
+# Video
+
+- [Gymnastics is the new Turing test of video generation models.](https://www.linkedin.com/posts/eric-vyacheslav-156273169_gymnastics-is-the-new-turing-test-of-video-activity-7244707509653946368-DqF5/)
+
 # Smell
 
 - Osmo (Google Research)
