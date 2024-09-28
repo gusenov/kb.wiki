@@ -1,3 +1,5 @@
+- freeCodeCamp.org / [How to Use Streams and Services for Flutter State](https://www.freecodecamp.org/news/flutter-streams-and-services/)  *about app-wide state, working with streams, services*
+
 # Books
 
 - **[Taking Flutter to the Web. Learn how to build cross-platform UIs for web and mobile platforms using Flutter for Web](https://www.packtpub.com/product/taking-flutter-to-the-web/9781801817714)** by *Damodar Lohani* - 206 pages
