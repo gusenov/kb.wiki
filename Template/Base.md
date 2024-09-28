@@ -2,6 +2,8 @@
 
 # Overview, birdseye view
 
+# Extremums
+
 # From scratch, reinventing a wheel
 
 # Mistakes

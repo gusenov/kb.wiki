@@ -354,3 +354,6 @@
 - StackOverflow
    - YouTube
       - [Code With Akky](https://www.youtube.com/@CodeWithAkky) / [StackOverflow Clone in MERN](https://www.youtube.com/playlist?list=PLjMANImCvBokQpQn7h4utyJxN_u3k2NJW)
+- Notion
+   - [How does Notion handle 200 billion data entities?](https://blog.det.life/how-does-notion-handle-200-billion-data-entities-919b238c2846) by *Vu Trinh*
+      - Хабр / [Как Notion обрабатывает 200 миллиардов объектов данных](https://habr.com/ru/articles/845446/)
