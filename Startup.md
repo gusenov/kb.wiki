@@ -25,6 +25,10 @@
          - [New Requests for Startups](https://www.ycombinator.com/blog/new-requests-for-startups) by *Sam Altman* (9/12/2014)
          - [New RFS: One Million Jobs](https://www.ycombinator.com/blog/new-rfs-one-million-jobs) by *Sam Altman* (7/2/2014)
 
+# Extremums
+
+- VisualCapitalist.com / [Which Universities Produce the Most Startup Founders?](https://www.visualcapitalist.com/which-universities-produce-the-most-startup-founders/)
+
 # Side Hustle
 
 - [CNBC](https://www.cnbc.com/world/?region=world) *International Business, World News & Global Stock Market Analysis*
