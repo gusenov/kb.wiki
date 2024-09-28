@@ -68,6 +68,9 @@
    - **[Developing on AWS with C#. A Comprehensive Guide on Using C# to Build Solutions on the AWS Platform](https://www.oreilly.com/library/view/developing-on-aws/9781492095866/)** by *Noah Gift and James Charlesworth* - 256 pages
    - **[AWS Certified Solutions Architect - Associate Guide](https://www.packtpub.com/product/aws-certified-solutions-architect-associate-guide/9781789130669)** by *Gabriel Ramirez , Stuart Scott* - 626 pages
 - [JetBrains](https://www.jetbrains.com/) / [Guide](https://www.jetbrains.com/guide/) / [Amazon AWS](https://www.jetbrains.com/guide/tags/aws/)
+- YouTube
+   - [Amazon Web Services](https://www.youtube.com/user/AmazonWebServices)
+      - [Build Data-Driven, High-Performance, Internet-Scale Applications with AWS Databases](https://www.youtube.com/watch?v=KFIjwSoHpMg)
 
 # Google
 
