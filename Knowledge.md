@@ -170,6 +170,7 @@
    - [Подборка сервисов, которые можно использовать вместо Notion](https://habr.com/ru/companies/skillfactory/articles/839296/)
 - 4PDA / [Альтернативы Notion](https://4pda.to/2024/08/27/431969/notion_otklyuchaet_rossiyan_kak_i_kuda_pereezzhat/)
 - Лайфхакер / [15 лучших аналогов Notion](https://lifehacker.ru/notion-alternatives/)
+- Skillbox Media / [Open-source-аналоги Notion с возможностью хранения данных на своём сервере](https://skillbox.ru/media/code/top7-alternativ-notion-s-otkrytym-iskhodnym-kodom/)
 
 # Obsidian
 
