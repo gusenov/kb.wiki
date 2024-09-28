@@ -215,6 +215,7 @@
 - efinancialcareers.com
    - [Self-taught Jump Trading software engineer's tips for optimizing C++ in HFT](https://www.efinancialcareers.com/news/2023/12/high-frequency-trading-software-engineering-tips-c)
    - [The expert C++ programming technique you need to know for a HFT interview](https://www.efinancialcareers.com/news/the-expert-c-programming-technique-you-will-need-to-know-for-a-hft-interview)
+- YouTube / CppCon 2024 / [When Nanoseconds Matter: Ultrafast Trading Systems in C++](https://www.youtube.com/watch?v=sX2nF1fW7kI) by *David Gross*
 
 # Embedded
 
