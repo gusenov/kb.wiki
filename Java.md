@@ -14,6 +14,7 @@
    - [google/Refaster](https://github.com/google/Refaster)
 - The IntelliJ IDEA Blog / [Top Tools for Java Developers in 2024](https://blog.jetbrains.com/idea/2024/07/top-tools-for-java-developers-in-2024/)
 - [JetBrains](https://www.jetbrains.com/) / [Guide](https://www.jetbrains.com/guide/) / [Java](https://www.jetbrains.com/guide/java/)
+- Хабр / [«Голая Java» или разработка без всего](https://habr.com/ru/articles/841574/)
 
 # History
 
