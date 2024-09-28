@@ -3,3 +3,7 @@
 # Wikipedia
 
 - [Category:Brain training video games](https://en.wikipedia.org/wiki/Category:Brain_training_video_games)
+
+# Neuralink
+
+- Overclockers.ru / [Как Neuralink Илона Маска использует шифр языка Вселенной](https://overclockers.ru/blog/Qwerty/show/182040/Kak-Neuralink-Ilona-Maska-vzlomal-shifr-yazyka-Vselennoj)
