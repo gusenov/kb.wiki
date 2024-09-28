@@ -1191,6 +1191,10 @@
    - Long Form Games
    - Build a Portfolio Site
    - Apply and Network like Crazy
+- YouTube / [Roman Stepanov](https://www.youtube.com/@RomanStepanovTV)
+   - [Как живут Американцы - в гостях у Эрика](https://www.youtube.com/watch?v=OkWrZGyvt3g)
+   - [Как я попал в Америку, жил, учился и работал](https://www.youtube.com/watch?v=GWiuj4jO52Y)
+   - [Моя Работа в Америке](https://www.youtube.com/watch?v=nOYUg5ZB66g)
 
 # Competition
 
