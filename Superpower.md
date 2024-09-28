@@ -44,6 +44,10 @@
 - [Втягивая ноздрями воздух, безошибочно идут к воде, даже если ее источник находится от них на расстоянии 20 километров!](https://www.vokrugsveta.ru/articles/u-kogo-nos-luchshe-sostyazanie-nyukhachei-v-mire-prirody-id675216/)
 - [У слонов самое большое количество генов, связанных с обонянием, — 1948.](https://www.vokrugsveta.ru/articles/u-kogo-nos-luchshe-sostyazanie-nyukhachei-v-mire-prirody-id675216/)
 
+# Cтриж
+
+- [This Bird Flies For Months Without Landing](https://www.ndtv.com/webstories/feature/this-bird-flies-for-months-without-landing-24817)
+
 # Удильщик
 
 - [Самая черная в мире кожа, которую называют «плащом-невидимкой», так как она поглощает весь свет.](https://www.vokrugsveta.ru/articles/samaya-chernaya-ryba-v-mire-posmotrite-kak-vyglyadit-skrytnyi-i-kovarnyi-udilshik-mechtatel-id922754/)
