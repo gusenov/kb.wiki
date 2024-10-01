@@ -101,3 +101,7 @@
 - [Peer-to-Peer (P2P) Networks](https://jenkov.com/tutorials/p2p/index.html) by *Jakob Jenkov*
    - [P2P Networks Book](https://leanpub.com/p2p-networks)
    - [P2P Networks Video Playlist](https://youtube.com/playlist?list=PLL8woMHwr36F-1h7BE92ynHHOE3zebGpA)
+
+# VPN
+
+- TechCrunch / [How to make your own encrypted VPN server in 15 minutes](https://techcrunch.com/2024/09/30/how-to-make-your-own-encrypted-vpn-server-in-15-minutes/)
