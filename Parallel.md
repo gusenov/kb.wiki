@@ -6,6 +6,9 @@
 - [Modeling Condition Variables using Formal Methods](https://people.kernel.org/joelfernandes/modeling-condition-variables-using-formal-methods)  *introduction to condition variable usage using TLA+ / PlusCal to formally model it: A parent and child process waiting on each other.*
 - YouTube
    - [Intrinsic Functions - Vector Processing Extensions](https://www.youtube.com/watch?v=x9Scb5Mku1g) by *[javidx9](https://www.youtube.com/@javidx9)*
+- freeCodeCamp.org
+   - [Learn CUDA Programming](https://www.freecodecamp.org/news/learn-cuda-programming/)
+      - Хабр / [freeCodeCamp выпустила бесплатный курс по программированию CUDA](https://habr.com/ru/news/846984/)
 
 # Books
 
