@@ -9,6 +9,10 @@
 - [nLab](https://ncatlab.org/nlab/show/HomePage) / [higher category theory and physics](https://ncatlab.org/nlab/show/higher+category+theory+and+physics)
 - Towards Data Science / [Physics Informed Neural Networks (PINNs): An Intuitive Guide](https://towardsdatascience.com/physics-informed-neural-networks-pinns-an-intuitive-guide-fff138069563) by *Ian Henderson*
    - LinkedIn / [T. Scott ClendanielT](https://www.linkedin.com/posts/tscottclendaniel_machinelearning-activity-7241838361949216771-Ye4I/)
+- [Ядерная физика в интернете](http://nuclphys.sinp.msu.ru/)
+   - Физика высоких энергий
+      - [ВВЕДЕНИЕ В ФИЗИКУ МИКРОМИРА](http://nuclphys.sinp.msu.ru/astro/)  *(Л.И. Сарычева)*
+         - [Ядерные реакции на Солнце и в звездах](http://nuclphys.sinp.msu.ru/astro/astro12.htm)
 
 # Books
 
