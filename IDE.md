@@ -61,6 +61,11 @@
 
 - [**Learning the vi and Vim Editors. Power and Agility Beyond Just Text Editing**](https://www.oreilly.com/library/view/learning-the-vi/9781492078791/) by *Arnold Robbins and Elbert Hannah* - 548 pages
 - [Vi and Vim Stack Exchange](https://vi.stackexchange.com/)
+- ThePrimeagen
+   - [Vim Fundamentals](https://theprimeagen.github.io/vim-fundamentals/)
+   - YouTube
+      - [Vim Life](https://www.youtube.com/playlist?list=PLm323Lc7iSW9CtibHhhQErDh167XfL4EU)
+      - [Vim As Your Editor](https://www.youtube.com/playlist?list=PLm323Lc7iSW_wuxqmKx_xxNtJC_hJbQ7R)
 
 # Emacs
 
