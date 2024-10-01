@@ -5,6 +5,8 @@
    - [Twitter](https://twitter.com/bytebytego)
 - Хабр / [Собеседование по System Design: как запроектировать и не потеряться](https://habr.com/ru/companies/yandex_praktikum/articles/834230/)
 - Пикабу / [Чем занимается системный аналитик](https://pikabu.ru/story/chem_zanimaetsya_sistemnyiy_analitik_11730979)
+- [Top 50 System Design Terminologies You Must Know](https://medium.com/@TharunKumarReddyPolu/top-50-system-design-terminologies-you-must-know-3c78f5fb99c1) by *Tharun Kumar Reddy Polu*
+   - Хабр / [50 терминов системного дизайна, которые должен знать каждый разработчик](https://habr.com/ru/companies/timeweb/articles/846420/)
 
 # Wikipedia
 
