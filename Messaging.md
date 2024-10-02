@@ -1,3 +1,9 @@
+# FastStream
+
+- [airtai/faststream](https://github.com/airtai/faststream)  *FastStream is a powerful and easy-to-use Python framework for building asynchronous services interacting with event streams such as Apache Kafka, RabbitMQ, NATS and Redis.*
+- NATS blog / [Streamlining Asynchronous Services with FastStream](https://nats.io/blog/nats-supported-by-faststream/)
+- Хабр / [FastStream — новый убийца Celery?](https://habr.com/ru/articles/822505/)
+
 # RabbitMQ
 
 - [**RabbitMQ Essentials. Build distributed and scalable applications with message queuing using**](https://www.packtpub.com/product/rabbitmq-essentials-second-edition/9781789131666) by *RabbitMQ Lovisa Johansson, David Dossot* - 154 pages
