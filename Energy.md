@@ -40,8 +40,9 @@
 - USA
    - ['A giant fusion reactor in the sky': Elon Musk told Joe Rogan the whole US could be powered with 100 x 100 miles of solar — and it’s ‘not hard.’](https://finance.yahoo.com/news/giant-fusion-reactor-sky-elon-124500900.html)  *December 28, 2023*
    - Хабр / [Солнечная энергия будет обеспечивать более 60% нового производства электроэнергии в США в 2024 году](https://habr.com/ru/news/813561/)  *11 мая 2024*
+- KZ
+   - Tengrinews.kz / [Казахстанцам разрешили устанавливать на свои дома солнечные панели](https://tengrinews.kz/kazakhstan_news/kazahstantsam-razreshili-ustanavlivat-svoi-doma-solnechnyie-537617/)  *07 июня 2024*
 - Naked Science / [Инфографика: лидеры по производству солнечной энергии](https://naked-science.ru/community/955222)  *12.05.2024*
-- Tengrinews.kz / [Казахстанцам разрешили устанавливать на свои дома солнечные панели](https://tengrinews.kz/kazakhstan_news/kazahstantsam-razreshili-ustanavlivat-svoi-doma-solnechnyie-537617/)  *07 июня 2024*
 - DW.com / [Солнце вместо угля. В ФРГ - новый гигант зеленой энергетики](https://www.dw.com/ru/solnce-vmesto-ugla-v-frg-novyj-gigant-zelenoj-energetiki/a-69577329)  *05.07.2024*
 - 3ДНьюс / [Впервые в истории спутник передал солнечную энергию из космоса на Землю](https://3dnews.ru/1100436/vpervie-v-istorii-sputnik-peredal-solnechnuyu-energiyu-na-zemlyu)  *18.02.2024*
 
@@ -86,6 +87,8 @@
 - iXBT.com / [Запуск термоядерного реактора ИТЭР отложили на годы, затраты выросли на миллиарды долларов](https://www.ixbt.com/news/2024/07/04/zapusk-termojadernogo-reaktora-itjer-otlozhili-na-gody-zatraty-vyrosli-na-milliardy-dollarov.html)  *04 июля 2024*
 - РИА Новости / [Термоядерные реакции, происходящие на солнце](https://ria.ru/20020118/54771.html)
 - Российская газета / [Физики на доли секунды зажгли искусственное Солнце](https://rg.ru/2022/01/27/iskusstvennoe-solnce.html)  *27.01.2022*
+- KZ
+   - TengriNews.kz / [“Мечтаю оставить что-то после себя“. Как в Казахстане пытаются создать маленькое солнце](https://tengrinews.kz/article/mechtayu-ostavit-chto-to-sebya-v-kazahstane-pyitayutsya-2595/)  *02 октября 2024*
 
 # Antimatter
 
