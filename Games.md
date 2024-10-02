@@ -10,11 +10,6 @@
       - [Noclip - Video Game Documentaries / The Witness Documentary](https://youtu.be/YdSdvIRkkDY)
       - [Giant Bomb / We Play The Witness with Jonathan Blow](https://youtu.be/jhEDARvLf90)
       - [GDC / The Art of The Witness](https://youtu.be/A_Gni_2ecd4)
-- Dwarf Fortress
-   - [**Getting Started with Dwarf Fortress**](https://www.oreilly.com/library/view/getting-started-with/9781449339791/) by *Peter Tyson* - 248 pages
-   - DTF
-      - [700.000 строк кода и 20 лет разработки Dwarf Fortress | Интервью Тарна Адамса](https://dtf.ru/gamedev/953228-700-000-strok-koda-i-20-let-razrabotki-dwarf-fortress-intervyu-tarna-adamsa)
-   - [iXBT.games / Создатели Dwarf Fortress стали миллионерами спустя 20 лет разработки. Игра недавно вышла в Steam](https://ixbt.games/news/2022/12/13/sozdateli-dwarf-fortress-stali-millionerami-spustya-20-let-razrabotki-igry-nedavno-vysla-v-steam.html)
 - Universal Paperclips
    - [Wikipedia](https://en.wikipedia.org/wiki/Universal_Paperclips)
 - World of Guns: Gun Disassembly
@@ -341,3 +336,22 @@
 - Офтоп на DTF / [Разочаровался в играх](https://dtf.ru/flood/2919810-razocharovalsya-v-igrah)
 - StopGame / [Как PS3 вернула мне любовь к играм](https://stopgame.ru/blogs/topic/115989/kak_ps3_vernula_mne_lyubov_k_igram)
 - [Shirley Curry, an 88-year-old YouTuber known as Skyrim Grandma, said she would stop making game videos. She said she was tired and bored with it](https://80.lv/articles/shirley-curry-known-as-skyrim-grandma-stops-making-game-videos/)
+
+# Dwarf Fortress
+
+- [**Getting Started with Dwarf Fortress**](https://www.oreilly.com/library/view/getting-started-with/9781449339791/) by *Peter Tyson* - 248 pages
+- DTF
+   - [700.000 строк кода и 20 лет разработки Dwarf Fortress | Интервью Тарна Адамса](https://dtf.ru/gamedev/953228-700-000-strok-koda-i-20-let-razrabotki-dwarf-fortress-intervyu-tarna-adamsa)
+- [iXBT.games / Создатели Dwarf Fortress стали миллионерами спустя 20 лет разработки. Игра недавно вышла в Steam](https://ixbt.games/news/2022/12/13/sozdateli-dwarf-fortress-stali-millionerami-spustya-20-let-razrabotki-igry-nedavno-vysla-v-steam.html)
+- [reddit.com/r/dwarffortress](https://www.reddit.com/r/dwarffortress/)
+
+# [Caves of Qud](https://www.cavesofqud.com/)  *is a science fantasy RPG & roguelike epic.*
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Caves_of_Qud)
+- [Steam](https://store.steampowered.com/app/333640/Caves_of_Qud/)
+- itch.io
+   - [Freehold Games](https://freeholdgames.itch.io/)
+      - [Caves of Qud](https://freeholdgames.itch.io/cavesofqud)
+- [reddit.com/r/cavesofqud](https://www.reddit.com/r/cavesofqud/)
+- YouTube
+   - [Caves of Qud](https://www.youtube.com/playlist?app=desktop&list=PLXr3aFsuMON8MbY3iSkoAzxFILd0RC7Hj) by *Big Simple*
