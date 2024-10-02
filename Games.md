@@ -26,6 +26,8 @@
 - Хабр
    - [Игрок продолжает соревноваться…](https://habr.com/ru/articles/231859/)
    - [«Второй игрок». Продолжение истории о «призраке»…](https://habr.com/ru/articles/393355/)
+- [The list of Sweden's game culture treasures](https://dataspelsbranschen.se/nyheter/2024/6/27/the-list-of-swedens-game-culture-treasures)
+   - [Радио-Т Подкаст 918](https://radio-t.com/p/2024/07/13/podcast-918/) / Темы слушателей
 
 # Meditation
 
