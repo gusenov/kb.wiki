@@ -84,3 +84,7 @@
 
 - LogRocket Blog / [Comparing the 7 best ORM packages in Go](https://blog.logrocket.com/comparing-orm-packages-go/)
 - Alibaba Cloud / [Golang ORM Comparison](https://topic.alibabacloud.com/a/golang-orm-comparison_1_38_30917126.html)
+
+# Profiling
+
+- Хабр / [Как ускорить программу, не переписав ни строчки кода: PGO для Go-разработчиков](https://habr.com/ru/articles/846818/)
