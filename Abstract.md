@@ -1,3 +1,5 @@
+- [(the software crisis)](https://wryl.tech/log/2024/the-software-crisis.html)
+   - [Радио-Т Подкаст 917](https://radio-t.com/p/2024/07/06/podcast-917/) / Программистский кризис наших дней
 - [On over-engineering; finding the right balance](https://www.16elt.com/2024/09/07/future-proof-code/index.html) by *Eliran Turgeman*
    - [Радио-Т Подкаст 926](https://radio-t.com/p/2024/09/14/podcast-926/)
 - [Languages Without Abstraction](https://buttondown.com/jaffray/archive/languages-without-abstraction/) by *Justin Jaffray*
