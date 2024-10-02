@@ -41,6 +41,8 @@
 - Коммерсантъ / [Компьютерные игры: история и эволюция](https://www.kommersant.ru/amp/4476292)
 - TechInsider.ru / [Первая видеоигра в мире: кто и как ее создал](https://www.techinsider.ru/editorial/766343-kto-sozdal-pervuyu-v-mire-videoigru-i-kakoy-ona-byla/)
 - MenToday.ru / [Какой была первая компьютерная игра?](https://www.mentoday.ru/entertainment/games/kakoy-byla-pervaya-kompyuternaya-igra-vy-rassmeetes-kogda-uvidite-ee/)
+- Хабр
+   - [Краткая история жанра: авиасимуляторы](https://habr.com/ru/companies/miip/articles/846974/)
 
 # Extremums
 
