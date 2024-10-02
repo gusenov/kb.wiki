@@ -27,6 +27,7 @@
 - [NATS - The Cloud Native Messaging System](https://github.com/nats-io)
 - [LMAX-Exchange/disruptor: High Performance Inter-Thread Messaging Library](https://github.com/LMAX-Exchange/disruptor)
    - [lmax-exchange.github.io/disruptor](https://lmax-exchange.github.io/disruptor/)
+- [poundifdef/smoothmq](https://github.com/poundifdef/smoothmq)  *An improved drop-in replacement for SQS*
 
 # Coral Blocks / [CoralQueue](https://www.coralblocks.com/index.php/category/coralqueue/)
 
