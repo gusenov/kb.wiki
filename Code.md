@@ -242,9 +242,11 @@
 
 - [Commonly used naming conventions](http://access.mvps.org/access/general/gen0012.htm)
 
-# Q&A
+# Code Review
 
 - [Code Review Stack Exchange](https://codereview.stackexchange.com/)
+- [Code Reviews Do Find Bugs](https://entropicthoughts.com/code-reviews-do-find-bugs)
+   - [Радио-Т Подкаст 918](https://radio-t.com/p/2024/07/13/podcast-918/) / Code Review не так бесполезно, как кажется
 
 # Posts
 
