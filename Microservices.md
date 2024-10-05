@@ -6,6 +6,7 @@
 - **[Microservices Design Patterns in .NET](https://www.packtpub.com/product/microservices-design-patterns-in-net/9781804610305)** by *Trevoir Williams* - 300 pages
 - **[Implementing Event-Driven Microservices Architecture in .NET 7](https://www.packtpub.com/product/implementing-event-driven-microservices-architecture-in-net-7/9781803232782)** by *Joshua Garverick , Omar Dean McIver* - 326 pages
 - **[Machine Learning in Microservices](https://www.packtpub.com/product/machine-learning-in-microservices/9781804617748)** by *Mohamed Abouahmed , Omar Ahmed* - 270 pages
+- [Microservice Roadmap](https://www.linkedin.com/posts/sina-riyahi_backend-fullstack-developer-activity-7238833758898970626-f1Q8/)
 
 # GitHub
 
