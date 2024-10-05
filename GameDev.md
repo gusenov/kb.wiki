@@ -273,6 +273,7 @@
 - [Realtime Procedural Audio and Synthesized Piano in Unity 3D](https://shahriyarshahrabi.medium.com/realtime-procedural-audio-and-synthesized-piano-in-unity-3d-a98496a6df5e) by *Shahriar Shahrabi*
 - GDC Vault / [Procedural Audio for Video Games: Are we there yet?](https://www.gdcvault.com/play/1012645/Procedural-Audio-for-Video-Games) by *Nicolas Fournel*
 - [What’s The Deal With Procedural Game Audio?](https://designingsound.org/2014/10/31/whats-the-deal-with-procedural-game-audio/)
+- Хабр / [Не «Эрон-дон-доном» единым: легендарные саундтреки к компьютерным играм](https://habr.com/ru/companies/ru_mts/articles/845994/)
 
 # Visual
 
