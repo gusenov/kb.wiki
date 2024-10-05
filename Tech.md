@@ -357,3 +357,6 @@
 - Notion
    - [How does Notion handle 200 billion data entities?](https://blog.det.life/how-does-notion-handle-200-billion-data-entities-919b238c2846) by *Vu Trinh*
       - Хабр / [Как Notion обрабатывает 200 миллиардов объектов данных](https://habr.com/ru/articles/845446/)
+- Discord
+   - [How Discord Stores Trillions of Messages](https://web.archive.org/web/20241002150428/https://discord.com/blog/how-discord-stores-trillions-of-messages)
+   - ByteByteGo / [How Discord Stores 𝐓𝐫𝐢𝐥𝐥𝐢𝐨𝐧𝐬 𝐎𝐟 𝐌𝐞𝐬𝐬𝐚𝐠𝐞𝐬](https://www.linkedin.com/posts/bytebytego_systemdesign-coding-interviewtips-activity-7247455937249050624-JLyQ/)
