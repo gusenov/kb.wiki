@@ -201,6 +201,7 @@
 - YouTube / [Code a DOOM-like game engine from scratch in C [PART I]](https://www.youtube.com/watch?v=p7f9p9nDsmc)
    - [jeuxdemains/DOOM-like-game-engine-part-I](https://github.com/jeuxdemains/DOOM-like-game-engine-part-I)  *The source code of part I of the video tutorial on coding a DOOM-like game engine from scratch.*
    - Shazoo / [Вы можете написать свой движок в стиле DOOM с нуля на C при помощи этого руководства](https://shazoo.ru/2024/07/06/158350/vy-mozete-napisat-svoi-dvizok-v-stile-doom-s-nulia-na-c-pri-pomoshhi-etogo-rukovodstva)
+- [Это случилось, Doom запустили на видеокарте. Без процессора и остального](https://itc.ua/news/eto-sluchylos-doom-zapustyly-na-vydeokarte-bez-protsessora-y-ostalnogo/)
 
 # Arkane Studios
 
