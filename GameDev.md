@@ -1077,6 +1077,8 @@
    - [Игроки ничего не понимают в разработке игр и оторваны от реалий в своих ожиданиях, считает дизайн-директор Starfield](https://ixbt.games/news/2023/12/14/igroki-nicego-ne-ponimayut-v-razrabotke-igr-i-otorvany-ot-realii-v-svoix-ozidaniyax-scitaet-dizain-d.html)
       - *«Есть идеальная игра, которую вы ХОТИТЕ создать... и есть игра, которую вы МОЖЕТЕ создать. Иногда, если небеса вам благоволят, эти две игры оказываются очень близки друг к другу».*
    - [Сложность против всех! Что бесит на высокой сложности в играх и как её используют разработчики](https://ixbt.games/articles/2024/06/25/sloznost-protiv-igr-cto-nas-besit-na-vysokoi-sloznosti-v-videoigrax.html)
+   - [Творческий директор Saber Interactive связывает провалы ААА-игр со стремлением разработчиков сделать слишком много всего разом](https://ixbt.games/news/2024/10/04/tvorceskii-direktor-saber-interactive-svyazyvaet-provaly-aaa-igr-so-stremleniem-razrabotcikov-sdelat.html)
+      - *то, что вы делаете каждую секунду, и то, что происходит, когда вы нажимаете эти кнопки, и основной геймплейный цикл очень важны. Поэтому мы фокусируемся...на ощущениях, которые вы испытываете.*
 - [how to never finish your indie game? try to make it perfect.](https://www.linkedin.com/posts/farrukh-sajjad_gamedev-activity-7217385898215145474-L-r9/)
 - App2Top.ru / [Что поможет в создании медитативной игры?](https://app2top.ru/industry/chto-pomozhet-v-sozdanii-meditativnoj-igry-132677.html)
 - Skillbox Media / [«Поэзия в голове у играющего»: путь и взгляд на профессию геймдизайнера](https://skillbox.ru/media/gamedev/story-artemij-vodnickij/)
