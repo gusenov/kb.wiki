@@ -146,6 +146,7 @@
 - [PVS‑Studio / #GameDev](https://pvs-studio.com/en/blog/posts/?tag=GameDev)
 - [Single Module Builds – The Fastest Heresy in Town](https://accu.org/journals/overload/25/138/thomason_2360/)
    - *In the games industry, many large engines use ‘unity builds’. A unity build reduces the number of modules in a compilation and has a significant impact on build time.*
+- [C++ Game Engine Libs](https://blog.brianna.town/c-custom-game-engine-libraries) by *Brianna Townsend*
 
 ## Python
 
