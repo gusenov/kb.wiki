@@ -4,6 +4,11 @@
 - NATS blog / [Streamlining Asynchronous Services with FastStream](https://nats.io/blog/nats-supported-by-faststream/)
 - Хабр / [FastStream — новый убийца Celery?](https://habr.com/ru/articles/822505/)
 
+# ActiveMQ
+
+- YouTube
+   - DevParty / [Построение системы обмена сообщений с помощью ActiveMQ](https://www.youtube.com/watch?v=G30CfbB7liQ)
+
 # RabbitMQ
 
 - [**RabbitMQ Essentials. Build distributed and scalable applications with message queuing using**](https://www.packtpub.com/product/rabbitmq-essentials-second-edition/9781789131666) by *RabbitMQ Lovisa Johansson, David Dossot* - 154 pages
