@@ -1213,6 +1213,11 @@
    - [Как я попал в Америку, жил, учился и работал](https://www.youtube.com/watch?v=GWiuj4jO52Y)
    - [Моя Работа в Америке](https://www.youtube.com/watch?v=nOYUg5ZB66g)
 
+# Burnout
+
+- [Шутер VLADiK BRUTAL не стал успешным, отменены сиквел и DLC. У разработчика опустились руки и он задумался о будущем](https://ixbt.games/news/2024/09/29/suter-vladik-brutal-ne-stal-uspesnym-otmeneny-sikvel-i-dlc-u-razrabotcika-opustilis-ruki-i-on-zaduma.html)
+   - *вы бы знали сколько раз я бегал по больницам, сколько раз лечился от разных болячек из-за плотной разработки брутала, вторая подобная разработка будет действительно смертельной, а не умирать за ПК не получится*
+
 # Competition
 
 - [Indie Cup](https://indiecup.net/)
