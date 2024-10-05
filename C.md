@@ -9,6 +9,8 @@
    - [Debugging C With Cosmopolitan Libc](https://ahgamut.github.io/2022/10/23/debugging-c-with-cosmo/)
       - [Hacker News](https://news.ycombinator.com/item?id=33312012)
 - [musl libc](https://musl.libc.org/)  *is an implementation of the C standard library built on top of the Linux system call API, including interfaces defined in the base language standard, POSIX, and widely agreed-upon extensions.*
+- [Lesser known tricks, quirks and features of C](https://jorenar.com/blog/less-known-c)
+   - Хабр / [Некоторые малоизвестные фичи, фокусы и причуды языка C](https://habr.com/ru/articles/847996/)
 
 # Books
 
