@@ -360,3 +360,7 @@
 - Discord
    - [How Discord Stores Trillions of Messages](https://web.archive.org/web/20241002150428/https://discord.com/blog/how-discord-stores-trillions-of-messages)
    - ByteByteGo / [How Discord Stores 𝐓𝐫𝐢𝐥𝐥𝐢𝐨𝐧𝐬 𝐎𝐟 𝐌𝐞𝐬𝐬𝐚𝐠𝐞𝐬](https://www.linkedin.com/posts/bytebytego_systemdesign-coding-interviewtips-activity-7247455937249050624-JLyQ/)
+- Netflix
+   - Netflix's Tech Stack by *Alex Xu*
+      - [1](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7230238170825576450-jtXg/)
+      - [2](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7182403367602655233-nT3G/)
