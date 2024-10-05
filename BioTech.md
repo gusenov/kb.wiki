@@ -15,7 +15,7 @@
    - *Synthetic biology, a broad term, is often used to describe the practice of taking existing proteins or biological material and reprogramming or repurposing them to achieve a new function or goal.*
    - *With a better understanding of the DNA composition and functions of cells of specific types, scientists can manipulate and redesign those cells to drive a particular outcome, from biofuels to disease-resistant plants.*
 - МФТИ / [Физтех-школа биологической и медицинской физики](https://mipt.ru/dbmp/)
-- Фокcфорд.Учебник / [Биология](https://foxford.ru/wiki/biologiya)
+- Forbes Woman / [Как иммигрантка из Ирана заработала миллиарды благодаря точным инвестициям в биотех](https://www.forbes.ru/forbes-woman/522207-kak-immigrantka-iz-irana-zarabotala-milliardy-blagodara-tocnym-investiciam-v-bioteh)
 
 # Wikipedia
 
@@ -64,11 +64,6 @@
    - [Репликатор](https://ru.wikipedia.org/wiki/%D0%A0%D0%B5%D0%BF%D0%BB%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80)
 - [Biological system](https://en.wikipedia.org/wiki/Biological_system)  *is a complex network which connects several biologically relevant entities.*
 - [Category:Human biology-related lists](https://en.wikipedia.org/wiki/Category:Human_biology-related_lists)
-
-# Q&A
-
-- [Biology Stack Exchange](https://biology.stackexchange.com/)
-- [Bioinformatics Stack Exchange](https://bioinformatics.stackexchange.com/)
 
 # [NVIDIA BioNeMo](https://www.nvidia.com/en-us/gpu-cloud/bionemo/)  *End-to-end AI-powered drug discovery pipelines.*
 

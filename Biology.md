@@ -1,3 +1,4 @@
+- Фокcфорд.Учебник / [Биология](https://foxford.ru/wiki/biologiya)
 - YouTube / Cold Spring Harbor Laboratory / [Frogs: A biologist’s best friend](https://www.youtube.com/watch?v=T6wu7XYOP3E)
 
 # Books
@@ -9,3 +10,7 @@
 # Wikipedia
 
 - [Floral formula](https://en.wikipedia.org/wiki/Floral_formula)  *is a notation for representing the structure of particular types of flowers.*
+
+# Q&A
+
+- [Biology Stack Exchange](https://biology.stackexchange.com/)
