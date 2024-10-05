@@ -1010,6 +1010,11 @@
    - [Which Platforms Can GameMaker Export To?](https://gamemaker.io/en/blog/export-with-gamemaker)
 - iXBT.games / [В движок Gamemaker добавили функцию специально для разработчиков Deltarune. Автор Undertale рассказал о прогрессе](https://ixbt.games/news/2024/09/16/v-dvizok-gamemaker-dobavili-funkciyu-specialno-dlya-razrabotcikov-deltarune-avtor-undertale-rasskaza.html)
 
+# [Nau Engine](https://nauengine.org/)
+
+- ВКонтакте / [Nau Engine](https://vk.com/nauengine) / [Nau Engine: взгляд под капот. Ядро движка](https://vk.com/@-220611591-nau-engine-vzglyad-pod-kapot-yadro-dvizhka)
+- Хабр / [Nau Engine](https://habr.com/ru/companies/nau_engine/profile/) / [Nau Engine: взгляд под капот. Ядро движка](https://habr.com/ru/companies/nau_engine/articles/848238/)
+
 # Roadmap
 
 - [A Study Path for Game Programmer](https://github.com/miloyip/game-programmer/)
