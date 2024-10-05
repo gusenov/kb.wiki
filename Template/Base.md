@@ -4,7 +4,11 @@
 
 # Extremums
 
+# Blacklist
+
 # From scratch, reinventing a wheel
+
+# Rules
 
 # Mistakes
 
@@ -13,3 +17,5 @@
 # Expert commentary, expert pick 
 
 # Critique
+
+# Demo

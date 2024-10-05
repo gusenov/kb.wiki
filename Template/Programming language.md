@@ -1,5 +1,3 @@
-# History
-
 # Hello, World!
 
 # Syntax
