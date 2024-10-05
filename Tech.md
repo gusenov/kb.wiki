@@ -364,3 +364,5 @@
    - Netflix's Tech Stack by *Alex Xu*
       - [1](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7230238170825576450-jtXg/)
       - [2](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7182403367602655233-nT3G/)
+- NYT
+   - TechCrunch / [How the NYT is building a modern tech stack to drive every part of its media biz](https://techcrunch.com/2023/02/08/how-the-nyt-is-building-a-modern-tech-stack-to-drive-every-part-of-its-media-biz/)
