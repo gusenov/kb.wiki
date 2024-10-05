@@ -93,6 +93,9 @@
    - [random - What is the difference between “dynamic generation” and “procedural generation”?](https://gamedev.stackexchange.com/questions/105685/what-is-the-difference-between-dynamic-generation-and-procedural-generation)
 - Ars Technica / [A dev trained robots to generate “garbage” slot machine games—and made $50K](https://arstechnica.com/gaming/2019/03/a-dev-trained-robots-to-generate-garbage-slot-machine-games-and-made-50k/)
    - Хабр / [Как разработчики процедурно создали кучу «мусорных» мобильных игр и заработали 50 тысяч долларов](https://habr.com/ru/articles/444970/)
+- iXBT
+   - [Тодд Говард признал ошибочность идеи сгенерировать 1000 планет для Starfield](https://ixbt.games/news/2024/09/28/todd-govard-priznal-osibocnost-idei-sgenerirovat-1000-planet-dlya-starfield.html)
+      - *«…[при работе над] Starfield перед нами было много вызов....самым большим вызовом был первый: как мы сгенерируем эти планеты? [генерация] это вообще хорошая идея? Ладно, может быть, в то время — нет, но мы сделали так, чтобы это работало….И потом, когда мы смогли сгенерировать всё это, симуляция солнечных систем развернулась вокруг вас. Но в конечном итоге, что в этом интересного? Есть техническая задача — заставить это работать, но есть и дизайнерская задача — как сделать так, чтобы это было весело от минуты к минуте, а затем от часа к часу для всех, кто в это играет?».*
 
 # Generative AI
 
