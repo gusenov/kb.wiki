@@ -7,6 +7,7 @@
    - [Part 1: An Intro to App Profiling](https://blog.px.dev/cpu-profiling/)
    - [Part 2: A Simple eBPF-Based Profiler](https://blog.px.dev/cpu-profiling-2)
    - [Part 3: Optimizing for Prod Systems](https://blog.px.dev/cpu-profiling-3)
+- ByteByteGo / [What are the top 𝐜𝐚𝐜𝐡𝐞 strategies?](https://www.linkedin.com/posts/bytebytego_systemdesign-coding-interviewtips-activity-7248188205756219392-d1zc/)
 
 # Wikipedia
 
