@@ -7,6 +7,7 @@
 - Пикабу
    - [3D печать как хобби? Опыт 4х лет неспешного изучения](https://pikabu.ru/story/3d_pechat_kak_khobbi_opyit_4kh_let_nespeshnogo_izucheniya_11682699)
 - 3ДНьюс / [В Европе за 140 часов возвели самое большое здание, напечатанное на 3D-принтере — это дата-центр с необычным дизайном](https://3dnews.ru/1101419/publikatsiya-1101419)
+- Overclockers.ru / [США с использованием 3D-печати развертывают беспилотники за 24 часа](https://overclockers.ru/blog/Vizir47/show/155863/SShA-s-ispol-zovaniem-3D-pechati-razvertyvajut-bespilotniki-za-24-chasa)
 
 # Problems, open problems
 
