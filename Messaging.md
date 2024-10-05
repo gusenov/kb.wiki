@@ -16,6 +16,7 @@
 
 # Apache Kafka
 
+- YouTube / Fireship / [Kafka in 100 Seconds](https://www.youtube.com/watch?v=uvb00oaa3k8)
 - [Как Apache Kafka быстро пишет и читает данные и при чем здесь ОЗУ](https://bigdataschool.ru/blog/kafka-page-cashe-and-zero-copy-transfer-technology.html)
 
 # Wiki
