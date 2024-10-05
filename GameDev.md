@@ -647,6 +647,11 @@
    - [Epic Games Game Design Professional Certificate](https://www.coursera.org/professional-certificates/epic-games-game-design-professional-certificate)
       - App2top.ru / [Epic Games запустила образовательный курс по гейм-дизайну](https://app2top.ru/news/epic-games-zapustila-obrazovatel-ny-j-kurs-po-gejm-dizajnu-222333.html)
 
+### Pixel Streaming
+
+- [Web browser-based Unreal Engine 3D Thanks to Pixel Streaming, you don't need to own pricey hardware or install software to interact with your 3D Unreal Engine apps in real-time and experience high quality 3D in your browser.](https://www.linkedin.com/posts/hashambashir_3d-aws-cloudcomputing-activity-7220134001842237440-o5Sw/)
+- [Pixel Streaming allows users to interact with hashtag#Unreal apps through the web browser. No need to install anything on desktop or mobile. Just send a web link to someone, and they can access the app.](https://www.linkedin.com/posts/thegabmeister_unrealengine-unreal-aws-activity-7207818240759132160-Izzd/)
+
 ### 4
 
 - [**Beginning Unreal Engine 4 Blueprints Visual Scripting. Using C++: From Beginner to Pro**](https://link.springer.com/book/10.1007/978-1-4842-6396-9#about) by *Satheesh Pv* - 165 pages
