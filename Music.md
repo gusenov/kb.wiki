@@ -11,6 +11,7 @@
 
 # Books
 
+- [Introduction to Computer Music](https://cmtext.indiana.edu/index.php) by *Jeffrey Hass*
 - **[The Music Producer’s Ultimate Guide to FL Studio 20](https://www.packtpub.com/product/the-music-producers-ultimate-guide-to-fl-studio-20/9781800565326)** by *Joshua Au-Yeung* - 336 pages
 
 # FL Studio
