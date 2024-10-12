@@ -3,6 +3,7 @@
 - [JetBrains](https://www.jetbrains.com/) / [Guide](https://www.jetbrains.com/guide/) / [JavaScript and TypeScript](https://www.jetbrains.com/guide/javascript/)
 - Хабр
    - [Типы или интерфейсы в TypeScript: что и когда использовать?](https://habr.com/ru/articles/844990/)
+   - [Когда нужен TypeScript: введение в мир надежного программирования](https://habr.com/ru/companies/alfa/articles/849850/)
 
 # Books
 
