@@ -11,6 +11,10 @@
 - [Распознает одну молекулу пахучего вещества в кубометре воздуха!](https://www.kommersant.ru/doc/2296114)
 - [Шелкопряд «слышит» за 10 км.](https://www.kommersant.ru/doc/2296114)
 
+# Гребневик
+
+- [Может сливаться в единый организм с другой особью, если он получил повреждение.](https://www.pravda.ru/news/science/2108518-mnemiopsis-leidyi/)
+
 # Гриф
 
 - [На огромном расстоянии слышат запах падали, лежащей, например, под деревьями и не заметной с воздуха.](https://www.vokrugsveta.ru/articles/u-kogo-nos-luchshe-sostyazanie-nyukhachei-v-mire-prirody-id675216/)
