@@ -1,4 +1,5 @@
 - Hackaday / [Compiling And Running Turbo Pascal In The Browser](https://hackaday.com/2024/04/17/compiling-and-running-turbo-pascal-in-the-browser/)
+- Skillbox Media / [Pascal: что это за язык программирования и где его применяют](https://skillbox.ru/media/code/pascal-chto-eto-za-yazyk-chem-on-khorosh-i-pochemu-ego-do-sikh-por-prepodayut-v-shkolakh/)
 
 # History
 
