@@ -19,3 +19,7 @@
 # Papers
 
 - [The program is the system: introduction to programming without abstraction](https://sape.inf.usi.ch/publications/kolicalling17b.html)
+
+# Games
+
+- Хабр / [Игры, которые помогают понять абстракции](https://habr.com/ru/articles/814871/)

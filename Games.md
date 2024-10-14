@@ -14,7 +14,6 @@
    - [Wikipedia](https://en.wikipedia.org/wiki/Universal_Paperclips)
 - World of Guns: Gun Disassembly
    - [Wikipedia](https://en.wikipedia.org/wiki/World_of_Guns:_Gun_Disassembly)
-- [Boss Fight Books * Great Books on Classic Video Games * Zelda WoW FF6](https://bossfightbooks.com/)
 - [Каталог старых игр на Old-Games.RU](https://www.old-games.ru/catalog/)
 - 4PDA / [Игрок в World of Warcraft 15 лет хранит в инвентаре последнее письмо…](https://4pda.to/2024/08/18/431458/do_slyoz_igrok_v_world_of_warcraft_15_let_khranit_v_inventare_poslednee_pismo_pokojnogo_ottsa/)
 - YouTube / PBS Game/Show / [Can Video Games Be A Spiritual Experience?](https://www.youtube.com/watch?v=vK91LAiMOio)
@@ -24,11 +23,40 @@
 - [The list of Sweden's game culture treasures](https://dataspelsbranschen.se/nyheter/2024/6/27/the-list-of-swedens-game-culture-treasures)
    - [Радио-Т Подкаст 918](https://radio-t.com/p/2024/07/13/podcast-918/) / Темы слушателей
 
+# Books
+
+- The Guardian / [Five of the best books about video games](https://www.theguardian.com/books/article/2024/may/09/five-of-the-best-books-about-video-games)
+- [Boss Fight Books * Great Books on Classic Video Games * Zelda WoW FF6](https://bossfightbooks.com/)
+
+# Gaming PC
+
+- Overclockers.ru
+   - [Собираю почти идеальный игровой компьютер за 140 000 р, который будет тянуть все игры ещё 4 года](https://overclockers.ru/blog/cool-gadgets/show/150853/Sobiraju-pochti-ideal-nyj-igrovoj-komp-juter-za-140-000-r-kotoryj-budet-tyanut-vse-igry-esche-4-goda)  *10 апреля 2024*
+   - [Собираем народный игровой ПК 2024 года за 80 тысяч рублей для игр на ультра с 60+ FPS (Апрель)](https://overclockers.ru/blog/Zeroblog/show/153453/Sobiraem-narodnyj-igrovoj-PK-2024-goda-za-80-tysyach-rublej-dlya-igr-na-ul-tra-s-60-FPS-Aprel)  *22 апреля 2024*
+   - [Как собрать мощный игровой компьютер для игр 2024 года, не переплачивая лишнего](https://overclockers.ru/blog/Zystax/show/153404/Kak-sobrat-moschnyj-igrovoj-komp-juter-dlya-igr-2024-goda-razumno-ekonomya)  *24 апреля 2024*
+   - [Как я собирал игровой ПК за 1 000 000 рублей, и почему мне не хватило денег на монитор](https://overclockers.ru/blog/cool-gadgets/show/155022/Kak-ya-sobiral-igrovoj-PK-za-1-000-000-rublej-i-pochemu-mne-ne-hvatilo-deneg-na-monitor)  *1 мая 2024*
+- XDA / [I built a killer 1440p gaming PC without a GPU for less than $1,000](https://www.xda-developers.com/i-built-a-killer-1440p-gaming-pc-without-a-gpu/)  *May 2, 2024*
+- iXBT / [Важен ли процессор для современных игр? Свежий обзор при участии трёх видеокарт, трёх разрешений и нескольких режимов даёт наглядный ответ](https://www.ixbt.com/news/2024/05/04/vazhen-li-processor-dlja-sovremennyh-igr-svezhij-obzor-pri-uchastii-trjoh-videokart-trjoh-razreshenij-i-neskolkih.html)  *04 мая 2024*
+- Overclockers.ru
+   - [Собираем народный игровой ПК 2024 года за 50 тысяч рублей для любых игр с 60+ FPS в FullHD (Май)](https://overclockers.ru/blog/Zeroblog/show/157658/Sobiraem-narodnyj-igrovoj-PK-2024-goda-za-50-tysyach-rublej-dlya-ljubyh-igr-s-60-FPS-v-FullHD-Maj)  *14 мая 2024*
+   - [32 ГБ RAM стали необходимым минимумом для современных игр](https://overclockers.ru/blog/Razg0n_blog/show/163993/32-GB-RAM-stali-neobhodimym-minimumom-dlya-sovremennyh-igr)  *18 июн*
+   - [Собираем народный игровой ПК 2024 года за 100 тысяч рублей для игр на ультра в FullHD (Июль)](https://overclockers.ru/blog/Zeroblog/show/169122/sobiraem-narodnyj-igrovoj-pk-2024-goda-za-100-tysyach-rublej-dlya-igr-na-ultra-v-fullhd-ijul)  *17 июля 2024*
+   - [Собираем народный игровой ПК 2024 года за 80 тысяч рублей для игр на ультра с 60+ FPS (Июль)](https://overclockers.ru/blog/Zeroblog/show/170597/Sobiraem-narodnyj-igrovoj-PK-2024-goda-za-80-tysyach-rublej-dlya-igr-na-ul-tra-s-60-FPS-Ijun)  *26 июля 2024*
+- УНИАН / [Игровой ПК 2024 - эта сборка самая популярная у пользователей Steam](https://www.unian.net/games/igrovoy-pk-2024-eta-sborka-samaya-populyarnaya-u-polzovateley-steam-12716061.html)  *02.08.24*
+- Лайфхакер / [10 мощных игровых компьютеров на любой бюджет в 2024 году](https://lifehacker.ru/moshhnyj-igrovoj-kompyuter-na-lyuboj-byudzhet/)  *14 сентября*
+- Tom's Hardware / [Best RAM for Gaming 2024: Fast, Cheap and RGB](https://www.tomshardware.com/reviews/best-ram,4057.html)  *September 18, 2024*
+- Overclockers.ru / [Для новейших игр 2024 года требуется как минимум GeForce RTX 4070](https://overclockers.ru/blog/Razg0n_blog/show/181333/Novejshie-igry-2024-goda-uzhe-trebujut-minimum-GeForce-RTX-4070-dazhe-dlya-srednih-nastroek-v-1080p) *22 сен 2024*
+- iXBT Live / [Собираем бюджетный игровой ПК за 60 тыс. рублей в 2024 году](https://www.ixbt.com/live/platform/sobiraem-byudzhetnyy-igrovoy-pk-za-60-tys-rubley-v-2024-godu.html)  *10 октября 2024*
+- DTF / [Скидывайте свой сетапчик, вот мой к примеру](https://dtf.ru/u/515122-anidafio/3078528-skidyvaite-svoi-setapchik-vot-moi-k-primeru)  *13.10.2024*
+
 # Meditation
 
 - 2x2tv.ru / [10 медитативных игр, чтобы как следует расслабиться](https://media.2x2tv.ru/desyat-meditativnyh-igr/)
 - TheCity.m24.ru / [Когда надо перезагрузиться: топ-5 медитативных игр](https://thecity.m24.ru/amp/articles/4443)
 - Metaratings / [Топ-10 лучших медитативных игр для снятия стресса](https://cybersport.metaratings.ru/amp/articles/top-10-lucsix-meditativnyx-igr-dlya-snyatiya-stressa/)
+- Европа Плюс / [7 медитативных игр для твоего вечера](https://europaplus.ru/news/7-meditativnykh-igr-dlya-tvoego-vechera)
+- Skillbox Media / [14 лучших медитативных игр — чтобы расслабиться, вдохновиться и постичь дзен](https://skillbox.ru/media/gamedev/14-luchshikh-meditativnykh-igr-chtoby-rasslabitsya-vdokhnovitsya-i-postich-dzen/)
+- DTF / [Медитативные игры](https://dtf.ru/games/1028805-meditativnye-igry)
 
 # History
 
@@ -40,17 +68,27 @@
 - MenToday.ru / [Какой была первая компьютерная игра?](https://www.mentoday.ru/entertainment/games/kakoy-byla-pervaya-kompyuternaya-igra-vy-rassmeetes-kogda-uvidite-ee/)
 - Хабр
    - [Краткая история жанра: авиасимуляторы](https://habr.com/ru/companies/miip/articles/846974/)
+   - [Вкусная история еды в компьютерных играх](https://habr.com/ru/companies/selectel/articles/828852/)
 
 # Extremums
 
 - Wikipedia
    - [List of video games considered the best](https://en.wikipedia.org/wiki/List_of_video_games_considered_the_best)
    - [List of best-selling video games](https://en.wikipedia.org/wiki/List_of_best-selling_video_games)
+- iXBT Live
+   - [10 игр, которые критики не оценили, но полюбили игроки](https://www.ixbt.com/live/games/10-igr-kotorye-kritiki-ne-ocenili-no-polyubili-igroki.html)
+   - [10 игр, которые стали бестселлерами, хотя на них никто не ставил](https://www.ixbt.com/live/games/10-igr-kotorye-stali-bestsellerami-hotya-na-nih-nikto-ne-stavil.html)
+   - [Подборка 7 невероятно сложных игр на ПК](https://www.ixbt.com/live/games/podborka-7-neveroyatno-slozhnyh-igr-na-pk.html)
+- [Журнал Edge назвал 100 лучших игр за 30 лет: Half-Life 2 на 7-м месте, The Witcher 3 — на 23-м, GTA V — на 50-м](https://www.cybersport.ru/tags/games/zhurnal-edge-nazval-100-luchshikh-igr-za-30-let-half-life-2-na-7-m-meste-the-witcher-3-na-23-m-gta-v-na-50-m)
+- DTF / [«Кинопоиск» составил рейтинг «100 великих игр в истории» — первое место заняла Half-Life 2](https://dtf.ru/gameindustry/2155548-kinopoisk-sostavil-reiting-100-velikih-igr-v-istorii-pervoe-mesto-zanyala-half-life-2)
+
+# Blacklist
+
+- Wikipedia
    - [List of video games notable for negative reception](https://en.wikipedia.org/wiki/List_of_video_games_notable_for_negative_reception)
    - [List of commercial failures in video games](https://en.wikipedia.org/wiki/List_of_commercial_failures_in_video_games)
    - [List of media notable for being in development hell](https://en.wikipedia.org/wiki/List_of_media_notable_for_being_in_development_hell)
       - [Video games](https://en.wikipedia.org/wiki/List_of_media_notable_for_being_in_development_hell#Video_games)
-- iXBT Live / [10 игр, которые критики не оценили, но полюбили игроки](https://www.ixbt.com/live/games/10-igr-kotorye-kritiki-ne-ocenili-no-polyubili-igroki.html)
 - PCMag / [The 10 Worst Video Game Consoles Of All Time](https://www.pcmag.com/news/the-worst-video-game-consoles-of-all-time)
 - Канобу
    - [10 худших эксклюзивов PlayStation — от Godzilla до Mortal Kombat](https://kanobu.ru/articles/10-hudshih-eksklyuzivov-playstation-ot-godzilla-do-mortal-kombat-372250/)
@@ -59,6 +97,18 @@
    - [10 худших игр, которые разочаровали геймеров](https://dtf.ru/u/1792608-irongames/2896052-10-hudshih-igr-kotorye-razocharovali-geimerov)
 - r/ItsAllAboutGames / [Worst game ever made? (Any system)](https://www.reddit.com/r/ItsAllAboutGames/comments/1azxuxg/worst_game_ever_made_any_system/)
 - Спорт-Экспресс / [10 худших игр 2023 года: Forspoken, Minecraft Legends, Modern Warfare 3](https://www.sport-express.ru/cybersport/reviews/10-hudshih-igr-2023-goda-forspoken-minecraft-legends-modern-warfare-3-2154504/)
+
+# Expert commentary, expert pick 
+
+- William Henry Gates III
+   - [I loved seeing this new version of Catan, where renewable energy is a game-winning strategy—just like it is in real life.](https://www.linkedin.com/posts/williamhgates_i-loved-seeing-this-new-version-of-catan-activity-7228523305551478784-qfbp/)
+- Mark Elliot Zuckerberg
+   - 3ДНьюс / [«Близок к статусу гроссмейстера»: Марк Цукерберг наиграл в Civilization больше тысячи часов и считает, что победит любого](https://3dnews.ru/1112320/blizok-k-statusu-grossmeystera-mark-tsukerberg-naigral-v-civilization-bolshe-tysyachi-chasov-i-schitayet-chto-pobedit-lyubogo)
+- Игромания / [Звёзды: Моргенштерн, Меган Фокс, Терри Пратчетт, Джон Карпентер, Бейонсе и ещё 8 знаменитостей](https://www.igromania.ru/article/32189/Zvyozdy-geymery_Morgenshtern_Megan_Foks_Terri_Pratchett_Dzhon_Karpenter_Beyonse_i_eschyo_8_znamenitostey.html)
+- Европа Плюс / [Знаменитости, которые играют в компьютерные игры](https://europaplus.ru/news/znamenitosti-kotorye-igrayut-v-kompyuternye-igry)
+- Чемпионат / [Какие видеоигры любят знаменитости — Илон Маск, Меган Фокс, Вин Дизель, Дрейк, Снуп Дог, Генри Кавилл](https://www.championat.com/cybersport/article-4421471-kakie-videoigry-lyubyat-znamenitosti-ilon-mask-megan-foks-vin-dizel-drejk-snup-dog-genri-kavill.html)
+- MenToday.ru / [Во что играют звезды? Любимые игры знаменитостей. Какие видеоигры любят знаменитости](https://www.mentoday.ru/fitness/news/znamenitosti-kotorye-igrayut-v-videoigry/)
+- DTF / [Во что играют актёры и актрисы Голливуда?](https://dtf.ru/games/1770134-vo-chto-igrayut-aktery-i-aktrisy-gollivuda)
 
 # Genres
 
@@ -80,6 +130,8 @@
 
 # Wikipedia
 
+- [Video game genre](https://en.wikipedia.org/wiki/Video_game_genre)
+   - [Классификация компьютерных игр](https://ru.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F_%D0%BA%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80%D0%BD%D1%8B%D1%85_%D0%B8%D0%B3%D1%80)
 - [Category:Video games](https://en.wikipedia.org/wiki/Category:Video_games)
    - [Категория:Компьютерные игры](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%9A%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80%D0%BD%D1%8B%D0%B5_%D0%B8%D0%B3%D1%80%D1%8B)
    - [Category:Video games by genre](https://en.wikipedia.org/wiki/Category:Video_games_by_genre)
@@ -95,6 +147,7 @@
 - [Lists of best-selling video games by platform](https://en.wikipedia.org/wiki/Lists_of_best-selling_video_games_by_platform)
 - [List of best-selling video game franchises](https://en.wikipedia.org/wiki/List_of_best-selling_video_game_franchises)
 - [List of most-played mobile games by player count](https://en.wikipedia.org/wiki/List_of_most-played_mobile_games_by_player_count)
+- [List of browser games](https://en.wikipedia.org/wiki/List_of_browser_games)
 - [Arcade video game](https://en.wikipedia.org/wiki/Arcade_video_game)
    - [Highest-grossing](https://en.wikipedia.org/wiki/Arcade_video_game#Highest-grossing)
 - [Pervasive game](https://en.wikipedia.org/wiki/Pervasive_game)  *is one where the gaming experience is extended out in the real world, or where the fictive world in which the game takes place blends with the physical world.*
@@ -121,6 +174,8 @@
 - [Zeus: Master of Olympus](https://en.wikipedia.org/wiki/Zeus:_Master_of_Olympus)  *is a single-player strategy game*
 - [List of video game crowdfunding projects](https://en.wikipedia.org/wiki/List_of_video_game_crowdfunding_projects)
 - [Shovelware](https://en.wikipedia.org/wiki/Shovelware)  *is a term for individual video games or software bundles known more for the quantity of what is included than for the quality or usefulness.*
+- [Deathmatch (video games)](https://en.wikipedia.org/wiki/Deathmatch_(video_games))  *the goal is to kill (or "frag") the other players' characters as many times as possible.*
+- [Video game–related health problems](https://en.wikipedia.org/wiki/Video_game%E2%80%93related_health_problems)
 
 # Подборки
 
@@ -336,7 +391,9 @@
 
 - Офтоп на DTF / [Разочаровался в играх](https://dtf.ru/flood/2919810-razocharovalsya-v-igrah)
 - StopGame / [Как PS3 вернула мне любовь к играм](https://stopgame.ru/blogs/topic/115989/kak_ps3_vernula_mne_lyubov_k_igram)
+- Хабр / [Как заново полюбить игры? Предпосылки игровой апатии. Почему нам не хочется играть](https://habr.com/ru/articles/841290/)
 - [Shirley Curry, an 88-year-old YouTuber known as Skyrim Grandma, said she would stop making game videos. She said she was tired and bored with it](https://80.lv/articles/shirley-curry-known-as-skyrim-grandma-stops-making-game-videos/)
+- GamesHub.com / [10 excellent video games to cure your gaming burnout](https://www.gameshub.com/news/features/video-games-burnout-2642777/)
 
 # Dwarf Fortress
 
@@ -356,3 +413,13 @@
 - [reddit.com/r/cavesofqud](https://www.reddit.com/r/cavesofqud/)
 - YouTube
    - [Caves of Qud](https://www.youtube.com/playlist?app=desktop&list=PLXr3aFsuMON8MbY3iSkoAzxFILd0RC7Hj) by *Big Simple*
+
+# Tetris
+
+- iXBT.games / [Игрок впервые прошёл «Тетрис» до конца и достиг «мифического перерождения»](https://ixbt.games/news/2024/10/08/igrok-vpervye-prosyol-tetris-do-konca-i-dostig-mificesokgo-pererozdeniya.html)
+- MIT News / [MIT’s Justin Yu wins Classic Tetris World Championship](https://news.mit.edu/2023/justin-yu-wins-tetris-world-championship-1027)
+
+# Minecraft
+
+- iPhones.ru / [Взял чужую игру и переделал в культовый хит. Как появился Minecraft, в который играет весь мир](https://www.iphones.ru/iNotes/istoriya-minecraft-kto-pridumal-glavnuyu-igru-sovremennoy--industrii#google_vignette)
+- GeekBrains / [В чем суть Майнкрафта: свобода творчества и развитие](https://gb.ru/blog/sut-mainkrafta/)

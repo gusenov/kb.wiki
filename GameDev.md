@@ -617,7 +617,8 @@
       - entirely dedicated and isolated interfaces for each of these tasks (materials, cinematic timeline, VFX, animation, etc.)
       - Sure, they are monolithic and hence less flexible, but for a large team with high amounts of specialization, an artist does not need to understand as much in-depth how the engine works in order to produce content with it.
       - provide simpler and more monolithic interfaces for artists to be able to do their job without requiring significant time investment in learning the technology
-   
+- SteamDB / [Technologies](https://steamdb.info/tech/)  *Статистика использования игровых движков в играх на Стиме*
+
 ## [Unreal Engine](https://www.unrealengine.com/)
 
 - [Tech Blogs](https://www.unrealengine.com/en-US/feed/tech-blog)
@@ -851,6 +852,9 @@
 - [LinkedIn](https://www.linkedin.com/company/cocos-technologies)
    - [Did you know that games developed with Cocos Creator can be found across various gaming platforms? App Store, Google Play, WeChat, QQ, Douyin (TikTok China), Facebook, YouTube, Discord, Poki, Armor Games, Gamepix, Y8 Games, and so on.](https://www.linkedin.com/posts/cocos-technologies_did-you-know-that-games-developed-with-cocos-activity-7226234515692642304-N1OQ/)
    - [3D SLG mini-game developed with Cocos Creator](https://www.linkedin.com/posts/cocos-technologies_amazing-this-3d-slg-mini-game-developed-activity-7242379168632463362-sS0G/)
+- Каково это, сделать игру на китайском движке Cocos Creator 3?
+   - [DTF](https://dtf.ru/gamedev/3069584-kakovo-eto-sdelat-igru-na-kitaiskom-dvizhke-cocos-creator-3)
+   - [Хабр](https://habr.com/ru/articles/849546/)
 
 ## [Pygame](https://www.pygame.org/)  *is a set of Python modules designed for writing video games.*
 
@@ -1015,6 +1019,11 @@
 - ВКонтакте / [Nau Engine](https://vk.com/nauengine) / [Nau Engine: взгляд под капот. Ядро движка](https://vk.com/@-220611591-nau-engine-vzglyad-pod-kapot-yadro-dvizhka)
 - Хабр / [Nau Engine](https://habr.com/ru/companies/nau_engine/profile/) / [Nau Engine: взгляд под капот. Ядро движка](https://habr.com/ru/companies/nau_engine/articles/848238/)
 
+# Creation Engine
+
+- iXBT.games / [Создатель Skyrim объяснил, почему Bethesda не отказывается от игрового движка Creation Engine](https://ixbt.games/news/2024/10/12/sozdatel-skyrim-obyasnil-pocemu-bethesda-ne-otkazyvaetsya-ot-igrovogo-dvizka-creation-engine.html)
+   - *Но спорить о том, стоит ли использовать этот или тот движок, не стоит — движок служит игре....*
+
 # Roadmap
 
 - [A Study Path for Game Programmer](https://github.com/miloyip/game-programmer/)
@@ -1081,7 +1090,9 @@
       - *то, что вы делаете каждую секунду, и то, что происходит, когда вы нажимаете эти кнопки, и основной геймплейный цикл очень важны. Поэтому мы фокусируемся...на ощущениях, которые вы испытываете.*
 - [how to never finish your indie game? try to make it perfect.](https://www.linkedin.com/posts/farrukh-sajjad_gamedev-activity-7217385898215145474-L-r9/)
 - App2Top.ru / [Что поможет в создании медитативной игры?](https://app2top.ru/industry/chto-pomozhet-v-sozdanii-meditativnoj-igry-132677.html)
-- Skillbox Media / [«Поэзия в голове у играющего»: путь и взгляд на профессию геймдизайнера](https://skillbox.ru/media/gamedev/story-artemij-vodnickij/)
+- Skillbox Media
+   - [«Поэзия в голове у играющего»: путь и взгляд на профессию геймдизайнера](https://skillbox.ru/media/gamedev/story-artemij-vodnickij/)
+   - [«Игра — это продукт. Её нужно делать не для себя, а для других»](https://skillbox.ru/media/gamedev/story-aleksandr-berko-2/)
 
 ## Platformers
 
@@ -1258,6 +1269,8 @@
    - [Игра Manor Lords принесла "разработчику-одиночке" и его издателю 60 миллионов долларов выручки / Компьютерные и мобильные игры](https://www.ixbt.com/live/games/igra-manor-lords-prinesla-razrabotchiku-odinochke-i-ego-izdatelyu-60-millionov-dollarov-vyruchki.html)
    - [Россияне стали самыми богатыми разработчиками игр в Великобритании. Их состояние в 16 раз превышает ближайшего конкурента](https://ixbt.games/news/2024/08/18/rossiyane-stali-samymi-bogatymi-razrabotcikami-igr-v-velikobritanii.html)
 - Overclockers.ru / [Сооснователи Rockstar Братья Хаузеры вошли в топ-5 самых богатых разработчиков игр Великобритании](https://overclockers.ru/blog/amogus54/show/175087/Brat-ya-Hauzery-iz-Rockstar-voshli-v-top-5-samyh-bogatyh-razrabotchikov-igr-Velikobritanii)
+- Хабр / [Как создавались валюты для онлайн-игр](https://habr.com/ru/companies/onlinepatent/articles/848804/)
+- App2top.ru / [«Ведьмак 3» заработал в Steam $50 млн чуть больше чем за год. Стор снизил ему комиссию](https://app2top.ru/money/ved-mak-3-zarabotal-v-steam-50-mln-chut-bol-she-chem-za-god-stor-snizil-emu-komissiyu-160428.html)
 
 # Open Source
 
@@ -1401,6 +1414,7 @@
 
 - YouTube
    - [Xbox Game Development Explained](https://www.youtube.com/watch?v=NglZrJHm1Y0) by *[Ask Gamedev](https://www.youtube.com/@AskGamedev)*
+- Хабр / [Прекратил работу RomHacking — еще один сайт с образами игр для ретроконсолей. Почему они уходят?](https://habr.com/ru/companies/ru_mts/articles/841832/)
 
 # Save
 
@@ -1416,6 +1430,10 @@
    - [Инди](https://dtf.ru/indie)  *Истории из жизни инди-разработчиков.*
       - [Как я подписал издательский контракт с разработчиком Crypt of the Necrodancer и лишился его за две недели до релиза](https://dtf.ru/indie/2756711-kak-ya-podpisal-izdatelskii-kontrakt-s-razrabotchikom-crypt-of-the-necrodancer-i-lishilsya-ego-za-dve-nedeli-do-reliza)
 - iXBT.com / [Взлёт инди-игр или парадокс соврменной игровой индустрии](https://www.ixbt.com/live/games/vzlet-indi-igr-ili-paradoks-sovrmennoy-igrovoy-industrii.html)
+
+# From scratch, reinventing a wheel
+
+- Tproger.ru / [Энтузиаст создал игру на чистом ассемблере без использования библиотек](https://tproger.ru/news/--entuziast-sozdal-igru-na-chistom-assemblere-bez-ispolzovaniya-bibliotek)
 
 # LOLZ
 

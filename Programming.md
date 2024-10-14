@@ -89,3 +89,9 @@
 # LOLZ
 
 - [You don't have to pass parameters if every variable is a global variable](https://twitter.com/nixcraft/status/1538842814905458688)
+
+# Games
+
+- Хабр
+   - [35 образовательных игр и приложений по программированию для детей](https://habr.com/ru/companies/pixel_study/articles/849538/)
+- Tproger.ru / [В Steam началась распродажа игр для программистов в честь Ады Лавлейс](https://tproger.ru/news/v-steam-nachalas-rasprodazha-igr-dlya-programmistov-v-chest-ady-lavlejs---pervogo-v-mire-razrabotchika)

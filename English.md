@@ -79,6 +79,10 @@
    - [Duolingo: изучай языки](https://play.google.com/store/apps/details?id=com.duolingo)
    - [Memrise: изучение языков](https://play.google.com/store/apps/details?id=com.memrise.android.memrisecompanion)
 
+# Games
+
+- Мел / [5 классных настолок для тех, кто хочет подтянуть английский](https://mel.fm/blog/aneta-voynar/19265-5-klassnykh-nastolok-dlya-tekh-kto-khochet-podtyanut-anglysky)
+
 # Books
 
 - "Happy English" (Т.Б. Клементьева; Bruce Monk)
