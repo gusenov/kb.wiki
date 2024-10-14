@@ -13,6 +13,8 @@
 - [Navigation system](https://en.wikipedia.org/wiki/Navigation_system)
 - [Spatial thinking](https://en.wikipedia.org/wiki/Spatial_thinking)
 - [Spatial ability or visuo-spatial ability](https://en.wikipedia.org/wiki/Spatial_ability)  *is the capacity to understand, reason, and remember the visual and spatial relations among objects or space.*
+- [Google Street View](https://en.wikipedia.org/wiki/Google_Street_View)
+- [Google Street View coverage](https://en.wikipedia.org/wiki/Google_Street_View_coverage)
 
 # Courses
 
