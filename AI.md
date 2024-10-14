@@ -197,3 +197,11 @@
 # Пузырь
 
 - CNews / [Британский макроэкономист: ИИ бесполезен, это пузырь, который сильно напоминает доткомы, и последствия будут такими же](https://www.cnews.ru/news/top/2024-07-15_hajp_vokrug_ii_chrevat_krahom)
+
+# Energy
+
+- MIT Technology Review / [Making an image with generative AI uses as much energy as charging your phone](https://www.technologyreview.com/2023/12/01/1084189/making-an-image-with-generative-ai-uses-as-much-energy-as-charging-your-phone/)  *December 1, 2023*
+   - [LinkedIn](https://www.linkedin.com/posts/mit-technology-review_making-an-image-with-generative-ai-uses-as-activity-7136374157897789440-D9Cf/)
+- ServerNews.ru / [AWS ищет главного инженера-атомщика, который поможет запитать ИИ ЦОД от АЭС и SMR](https://servernews.ru/1111341)  *21.09.2024*
+- Overclockers.ru / [Для своего искусственного интеллекта Microsoft запустит отдельную атомную электростанцию](https://overclockers.ru/blog/letsplay/show/181234/Dlya-svoego-iskusstvennogo-intellekta-Microsoft-postroit-otdel-nuju-atomnuju-elektrostanciju)  *21 сен 2024*
+- iXBT / [Новый алгоритм целочисленного сложения способен снизить энергопотребление ИИ на 95%](https://www.ixbt.com/news/2024/10/13/novyj-algoritm-celochislennogo-slozhenija-sposoben-jenergopotreblenie-ii-na-95.html)  *13 октября 2024*
