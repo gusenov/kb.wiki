@@ -99,7 +99,7 @@
 - [Category:Intelligence gathering disciplines](https://en.wikipedia.org/wiki/Category:Intelligence_gathering_disciplines)
 - [Category:Software bugs](https://en.wikipedia.org/wiki/Category:Software_bugs)
 
-# Anonymity
+# Tor
 
 - [Tor Project](https://www.torproject.org/)
    - [GitHub](https://github.com/torproject)
@@ -108,6 +108,7 @@
    - [Tor Metrics](https://metrics.torproject.org/)
       - [Development](https://metrics.torproject.org/development.html)
 - 3ДНьюс / [Немецкие правоохранительные органы взломали Tor](https://3dnews.ru/1111339/nemetskie-pravoohranitelnie-organi-vzlomali-tor)
+- DW / [Даркнет: сеть Tor все еще безопаснa?](https://www.dw.com/ru/darknet-set-tor-vse-ese-bezopasna/a-70460567)  *11.10.2024*
 
 # rtfm.co.ua / Хранение конфиденциальных данных
 
