@@ -1,5 +1,13 @@
 - Хабр / [Как не заблудиться в четырех соснах: выбираем способ найти причинно-следственную связь без экспериментов](https://habr.com/ru/companies/vkusvill/articles/843744/)
 
+# A/B
+
+- freeCodeCamp.org
+   - [Data Science Essentials – Crash Course in A/B Testing with Case Study](https://www.youtube.com/watch?v=KZe0C0Qq4p0)
+- Хабр
+   - [50 оттенков линейной регрессии, или почему всё, что вы знаете об A/B тестах, помещается в одно уравнение](https://habr.com/ru/companies/X5Tech/articles/846298/)
+- [How to Perform A/B Testing with Hypothesis Testing in Python: A Comprehensive Guide](https://towardsdatascience.com/how-to-perform-a-b-testing-with-hypothesis-testing-in-python-a-comprehensive-guide-17b555928c7e) by *Sabrine Bendimerad*
+
 # Books
 
 - **[Experimentation for Engineers. From A/B testing to Bayesian optimization](https://www.manning.com/books/experimentation-for-engineers)** by *David Sweet* - 248 pages
@@ -23,3 +31,4 @@
 - [Empirical research](https://en.wikipedia.org/wiki/Empirical_research)
 - [List of experiments](https://en.wikipedia.org/wiki/List_of_experiments)
 - [Black box](https://en.wikipedia.org/wiki/Black_box)
+- [A/B testing](https://en.wikipedia.org/wiki/A/B_testing)
