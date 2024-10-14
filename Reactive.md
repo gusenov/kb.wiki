@@ -1,3 +1,7 @@
+- freeCodeCamp.org
+   - [What is Reactive Programming? Beginner's Guide to Writing Reactive Code](https://www.freecodecamp.org/news/reactive-programming-beginner-guide/)  *how to use Reactive Programming in JS/TS & Node.*
+      - *two of its main building blocks are streams & observables*
+
 # Books
 
 - **[Reactive Programming with Node.js](https://link.springer.com/book/10.1007/978-1-4842-2152-5)** by *Fernando Doglio* - 153 pages
