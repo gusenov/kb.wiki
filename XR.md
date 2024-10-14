@@ -6,3 +6,4 @@
 - [Virtual artifact](https://en.wikipedia.org/wiki/Virtual_artifact)
 - [PlayStation VR](https://en.wikipedia.org/wiki/PlayStation_VR)
 - [Open world](https://en.wikipedia.org/wiki/Open_world)  *is a virtual world in which the player can approach objectives freely, as opposed to a world with more linear and structured gameplay.*
+- [VR photography](https://en.wikipedia.org/wiki/VR_photography)  *is the interactive viewing of panoramic photographs, generally encompassing a 360-degree circle or a spherical view.*
