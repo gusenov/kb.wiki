@@ -1,4 +1,6 @@
+- LinkedIn / MY.GAMES / [what creating a game actually consists of](https://www.linkedin.com/posts/mygames_gamedev-activity-7252559154924429312--WuR/)
 - [FronkonGames/Awesome-Gamedev](https://github.com/FronkonGames/Awesome-Gamedev)  *A curated collection of resources to game development.*
+- GameDeveloper.com / [Dependency Graphs In Games](https://www.gamedeveloper.com/programming/dependency-graphs-in-games)
 
 # Books
 
@@ -6,7 +8,9 @@
 
 # History
 
-- Хабр / [Простой советский геймдев: многокадровый, цветной](https://habr.com/ru/companies/ruvds/articles/835628/)
+- Хабр
+   - [Простой советский геймдев: многокадровый, цветной](https://habr.com/ru/companies/ruvds/articles/835628/)
+   - [Изометрия в играх. С чего все начиналось?](https://habr.com/ru/articles/568194/)
 
 # Device
 
@@ -56,7 +60,10 @@
 - Stack Overflow
    - Tags
       - [game-loop](https://stackoverflow.com/questions/tagged/game-loop)
+         - [How do I write a game loop in Haskell?](https://stackoverflow.com/questions/19285691/how-do-i-write-a-game-loop-in-haskell)
       - [frame-rate](https://stackoverflow.com/questions/tagged/frame-rate)
+- r/gamedev
+   - [Writing a Game Loop in Haskell](https://www.reddit.com/r/gamedev/comments/24sjs7/writing_a_game_loop_in_haskell_xpost_rprogramming/)
 
 # Animation
 
@@ -106,11 +113,26 @@
    - [Революция! Tencent представили GameGen-O - нейросеть генерирующая игры в открытом мире!](https://dtf.ru/games/2995535-revolyuciya-tencent-predstavili-gamegen-o-neiroset-generiruyushaya-igry-v-otkrytom-mire)
 - Хабр
    - [Создаем изометрические уровни игры с помощью Stable Diffusion](https://habr.com/ru/articles/806573/)
-   - [Midjourney научился генерировать одинаковых персонажей](https://habr.com/ru/companies/cloud4y/news/799887/)
    - [В социальной сети X рассказали историю создания мобильной игры, которую полностью разработали с помощью нейросетей](https://habr.com/ru/news/829624/)
 - Пикабу / [Использование нейросетей и процедурной генерации в играх. Хорошо или плохо?](https://pikabu.ru/story/ispolzovanie_neyrosetey_i_protsedurnoy_generatsii_v_igrakh_khorosho_ili_plokho_11716606)
 - MIT Technology Review
    - [What impact will AI have on video game development?](https://www.technologyreview.com/2024/09/10/1103752/what-impact-will-ai-have-on-video-game-development/)
+- Tales
+   - [Tales.World](https://tales.world/)
+   - [Стартап Tales готовит революцию в игровой индустрии](https://vgtimes.ru/news/113936-startap-tales-gotovit-revolyuciyu-v-igrovoy-industrii.html)
+
+## Midjourney
+
+- YouTube
+   - [Binary Lunar](https://www.youtube.com/@BinaryLunar) / [I Tried MidJourney to create 2D Assets for Game in Unity](https://www.youtube.com/watch?v=-Z18PWEOj1I)
+      - r/midjourney / [I tried Midjourney to create 2D assets for a game in Unity, and the results were awesome!](https://www.reddit.com/r/midjourney/comments/10vfrn9/i_tried_midjourney_to_create_2d_assets_for_a_game/)
+- Medium
+   - [20+ Incredible Midjourney Prompts to Create Game Assets](https://medium.com/design-bootcamp/20-incredible-midjourney-prompts-to-create-game-assets-2347c0455fa0) by *Christie C.*
+   - [How To Create Video Game UI, Characters, and Assets on Midjourney](https://degennfts.medium.com/how-to-create-video-game-ui-characters-and-assets-on-midjourney-8abafa2287e8) by *Josh’s AI Art and Prompts*
+- DEV Community / [Using Midjourney for creating 2d game assets](https://dev.to/dasheck0/using-midjourney-for-creating-2d-game-assets-2j6d) by *Stefan Neidig*
+- LetsTryAI.com / [Midjourney Prompts for Game Assets + Prompt Examples](https://letstryai.com/midjourney-prompts-for-game-assets/) by *Milan K*
+- Хабр
+   - [Midjourney научился генерировать одинаковых персонажей](https://habr.com/ru/companies/cloud4y/news/799887/)
 
 # Languages
 
@@ -174,6 +196,12 @@
 - [Building a self-contained game in C# under 2 kilobytes](https://migeel.sk/blog/2024/01/02/building-a-self-contained-game-in-csharp-under-2-kilobytes/) by *Michal Strehovsky*
    - Хабр / [Собираем автономную игру на C# в 2 килобайтах](https://habr.com/ru/companies/ruvds/articles/784776/)
 - YouTube / [Building the Smallest C# Game That Doesn’t Need .NET](https://www.youtube.com/watch?v=iHIh5WoIvks)
+
+## Haskell
+
+- [Of Boxes and Threads: Game development in Haskell](https://aas.sh/blog/of-boxes-and-threads/)
+- [Developing a video game in Haskell](https://medium.com/codex/developing-a-video-game-in-haskell-e8259050e4dc) by *A.E.Veltstra*
+- Хабр / [Змейка на Haskell с циклом Гамильтона](https://habr.com/ru/articles/551504/)
 
 ## GDL
 
@@ -729,6 +757,7 @@
 - [Unity DOTS Character Controller](https://www.vertexfragment.com/ramblings/unity-dots-character-controller/) by *Steven Sell*
 - [How to Create a Simple Player Controller Using Unity](https://henryegloff.com/how-to-create-a-simple-player-controller-using-unity/) by *Henry Egloff*
 - Toptal.com / [Unity MVC Tutorial: Level Up Your Game Development with MVC](https://www.toptal.com/unity-unity3d/unity-with-mvc-how-to-level-up-your-game-development)
+- GameDeveloper.com / [Quickly Learn to Create Isometric Games Like Clash of Clans or AOE](https://www.gamedeveloper.com/business/quickly-learn-to-create-isometric-games-like-clash-of-clans-or-aoe)
 
 ## Godot
 
@@ -1004,6 +1033,8 @@
 
 ## [GDevelop](https://gdevelop.io/)  *Free, Fast, Easy Game Engine - No-code, Lightweight*
 
+- [Game examples](https://gdevelop.io/game-example)
+   - [Isometric game](https://gdevelop.io/game-example/free/isometric-game)
 - Google Play / [GDevelop - 2D/3D game maker](https://play.google.com/store/apps/details?id=io.gdevelop.ide)
 - [How To Make A Game on an Android Phone or Tablet](https://gdevelop.io/page/how-to-make-a-game-on-android)
 
@@ -1093,6 +1124,8 @@
 - Skillbox Media
    - [«Поэзия в голове у играющего»: путь и взгляд на профессию геймдизайнера](https://skillbox.ru/media/gamedev/story-artemij-vodnickij/)
    - [«Игра — это продукт. Её нужно делать не для себя, а для других»](https://skillbox.ru/media/gamedev/story-aleksandr-berko-2/)
+- Хабр
+   - [Ортогональный дизайн — один из важнейших принципов геймдизайна](https://habr.com/ru/companies/serverspace/articles/842642/)
 
 ## Platformers
 
@@ -1228,6 +1261,11 @@
 
 - [Шутер VLADiK BRUTAL не стал успешным, отменены сиквел и DLC. У разработчика опустились руки и он задумался о будущем](https://ixbt.games/news/2024/09/29/suter-vladik-brutal-ne-stal-uspesnym-otmeneny-sikvel-i-dlc-u-razrabotcika-opustilis-ruki-i-on-zaduma.html)
    - *вы бы знали сколько раз я бегал по больницам, сколько раз лечился от разных болячек из-за плотной разработки брутала, вторая подобная разработка будет действительно смертельной, а не умирать за ПК не получится*
+- iXBT / [Многие разработчики уходят из игровой индустрии ради других карьер](https://ixbt.games/news/2024/09/15/mnogie-razrabotciki-uxodyat-iz-igrovoi-industrii-radi-drugix-karer.html)
+   - *веб-разработки*
+   - *растениеводства*
+   - *линейными поварами*
+   - *ремонтируют велосипеды*
 
 # Competition
 
@@ -1268,7 +1306,9 @@
 - iXBT
    - [Игра Manor Lords принесла "разработчику-одиночке" и его издателю 60 миллионов долларов выручки / Компьютерные и мобильные игры](https://www.ixbt.com/live/games/igra-manor-lords-prinesla-razrabotchiku-odinochke-i-ego-izdatelyu-60-millionov-dollarov-vyruchki.html)
    - [Россияне стали самыми богатыми разработчиками игр в Великобритании. Их состояние в 16 раз превышает ближайшего конкурента](https://ixbt.games/news/2024/08/18/rossiyane-stali-samymi-bogatymi-razrabotcikami-igr-v-velikobritanii.html)
-- Overclockers.ru / [Сооснователи Rockstar Братья Хаузеры вошли в топ-5 самых богатых разработчиков игр Великобритании](https://overclockers.ru/blog/amogus54/show/175087/Brat-ya-Hauzery-iz-Rockstar-voshli-v-top-5-samyh-bogatyh-razrabotchikov-igr-Velikobritanii)
+- Overclockers.ru
+   - [Сооснователи Rockstar Братья Хаузеры вошли в топ-5 самых богатых разработчиков игр Великобритании](https://overclockers.ru/blog/amogus54/show/175087/Brat-ya-Hauzery-iz-Rockstar-voshli-v-top-5-samyh-bogatyh-razrabotchikov-igr-Velikobritanii)
+   - [Выручка инди-игр в Steam сравнялась с доходами ААА-проектов впервые в истории](https://overclockers.ru/blog/amogus54/show/185936/Vyruchka-indi-igr-v-Steam-sravnyalas-s-dohodami-AAA-proektov-vpervye-v-istorii)
 - Хабр / [Как создавались валюты для онлайн-игр](https://habr.com/ru/companies/onlinepatent/articles/848804/)
 - App2top.ru / [«Ведьмак 3» заработал в Steam $50 млн чуть больше чем за год. Стор снизил ему комиссию](https://app2top.ru/money/ved-mak-3-zarabotal-v-steam-50-mln-chut-bol-she-chem-za-god-stor-snizil-emu-komissiyu-160428.html)
 
@@ -1360,7 +1400,7 @@
 # Prefab
 
 - [Game Developer](https://www.gamedeveloper.com/) / [A Prefab Primer](https://www.gamedeveloper.com/audio/a-prefab-primer)
-- [AWS for Games Blog](https://aws.amazon.com/ru/blogs/gametech/) / - [The Journey to Prefabs](https://aws.amazon.com/ru/blogs/gametech/the-journey-to-prefabs/)
+- [AWS for Games Blog](https://aws.amazon.com/ru/blogs/gametech/) / [The Journey to Prefabs](https://aws.amazon.com/ru/blogs/gametech/the-journey-to-prefabs/)
 
 # Subscription
 
@@ -1381,6 +1421,9 @@
 
 - [Software and hardware projects for fun from a guy who loves retro computing](https://internalregister.github.io/)
    - [Building a ‘Homebrew’ Video Game Console](https://internalregister.github.io/2019/03/14/Homebrew-Console.html)
+- YouTube
+   - [Xbox Game Development Explained](https://www.youtube.com/watch?v=NglZrJHm1Y0) by *[Ask Gamedev](https://www.youtube.com/@AskGamedev)*
+- Хабр / [Прекратил работу RomHacking — еще один сайт с образами игр для ретроконсолей. Почему они уходят?](https://habr.com/ru/companies/ru_mts/articles/841832/)
 
 # People
 
@@ -1410,12 +1453,6 @@
 - [Riot Games Technology / Profiling: Measurement and Analysis](https://technology.riotgames.com/news/profiling-measurement-and-analysis)  *what’s happening in larger scale projects, especially really large high performance stuff*
 - [wolfpld/tracy](https://github.com/wolfpld/tracy)  *A real time, nanosecond resolution, remote telemetry, hybrid frame and sampling profiler for games and other applications.*
 
-# Consoles
-
-- YouTube
-   - [Xbox Game Development Explained](https://www.youtube.com/watch?v=NglZrJHm1Y0) by *[Ask Gamedev](https://www.youtube.com/@AskGamedev)*
-- Хабр / [Прекратил работу RomHacking — еще один сайт с образами игр для ретроконсолей. Почему они уходят?](https://habr.com/ru/companies/ru_mts/articles/841832/)
-
 # Save
 
 - [Saved game](https://en.wikipedia.org/wiki/Saved_game)  *is a piece of digitally stored information about the progress of a player in a video game.*
@@ -1426,6 +1463,7 @@
 
 # Indie
 
+- LinkedIn / MY.GAMES / [INDIE GAMEDEV TOOLBOX](https://www.linkedin.com/posts/mygames_gamedev-tools-activity-7249660007116398595-lgPI/)
 - DTF
    - [Инди](https://dtf.ru/indie)  *Истории из жизни инди-разработчиков.*
       - [Как я подписал издательский контракт с разработчиком Crypt of the Necrodancer и лишился его за две недели до релиза](https://dtf.ru/indie/2756711-kak-ya-podpisal-izdatelskii-kontrakt-s-razrabotchikom-crypt-of-the-necrodancer-i-lishilsya-ego-za-dve-nedeli-do-reliza)
