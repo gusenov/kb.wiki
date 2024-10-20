@@ -106,6 +106,10 @@
 
 - GitHub / [facebook/rocksdb](https://github.com/facebook/rocksdb/)  *A library that provides an embeddable, persistent key-value store for fast storage.*
 
+# Redis
+
+- SkillFactory.ru / [Redis — что это за СУБД: для чего нужна и как работает](https://blog.skillfactory.ru/glossary/redis/)
+
 # ODBMS
 
 - Издательство «Открытые системы» / [Объектно-ориентированные базы данных: достижения и проблемы](https://www.osp.ru/os/2004/03/184042)
