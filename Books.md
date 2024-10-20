@@ -74,3 +74,10 @@
 # Подборки
 
 - [Физика студентам и школьникам: образовательный проект А.Н. Варгина](https://web.archive.org/web/20101103011608/http://www.vargin.mephi.ru/)
+
+# Apps
+
+- Prologue
+   - [Prologue: Audiobooks for Plex](https://prologue.audio/)
+   - [r/PrologueApp](https://www.reddit.com/r/PrologueApp/)
+      - [Using Plex and Prologue together](https://www.reddit.com/r/PrologueApp/comments/vzu1ou/using_plex_and_prologue_together/)
