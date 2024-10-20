@@ -424,3 +424,7 @@
 
 - iPhones.ru / [Взял чужую игру и переделал в культовый хит. Как появился Minecraft, в который играет весь мир](https://www.iphones.ru/iNotes/istoriya-minecraft-kto-pridumal-glavnuyu-igru-sovremennoy--industrii#google_vignette)
 - GeekBrains / [В чем суть Майнкрафта: свобода творчества и развитие](https://gb.ru/blog/sut-mainkrafta/)
+
+# KZ
+
+- [ТОП казахских национальных игр, которые популярны по сей день](https://kazpravda.kz/n/top-kazahskih-natsionalnyh-igr-kotorye-populyarny-po-sey-den/)
