@@ -1,5 +1,7 @@
 - [Ösim](https://jusan.kz/business/osim)  *журнал о бизнесе в Казахстане*
    - [Статьи о бизнесе](https://jusan.kz/business/osim/articles)  *как открыть и вести бизнес, искать финансирование и решать возникающие проблемы*
+- [The 2020 World's Most Valuable Brands](https://www.forbes.com/the-worlds-most-valuable-brands/)
+   - [Forbes назвал 100 самых дорогих брендов](https://www.zakon.kz/mir/6452976-Forbes-nazval-100-samykh-dorogikh-brendov.html)
 
 # Wikipedia
 
