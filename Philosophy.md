@@ -1,6 +1,7 @@
 - [nLab](https://ncatlab.org/nlab/show/HomePage) / [philosophy](https://ncatlab.org/nlab/show/philosophy)
 - Forbes Life / [В поиске новых смыслов: почему на фоне мирового кризиса философия становится «модной»](https://www.forbes.ru/forbeslife/519603-v-poiske-novyh-smyslov-pocemu-na-fone-mirovogo-krizisa-filosofia-stanovitsa-modnoj)
 - Arzamas / [Настоящее значение философских афоризмов](https://arzamas.academy/materials/1640)
+- BURO. / [Как родной и иностранный языки влияют на восприятие реальности? Отвечает философ](https://www.buro247.ru/community/society/17-nov-2020-language-and-mind.html)
 
 # Courses
 

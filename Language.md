@@ -8,6 +8,7 @@
    - [Французский язык](https://foxford.ru/wiki/frantsuzskiy-yazyk)
    - [Испанский язык](https://foxford.ru/wiki/ispanskiy-yazyk)
    - [Китайский язык](https://foxford.ru/wiki/kitayskiy-yazyk)
+- N+1 / [Иностранный язык повлиял на эмоциональность при решении этических дилемм](https://nplus1.ru/news/2017/08/18/trolley-problem-foreign-language)
 
 # Wikipedia
 
@@ -93,3 +94,8 @@
 - [ЛитРес](https://www.litres.ru)
    - [Т. В. Черниговская](https://www.litres.ru/t-v-chernigovskaya/)
       - [Лекция «Язык, мозг и гены»](https://www.litres.ru/t-v-chernigovskaya/lekciya-yazyk-mozg-i-geny-20150870/)
+
+# Monetization
+
+- Forbes
+   - [Учитель на замену: как основатель Duolingo стал миллиардером](https://www.forbes.ru/svoi-biznes/522042-ucitel-na-zamenu-kak-osnovatel-duolingo-stal-milliarderom)
