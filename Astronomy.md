@@ -16,3 +16,7 @@
 # Games
 
 - Space.com / [Best space exploration games](https://www.space.com/best-space-exploration-games)
+
+# Problems, open problems
+
+- Overclockers.ru / [NASA предлагает 3 000 000 долларов любому, кто решит проблему переработки мусора в космосе](https://overclockers.ru/blog/RoadToKnowledge/show/186008/NASA-predlagaet-3-000-000-dollarov-ljubomu-kto-reshit-vsego-lish-odnu-vazhnuju-zadachu-v-kosmose)
