@@ -1,3 +1,4 @@
+- [Haskell Playground](https://play.haskell.org/)
 - [QuickCheck: Automatic testing of Haskell programs](https://hackage.haskell.org/package/QuickCheck)
 - r/haskell / [Solving the expression problem with Object Algebras and Tagless Interpreters](https://www.reddit.com/r/haskell/comments/2stmt6/solving_the_expression_problem_with_object/)
 
