@@ -6,6 +6,7 @@
 - [Ballerina is an open-source programming language for the cloud that makes it easier to use, combine, and create network services.](https://ballerina.io/)
    - [Twitter](https://twitter.com/ballerinalang)
 - [Pluralsight / Patterns of Cloud Integration](https://www.pluralsight.com/courses/cloud-integration-patterns)
+- Forbes / [Топ-100 облачных компаний мира](https://forbes.kz/articles/top-100-oblachnyh-kompaniy-mira)
 
 # Wikipedia
 
