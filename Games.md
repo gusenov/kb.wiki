@@ -48,6 +48,7 @@
 - Overclockers.ru / [Для новейших игр 2024 года требуется как минимум GeForce RTX 4070](https://overclockers.ru/blog/Razg0n_blog/show/181333/Novejshie-igry-2024-goda-uzhe-trebujut-minimum-GeForce-RTX-4070-dazhe-dlya-srednih-nastroek-v-1080p) *22 сен 2024*
 - iXBT Live / [Собираем бюджетный игровой ПК за 60 тыс. рублей в 2024 году](https://www.ixbt.com/live/platform/sobiraem-byudzhetnyy-igrovoy-pk-za-60-tys-rubley-v-2024-godu.html)  *10 октября 2024*
 - DTF / [Скидывайте свой сетапчик, вот мой к примеру](https://dtf.ru/u/515122-anidafio/3078528-skidyvaite-svoi-setapchik-vot-moi-k-primeru)  *13.10.2024*
+- Хабр / [Топ-10 самых быстрых процессоров для работы и игр в 2024 году](https://habr.com/ru/companies/x-com/articles/851352/)  *17 окт 2024*
 
 # Meditation
 
