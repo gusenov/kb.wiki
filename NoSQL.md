@@ -12,6 +12,7 @@
       - [Installation](https://docs.mongodb.com/manual/installation/)
 - [Studytonight](https://www.studytonight.com/)
    - [MongoDB Tutorial](https://www.studytonight.com/mongodb/)
+- Amazon / [What is MongoDB? – Non-relational Database](https://aws.amazon.com/documentdb/what-is-mongodb/)
 
 # Amazon DocumentDB
 
