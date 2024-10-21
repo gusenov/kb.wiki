@@ -9,6 +9,7 @@
    - [Испанский язык](https://foxford.ru/wiki/ispanskiy-yazyk)
    - [Китайский язык](https://foxford.ru/wiki/kitayskiy-yazyk)
 - N+1 / [Иностранный язык повлиял на эмоциональность при решении этических дилемм](https://nplus1.ru/news/2017/08/18/trolley-problem-foreign-language)
+- Grammarly Blog / [Why Being Good at Language Arts Means That You Can Do Math](https://www.grammarly.com/blog/language-trends-culture/why-being-good-at-language-arts-means-that-you-can-do-math/)
 
 # Wikipedia
 
