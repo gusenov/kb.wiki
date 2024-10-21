@@ -1,6 +1,7 @@
 - Фокcфорд.Учебник / [Биология](https://foxford.ru/wiki/biologiya)
 - YouTube / Cold Spring Harbor Laboratory / [Frogs: A biologist’s best friend](https://www.youtube.com/watch?v=T6wu7XYOP3E)   
 - Overclockers.ru / [Фрактальная геометрия в биологии: новое направление исследований на стыке математики, физики и химии](https://overclockers.ru/blog/Vincent_Van_Punchman/show/152005/Fraktal-naya-geometriya-v-biologii-novoe-napravlenie-issledovanij-na-styke-matematiki-fiziki-i-himii)
+- [Foundations of physics, mathematics, computing ... now biology! The ruliad is on a roll.... (Up next: machine learning ?)](https://www.linkedin.com/posts/stephenwolfram_foundations-of-physics-mathematics-computing-activity-7192313261894029312-vqWa/) by *Stephen Wolfram*
 
 # Books
 
