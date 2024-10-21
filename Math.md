@@ -21,6 +21,7 @@
 - [nLab](https://ncatlab.org/nlab/show/HomePage) / [mathematics](https://ncatlab.org/nlab/show/mathematics)
    - [stuff, structure, property](https://ncatlab.org/nlab/show/stuff,+structure,+property)
    - [internalization](https://ncatlab.org/nlab/show/internalization)
+- [Художественные работы А.Т.ФОМЕНКО](https://chronologia.org/art/)
 
 # for Programmers
 
