@@ -20,3 +20,7 @@
 
 - Открытое образование
    - [Геоинформационные системы](https://openedu.ru/course/mipt/GIS/)
+
+# GPS
+
+- SecurityLab.ru / [«Небо – не предел»: история математика, стоявшего у истоков GPS](https://www.securitylab.ru/news/550661.php)
