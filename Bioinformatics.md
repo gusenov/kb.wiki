@@ -26,6 +26,8 @@
 - [How To Become Bioinformatics Scientist](https://www.learntoupgrade.com/blog/how-to-become-bioinformatics-scientist)
 - [Bioinformatics & Computational Biology Career Scope & Application](https://www.biotecnika.org/2024/06/bioinformatics-computational-biology-career-scope-application/)
 - [Top 20 Bioinformatics Institutes in India To Launch Your Career](https://www.biotecnika.org/2024/03/top-20-bioinformatics-institutes/)
+- Aeon Essays / [Is life a complex computational process?](https://aeon.co/essays/is-life-a-complex-computational-process)
+   - Идеономика / [Не материя, а логика: новый взгляд на происхождение всего живого](https://ideanomics.ru/articles/33560)
 
 # Courses
 
