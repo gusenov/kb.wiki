@@ -7,6 +7,7 @@
    - [Руководство в формате PDF на английском языке](https://dl.acm.org/doi/pdf/10.1145/3517340)
 - [Quantum Country](https://quantum.country/) by *[Michael Nielsen](https://michaelnielsen.org/)*
 - freeCodeCamp.org / [Learn the Algorithms Behind Quantum Computing](https://www.freecodecamp.org/news/learn-the-algorithms-behind-quantum-computing/)
+- [Спасет ли квантовый компьютер цивилизацию от самой себя](https://kz.kursiv.media/2024-09-15/mksm-book-quantum-computer/)
 
 # Wikipedia
 
