@@ -82,6 +82,7 @@
    - [Подборка 7 невероятно сложных игр на ПК](https://www.ixbt.com/live/games/podborka-7-neveroyatno-slozhnyh-igr-na-pk.html)
 - [Журнал Edge назвал 100 лучших игр за 30 лет: Half-Life 2 на 7-м месте, The Witcher 3 — на 23-м, GTA V — на 50-м](https://www.cybersport.ru/tags/games/zhurnal-edge-nazval-100-luchshikh-igr-za-30-let-half-life-2-na-7-m-meste-the-witcher-3-na-23-m-gta-v-na-50-m)
 - DTF / [«Кинопоиск» составил рейтинг «100 великих игр в истории» — первое место заняла Half-Life 2](https://dtf.ru/gameindustry/2155548-kinopoisk-sostavil-reiting-100-velikih-igr-v-istorii-pervoe-mesto-zanyala-half-life-2)
+- УНИАН / [Названы самые сложные игры за всю историю - Dark Souls, Elden Ring и Contra](https://www.unian.net/games/nazvany-samye-slozhnye-igry-za-vsyu-istoriyu-dark-souls-elden-ring-i-contra-12792726.html)
 
 # Blacklist
 
