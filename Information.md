@@ -1,5 +1,6 @@
 - [Basic concepts: A Mathematical Theory of Communication (1948)](https://math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf) by *Claude Elwood Shannon* (the father of information theory)
 - [twirpx.com / Теория информации и корректирующие коды](https://www.twirpx.com/files/science/informatics/theory/)
+- SecurityLab.ru / [Суперканарейка в мире данных: Математики решили 30-летнюю загадку передачи информации](https://www.securitylab.ru/news/551867.php)
 
 # Wikipedia
 
