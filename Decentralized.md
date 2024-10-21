@@ -5,6 +5,7 @@
          - [TLA+ Specification](https://microsoft.github.io/CCF/main/architecture/raft_tla.html)
 - freeCodeCamp.org
    - [Learn How to Build a Decentralized File Storage System with Go](https://www.freecodecamp.org/news/learn-how-to-build-a-decentralized-file-storage-system-with-go/)
+- [Николай Никифоров о «крипте»: «Надо, чтобы можно было купить одним нажатием!»](https://www.business-gazeta.ru/article/651663)
 
 # Books
 
