@@ -12,6 +12,10 @@
 - [AlphaDev discovers faster sorting algorithms](https://www.deepmind.com/blog/alphadev-discovers-faster-sorting-algorithms)  *родственная AlphaZero модель AlphaDev помогла улучшить алгоритмы сортировки по сравнению со стандартными в используемой Google библиотеке*
 - [Big O notation](https://web.mit.edu/16.070/www/lecture/big_o.pdf)  *definition*
 
+# History
+
+- TheConversation.com / [Why are algorithms called algorithms? A brief history of the Persian polymath you’ve likely never heard of](https://theconversation.com/why-are-algorithms-called-algorithms-a-brief-history-of-the-persian-polymath-youve-likely-never-heard-of-229286)
+
 # Wikipedia
 
 - [List of algorithms](https://en.wikipedia.org/wiki/List_of_algorithms)
