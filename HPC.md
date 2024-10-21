@@ -9,6 +9,7 @@
 - [HPC²SE](https://www.uni-muenster.de/HPC2SE/)
    - [Software](https://www.uni-muenster.de/HPC2SE/software/)
    - [GitLab](https://zivgitlab.uni-muenster.de/HPC2SE-Project)
+- ServerNews.ru / [Эрик Шмидт: будущие суперкомпьютеры США и Китая будут окружены пулемётами и колючей проволокой и питаться от АЭС](https://servernews.ru/1105432)  *26.05.2024*
 
 # Wikipedia
 
