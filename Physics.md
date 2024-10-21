@@ -13,6 +13,7 @@
    - Физика высоких энергий
       - [ВВЕДЕНИЕ В ФИЗИКУ МИКРОМИРА](http://nuclphys.sinp.msu.ru/astro/)  *(Л.И. Сарычева)*
          - [Ядерные реакции на Солнце и в звездах](http://nuclphys.sinp.msu.ru/astro/astro12.htm)
+- QuantaMagazine.org / [Echoes of Electromagnetism Found in Number Theory](https://www.quantamagazine.org/echoes-of-electromagnetism-found-in-number-theory-20231012/)
 
 # Books
 
