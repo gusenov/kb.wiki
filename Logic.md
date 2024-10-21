@@ -1,6 +1,13 @@
 - Хабр / [Релиз открытого инструментария для изучения логики LogiCola 3.0](https://habr.com/ru/news/813507/)
 - [24 most common logical fallacies](https://www.pesec.no/24-most-common-logical-fallacies/) by *Bruno Pešec*
    - Хабр / [Самые распространенные логические ошибки](https://habr.com/ru/companies/otus/articles/747938/)
+- BBC Bitesize / What is logical reasoning?
+   - [KS2](https://www.bbc.co.uk/bitesize/articles/zxgdwmn)
+   - [KS3](https://www.bbc.co.uk/bitesize/guides/z8jfyrd/revision/1)
+
+# Books
+
+- Open Textbook Library / [Logical Reasoning](https://open.umn.edu/opentextbooks/textbooks/745) by *Bradley H. Dowden*
 
 # Wikipedia
 
@@ -37,3 +44,4 @@
 - [Logic simulation](https://en.wikipedia.org/wiki/Logic_simulation)  *is the use of simulation software to predict the behavior of digital circuits and hardware description languages.*
 - [Automated theorem proving](https://en.wikipedia.org/wiki/Automated_theorem_proving)  *is a subfield of automated reasoning and mathematical logic dealing with proving mathematical theorems by computer programs.*
 - [Список когнитивных искажений](https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BA%D0%BE%D0%B3%D0%BD%D0%B8%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D1%85_%D0%B8%D1%81%D0%BA%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9)
+- [Logical reasoning](https://en.wikipedia.org/wiki/Logical_reasoning)  *is a mental activity that aims to arrive at a conclusion in a rigorous way.*
