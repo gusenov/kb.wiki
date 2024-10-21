@@ -4,6 +4,9 @@
    - [Математический конструктор](https://obr.1c.ru/mathkit/)
    - [1С:Урок](https://urok.1c.ru/)
 - [Математические этюды](https://etudes.ru/)
+   - [Этюды](https://etudes.ru/etudes/)
+      - [Геометрия поворота](https://etudes.ru/etudes/steering-geometry/)
+      - [Степени свободы](https://etudes.ru/etudes/degrees-of-freedom/)
 - [Cymath](https://www.cymath.com/)
 - [Думай как математик. Как решать любые проблемы быстрее и эффективнее](https://alpinabook.ru/catalog/book-dumay-kak-matematik/) (Барбара Оакли) - 288 стр.
 - Steven Brunton (teaches math to engineers)
@@ -22,10 +25,27 @@
 # for Programmers
 
 - **[Math for Programmers. 3D graphics, machine learning, and simulations with Python](https://www.manning.com/books/math-for-programmers)** by *Paul Orland* - 688 pages
+- DEV Community / [Why we need MATH for Programming (10 math concepts)](https://dev.to/codewithshahan/10-math-concepts-for-every-programmer-31n9)
 
 # for Data Science
 
 - **[Essential Math for Data Science. Take Control of Your Data with Fundamental Linear Algebra, Probability, and Statistics](https://www.oreilly.com/library/view/essential-math-for/9781098102920/)** by *Thomas Nield* - 347 pages
+
+# Problems, open problems
+
+- Wikipedia
+   - [List of unsolved problems in mathematics](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics)
+      - [Открытые математические проблемы](https://ru.wikipedia.org/wiki/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8B%D0%B5_%D0%BC%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5_%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D1%8B)
+   - [List of unsolved problems in statistics - Wikipedia](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_statistics)
+      - [Нерешённые проблемы статистики](https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D1%80%D0%B5%D1%88%D1%91%D0%BD%D0%BD%D1%8B%D0%B5_%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D1%8B_%D1%81%D1%82%D0%B0%D1%82%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8)
+   - [List of unsolved problems in fair division](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_fair_division)
+- Телеканал "Наука" / [Математики разгадали «задачу о незнакомцах», над которой ученые бились почти 100 лет](https://naukatv.ru/news/matematiki_razgadali_zadachu_o_neznakomtsakh_nad_kotoroj_uchenye_bilis_pochti_100_let)
+- Код / [Нерешённые математические задачи, на которых можно заработать](https://thecode.media/nereshjonnye-matematicheskie-zadachi-na-kotoryh-mozhno-zarabotat/)
+- SecurityLab.ru
+   - Тайны цифр: погружение в мир нерешенных задач математики
+      - [Часть 1](https://www.securitylab.ru/analytics/544797.php)
+      - [Часть 2](https://www.securitylab.ru/analytics/545011.php)
+   - [Почему стоит решать математические задачи перед сном?](https://www.securitylab.ru/news/542437.php)  *сон после обучения способствует лучшему запоминанию*
 
 # Wikipedia
 
@@ -36,11 +56,6 @@
 - [Intuitionistic type theory](https://en.wikipedia.org/wiki/Intuitionistic_type_theory)  *is a type theory and an alternative foundation of mathematics.*
 - [Infinite divisibility](https://en.wikipedia.org/wiki/Infinite_divisibility)
 - [Arity](https://en.wikipedia.org/wiki/Arity)
-- [List of unsolved problems in mathematics](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics)
-   - [Открытые математические проблемы](https://ru.wikipedia.org/wiki/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8B%D0%B5_%D0%BC%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5_%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D1%8B)
-- [List of unsolved problems in statistics - Wikipedia](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_statistics)
-   - [Нерешённые проблемы статистики](https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D1%80%D0%B5%D1%88%D1%91%D0%BD%D0%BD%D1%8B%D0%B5_%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D1%8B_%D1%81%D1%82%D0%B0%D1%82%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8)
-- [List of unsolved problems in fair division](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_fair_division)
 - [Fields Medal](https://en.wikipedia.org/wiki/Fields_Medal)
 - [Template:Matrix classes](https://en.wikipedia.org/wiki/Template:Matrix_classes)
 - [Matrix normal distribution](https://en.wikipedia.org/wiki/Matrix_normal_distribution)  *is a probability distribution that is a generalization of the multivariate normal distribution to matrix-valued random variables.*
@@ -81,13 +96,18 @@
 
 # Courses
 
+- freeCodeCamp.org / [120 Free Online Math Courses from the World’s Top Universities](https://www.freecodecamp.org/news/math-online-courses-from-worlds-top-universities/)
 - [ossu/math](https://github.com/ossu/math)  *Path to a free self-taught education in Mathematics*
 
-# Коллекции
+# Roadmap
 
 - How to Become a Pure Mathematician
     - [PDF](How%20to%20Become%20a%20Pure%20Mathematician%20by%20Terry%20Tao.pdf)
     - [Blogger](http://hbpms.blogspot.com/)
+- Хабр / [Математика для взрослых. Дорожная карта от выпускника Хармфульского клуба математики](https://habr.com/ru/companies/gaz-is/articles/779998/)
+
+# Коллекции
+
 - [Textbooks in Mathematics](http://webuser.unicas.it/pagliarone/mathtexbooks2.htm)
 - [twirpx.com / Академическая и специальная литература / Математика](https://www.twirpx.com/files/science/mathematics/)
 - https://vk.com/the_science_of_quantity
@@ -129,6 +149,17 @@
 - [Berdov Math](https://www.youtube.com/user/berdovcom)
 - [Геометрия ПРОСТО.](https://www.youtube.com/channel/UCqFPTca-Ph64osKOiZfkylQ)
 
+# Numbers
+
+- SecurityLab.ru / [Разгадка √2: от кризиса к триумфу математической мысли](https://www.securitylab.ru/news/549439.php)
+- SecurityLab.ru / [Почему 2 — лучшее число: cекреты от гениального математика](https://www.securitylab.ru/news/552195.php)
+- SecurityLab.ru / [Тайный код Вселенной: Как число 137 управляет мирозданием](https://www.securitylab.ru/news/544920.php)
+- MIT Technology Review / [Is this number prime? There’s a game for that.](https://www.technologyreview.com/2021/07/18/1029440/prime-number-game/)
+
+# Arithmetic
+
+- PsyPost.org / [The biological blueprint of arithmetic: Unveiling the connection between evolutionary perception and mathematics](https://www.psypost.org/the-biological-blueprint-of-arithmetic-unveiling-the-connection-between-evolutionary-perception-and-mathematics/)
+
 # Geometry
 
 - Wikipedia
@@ -137,6 +168,17 @@
    - Открытое образование
       - [Геометрия и группы](https://openedu.ru/course/mipt/GEOMGR/)  *понимание сути математики - то есть её геометрического воплощения. И в первую очередь это изучение свойств фигур, инвариантных относительно действия некоторой группы преобразований.*
 - Т—Ж / [«Трудно учиться по хорошей, но скуч­ной книге»: как я пишу учебники по геоме­трии](https://journal.tinkoff.ru/maths-schoolbook/)
+- [Geometry to Algebra and Back Again](https://jackrusher.com/pwl-2023/)
+   - YouTube / ["From Geometry to Algebra and Back Again: 4000 Years of Papers"](https://www.youtube.com/watch?v=1cRFfYQYGxE) by *Jack Rusher*
+- PopularMechanics.com / [Mathematicians Are Building the Perfect Periodic Table of Shapes](https://www.popularmechanics.com/science/math/a45533729/periodic-table-of-shapes/)
+- [Euclidea.xyz](https://www.euclidea.xyz/)  *Geometric Constructions Game with Straightedge and Compass*
+   - [VK.com](https://vk.com/euclidea)
+- MIT News / [A computer scientist pushes the boundaries of geometry](https://news.mit.edu/2023/justin-solomon-pushing-geometric-boundaries-1212)
+- NV.ua / [Математики открыли новую геометрическую форму](https://techno.nv.ua/popscience/matematiki-otkryli-novuyu-geometricheskuyu-formu-50451212.html)
+
+## Algebraic geometry
+
+- YouTube / [Aleph 0](https://www.youtube.com/@Aleph0) / [What is algebraic geometry?](https://www.youtube.com/watch?v=MflpyJwhMhQ)
 
 ## Analytic geometry
 
@@ -149,6 +191,10 @@
 - Wikipedia
    - [Category:Computational geometry](https://en.wikipedia.org/wiki/Category:Computational_geometry)
    - [Category:Geometric data structures](https://en.wikipedia.org/wiki/Category:Geometric_data_structures)
+
+## Combinatorial geometry
+
+- Wolfram MathWorld / [Combinatorial Geometry](https://mathworld.wolfram.com/CombinatorialGeometry.html)
 
 ## Differential geometry
 
@@ -164,13 +210,21 @@
 
 # Trigonometry
 
+- [The Origins of Trigonometric Functions (sine, cosine, tangent, cotangent, secant, and cosecant)](https://www.cantorsparadise.com/the-origins-of-trigonometric-functions-sine-cosine-tangent-cotangent-secant-and-cosecant-d6dad7d8bef8) by *Sunny Labh*
 - YouTube
    - [Уроки Шаталова / Тригонометрия](https://www.youtube.com/playlist?list=PLQelkEOscFG-m50VZjkErP_Tx3C01YgV3)
+
+# Topology
+
+- iXBT / [Математика и лабиринты: как найти выход из любой головоломки с помощью топологии](https://www.ixbt.com/live/offtopic/matematika-i-labirinty-kak-nayti-vyhod-iz-lyuboy-golovolomki-s-pomoschyu-topologii.html)
+- YouTube / [Physics for the Birds](https://www.youtube.com/@physicsforthebirds) / [The Topological Problem with Voting](https://www.youtube.com/watch?v=v5ev-RAg7Xs)
+- Cantor’s Paradise / [The Topology of Matrix Multiplication Is Beautiful](https://www.cantorsparadise.com/the-topology-of-matrix-multiplication-is-beautiful-e00d0122c1c9) by *Kasper Müller*
 
 # Mathematical analysis
 
 - Wikipedia
    - [Major topics in mathematical analysis](https://en.wikipedia.org/wiki/Template:Analysis-footer)
+   - [Principles of Mathematical Analysis](https://en.wikipedia.org/wiki/Principles_of_Mathematical_Analysis)  *colloquially known as "PMA" or "Baby Rudin," is an undergraduate real analysis textbook written by Walter Rudin.*
 - Calculus Made Easy, by Silvanus P. Thompson, 1910
    - [Twitter / How a book written in 1910 could teach you calculus better than several books of today](https://twitter.com/Rainmaker1973/status/1550843176851841031)
    - [PDF](http://djm.cc/library/Calculus_Made_Easy_Thompson.pdf)
@@ -181,6 +235,7 @@
    - Открытое образование
       - [Введение в математический анализ для поступающих в магистратуру](https://openedu.ru/course/mipt/MA1/)
       - [Высшая математика. Математический анализ](https://openedu.ru/course/mipt/MATAN/)
+- YouTube / [The Math Sorcerer](https://www.youtube.com/@TheMathSorcerer) / [The Easiest Calculus Book In The World](https://www.youtube.com/watch?v=m7dAhwe0ZTY)
 
 ## Integration
 
@@ -211,21 +266,27 @@
    - Открытое образование
       - [Введение в теорию вероятностей](https://openedu.ru/course/mipt/PROBTH/)
       - [Случайные процессы](https://openedu.ru/course/mipt/STOCH/)
+- SecurityLab.ru / [Простая формула, меняющая мир: как теорема Байеса помогает нам заглянуть в будущее](https://www.securitylab.ru/news/552938.php?utm_referrer=https%3A%2F%2Fapp.raindrop.io%2F)
 
 ## Statistics
 
-- [Template:Statistics](https://en.wikipedia.org/wiki/Template:Statistics)
-- [Шаблон:Среднее](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%A1%D1%80%D0%B5%D0%B4%D0%BD%D0%B5%D0%B5)
-- [Категория:Средние величины](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%A1%D1%80%D0%B5%D0%B4%D0%BD%D0%B8%D0%B5_%D0%B2%D0%B5%D0%BB%D0%B8%D1%87%D0%B8%D0%BD%D1%8B)
-- [Template:Quantitative forecasting methods](https://en.wikipedia.org/wiki/Template:Quantitative_forecasting_methods)
-- [Moving average](https://en.wikipedia.org/wiki/Moving_average) *is commonly used with time series data to smooth out short-term fluctuations and highlight longer-term trends or cycles.*
-   - [Скользящая средняя](https://ru.wikipedia.org/wiki/%D0%A1%D0%BA%D0%BE%D0%BB%D1%8C%D0%B7%D1%8F%D1%89%D0%B0%D1%8F_%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D1%8F%D1%8F) *обычно используются с данными временных рядов для сглаживания краткосрочных колебаний и выделения основных тенденций или циклов*
-- [Time series](https://en.wikipedia.org/wiki/Time_series)
-   - [Временной ряд](https://ru.wikipedia.org/wiki/%D0%92%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D0%B9_%D1%80%D1%8F%D0%B4)
-- [Категория:Анализ временных рядов](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%90%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7_%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D1%85_%D1%80%D1%8F%D0%B4%D0%BE%D0%B2)
-- [Template:Statistical software](https://en.wikipedia.org/wiki/Template:Statistical_software)
-- [OpenBUGS](https://en.wikipedia.org/wiki/OpenBUGS)  *is a software application for the Bayesian analysis of complex statistical models using Markov chain Monte Carlo (MCMC) methods.*
-- [Power law](https://en.wikipedia.org/wiki/Power_law)  *is a functional relationship between two quantities, where a relative change in one quantity results in a relative change in the other quantity proportional to a power of the change, independent of the initial size of those quantities: one quantity varies as a power of another.*
+- Wikipedia
+   - [Template:Statistics](https://en.wikipedia.org/wiki/Template:Statistics)
+   - [Шаблон:Среднее](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%A1%D1%80%D0%B5%D0%B4%D0%BD%D0%B5%D0%B5)
+   - [Категория:Средние величины](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%A1%D1%80%D0%B5%D0%B4%D0%BD%D0%B8%D0%B5_%D0%B2%D0%B5%D0%BB%D0%B8%D1%87%D0%B8%D0%BD%D1%8B)
+   - [Template:Quantitative forecasting methods](https://en.wikipedia.org/wiki/Template:Quantitative_forecasting_methods)
+   - [Moving average](https://en.wikipedia.org/wiki/Moving_average) *is commonly used with time series data to smooth out short-term fluctuations and highlight longer-term trends or cycles.*
+      - [Скользящая средняя](https://ru.wikipedia.org/wiki/%D0%A1%D0%BA%D0%BE%D0%BB%D1%8C%D0%B7%D1%8F%D1%89%D0%B0%D1%8F_%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D1%8F%D1%8F) *обычно используются с данными временных рядов для сглаживания краткосрочных колебаний и выделения основных тенденций или циклов*
+   - [Time series](https://en.wikipedia.org/wiki/Time_series)
+      - [Временной ряд](https://ru.wikipedia.org/wiki/%D0%92%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D0%B9_%D1%80%D1%8F%D0%B4)
+   - [Категория:Анализ временных рядов](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%90%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7_%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D1%85_%D1%80%D1%8F%D0%B4%D0%BE%D0%B2)
+   - [Template:Statistical software](https://en.wikipedia.org/wiki/Template:Statistical_software)
+   - [OpenBUGS](https://en.wikipedia.org/wiki/OpenBUGS)  *is a software application for the Bayesian analysis of complex statistical models using Markov chain Monte Carlo (MCMC) methods.*
+   - [Power law](https://en.wikipedia.org/wiki/Power_law)  *is a functional relationship between two quantities, where a relative change in one quantity results in a relative change in the other quantity proportional to a power of the change, independent of the initial size of those quantities: one quantity varies as a power of another.*
+- YouTube
+   - [Статистика Для Начинающих](https://www.youtube.com/playlist?list=PL9tOmloyeblZcLwMvik_kqwV5PEYVi4_k)
+- Журнал «Код» / [Что такое нормальное распределение и как оно предсказывает будущее](https://thecode.media/gauss/)
+- Skillbox Media / [Нормальное распределение (или распределение Гаусса): что это, от чего зависит и по какому закону работает](https://skillbox.ru/media/code/o-normalnom-raspredelenii-prostymi-slovami/)
 
 # Queueing theory
 
@@ -266,6 +327,7 @@
       - [Linear Algebra Crash Course - Mathematics for Machine Learning and Generative AI](https://www.freecodecamp.org/news/linear-algebra-crash-course-mathematics-for-machine-learning-and-generative-ai/)
 - YouTube / [@TheMathSorcerer](https://www.youtube.com/@TheMathSorcerer) / [Linear Algebra in 4 Weeks](https://www.youtube.com/watch?v=kMMjSMPjP6Q)
 - [A “Grammar Lesson” for Linear Algebra](https://math.hawaii.edu/~lee/linear/grammar.pdf) by *E. L. Lady*
+- TowardsDataScience.com / [A bird’s eye view of linear algebra: The measure of a map — determinant](https://towardsdatascience.com/a-birds-eye-view-of-linear-algebra-the-measure-of-a-map-determinant-1e5fd752a3be) by *Rohit Pandey*
 
 ### Numerical linear algebra / applied linear algebra
 
@@ -294,6 +356,10 @@
    - [Geometric algebra](https://en.wikipedia.org/wiki/Geometric_algebra) *is an extension of elementary algebra to work with geometrical objects such as vectors.*
 - [Comparison of vector algebra and geometric algebra](https://en.wikipedia.org/wiki/Comparison_of_vector_algebra_and_geometric_algebra)
 - [Rigid Geometric Algebra](https://rigidgeometricalgebra.org/wiki/index.php?title=Main_Page)
+
+## Group theory
+
+- SecurityLab.ru / [Теория групп: как простая математика объясняет устройство вселенной](https://www.securitylab.ru/news/551846.php)
 
 # Mathematical optimization / mathematical programming
 
@@ -345,6 +411,7 @@
 - Courses
    - Открытое образование
       - [Теория игр](https://openedu.ru/course/mipt/GAMETH/)
+   - dev.by / [курс по теории игр Стенфордского университета для IT-специалистов](https://devby.io/news/teoriya-igr-adviser-2024-04-26)
 
 # Combinatorics
 
@@ -456,3 +523,39 @@
 
 - [The n-Category Café](https://golem.ph.utexas.edu/category/)
    - [Structure-Like Stuff](https://golem.ph.utexas.edu/category/2010/10/structurelike_stuff.html)
+
+# Extremums
+
+- YouTube / [The Math Sorcerer](https://www.youtube.com/@TheMathSorcerer) / [Hardest Math Course](https://www.youtube.com/watch?v=pmbffdfOC1I)
+- r/math
+   - [Hardest mathematics book?](https://www.reddit.com/r/math/comments/8pvn63/hardest_mathematics_book/)
+      - Algebraic Geometry, Hartshorne
+      - Real Analysis by Folland
+      - Rudin's book on real and complex analysis
+      - PDE by Evans
+      - "Set Theory: An Introduction to Independence Proofs" by Kenneth Kunen
+      - Thurston's "Three Dimensional Geometry and Topology"
+      - Baby Rudin
+      - Principles of Program Analysis by Flemming Nielson, Hanne R. Nielson, Chris Hankin
+- PhysicsForums.com / [What is the most difficult text on mathematics?](https://www.physicsforums.com/threads/what-is-the-most-difficult-text-on-mathematics.812777/)
+   - Principia Mathematica by Whitehead and Russell
+   - notebooks of Ramanujan
+- Quora / [What would you say are the hardest graduate textbooks in mathematics?](https://www.quora.com/What-would-you-say-are-the-hardest-graduate-textbooks-in-mathematics)
+   - UC Berkeley [2018 Fall MATH 225A Metamathematics](https://classes.berkeley.edu/content/2018-fall-math-225a-001-lec-001) taught by [Thomas Scanlon](https://math.berkeley.edu/~scanlon/)
+      - uses [Model Theory : An Introduction (Graduate Texts in Mathematics): 9781441931573](https://www.amazon.com/Model-Theory-Introduction-Graduate-Mathematics/dp/1441931570/ref=sr_1_1?s=books&ie=UTF8&qid=1545272440&sr=1-1&keywords=9781441931573) as a starting point.
+      - his notes [Math 225A – Model Theory – Draft](https://math.berkeley.edu/~scanlon/225af13lectures/ModelTheoryNotes.pdf) were documented by Martin Speirs.
+   - The next course is 2019 Spring MATH 225B Metamathematics taught by [Antonio Montalban](https://math.berkeley.edu/~antonio/)
+      - will use the textbook he is writing, see [Computable Structure Theory: Within the arithmetic](https://math.berkeley.edu/~antonio/CSTpart1.pdf)
+
+# Career
+
+- Skillbox Media / [Наиболее востребованными среди российских учителей оказались математики](https://skillbox.ru/media/education/naibolee-vostrebovannymi-sredi-rossiyskikh-uchiteley-okazalis-matematiki/)  *6 окт 2023*
+- Т—Ж / [Как живет студент и репетитор по математике в Москве с доходом 160 000 ₽](https://journal.tinkoff.ru/diary-student-repetitor-msk-160k/)  *06.05.24*
+
+# Teaching
+
+- Cambridge Day / [Teach math like we teach music](https://www.cambridgeday.com/2023/11/06/teach-math-like-we-teach-music/)
+
+# Monetization
+
+- Хабр / [Как мы заработали 250 000 руб, запустив ИИ приложение для обучения математике в США](https://habr.com/ru/articles/848534/)
