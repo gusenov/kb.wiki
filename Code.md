@@ -13,6 +13,10 @@
    - *developers spend 60% to 70% of their time understanding code*
    - *To make any meaningful change in a codebase, developers first need to build a mental model of the code, which can be particularly challenging for large, complex systems. As codebases grow, so does the cognitive load required to understand them, leading to an increased focus on code comprehension as a critical part of the development process. Respondents to the poll note that understanding code is not an isolated activity. Good code understanding makes other tasks, like debugging and refactoring, easier.*
 
+# Extremums
+
+- freeCodeCamp.org / [The biggest codebases in history](https://www.freecodecamp.org/news/the-biggest-codebases-in-history-a128bb3eea73/)
+
 # Search
 
 - Oracle / [{OpenGrok](https://oracle.github.io/opengrok/)  *is a fast and usable source code search and cross reference engine.*
