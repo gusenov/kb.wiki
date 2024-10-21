@@ -46,9 +46,12 @@
 - Лайфхакер / [10 мощных игровых компьютеров на любой бюджет в 2024 году](https://lifehacker.ru/moshhnyj-igrovoj-kompyuter-na-lyuboj-byudzhet/)  *14 сентября*
 - Tom's Hardware / [Best RAM for Gaming 2024: Fast, Cheap and RGB](https://www.tomshardware.com/reviews/best-ram,4057.html)  *September 18, 2024*
 - Overclockers.ru / [Для новейших игр 2024 года требуется как минимум GeForce RTX 4070](https://overclockers.ru/blog/Razg0n_blog/show/181333/Novejshie-igry-2024-goda-uzhe-trebujut-minimum-GeForce-RTX-4070-dazhe-dlya-srednih-nastroek-v-1080p) *22 сен 2024*
+- УНИАН / [Бюджетный процессор для игр 2024 - 5 моделей от авторитетных экспертов](https://www.unian.net/techno/hardware/byudzhetnyy-processor-dlya-igr-2024-5-modeley-ot-avtoritetnyh-ekspertov-12781407.html)  *08.10.24*
 - iXBT Live / [Собираем бюджетный игровой ПК за 60 тыс. рублей в 2024 году](https://www.ixbt.com/live/platform/sobiraem-byudzhetnyy-igrovoy-pk-za-60-tys-rubley-v-2024-godu.html)  *10 октября 2024*
 - DTF / [Скидывайте свой сетапчик, вот мой к примеру](https://dtf.ru/u/515122-anidafio/3078528-skidyvaite-svoi-setapchik-vot-moi-k-primeru)  *13.10.2024*
 - Хабр / [Топ-10 самых быстрых процессоров для работы и игр в 2024 году](https://habr.com/ru/companies/x-com/articles/851352/)  *17 окт 2024*
+- onliner.by / [Чтобы GTA 6 запустилась! На чем собирают ПК белорусы в 2024-м?](https://tech.onliner.by/2024/10/17/na-chem-sobirayut-pk-v-2024)  *17 октября 2024*
+- Overclockers.ru / [Сборка ПК за 14 000 рублей смогла запустить практически все современные игры](https://overclockers.ru/blog/Razg0n_blog/show/186454/Sborka-PK-za-14000-rublej-smogla-zapustit-prakticheski-vse-sovremennye-igry)  *20 окт 2024*
 
 # Meditation
 
