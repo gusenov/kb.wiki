@@ -105,6 +105,7 @@
 # Yandex
 
 - [Yandex.Cloud / Документация](https://cloud.yandex.ru/docs)
+- [Программа грантов Yandex Open Source](https://opensource.yandex/grants/)
 
 # Alibaba
 
