@@ -1,4 +1,6 @@
 - [No-code-разработка: как сделать мобильное приложение без навыков программирования](https://journal.tinkoff.ru/list/nocode/)
+- Хабр
+   - [No-code решения для разработчиков, о которых мало кто говорит](https://habr.com/ru/companies/mws/articles/852064/)
 
 # Wikipedia
 
