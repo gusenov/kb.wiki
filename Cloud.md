@@ -116,6 +116,7 @@
 - [VK Cloud Solutions](https://mcs.mail.ru/)
    - [Документация по сервисам](https://mcs.mail.ru/docs)
 
-# critique
+# Critique
 
-- CNews / [Облачные магнаты держат мир в дураках. Облака бесполезны: они отнимают у бизнеса собственную ИТ-инфраструктуру и не экономят ему деньги](https://www.cnews.ru/news/top/2024-09-05_oblachnye_magnaty_derzhat)
+- CNews / [Облачные магнаты держат мир в дураках. Облака бесполезны: они отнимают у бизнеса собственную ИТ-инфраструктуру и не экономят ему деньги](https://www.cnews.ru/news/top/2024-09-05_oblachnye_magnaty_derzhat)  *05 Сентября 2024*
+- SecurityLab.ru / [Облака больше не в моде? Почему 37Signals возвращается к собственным серверам](https://www.securitylab.ru/news/553230.php?utm_referrer=https%3A%2F%2Fapp.raindrop.io%2F)  *22 октября, 2024*
