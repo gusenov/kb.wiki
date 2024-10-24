@@ -10,6 +10,10 @@
    - [PDF](https://www.ntia.doc.gov/files/ntia/publications/january_2016_spectrum_wall_chart.pdf)
 - [zoidbergwill/awesome-ebpf: A curated list of awesome projects related to eBPF.](https://github.com/zoidbergwill/awesome-ebpf)
 
+# Overview, birdseye view
+
+- Хабр / [Кратко о сетях](https://habr.com/ru/companies/nauka/articles/852620/)
+
 # Books
 
 - **[CYBERSECURITY FOR SMALL NETWORKS. A No-Nonsense Guide for the Reasonably Paranoid](https://nostarch.com/cybersecurity-small-networks)** by *Seth Enoka* - 224 pages
