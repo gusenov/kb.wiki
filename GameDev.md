@@ -12,6 +12,11 @@
    - [Простой советский геймдев: многокадровый, цветной](https://habr.com/ru/companies/ruvds/articles/835628/)
    - [Изометрия в играх. С чего все начиналось?](https://habr.com/ru/articles/568194/)
 
+# Today
+
+- DTF / [Кадровый голод, бесплатный банк ассетов, требовательная аудитория: как выглядит российский геймдев сегодня](https://dtf.ru/gameindustry/2806818-kadrovyi-golod-besplatnyi-bank-assetov-trebovatelnaya-auditoriya-kak-vyglyadit-rossiiskii-geimdev-segodnya)  *11 июля 2024*
+- Инде / [«Имеет смысл выпускать игры чаще, но проще»: что происходит в 2024 году](https://inde.io/article/90407-imeet-smysl-vypuskat-igry-chasche-no-prosche-chto-proishodit-s-tatarstanskim-geymdevom-v-2024-godu)  *27.08.2024*
+
 # Device
 
 - Steam Deck
@@ -544,6 +549,7 @@
    - псевдо3D движок в Mindustry
       - [Пишем псевдо3D движок в Mindustry](https://habr.com/ru/companies/aeza/articles/817957/)
       - [Doom в mindustry? Псевдо-3D движок, финал](https://habr.com/ru/companies/aeza/articles/833584/)
+   - [Строки в игровых движках](https://habr.com/ru/articles/841214/)
 - DTF
    - [Из теории в практику: как мы создаём движок, который всё изменит](https://dtf.ru/u/1787010-bolmer/2963841-iz-teorii-v-praktiku-kak-my-sozdaem-dvizhok-kotoryi-vse-izmenit)
       - Модульность
@@ -1045,10 +1051,18 @@
    - [Which Platforms Can GameMaker Export To?](https://gamemaker.io/en/blog/export-with-gamemaker)
 - iXBT.games / [В движок Gamemaker добавили функцию специально для разработчиков Deltarune. Автор Undertale рассказал о прогрессе](https://ixbt.games/news/2024/09/16/v-dvizok-gamemaker-dobavili-funkciyu-specialno-dlya-razrabotcikov-deltarune-avtor-undertale-rasskaza.html)
 
+# [Flax Engine](https://flaxengine.com/)
+
+- [FlaxEngine/FlaxEngine](https://github.com/FlaxEngine/FlaxEngine)  *multi-platform 3D game engine*
+
 # [Nau Engine](https://nauengine.org/)
 
 - ВКонтакте / [Nau Engine](https://vk.com/nauengine) / [Nau Engine: взгляд под капот. Ядро движка](https://vk.com/@-220611591-nau-engine-vzglyad-pod-kapot-yadro-dvizhka)
 - Хабр / [Nau Engine](https://habr.com/ru/companies/nau_engine/profile/) / [Nau Engine: взгляд под капот. Ядро движка](https://habr.com/ru/companies/nau_engine/articles/848238/)
+
+# [Claw Engine](https://bearheadstudio.ru/claw_engine)
+
+- Overclockers.ru / [В НИУ ВШЭ представили уникальный движок для создания видеоигр](https://overclockers.ru/blog/Global_Chronicles/show/186922/V-NIU-VShE-predstavili-unikal-nyj-dvizhok-dlya-sozdaniya-videoigr)
 
 # Creation Engine
 
@@ -1245,7 +1259,9 @@
 - [«Я шла не за деньгами, я шла за мечтой». Белоруска бросила работу с мозаикой ради игр](https://tech.onliner.by/2024/08/23/tekst)
 - DigitalBusiness.kz / [Вырос в деревне без света, но пробился в люди и теперь зарабатывает 1 млн тенге](https://digitalbusiness.kz/2024-07-11/-istoriya-parnya-iz-derevni-kotoriy-stal-geym-razrabotchikom/)
 - Skillbox Media / [«Мне говорили, что денег на играх не заработать»: как в 47 лет начать путь в геймдеве](https://skillbox.ru/media/code/story-martin-shlembert/)
-- iXBT / [Средний возраст создателей видеоигр растёт](https://ixbt.games/news/2024/07/25/srednii-vozrast-sozdatelei-videoigr-rastyot.html)
+- iXBT
+   - [Средний возраст создателей видеоигр растёт](https://ixbt.games/news/2024/07/25/srednii-vozrast-sozdatelei-videoigr-rastyot.html)
+   - [За огромным Steam стоит небольшая команда. В среднем сотрудник Valve получает больше 1.3 миллиона долларов в год](https://ixbt.games/news/2024/07/14/za-ogromnym-steam-stoit-nebolsaya-komanda-v-srednem-sotrudnik-valve-polucaet-bolse-13-milliona-dolla.html)
 - [Games Career Prep Roadmap](https://www.linkedin.com/posts/ifyouwillem_gamedev-gamedevelopment-gameindustry-activity-7206322685092511745--4eK/)
    - The Tech Stack
    - Small Scale Games
@@ -1256,6 +1272,7 @@
    - [Как живут Американцы - в гостях у Эрика](https://www.youtube.com/watch?v=OkWrZGyvt3g)
    - [Как я попал в Америку, жил, учился и работал](https://www.youtube.com/watch?v=GWiuj4jO52Y)
    - [Моя Работа в Америке](https://www.youtube.com/watch?v=nOYUg5ZB66g)
+- dev.by / [Китайская геймдев-компания отдаёт сотрудникам до 20% прибыли игр](https://devby.io/news/kitaiskaya-geimdev-kompaniya-otdayot-sotrudnikam-do-20-pribyli-igr)  *в 2021 году Lilith Games отдала 90 разработчикам AFK Arena $25 млн*
 
 # Burnout
 
@@ -1304,13 +1321,20 @@
    - [Category:Virtual economies](https://en.wikipedia.org/wiki/Category:Virtual_economies)
 - [1 000 000 $ на мобильных играх: 5 способов начать зарабатывать в геймдеве](https://secrets.tinkoff.ru/blogi-kompanij/kak-zarabotat-v-gejmdeve/)  *Как предприниматель без знаний в программировании и опыта работы в игровой индустрии смог успешно развить геймдев-студию с оборотом 80 000 $ в месяц*
 - iXBT
-   - [Игра Manor Lords принесла "разработчику-одиночке" и его издателю 60 миллионов долларов выручки / Компьютерные и мобильные игры](https://www.ixbt.com/live/games/igra-manor-lords-prinesla-razrabotchiku-odinochke-i-ego-izdatelyu-60-millionov-dollarov-vyruchki.html)
+   - [Актёр Assassin's Creed раскритиковал менеджеров, зацикленных на идее создания игр-сервисов с большой прибылью](https://ixbt.games/news/2024/10/15/aktyor-assassins-creed-raskritikoval-menedzerov-zaciklennyx-na-idee-sozdaniya-igr-servisov-s-bolsoi-.html)
+      - *«...Есть причина, по которой многие из этих крупных игровых издателей и компаний выбирают модель "игры-сервиса". Они хотят попытаться сделать следующую Fortnite, потому что это принесет им больше денег. Игры не должны быть об этом. Они не должны быть о деньгах, а должны быть о выражении [идеи], они должны быть об удовольствии, о повествовании, об интерактивности...».*
+   - [Игра Manor Lords принесла "разработчику-одиночке" и его издателю 60 миллионов долларов выручки](https://www.ixbt.com/live/games/igra-manor-lords-prinesla-razrabotchiku-odinochke-i-ego-izdatelyu-60-millionov-dollarov-vyruchki.html)
    - [Россияне стали самыми богатыми разработчиками игр в Великобритании. Их состояние в 16 раз превышает ближайшего конкурента](https://ixbt.games/news/2024/08/18/rossiyane-stali-samymi-bogatymi-razrabotcikami-igr-v-velikobritanii.html)
+   - [100 тысяч долларов на первой игре в Steam в 16 лет. Инди-разработчик рассказал, как пришёл к успеху](https://ixbt.games/news/2024/10/23/100-tysyac-dollarov-na-pervoi-igre-v-steam-v-16-let-indi-razrabotcik-rasskazal-kak-prisyol-k-uspexu.html)
+   - [Инвестиции в игровую индустрию. Краткий обзор ценных бумаг](https://www.ixbt.com/live/crypto/igrovye-kompanii-kak-dolya-investicionnogo-portfelya-vo-chto-stoit-vlozhitsya.html)  *4 октября 2023*
+   - [Нестандартная инди-игра за $7 заработала больше AAA-продуктов за $70. Чарт продаж Steam подтверждает запрос на оригинальные идеи](https://ixbt.games/news/2024/10/22/indi-igra-za-7-zarabotala-bolse-futbola-ea-sports-fc-25-i-cod-black-ops-6-valve-nazvala-samye-prodav.html)  *2024/10/22*
 - Overclockers.ru
    - [Сооснователи Rockstar Братья Хаузеры вошли в топ-5 самых богатых разработчиков игр Великобритании](https://overclockers.ru/blog/amogus54/show/175087/Brat-ya-Hauzery-iz-Rockstar-voshli-v-top-5-samyh-bogatyh-razrabotchikov-igr-Velikobritanii)
    - [Выручка инди-игр в Steam сравнялась с доходами ААА-проектов впервые в истории](https://overclockers.ru/blog/amogus54/show/185936/Vyruchka-indi-igr-v-Steam-sravnyalas-s-dohodami-AAA-proektov-vpervye-v-istorii)
 - Хабр / [Как создавались валюты для онлайн-игр](https://habr.com/ru/companies/onlinepatent/articles/848804/)
-- App2top.ru / [«Ведьмак 3» заработал в Steam $50 млн чуть больше чем за год. Стор снизил ему комиссию](https://app2top.ru/money/ved-mak-3-zarabotal-v-steam-50-mln-chut-bol-she-chem-za-god-stor-snizil-emu-komissiyu-160428.html)
+- App2top.ru
+   - [Как разработчику получать деньги от Steam, находясь в России — Слава Грис об основных способах и подводных камнях](https://app2top.ru/platforms/steam-v-rossii-vyplaty-razrabotchiku-sposoby-slava-gris-219767.html)
+   - [«Ведьмак 3» заработал в Steam $50 млн чуть больше чем за год. Стор снизил ему комиссию](https://app2top.ru/money/ved-mak-3-zarabotal-v-steam-50-mln-chut-bol-she-chem-za-god-stor-snizil-emu-komissiyu-160428.html)
 
 # Open Source
 
@@ -1455,7 +1479,10 @@
 
 # Save
 
-- [Saved game](https://en.wikipedia.org/wiki/Saved_game)  *is a piece of digitally stored information about the progress of a player in a video game.*
+- Wikipedia
+   - [Saved game](https://en.wikipedia.org/wiki/Saved_game)  *is a piece of digitally stored information about the progress of a player in a video game.*
+- 4PDA.to / [Автор Fallout: New Vegas раскритиковал ручные сохранения в играх](https://4pda.to/2024/09/19/432886/otrava_dlya_gejmerskogo_dukha_avtor_fallout_new_vegas_raskritikoval_ruchnye_sokhraneniya_v_igrakh/)
+   - *По большому счёту, они позволяют игрокам избежать наказания за неверное решение, отчего в целом снижается азарт и падает внимательность: сложно относиться к игре всерьёз, если знаешь, что по нажатию одной кнопки можно запросто отменить любую свою ошибку.*
 
 # Blockchain
 

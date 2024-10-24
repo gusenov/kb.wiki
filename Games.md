@@ -74,6 +74,12 @@
    - [Краткая история жанра: авиасимуляторы](https://habr.com/ru/companies/miip/articles/846974/)
    - [Вкусная история еды в компьютерных играх](https://habr.com/ru/companies/selectel/articles/828852/)
 
+# What's next
+
+- Хабр
+   - [Видеоигры упёрлись в потолок? Куда дальше развиваться?](https://habr.com/ru/articles/845422/)  *23 сен 2024*
+   - [Игры в будущем: как игровой процесс может измениться через 25 лет?](https://habr.com/ru/companies/miip/articles/851286/)  *17 окт 2024*
+
 # Extremums
 
 - Wikipedia
@@ -119,6 +125,17 @@
 
 - Wikipedia
    - [Template:Video game genre](https://en.wikipedia.org/wiki/Template:Video_game_genre)
+   - [Video game genre](https://en.wikipedia.org/wiki/Video_game_genre)
+
+## Match-3
+
+- Wikipedia
+   - [Tile-matching video game](https://en.wikipedia.org/wiki/Tile-matching_video_game)
+      - [Три в ряд](https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%B8_%D0%B2_%D1%80%D1%8F%D0%B4)
+- [Playrix: experience in creating levels and elements for Match-3](https://app2top.com/game_development/playrix-experience-creating-levels-and-elements-for-match-3-104720.html)  *how to create new elements, make levels and work with analytics*
+- [Catlike Coding](https://catlikecoding.com/) / [Unity](https://catlikecoding.com/unity/) / [Tutorials](https://catlikecoding.com/unity/tutorials/) / [Prototypes](https://catlikecoding.com/unity/tutorials/prototypes/) / [Match 3](https://catlikecoding.com/unity/tutorials/prototypes/match-3/)
+- r/gamedev / [Algorithms to test puzzle games (Match 3)](https://www.reddit.com/r/gamedev/comments/399k3v/algorithms_to_test_puzzle_games_match_3/)
+- [Playtesting in Match 3 Game Using Strategic Plays via Reinforcement Learning](https://typeset.io/pdf/playtesting-in-match-3-game-using-strategic-plays-via-1uwxg51ngi.pdf)
 
 ## RPG (role-playing game)
 
@@ -132,6 +149,67 @@
       - [рогалик](https://ru.wikipedia.org/wiki/Roguelike)  *генерируемые случайным образом уровни, пошаговость и необратимость смерти персонажа*
 - YouTube
    - [Что такое РОГАЛИКИ и почему они популярны?](https://www.youtube.com/watch?v=zLu6VJcIzrw) by *[xDlate](https://www.youtube.com/@Xdlate)*
+
+## Visual novel
+
+- Wikipedia
+   - [Visual novel](https://en.wikipedia.org/wiki/Visual_novel)
+      - [Визуальная новелла](https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%B7%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%BD%D0%BE%D0%B2%D0%B5%D0%BB%D0%BB%D0%B0)
+- YouTube / [ACM SIGCHI](https://www.youtube.com/@sigchi) / [What is a Visual Novel?](https://www.youtube.com/watch?v=YrNOyfOafm0)
+- Quora / [What is the difference between a visual novel and a regular novel?](https://www.quora.com/What-is-the-difference-between-a-visual-novel-and-a-regular-novel)
+- [r/visualnovels](https://www.reddit.com//)
+   - [Visual Novels compared to books](https://www.reddit.com/r/visualnovels/comments/pk6ey0/visual_novels_compared_to_books/)
+- Хабр
+   - Краткий гайд по созданию визуальной новеллы
+      - [Часть 1: подготовка](https://habr.com/ru/companies/miip/articles/824424/)
+      - [Часть 2: сценаристика / Хабр](https://habr.com/ru/companies/miip/articles/838680/)
+      - [Часть 3: геймдизайн / Хабр](https://habr.com/ru/companies/miip/articles/840926/)
+- [The Visual Novel Database](https://vndb.org/)
+- itch.io
+   - [Top Visual Novel games available in English](https://itch.io/games/genre-visual-novel/lang-en)
+   - [Top Visual Novel games tagged AI Generated](https://itch.io/games/genre-visual-novel/tag-ai-generated)
+- [Визуальные новеллы на русском языке](https://ruvn.org/)
+- [РУВН ПОРТАЛ](https://ruvn-portal.online/)
+- [Anivisual.net](https://anivisual.net/)  *визуальные новеллы, игры и их переводы*
+   - [Форум](https://anivisual.net/forum/)
+      - [Texic](https://anivisual.net/index/8-395193)
+- STEAM / [Visual Novels](https://store.steampowered.com/category/visual_novel/)
+- [How to generate visual novels with Stable Diffusion — prompt structure included!](https://www.paralect.com/blog/post/a-generative-ais-tale-crafting-visual-novels) by *Aleksey Kasperovich*
+- Medium / How To Make Your Own Visual Novel with AI by *Andrea W*
+   - [Part 1: Overview](https://andrea-w.medium.com/how-to-make-your-own-visual-novel-with-ai-part-1-overview-894228b2b46d)
+   - [Part 2: Text](https://andrea-w.medium.com/how-to-make-your-own-visual-novel-with-ai-part-2-text-e8af372981f1)
+   - [Part 3: Visuals](https://andrea-w.medium.com/how-to-make-your-own-visual-novel-with-ai-part-3-visuals-cdc791173834)
+- [miku.gg](https://miku.gg/)  *Generative Visual Novels*
+   - [miku-gg/miku](https://github.com/miku-gg/miku)  *mikugg is a Frontend for "Generative Visual Novels"*
+- r/ChatGPT / [Visual novel created with GenAI](https://www.reddit.com/r/ChatGPT/comments/15og2n6/visual_novel_created_with_genai/)
+
+### [Ren'Py](https://www.renpy.org/)  *is a visual novel engine*
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Ren'Py)
+   - [Википедия](https://ru.wikipedia.org/wiki/Ren%27Py)
+- [r/RenPy](https://www.reddit.com/r/RenPy/)
+
+### [Doki Doki Literature Club!](https://ddlc.moe/)
+
+- Wikipedia
+   - [Doki Doki Literature Club!](https://en.wikipedia.org/wiki/Doki_Doki_Literature_Club%21)
+      - [Википедия](https://ru.wikipedia.org/wiki/Doki_Doki_Literature_Club!)
+
+## Construction and management simulation (CMS), management sim, building sim
+
+- Wikipedia
+   - [Construction and management simulation](https://en.wikipedia.org/wiki/Construction_and_management_simulation)
+      - [Симулятор строительства и управления](https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BC%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80_%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%B0_%D0%B8_%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F)
+
+### [Factorio](https://www.factorio.com/)
+
+- [Blog](https://factorio.com/blog/)
+   - [Friday Facts #421 - Optimizations 2.0](https://factorio.com/blog/post/fff-421)
+      - Хабр / [Factorio: оптимизации 2.0](https://habr.com/ru/companies/ruvds/articles/833892/)
+- Wikipedia
+   - [Factorio](https://en.wikipedia.org/wiki/Factorio)
+- iXBT / [Для Factorio переписали движок генерации мира. Инструменты моддера могут ускорить работу с планетами в 10 раз](https://ixbt.games/news/2023/12/30/dlya-factorio-perepisali-dvizok-generacii-mira-instrumenty-moddera-mogut-uskorit-rabotu-s-planetami-.html)  *2023/12/30*
+- 4PDA.to / [На завод. Factorio установила новый Steam-рекорд после выхода DLC](https://4pda.to/2024/10/23/434237/na_zavod_factorio_ustanovila_novyj_steam_rekord_posle_vykhoda_dlc/)  *23.10.24*
 
 # Wikipedia
 
@@ -262,6 +340,7 @@
    - [jeuxdemains/DOOM-like-game-engine-part-I](https://github.com/jeuxdemains/DOOM-like-game-engine-part-I)  *The source code of part I of the video tutorial on coding a DOOM-like game engine from scratch.*
    - Shazoo / [Вы можете написать свой движок в стиле DOOM с нуля на C при помощи этого руководства](https://shazoo.ru/2024/07/06/158350/vy-mozete-napisat-svoi-dvizok-v-stile-doom-s-nulia-na-c-pri-pomoshhi-etogo-rukovodstva)
 - [Это случилось, Doom запустили на видеокарте. Без процессора и остального](https://itc.ua/news/eto-sluchylos-doom-zapustyly-na-vydeokarte-bez-protsessora-y-ostalnogo/)
+- DTF / [ИИ от Google имитирует DOOM в режиме реального времени, открывая новые возможности для разработки игр](https://dtf.ru/games/2984133-ii-ot-google-imitiruet-doom-v-rezhime-realnogo-vremeni-otkryvaya-novye-vozmozhnosti-dlya-razrabotki-igr)
 
 # Arkane Studios
 
@@ -418,6 +497,7 @@
 - [reddit.com/r/cavesofqud](https://www.reddit.com/r/cavesofqud/)
 - YouTube
    - [Caves of Qud](https://www.youtube.com/playlist?app=desktop&list=PLXr3aFsuMON8MbY3iSkoAzxFILd0RC7Hj) by *Big Simple*
+- iXBT.games / [Спустя 17 лет разработки выйдет Caves of Qud, рогалик-эпос в духе Dwarf Fortress. Игра получит финальный квест](https://ixbt.games/news/2024/10/23/spustya-17-let-razrabotki-vyidet-caves-of-qud-rogalik-v-duxe-dwarf-fortress.html)
 
 # Tetris
 
