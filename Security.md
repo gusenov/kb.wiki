@@ -5,6 +5,10 @@
 - [Uses This / Andrew Huang](https://usesthis.com/interviews/andrew.huang/)
 - KnowBe4.com / [How a North Korean Fake IT Worker Tried to Infiltrate Us](https://blog.knowbe4.com/how-a-north-korean-fake-it-worker-tried-to-infiltrate-us)
 
+# What's next
+
+- MIT Technology Review / [What's next in cybersecurity](https://www.technologyreview.com/2022/11/28/1063703/whats-next-in-cybersecurity/)  *In the world of cybersecurity, there is always one certainty: more hacks.*
+
 # GitHub
 
 - [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock)  *Hunt down social media accounts by username across social networks*
