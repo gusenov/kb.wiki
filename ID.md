@@ -1,3 +1,5 @@
+- [8 versions of UUID and when to use them](https://www.ntietz.com/blog/til-uses-for-the-different-uuid-versions/)
+
 # Wikipedia
 
 - [Category:Identifiers](https://en.wikipedia.org/wiki/Category:Identifiers)
