@@ -37,3 +37,9 @@
 # Транспозоны
 
 - [Word для ДНК: ученые нашли способ безопасного редактирования генома](https://www.securitylab.ru/news/550151.php)  *Ни единого разрыва - новый инструмент обещает стать точнее и безопаснее CRISPR.*
+
+# Monetization
+
+- InvestorPlace.com
+   - [3 Gene-Editing Stocks With the Potential to Mint Millionaires](https://investorplace.com/2023/12/3-gene-editing-stocks-with-the-potential-to-mint-millionaires/)  *Dec 13, 2023*
+   - [3 Gene Editing Stocks With Unprecedented Surge Potentia](https://investorplace.com/2024/02/3-gene-editing-stocks-with-unprecedented-surge-potential/)  *Feb 13, 2024*
