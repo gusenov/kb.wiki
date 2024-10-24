@@ -55,3 +55,7 @@
 
 - Приложения в Google Play
    - [QML Live Scripting by Felgo](https://play.google.com/store/apps/details?id=net.vplay.apps.QMLLive)
+
+# GitHub
+
+- [zhiyiYo/PyQt-Fluent-Widgets](https://github.com/zhiyiYo/PyQt-Fluent-Widgets)  *A fluent design widgets library based on C++ Qt/PyQt/PySide. Make Qt Great Again.*
