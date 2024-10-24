@@ -24,3 +24,7 @@
 # Vivaldi
 
 - CNET / [Ex-Opera CEO composes Vivaldi, a new Web browser](https://www.cnet.com/tech/services-and-software/ex-opera-ceo-launches-new-browser-vivaldi/)
+
+# Chrome
+
+- WIRED / [Everything You Can Do From Google Chrome’s Address Bar (Besides Run Searches)](https://www.wired.com/story/google-chrome-address-bar-omnibox-shortcuts-everything-you-can-do/)
