@@ -211,6 +211,13 @@
 - iXBT / [Для Factorio переписали движок генерации мира. Инструменты моддера могут ускорить работу с планетами в 10 раз](https://ixbt.games/news/2023/12/30/dlya-factorio-perepisali-dvizok-generacii-mira-instrumenty-moddera-mogut-uskorit-rabotu-s-planetami-.html)  *2023/12/30*
 - 4PDA.to / [На завод. Factorio установила новый Steam-рекорд после выхода DLC](https://4pda.to/2024/10/23/434237/na_zavod_factorio_ustanovila_novyj_steam_rekord_posle_vykhoda_dlc/)  *23.10.24*
 
+## Endless runner, infinite runner
+
+- Wikipedia
+   - [Endless runner](https://en.wikipedia.org/wiki/Endless_runner)
+      - [Бесконечный раннер](https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D1%81%D0%BA%D0%BE%D0%BD%D0%B5%D1%87%D0%BD%D1%8B%D0%B9_%D1%80%D0%B0%D0%BD%D0%BD%D0%B5%D1%80)
+- freeCodeCamp.org / [Code a Sonic Infinite Runner Game in JavaScript](https://www.freecodecamp.org/news/code-a-sonic-infinite-runner-game-in-javascript/)  *Infinite runner games are fun for gamers because they're fast-paced and you can play them again and again. And in this course, you'll build your own Sonic-inspired infinite runner game. You'll code in JavaScript & use the Kaplay game dev library. Enjoy!*
+
 # Wikipedia
 
 - [Video game genre](https://en.wikipedia.org/wiki/Video_game_genre)
