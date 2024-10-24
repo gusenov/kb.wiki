@@ -194,9 +194,11 @@
 - freeCodeCamp.org
    - [Intro to Generative AI – 10 Free Courses by Google](https://www.freecodecamp.org/news/intro-to-generative-ai-10-free-courses-by-google/)
 
-# Пузырь
+# Critique
 
-- CNews / [Британский макроэкономист: ИИ бесполезен, это пузырь, который сильно напоминает доткомы, и последствия будут такими же](https://www.cnews.ru/news/top/2024-07-15_hajp_vokrug_ii_chrevat_krahom)
+- CNews / [Британский макроэкономист: ИИ бесполезен, это пузырь, который сильно напоминает доткомы, и последствия будут такими же](https://www.cnews.ru/news/top/2024-07-15_hajp_vokrug_ii_chrevat_krahom)  *16 Июля 2024*
+- iXBT / [Искусственный интеллект – всего лишь иллюзия? Исследование Apple ставит под сомнение способности искусственного интеллекта](https://www.ixbt.com/live/science/iskusstvennyy-intellekt-vsego-lish-illyuziya-issledovanie-apple-stavit-pod-somnenie-sposobnosti-iskusstvennogo-intellekta.html)  *20 октября 2024*
+- dev.by / [СЕО «китайского Google»: ИИ-пузырь сметёт 99% игроков](https://devby.io/news/seo-kitaiskogo-google-ii-puzyr-smetyot-99-igrokov)  *22 октября 2024*
 
 # Energy
 
@@ -205,3 +207,7 @@
 - ServerNews.ru / [AWS ищет главного инженера-атомщика, который поможет запитать ИИ ЦОД от АЭС и SMR](https://servernews.ru/1111341)  *21.09.2024*
 - Overclockers.ru / [Для своего искусственного интеллекта Microsoft запустит отдельную атомную электростанцию](https://overclockers.ru/blog/letsplay/show/181234/Dlya-svoego-iskusstvennogo-intellekta-Microsoft-postroit-otdel-nuju-atomnuju-elektrostanciju)  *21 сен 2024*
 - iXBT / [Новый алгоритм целочисленного сложения способен снизить энергопотребление ИИ на 95%](https://www.ixbt.com/news/2024/10/13/novyj-algoritm-celochislennogo-slozhenija-sposoben-jenergopotreblenie-ii-na-95.html)  *13 октября 2024*
+
+# Monetization
+
+- Курсив / [Как инвестировать в акции компаний искусственного интеллекта](https://kz.kursiv.media/2024-03-01/print1025-lbrv-ai/)  *1 марта 2024*
