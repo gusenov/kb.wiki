@@ -84,7 +84,9 @@
    - [Физики достигли новых успехов в получении термоядерной энергии](https://focus.ua/technologies/614980-bezgranichnaya-i-chistaya-energiya-fiziki-dobilis-novyh-rezultatov-s-termoyadernym-sintezom)  *22 декабря 2023*
    - [Прорыв в термоядерном синтезе на пути к безграничной энергии: физики установили новый рекорд](https://focus.ua/technologies/644926-proryv-v-termoyadernom-sinteze-na-puti-k-bezgranichnoy-energii-fiziki-ustanovili-novyy-rekord)  *07 мая 2024*
    - [Безграничная энергия все ближе: физики установили рекорд в эксперименте по термоядерному синтезу](https://focus.ua/technologies/658841-bezgranichnaya-energiya-vse-blizhe-fiziki-ustanovili-rekord-v-eksperimente-po-termoyadernomu-sintezu)  *21 июля 2024*
-- iXBT.com / [Запуск термоядерного реактора ИТЭР отложили на годы, затраты выросли на миллиарды долларов](https://www.ixbt.com/news/2024/07/04/zapusk-termojadernogo-reaktora-itjer-otlozhili-na-gody-zatraty-vyrosli-na-milliardy-dollarov.html)  *04 июля 2024*
+- iXBT.com
+   - [Запуск термоядерного реактора ИТЭР отложили на годы, затраты выросли на миллиарды долларов](https://www.ixbt.com/news/2024/07/04/zapusk-termojadernogo-reaktora-itjer-otlozhili-na-gody-zatraty-vyrosli-na-milliardy-dollarov.html)  *04 июля 2024*
+   - [Термоядерный синтез: когда энергия звезд станет нашей?](https://www.ixbt.com/live/science/termoyadernyy-sintez-kogda-energiya-zvezd-stanet-nashey.html)  *21 октября 2024*
 - РИА Новости / [Термоядерные реакции, происходящие на солнце](https://ria.ru/20020118/54771.html)
 - Российская газета / [Физики на доли секунды зажгли искусственное Солнце](https://rg.ru/2022/01/27/iskusstvennoe-solnce.html)  *27.01.2022*
 - KZ
