@@ -12,3 +12,7 @@
 - [Moodle](https://en.wikipedia.org/wiki/Moodle)  *is a free and open-source learning management system*
 - [List of learning management systems](https://en.wikipedia.org/wiki/List_of_learning_management_systems)
 - [Category:Learning management systems](https://en.wikipedia.org/wiki/Category:Learning_management_systems)
+
+# Monetization
+
+- CNews / [Сбербанк купил за 1,5 миллиарда онлайн-школу, в которой детей обучают программированию](https://www.cnews.ru/news/top/2024-10-22_sberbank_kupil_onlajn-shkolu)  *22 Октября 2024*
