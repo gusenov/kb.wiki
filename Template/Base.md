@@ -1,5 +1,9 @@
 # History
 
+# Today
+
+# What's next
+
 # Overview, birdseye view
 
 # Extremums
