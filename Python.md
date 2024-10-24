@@ -38,6 +38,7 @@
 
 - **Python API Development Fundamentals. Develop a full-stack web application with Python and Flask** by *Jack Chan, Ray Chung, Jack Huang*
 - **Flask: Building Python Web Services. Unleash the full potential of the Flask web framework by creating small to large and powerful web applications. A course in three modules** by *Gareth Dwyer, Shalabh Aggarwal, Jack Stouffer*
+- RealPython.com / [Use a Flask Blueprint to Architect Your Applications](https://realpython.com/flask-blueprint/)
 
 # Django
 
