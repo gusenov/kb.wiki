@@ -31,3 +31,7 @@
 # Expert commentary
 
 - ["These days, it might be more important for you to know JavaScript, even if the only reason you know that is that you know whether or not to click the "enable JavaScript" button in your browser. But JavaScript is a nice, lightweight, object-oriented language and that's why it can fit in a browser and do these things such as run little programs that help you input your data and then send it off to a web server somewhere."](https://www.youtube.com/watch?v=LR8fQiskYII) (Larry Wall)
+
+# What's next
+
+- Хабр / [What's Next in JS? От Nuxt до Web3: всё, о чём расскажут на HolyJS 2024 Autumn](https://habr.com/ru/companies/jugru/articles/852448/)
