@@ -41,6 +41,7 @@
 
 - [Собака может учуять за 20 километров.](https://www.1tv.ru/shows/dobroe-utro/mezhdu-tem/u-kogo-samyy-ostryy-nyuh)
 - [У нее 220 млн обонятельных клеток против наших жалких 6 млн. Полезная площадь собачьего носа - та самая, которая распознает запахи, - составляет 100 см2. У нас же всего по 2,5 см2 в каждой ноздре.](https://www.kommersant.ru/doc/2296114)
+- [Как случайность и физика формируют нос собаки? Ответ найден с помощью 3D моделирования](https://www.ixbt.com/live/flora_and_fauna/kak-sluchaynost-i-fizika-formiruyut-nos-sobaki-otvet-nayden-s-pomoschyu-3d-modelirovaniya.html)
 
 # Слон
 
