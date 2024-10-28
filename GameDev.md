@@ -1143,6 +1143,7 @@
    - [«Игра — это продукт. Её нужно делать не для себя, а для других»](https://skillbox.ru/media/gamedev/story-aleksandr-berko-2/)
 - Хабр
    - [Ортогональный дизайн — один из важнейших принципов геймдизайна](https://habr.com/ru/companies/serverspace/articles/842642/)
+- Overclockers.ru / [Кодзима мечтает создавать игры, которыми будут восхищаться в далёком будущем](https://overclockers.ru/blog/amogus54/show/187510/Kodzima-mechtaet-sozdavat-igry-kotorye-vpechatlyat-ne-tol-ko-ljudej-no-i-inoplanetyan)
 
 ## Platformers
 
