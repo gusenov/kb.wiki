@@ -4,6 +4,7 @@
 - [Kali Linux Tools](https://www.kali.org/tools/)
 - [Uses This / Andrew Huang](https://usesthis.com/interviews/andrew.huang/)
 - KnowBe4.com / [How a North Korean Fake IT Worker Tried to Infiltrate Us](https://blog.knowbe4.com/how-a-north-korean-fake-it-worker-tried-to-infiltrate-us)
+- Skillbox Media / [Топ-9 лучших менеджеров паролей для хранения и защиты ваших данных](https://skillbox.ru/media/code/top-9-menedzherov-paroley-na-kazhdyy-den/)
 
 # What's next
 
