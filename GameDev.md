@@ -786,6 +786,9 @@
    - [Godot Editor 3](https://play.google.com/store/apps/details?id=org.godotengine.editor.v3)
    - [Godot Editor 4](https://play.google.com/store/apps/details?id=org.godotengine.editor.v4)
 - GameDevAcademy.org / [Godot 4 Tutorial - How To Set Up A 2D Player Controller](https://gamedevacademy.org/godot-2d-player-tutorial/)
+- [Hengo](https://hengoscript.com/)  *Godot Visual Script*
+   - [Henrique-Henrique/Hengo](https://github.com/Henrique-Henrique/Hengo)
+   - App2top.ru / [Инструмент по визуальному скриптингу для Godot появился в открытом доступе на GitHub](https://app2top.ru/news/instrument-po-vizual-nomu-skriptingu-dlya-godot-poyavilsya-v-otkry-tom-dostupe-na-github-223575.html)
 
 ## [The Mirror](https://www.themirror.space/)
 
