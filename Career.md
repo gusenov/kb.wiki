@@ -143,3 +143,6 @@
 # Burnout
 
 - dev.by / [Торвальдс высказался по поводу стареющих разработчиков Linux](https://devby.io/news/torvalds-vyskazalsya-po-povodu-stareuschih-razrabotchikov-linux)
+- [Another burnout post](https://gushogg-blake.com/p/blog-burnout/) by *Gus Hogg-Blake*
+   - [Радио-Т Подкаст 932](https://radio-t.com/p/2024/10/26/podcast-932/) / Еще один сгорел на работе
+
