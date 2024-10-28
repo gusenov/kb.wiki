@@ -18,3 +18,7 @@
 # Monetization
 
 - CNews / [Сбербанк купил за 1,5 миллиарда онлайн-школу, в которой детей обучают программированию](https://www.cnews.ru/news/top/2024-10-22_sberbank_kupil_onlajn-shkolu)  *22 Октября 2024*
+
+# Critique
+
+- Forbes.ru / [Бывшие ученики Skillbox подали групповой иск к компании на общую сумму 3,4 млн рублей](https://www.forbes.ru/svoi-biznes/523752-byvsie-uceniki-skillbox-podali-gruppovoj-isk-k-kompanii-na-obsuu-summu-3-4-mln-rublej)
