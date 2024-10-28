@@ -1,3 +1,5 @@
+- Мел / [«Мне нравится работать с хулиганами. Они проверяют системы на прочность»: учитель информатики — об учениках ИТ-классов](https://mel.fm/ucheba/uchitelya/6783190-nravitsya-rabotat-s-khuliganami-oni-proveryayut-sistemy-na-prochnost-uchitel-informatiki--ob-uchenik)
+
 # Wikipedia
 
 - [Virtual learning environment](https://en.wikipedia.org/wiki/Virtual_learning_environment)  *in educational technology is a web-based platform for the digital aspects of courses of study, usually within educational institutions.*
