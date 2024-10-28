@@ -44,6 +44,7 @@
    - [Архивные номера «Художественного журнала»: боль в эпоху анестезии](https://theoryandpractice.ru/posts/8378-pain)
 - [Аукционный дом Artinvestment](https://artinvestment.ru/)
    - [Названы самые дорогие картины, проданные в России за первое полугодие 2024-го](https://snob.ru/news/nazvany-samye-dorogie-kartiny-prodannye-v-rossii-za-pervoe-polugodie-2024-go/)
+- Нож / [Конец человеческого существования. О чем говорит живопись Казимира Малевича](https://knife.media/girenok-malevich/)
 
 # Character
 
