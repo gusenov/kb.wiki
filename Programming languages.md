@@ -44,6 +44,7 @@
 - [[Zig|Zig]]
 - [[Gleam|Gleam]]
 - [[Smalltalk|Smalltalk]]
+- [[Scheme|Scheme]]
 
 # misc.
 
