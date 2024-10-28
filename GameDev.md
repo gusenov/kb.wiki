@@ -1339,6 +1339,7 @@
 - App2top.ru
    - [Как разработчику получать деньги от Steam, находясь в России — Слава Грис об основных способах и подводных камнях](https://app2top.ru/platforms/steam-v-rossii-vyplaty-razrabotchiku-sposoby-slava-gris-219767.html)
    - [«Ведьмак 3» заработал в Steam $50 млн чуть больше чем за год. Стор снизил ему комиссию](https://app2top.ru/money/ved-mak-3-zarabotal-v-steam-50-mln-chut-bol-she-chem-za-god-stor-snizil-emu-komissiyu-160428.html)
+- Forbes.ru / [Доигрался: как сооснователь Valve превратил успех Half-Life в состояние в $10 млрд](https://www.forbes.ru/tekhnologii/523724-doigralsa-kak-soosnovatel-valve-prevratil-uspeh-half-life-v-sostoanie-v-10-mlrd)
 
 # Open Source
 
