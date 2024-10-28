@@ -46,6 +46,7 @@
    - [Названы самые дорогие картины, проданные в России за первое полугодие 2024-го](https://snob.ru/news/nazvany-samye-dorogie-kartiny-prodannye-v-rossii-za-pervoe-polugodie-2024-go/)
 - Нож / [Конец человеческого существования. О чем говорит живопись Казимира Малевича](https://knife.media/girenok-malevich/)
 - DW / [Между снами и реальностью: сюрреализм отмечает столетие](https://www.dw.com/ru/mezdu-snovideniami-i-realnostu-surrealizm-otmecaet-stoletie/a-70505414)  *17.10.2024*
+- [Sotheby's выставит на продажу первую в истории аукциона картину, созданную человекоподобным роботом](https://gordonua.com/bulvar/news/sothebys-vystavit-na-prodazhu-pervuju-v-istorii-auktsiona-kartinu-sozdannuju-chelovekopodobnym-robotom-1722802.html)  *25 октября 2024*
 
 # Character
 
