@@ -1453,6 +1453,7 @@
 - YouTube
    - [Xbox Game Development Explained](https://www.youtube.com/watch?v=NglZrJHm1Y0) by *[Ask Gamedev](https://www.youtube.com/@AskGamedev)*
 - Хабр / [Прекратил работу RomHacking — еще один сайт с образами игр для ретроконсолей. Почему они уходят?](https://habr.com/ru/companies/ru_mts/articles/841832/)
+- iXBT / [Фанат создал портативную PS4. Как выглядит, насколько долго можно играть?](https://ixbt.games/news/2024/10/26/fanata-sozdal-portativnuyu-ps4-kak-vyglyadit-naskolko-dolgo-mozno-igrat.html)
 
 # People
 
