@@ -66,6 +66,7 @@
 
 - **Bug Bounty Hunting Essentials. Quick-paced guide to help white-hat hackers get through bug bounty programs** by *Carlos A. Lozano, Shahmeer Amir*
 - **Bug Bounty Hunting for Web Security. Find and Exploit Vulnerabilities in Web sites and Applications** by *Sanjib Sinha*
+- Overclockers.ru / [Охота за багами: Apple заплатит $1 млн за взлом своего облака](https://overclockers.ru/blog/TheTechBlog/show/187649/Ohota-za-bagami-Apple-zaplatit-1-mln-za-vzlom-svoego-oblaka)  *26 окт 2024*
 
 # Reverse Engineering
 
