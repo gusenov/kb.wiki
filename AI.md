@@ -207,6 +207,7 @@
 - ServerNews.ru / [AWS ищет главного инженера-атомщика, который поможет запитать ИИ ЦОД от АЭС и SMR](https://servernews.ru/1111341)  *21.09.2024*
 - Overclockers.ru / [Для своего искусственного интеллекта Microsoft запустит отдельную атомную электростанцию](https://overclockers.ru/blog/letsplay/show/181234/Dlya-svoego-iskusstvennogo-intellekta-Microsoft-postroit-otdel-nuju-atomnuju-elektrostanciju)  *21 сен 2024*
 - iXBT / [Новый алгоритм целочисленного сложения способен снизить энергопотребление ИИ на 95%](https://www.ixbt.com/news/2024/10/13/novyj-algoritm-celochislennogo-slozhenija-sposoben-jenergopotreblenie-ii-na-95.html)  *13 октября 2024*
+- [Как искусственный интеллект привел к ренессансу атомной энергетики](https://kz.kursiv.media/2024-10-26/mhvr-nuclear-green-ai/)  *26 октября 2024*
 
 # Monetization
 
