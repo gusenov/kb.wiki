@@ -23,3 +23,4 @@
 - [Distributed Systems](https://www.composablesystems.org/15-440/)
    - [fa2020](https://www.composablesystems.org/15-440/fa2020/)
    - [fa2022](https://www.composablesystems.org/15-440/fa2022/)
+- DEV Community / [8 System Design Courses to learn Distributed System Architecture (2025)](https://dev.to/somadevtoo/8-system-design-couress-to-learn-distributed-system-architecture-2025-4j81)
