@@ -95,6 +95,7 @@
 
 # PostgreSQL
 
+- EDB / [Why more and more enterprises are choosing PostgreSQL as their go-to database!](https://www.enterprisedb.com/postgres-tutorials/why-more-and-more-enterprises-are-choosing-postgresql-their-go-database)
 - [PGlite](https://pglite.dev/)  *is a WASM Postgres build packaged into a TypeScript/JavaScript client library, that enables you to run Postgres in the browser, Node.js and Bun, with no need to install any other dependencies.*
 
 # SQLite
