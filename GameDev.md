@@ -652,6 +652,7 @@
       - Sure, they are monolithic and hence less flexible, but for a large team with high amounts of specialization, an artist does not need to understand as much in-depth how the engine works in order to produce content with it.
       - provide simpler and more monolithic interfaces for artists to be able to do their job without requiring significant time investment in learning the technology
 - SteamDB / [Technologies](https://steamdb.info/tech/)  *Статистика использования игровых движков в играх на Стиме*
+- [OSS Insight](https://ossinsight.io/) / [Game Engine - Ranking](https://ossinsight.io/collections/game-engine/)
 
 ## [Unreal Engine](https://www.unrealengine.com/)
 
