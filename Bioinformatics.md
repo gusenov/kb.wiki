@@ -31,12 +31,24 @@
 
 # Courses
 
+- [National Cancer Institute (NCI)](https://www.cancer.gov/)
+   - [Center For Cancer Research](https://ccr.cancer.gov/)
+      - [Bioinformatics](https://bioinformatics.ccr.cancer.gov/)
+         - [Bioinformatics for Beginners 2022](https://bioinformatics.ccr.cancer.gov/docs/b4b/)
+            - Additional Resources
+               - [Accessing the Biostar Handbook](https://bioinformatics.ccr.cancer.gov/docs/b4b/BiostarHandbook/)
 - [ossu/bioinformatics](https://github.com/ossu/bioinformatics)  *Path to a free self-taught education in Bioinformatics*
 - Udemy / [Bioinformatics: A complete Guide & Methods](https://www.udemy.com/course/bioinformatics-a-complete-guide-and-methods/)  *Learn Bioinformatics introduction, process and analyse rna sequencing DNA sequencing in bioinformatics molecular biology*
 
 # Books
 
-- [The Biostar Handbook - bioinformatics training for beginners](https://biostar.myshopify.com/) by *Dr. István Albert*
+- The Biostar Handbook
+   - The[BiostarHandbook.com](https://www.biostarhandbook.com/index.html)  *introduces readers to bioinformatics*
+      - Previous courses  *outdated*
+         - [Learn Bioinformatics in 100 hours](https://www.biostarhandbook.com/edu/course/1/)
+   - myshopify.com / [The Biostar Handbook - bioinformatics training for beginners](https://biostar.myshopify.com/) by *Dr. István Albert*
+   - r/bioinformatics / [How good is "The Biostar Handbook"? What are the alternatives out there?](https://www.reddit.com/r/bioinformatics/comments/opye7i/how_good_is_the_biostar_handbook_what_are_the/)
+   - [Bioinformatics Answers](https://www.biostars.org/) / [The Biostar Handbook. A bioinformatics e-book for beginners.](https://www.biostars.org/p/225812/)
 - **[Bioinformatics with Python Cookbook. Learn how to use modern Python bioinformatics libraries and applications to do cutting-edge research in computational biology](https://www.packtpub.com/product/bioinformatics-with-python-cookbook-third-edition/9781803236421)** by *Tiago Antao* - 360 pages
 - **[Bioinformatics. An Introductory Textbook](https://link.springer.com/book/10.1007/978-3-662-65036-3)** by *Thomas Dandekar, Meik Kunz* - 357 pages
 - **[Bioinformatics An Introduction](https://link.springer.com/book/10.1007/978-3-030-45607-8)** by *Jeremy Ramsden* - 404 pages
