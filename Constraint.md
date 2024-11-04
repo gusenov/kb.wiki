@@ -56,21 +56,24 @@
    - *propositional satisfiability solver*
 - [c2d](http://reasoning.cs.ucla.edu/c2d/) *is a system that compiles CNF into d-DNNF (deterministic, decomposable negation normal form). d-DNNF is a tractable logical form that allows operations such as model counting, clausal entailment, and model enumeration and minimization to be performed in linear time. d-DNNF is also a strict superset of OBDD and is strictly more succinct than OBDD.*
 
-# [Emina Torlak](https://homes.cs.washington.edu/~emina/)
+# [Emina Torlak](https://web.archive.org/web/20230531235118/https://homes.cs.washington.edu/~emina/)
 
-- [CSE507: Computer-Aided Reasoning for Software Engineering](https://courses.cs.washington.edu/courses/cse507/) *Covers theory, implementation, and applications of automated reasoning techniques, such as satisfiability solving, theorem proving, model checking, and abstract interpretation. Topics include concepts from mathematical logic and applications of automated reasoning to the design, construction, and analysis of software.*
-   - [Autumn, 2014 (Torlak)](https://courses.cs.washington.edu/courses/cse507/14au/)
+- [A Primer on Boolean Satisfiability](https://web.archive.org/web/20230310055910/https://homes.cs.washington.edu/~emina/blog/2017-06-23-a-primer-on-sat.html)  *First steps to adding the magic of SAT to your problem-solving toolbox.*
+- [A Tutorial on Solver-Aided Programming](https://web.archive.org/web/20230531111659/https://homes.cs.washington.edu/~emina/media/cav19-tutorial/)
+   - Part 1: getting started with solver-aided programming
+      - [notes](https://web.archive.org/web/20221206183745/https://homes.cs.washington.edu/~emina/media/cav19-tutorial/part1.html)
+         - *Solver-aided programming is a new programming model that integrates SMT solvers into a programming language.*
+   - Part 2: going pro with solver-aided programming
+      - [notes](https://homes.cs.washington.edu/~emina/media/cav19-tutorial/part2.html)
 - [Computer Science Department at Princeton University / Programming for Everyone: From Solvers to Solver-Aided Languages and Beyond](https://www.cs.princeton.edu/events/event/programming-everyone-solvers-solver-aided-languages-and-beyond)
    - *We live in a software-driven world.*
    - *new approach to constructing programs, which exploits advances in constraint solving to make programming easier*
       - *much of everyday programming involves the use of domain-specific languages (DSLs) that are embedded, in the form of APIs and interpreters, into modern host languages (for example, JavaScript, Scala or Racket)*
       - *productivity tools based on constraint solvers (such as verification or synthesis) work best when specialized to a given domain*
    - *Rosette is a new kind of host language, designed for easy creation of DSLs that are equipped with solver-based tools.*
+- [CSE507: Computer-Aided Reasoning for Software Engineering](https://courses.cs.washington.edu/courses/cse507/) *Covers theory, implementation, and applications of automated reasoning techniques, such as satisfiability solving, theorem proving, model checking, and abstract interpretation. Topics include concepts from mathematical logic and applications of automated reasoning to the design, construction, and analysis of software.*
+   - [Autumn, 2014 (Torlak)](https://courses.cs.washington.edu/courses/cse507/14au/)
 - [The Rosette solver-aided host language, sample solver-aided DSLs, and demos](http://emina.github.io/rosette/)
-- [A Tutorial on Solver-Aided Programming](https://homes.cs.washington.edu/~emina/media/cav19-tutorial/)
-   - [Part 1](https://homes.cs.washington.edu/~emina/media/cav19-tutorial/part1.html)
-      - *Solver-aided programming is a new programming model that integrates SMT solvers into a programming language.*
-   - [Part 2](https://homes.cs.washington.edu/~emina/media/cav19-tutorial/part2.html)
 - [Kodkod solver for relational logic](https://github.com/emina/kodkod)
 - YouTube
    - [ACM SIGPLAN](https://www.youtube.com/@acmsigplan) / [Solver-Aided Programming for All](https://www.youtube.com/watch?v=P7ItR7WgnOk)
