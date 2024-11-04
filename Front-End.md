@@ -7,6 +7,7 @@
    - [Оцените свой уровень знаний: дотягивает ли он до позиции Junior?](https://vk.com/wall-40137828_5760)
       - [PDF](webcademy-chek-list-uzhe-dzhunior-ili-esche-lamer.pdf)
 - [frontend.turing.edu](https://frontend.turing.edu/)
+- Хабр / [Что должен знать Junior Frontend разработчик в 2024 году](https://habr.com/ru/articles/855640/)
 
 # Interview
 
