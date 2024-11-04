@@ -12,6 +12,11 @@
 - [What Goes Around Comes Around... And Around...](https://db.cs.cmu.edu/papers/2024/whatgoesaround-sigmodrec2024.pdf)
    - Хабр / [Майкл Стоунбрейкер: «Всё новое — это хорошо забытое старое. Продолжение»](https://habr.com/ru/companies/postgrespro/articles/844540/)  *большой обзор всех актуальных технологий систем управления базами данных*
 
+# From scratch, reinventing a wheel
+
+- Better Programming / [Build a NoSQL Database From Scratch in 1000 Lines of Code](https://betterprogramming.pub/build-a-nosql-database-from-the-scratch-in-1000-lines-of-code-8ed1c15ed924) by *Amit Davidson*
+
+
 # Books
 
 - **[Beginning Database Design Solutions: Understanding and Implementing Database Design Concepts for the Cloud and Beyond](https://www.wiley.com/en-gb/Beginning+Database+Design+Solutions%3A+Understanding+and+Implementing+Database+Design+Concepts+for+the+Cloud+and+Beyond%2C+2nd+Edition-p-9781394155835)** by *Rod Stephens* - 736 pages
