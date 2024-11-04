@@ -9,7 +9,8 @@
 
 # Community
 
-- [Хабр / Rust](https://habr.com/ru/hub/rust/)
+- Хабр / [Rust](https://habr.com/ru/hub/rust/)
+- [r/learnrust](https://www.reddit.com/r/learnrust/)
 
 # Books
 
