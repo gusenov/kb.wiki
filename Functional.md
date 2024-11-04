@@ -3,6 +3,7 @@
       - [Хабр / Functional thinking: Thinking functionally, Часть 1](https://habr.com/ru/post/128063/)
 - [My Setup](https://web.archive.org/web/20161023210102/https://oleksandrmanzyuk.wordpress.com/2012/08/05/my-setup/) by *Oleksandr Manzyuk*
 - [Algebras for the Masses!](https://www.habla.dev/blog/2017/02/20/algebras-for-the-masses/)
+- [Материалы по дисциплинам, преподаваемым на кафедре ПОВТиАС БГТУ им. В.Г.Шухова](https://web.archive.org/web/20190829194619/http://pv.bstu.ru/?topic=flp)
 
 # Books
 
