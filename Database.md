@@ -89,6 +89,10 @@
    - [Data Structures](https://www.oreilly.com/library/view/oracle-essentials-oracle9i/0596001797/ch04.html)
       - [Basic Data Structures](https://www.oreilly.com/library/view/oracle-essentials-oracle9i/0596001797/ch04s02.html)
 
+# MySQL
+
+- JOBSITY.com / [5 Reasons Why MySQL Is Still The Go-To Database Management System](https://www.jobsity.com/blog/5-reasons-why-mysql-is-still-the-go-to-database-management-system)
+
 # PostgreSQL
 
 - [PGlite](https://pglite.dev/)  *is a WASM Postgres build packaged into a TypeScript/JavaScript client library, that enables you to run Postgres in the browser, Node.js and Bun, with no need to install any other dependencies.*
