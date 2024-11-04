@@ -1,4 +1,5 @@
 - [PRQL](https://prql-lang.org/)  *a simple, powerful, pipelined SQL replacement*
+- [Интерактивный учебник по SQL](http://www.sql-tutorial.ru/ru)
 
 # Wikipedia
 
