@@ -14,6 +14,7 @@
 
 # From scratch, reinventing a wheel
 
+- r/golang / [Resource for making database from scratch](https://www.reddit.com/r/golang/comments/yseu2j/resource_for_making_database_from_scratch/)
 - Better Programming / [Build a NoSQL Database From Scratch in 1000 Lines of Code](https://betterprogramming.pub/build-a-nosql-database-from-the-scratch-in-1000-lines-of-code-8ed1c15ed924) by *Amit Davidson*
 
 
