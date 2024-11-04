@@ -199,6 +199,9 @@
 - CNews / [Британский макроэкономист: ИИ бесполезен, это пузырь, который сильно напоминает доткомы, и последствия будут такими же](https://www.cnews.ru/news/top/2024-07-15_hajp_vokrug_ii_chrevat_krahom)  *16 Июля 2024*
 - iXBT / [Искусственный интеллект – всего лишь иллюзия? Исследование Apple ставит под сомнение способности искусственного интеллекта](https://www.ixbt.com/live/science/iskusstvennyy-intellekt-vsego-lish-illyuziya-issledovanie-apple-stavit-pod-somnenie-sposobnosti-iskusstvennogo-intellekta.html)  *20 октября 2024*
 - dev.by / [СЕО «китайского Google»: ИИ-пузырь сметёт 99% игроков](https://devby.io/news/seo-kitaiskogo-google-ii-puzyr-smetyot-99-igrokov)  *22 октября 2024*
+- MIT Technology Review / [Introducing: the AI Hype Index](https://www.technologyreview.com/2024/10/23/1105192/ai-hype-index-nov-dec-2024/)  *October 23, 2024*
+- [Тест Толкина против Тьюринга: Может ли ИИ создать свой Средиземье?](https://www.securitylab.ru/news/553494.php)  *30 октября, 2024*
+- iXBT / [Кризис достоверности в искусственном интеллекте: OpenAI показала, что LLM выдают ложные ответы в 60% случаев](https://www.ixbt.com/news/2024/11/03/openai-llm-60.html)  *03 ноября 2024*
 
 # Energy
 
