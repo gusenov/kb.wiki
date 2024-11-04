@@ -1140,8 +1140,9 @@
 - [how to never finish your indie game? try to make it perfect.](https://www.linkedin.com/posts/farrukh-sajjad_gamedev-activity-7217385898215145474-L-r9/)
 - App2Top.ru / [Что поможет в создании медитативной игры?](https://app2top.ru/industry/chto-pomozhet-v-sozdanii-meditativnoj-igry-132677.html)
 - Skillbox Media
-   - [«Поэзия в голове у играющего»: путь и взгляд на профессию геймдизайнера](https://skillbox.ru/media/gamedev/story-artemij-vodnickij/)
+   - [«Поэзия в голове у играющего»](https://skillbox.ru/media/gamedev/story-artemij-vodnickij/)
    - [«Игра — это продукт. Её нужно делать не для себя, а для других»](https://skillbox.ru/media/gamedev/story-aleksandr-berko-2/)
+   - [«Любая игра — это система механизмов»](https://skillbox.ru/media/gamedev/story-aleksandr-eryomin/)
 - Хабр
    - [Ортогональный дизайн — один из важнейших принципов геймдизайна](https://habr.com/ru/companies/serverspace/articles/842642/)
 - Overclockers.ru / [Кодзима мечтает создавать игры, которыми будут восхищаться в далёком будущем](https://overclockers.ru/blog/amogus54/show/187510/Kodzima-mechtaet-sozdavat-igry-kotorye-vpechatlyat-ne-tol-ko-ljudej-no-i-inoplanetyan)
