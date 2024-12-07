@@ -1,3 +1,4 @@
 - Хабр
    - [Cello — язык программирования живой клетки](https://habr.com/ru/companies/icover/articles/392725/)
 - [Deciphering the language of cells: How they sense and respond to mechanical forces](https://phys.org/news/2024-10-deciphering-language-cells-mechanical.html)
+- Science.org / [How to build a human: Piecing together the body’s cellular puzzle](https://www.science.org/doi/10.1126/science.adt9012)
