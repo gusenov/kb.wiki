@@ -9,6 +9,9 @@
 - НАУЧНАЯ РОССИЯ / [Путешествие вглубь ДНК](https://scientificrussia.ru/articles/putesestvie-vglub-dnk)
 - Quora / [Does any software exist that can generate a three dimensional model of a biological organism from an actual DNA sequence?](https://www.quora.com/Does-any-software-exist-that-can-generate-a-three-dimensional-model-of-a-biological-organism-from-an-actual-DNA-sequence)
 - SecurityLab.ru / [Гены как буквы: ИИ-модель GROVER научилась «говорить» на языке ДНК](https://www.securitylab.ru/news/550937.php)
+- Forbes.com / [A New Dogma Of Molecular Biology: A Paradigm Shift](https://www.forbes.com/sites/williamhaseltine/2024/12/03/a-new-dogma-of-molecular-biology-a-paradigm-shift/)
+   - *The previous paradigm was given in what is called the central dogma. **DNA—> RNA—> Protein—> Phenotype***
+   - *The new dogma now reads. **DNA <—> RNA—> Control—> Protein—> Phenotype***
 
 # Wikipedia
 
