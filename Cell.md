@@ -2,3 +2,15 @@
    - [Cello — язык программирования живой клетки](https://habr.com/ru/companies/icover/articles/392725/)
 - [Deciphering the language of cells: How they sense and respond to mechanical forces](https://phys.org/news/2024-10-deciphering-language-cells-mechanical.html)
 - Science.org / [How to build a human: Piecing together the body’s cellular puzzle](https://www.science.org/doi/10.1126/science.adt9012)
+- BBC.com / [Human Cell Atlas project transforms understanding of human body](https://www.bbc.com/news/articles/c23829l8kzro)
+- Хабр / [Отдельные клетки, похоже, умеют учиться сложным вещам](https://habr.com/ru/news/860032/)
+- [Cells have more mini ‘organs’ than researchers thought − unbound by membranes, these rogue organelles challenge biology’s fundamentals](https://www.yahoo.com/news/cells-more-mini-organs-researchers-134426137.html)
+- [The high cost of complexity: New study explores energy needs of multicellular life](https://phys.org/news/2024-11-high-complexity-explores-energy-multicellular.html)
+- SecurityLab.ru / [«Мессенджер» РНК: как клетки «переписываются» друг с другом и что это значит для эволюции](https://www.securitylab.ru/news/552118.php)
+- MIT Technology Review / [How AI can help us understand how cells work—and help cure diseases](https://www.linkedin.com/posts/mit-technology-review_how-ai-can-help-us-understand-how-cells-workand-activity-7236963319851491328-v757/)
+- PHYS.org
+   - [New discovery of a mechanism that controls cell division](https://phys.org/news/2024-05-discovery-mechanism-cell-division.html)
+
+# History
+
+- SecurityLab.ru / [От хаоса к порядку: как древний союз двух клеток породил жизнь на Земле](https://www.securitylab.ru/news/553412.php)
