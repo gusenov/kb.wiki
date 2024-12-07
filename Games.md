@@ -85,10 +85,11 @@
 - Wikipedia
    - [List of video games considered the best](https://en.wikipedia.org/wiki/List_of_video_games_considered_the_best)
    - [List of best-selling video games](https://en.wikipedia.org/wiki/List_of_best-selling_video_games)
-- iXBT Live
+- iXBT
    - [10 игр, которые критики не оценили, но полюбили игроки](https://www.ixbt.com/live/games/10-igr-kotorye-kritiki-ne-ocenili-no-polyubili-igroki.html)
    - [10 игр, которые стали бестселлерами, хотя на них никто не ставил](https://www.ixbt.com/live/games/10-igr-kotorye-stali-bestsellerami-hotya-na-nih-nikto-ne-stavil.html)
    - [Подборка 7 невероятно сложных игр на ПК](https://www.ixbt.com/live/games/podborka-7-neveroyatno-slozhnyh-igr-na-pk.html)
+   - [Названы 10 игр с лучшими продажами на PS1](https://ixbt.games/news/2024/12/04/nazvany-10-igr-s-lucsimi-prodazami-na-ps1.html)
 - [Журнал Edge назвал 100 лучших игр за 30 лет: Half-Life 2 на 7-м месте, The Witcher 3 — на 23-м, GTA V — на 50-м](https://www.cybersport.ru/tags/games/zhurnal-edge-nazval-100-luchshikh-igr-za-30-let-half-life-2-na-7-m-meste-the-witcher-3-na-23-m-gta-v-na-50-m)
 - DTF / [«Кинопоиск» составил рейтинг «100 великих игр в истории» — первое место заняла Half-Life 2](https://dtf.ru/gameindustry/2155548-kinopoisk-sostavil-reiting-100-velikih-igr-v-istorii-pervoe-mesto-zanyala-half-life-2)
 - УНИАН / [Названы самые сложные игры за всю историю - Dark Souls, Elden Ring и Contra](https://www.unian.net/games/nazvany-samye-slozhnye-igry-za-vsyu-istoriyu-dark-souls-elden-ring-i-contra-12792726.html)
