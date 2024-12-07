@@ -106,6 +106,7 @@
 
 - [Big Think / The physics of entropy and the origin of life](https://bigthink.com/series/great-question/entropy-origin-of-life/)
 - **[A Student’s Guide to Entropy](https://www.cambridge.org/core/books/students-guide-to-entropy/105B3C2DA0A2DB3F5332ECD773FA5524)** by *DON S. LEMONS* - 200 pages
+- iXBT.com / [Что такое энтропия?](https://www.ixbt.com/live/science/chto-takoe-entropiya.html)
 
 # Courses
 
