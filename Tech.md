@@ -384,3 +384,5 @@
       - [2](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7182403367602655233-nT3G/)
 - NYT
    - TechCrunch / [How the NYT is building a modern tech stack to drive every part of its media biz](https://techcrunch.com/2023/02/08/how-the-nyt-is-building-a-modern-tech-stack-to-drive-every-part-of-its-media-biz/)
+- Instagram
+   - freeCodeCamp.org / [Code and Deploy an Instagram Clone with React and Firebase](https://www.freecodecamp.org/news/code-and-deploy-an-instagram-clone-with-react-and-firebase/)  *learn about handling user interactions, authentication, data storage, search*
