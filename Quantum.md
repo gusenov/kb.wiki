@@ -8,6 +8,7 @@
 - [Quantum Country](https://quantum.country/) by *[Michael Nielsen](https://michaelnielsen.org/)*
 - freeCodeCamp.org / [Learn the Algorithms Behind Quantum Computing](https://www.freecodecamp.org/news/learn-the-algorithms-behind-quantum-computing/)
 - [Спасет ли квантовый компьютер цивилизацию от самой себя](https://kz.kursiv.media/2024-09-15/mksm-book-quantum-computer/)
+- iXBT / [Как работает квантовый компьютер: от кубитов до алгоритма Шора](https://www.ixbt.com/live/platform/kak-rabotaet-kvantovyy-kompyuter-ot-kubitov-do-algoritma-shora.html)
 
 # Wikipedia
 
