@@ -2,6 +2,7 @@
    - In December 2019, [Spolsky](https://en.wikipedia.org/wiki/Joel_Spolsky#Biography) revealed he was the Chairman of an open-source simulation startup called HASH.
    - [Learn](https://hash.ai/docs/simulation)
    - [GitHub](https://github.com/hashintel/hash)
+- iXBT / [Квантовые симуляторы: Как ученые моделируют микромир с помощью атомов](https://www.ixbt.com/live/science/kvantovye-simulyatory-kak-uchenye-modeliruyut-mikromir-s-pomoschyu-atomov.html)
 
 # Wikipedia
 
