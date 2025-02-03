@@ -137,6 +137,8 @@
 
 # Papers
 
+- TerribleSoftware.org / [The 7 Most Influential Papers in Computer Science History](https://terriblesoftware.org/2025/01/22/the-7-most-influential-papers-in-computer-science-history/)
+   - Хабр / [Семь самых важных научных статей в истории Computer Science](https://habr.com/ru/companies/beeline_tech/articles/878804/)
 - [Papers We Love](https://paperswelove.org/)
    - [is a repository of academic computer science papers](https://github.com/papers-we-love/papers-we-love)
    - [YouTube](https://www.youtube.com/@PapersWeLove)
