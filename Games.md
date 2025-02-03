@@ -416,6 +416,7 @@
    - Shazoo / [Вы можете написать свой движок в стиле DOOM с нуля на C при помощи этого руководства](https://shazoo.ru/2024/07/06/158350/vy-mozete-napisat-svoi-dvizok-v-stile-doom-s-nulia-na-c-pri-pomoshhi-etogo-rukovodstva)
 - [Это случилось, Doom запустили на видеокарте. Без процессора и остального](https://itc.ua/news/eto-sluchylos-doom-zapustyly-na-vydeokarte-bez-protsessora-y-ostalnogo/)
 - DTF / [ИИ от Google имитирует DOOM в режиме реального времени, открывая новые возможности для разработки игр](https://dtf.ru/games/2984133-ii-ot-google-imitiruet-doom-v-rezhime-realnogo-vremeni-otkryvaya-novye-vozmozhnosti-dlya-razrabotki-igr)
+- Overclockers.ru / [Джон Кармак написал движок самого первого Doom в течение 28-часового кодинг-марафона](https://overclockers.ru/games/show/139145/dzhon-karmak-napisal-dvizhok-samogo-pervogo-doom-v-techenie-28-chasovogo-koding-marafona)
 
 # Arkane Studios
 
