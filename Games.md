@@ -132,29 +132,6 @@
    - [Template:Video game genre](https://en.wikipedia.org/wiki/Template:Video_game_genre)
    - [Video game genre](https://en.wikipedia.org/wiki/Video_game_genre)
 
-## Match-3
-
-- Wikipedia
-   - [Tile-matching video game](https://en.wikipedia.org/wiki/Tile-matching_video_game)
-      - [Три в ряд](https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%B8_%D0%B2_%D1%80%D1%8F%D0%B4)
-- [Playrix: experience in creating levels and elements for Match-3](https://app2top.com/game_development/playrix-experience-creating-levels-and-elements-for-match-3-104720.html)  *how to create new elements, make levels and work with analytics*
-- [Catlike Coding](https://catlikecoding.com/) / [Unity](https://catlikecoding.com/unity/) / [Tutorials](https://catlikecoding.com/unity/tutorials/) / [Prototypes](https://catlikecoding.com/unity/tutorials/prototypes/) / [Match 3](https://catlikecoding.com/unity/tutorials/prototypes/match-3/)
-- r/gamedev / [Algorithms to test puzzle games (Match 3)](https://www.reddit.com/r/gamedev/comments/399k3v/algorithms_to_test_puzzle_games_match_3/)
-- [Playtesting in Match 3 Game Using Strategic Plays via Reinforcement Learning](https://typeset.io/pdf/playtesting-in-match-3-game-using-strategic-plays-via-1uwxg51ngi.pdf)
-
-## RPG (role-playing game)
-
-- Wikipedia
-   - [Role-playing game](https://en.wikipedia.org/wiki/Role-playing_game)  *is a game in which players assume the roles of characters in a fictional setting.*
-
-### Roguelike
-
-- Wikipedia
-   - [Roguelike](https://en.wikipedia.org/wiki/Roguelike)  *traditionally characterized by a dungeon crawl through procedurally generated levels, turn-based gameplay, grid-based movement, and permanent death of the player character.*
-      - [рогалик](https://ru.wikipedia.org/wiki/Roguelike)  *генерируемые случайным образом уровни, пошаговость и необратимость смерти персонажа*
-- YouTube
-   - [Что такое РОГАЛИКИ и почему они популярны?](https://www.youtube.com/watch?v=zLu6VJcIzrw) by *[xDlate](https://www.youtube.com/@Xdlate)*
-
 ## Visual novel
 
 - Wikipedia
@@ -200,11 +177,38 @@
    - [Doki Doki Literature Club!](https://en.wikipedia.org/wiki/Doki_Doki_Literature_Club%21)
       - [Википедия](https://ru.wikipedia.org/wiki/Doki_Doki_Literature_Club!)
 
+## Match-3
+
+- Wikipedia
+   - [Tile-matching video game](https://en.wikipedia.org/wiki/Tile-matching_video_game)
+      - [Три в ряд](https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%B8_%D0%B2_%D1%80%D1%8F%D0%B4)
+- [Playrix: experience in creating levels and elements for Match-3](https://app2top.com/game_development/playrix-experience-creating-levels-and-elements-for-match-3-104720.html)  *how to create new elements, make levels and work with analytics*
+- [Catlike Coding](https://catlikecoding.com/) / [Unity](https://catlikecoding.com/unity/) / [Tutorials](https://catlikecoding.com/unity/tutorials/) / [Prototypes](https://catlikecoding.com/unity/tutorials/prototypes/) / [Match 3](https://catlikecoding.com/unity/tutorials/prototypes/match-3/)
+- r/gamedev / [Algorithms to test puzzle games (Match 3)](https://www.reddit.com/r/gamedev/comments/399k3v/algorithms_to_test_puzzle_games_match_3/)
+- [Playtesting in Match 3 Game Using Strategic Plays via Reinforcement Learning](https://typeset.io/pdf/playtesting-in-match-3-game-using-strategic-plays-via-1uwxg51ngi.pdf)
+
+## Endless runner, infinite runner
+
+- Wikipedia
+   - [Endless runner](https://en.wikipedia.org/wiki/Endless_runner)
+      - [Бесконечный раннер](https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D1%81%D0%BA%D0%BE%D0%BD%D0%B5%D1%87%D0%BD%D1%8B%D0%B9_%D1%80%D0%B0%D0%BD%D0%BD%D0%B5%D1%80)
+- freeCodeCamp.org / [Code a Sonic Infinite Runner Game in JavaScript](https://www.freecodecamp.org/news/code-a-sonic-infinite-runner-game-in-javascript/)  *Infinite runner games are fun for gamers because they're fast-paced and you can play them again and again. And in this course, you'll build your own Sonic-inspired infinite runner game. You'll code in JavaScript & use the Kaplay game dev library. Enjoy!*
+
 ## Construction and management simulation (CMS), management sim, building sim
 
 - Wikipedia
    - [Construction and management simulation](https://en.wikipedia.org/wiki/Construction_and_management_simulation)
       - [Симулятор строительства и управления](https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BC%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80_%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%B0_%D0%B8_%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F)
+
+### Dwarf Fortress
+
+- Wikipedia
+   - [Dwarf Fortress](https://en.wikipedia.org/wiki/Dwarf_Fortress)  *is a construction and management simulation and roguelike indie video game*
+- [**Getting Started with Dwarf Fortress**](https://www.oreilly.com/library/view/getting-started-with/9781449339791/) by *Peter Tyson* - 248 pages
+- DTF
+   - [700.000 строк кода и 20 лет разработки Dwarf Fortress | Интервью Тарна Адамса](https://dtf.ru/gamedev/953228-700-000-strok-koda-i-20-let-razrabotki-dwarf-fortress-intervyu-tarna-adamsa)
+- [iXBT.games / Создатели Dwarf Fortress стали миллионерами спустя 20 лет разработки. Игра недавно вышла в Steam](https://ixbt.games/news/2022/12/13/sozdateli-dwarf-fortress-stali-millionerami-spustya-20-let-razrabotki-igry-nedavno-vysla-v-steam.html)
+- [reddit.com/r/dwarffortress](https://www.reddit.com/r/dwarffortress/)
 
 ### [Factorio](https://www.factorio.com/)
 
@@ -219,12 +223,64 @@
    - [Продажи Factorio Space Age за четыре дня превзошли самые смелые ожидания разработчиков. Запустили «Галактику славы» с достижениями фанатов](https://ixbt.games/news/2024/10/25/prodazi-factorio-space-age-za-cetyre-dnya-prevzosli-samye-smelye-ozidaniya-razraboctikov.html)  *2024/10/25*
    - [Factorio бьёт собственные рекорды популярности в Steam. Игра попала в топ-5 категории «автоматизация» после релиза DLC Space Age](https://ixbt.games/news/2024/10/28/factorio-byot-sobstvennye-rekordy-populyarnosti-igra-popala-v-top-5-kategorii-avtomatizaciya-posle-r.html)  *2024/10/28*
 
-## Endless runner, infinite runner
+## Life simulation
 
 - Wikipedia
-   - [Endless runner](https://en.wikipedia.org/wiki/Endless_runner)
-      - [Бесконечный раннер](https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D1%81%D0%BA%D0%BE%D0%BD%D0%B5%D1%87%D0%BD%D1%8B%D0%B9_%D1%80%D0%B0%D0%BD%D0%BD%D0%B5%D1%80)
-- freeCodeCamp.org / [Code a Sonic Infinite Runner Game in JavaScript](https://www.freecodecamp.org/news/code-a-sonic-infinite-runner-game-in-javascript/)  *Infinite runner games are fun for gamers because they're fast-paced and you can play them again and again. And in this course, you'll build your own Sonic-inspired infinite runner game. You'll code in JavaScript & use the Kaplay game dev library. Enjoy!*
+   - [Life simulation game](https://en.wikipedia.org/wiki/Life_simulation_game)  *form a subgenre of simulation video games in which the player lives or controls one or more virtual characters (human or otherwise).*
+
+### Spore
+
+- Wikipedia
+   - [Spore (2008 video game)](https://en.wikipedia.org/wiki/Spore_(2008_video_game))  *is a 2008 life simulation real-time strategy god game*
+- iXBT / [EA вспомнила о классической серии Spore, потерянной 16 лет назад](https://ixbt.games/news/2024/10/03/ea-vspomnila-o-klassiceskoi-serii-spore-poteryannoi-16-let-nazad.html)  *2024/10/03*
+   - *Spore - симулятор, в котором игрок создаёт и развивает собственное существо, от одноклеточного до галактического бога.*
+
+## RPG (role-playing game)
+
+- Wikipedia
+   - [Role-playing game](https://en.wikipedia.org/wiki/Role-playing_game)  *is a game in which players assume the roles of characters in a fictional setting.*
+
+### ARPG (action RPG)
+
+- Wikipedia
+   - [Action role-playing game](https://en.wikipedia.org/wiki/Action_role-playing_game)
+
+#### The Elder Scrolls
+
+- Wikipedia
+   - [The Elder Scrolls](https://en.wikipedia.org/wiki/The_Elder_Scrolls)  *is a series of action role-playing video games*
+- [Почему старые ненавидят Skyrim, а молодые ностальгируют по нему? 2011 год изменил все](https://click-or-die.ru/2024/10/why-skyrim/)
+   - *Это к тому, что оскорбило фанатов Morrowind и Oblivion. В них, в отличие от Skyrim, была ролевая система. То есть, вы должны были создавать билд персонажа. И раскачанный в ловкость и скрытность вор все же чувствовался иначе, чем воин в тяжелой броне, а маг вообще был отдельным миром. Даже с позорным автолевеллингом TES IV: Oblivion это работало. А Skyrim позволял вам быть универсальным бойцом и качаться во все сразу.*
+
+### Roguelike (rogue-like)
+
+- Wikipedia
+   - [Roguelike](https://en.wikipedia.org/wiki/Roguelike)  *is a style of role-playing game traditionally characterized by a dungeon crawl through procedurally generated levels, turn-based gameplay, grid-based movement, and permanent death of the player character.*
+      - [рогалик](https://ru.wikipedia.org/wiki/Roguelike)  *генерируемые случайным образом уровни, пошаговость и необратимость смерти персонажа*
+- YouTube
+   - [Что такое РОГАЛИКИ и почему они популярны?](https://www.youtube.com/watch?v=zLu6VJcIzrw) by *[xDlate](https://www.youtube.com/@Xdlate)*
+
+#### [Caves of Qud](https://www.cavesofqud.com/)  *is a science fantasy RPG & roguelike epic.*
+
+- Wikipedia
+   - [Caves of Qud](https://en.wikipedia.org/wiki/Caves_of_Qud)  *is an early access roguelike role-playing video game*
+- [Steam](https://store.steampowered.com/app/333640/Caves_of_Qud/)
+- itch.io
+   - [Freehold Games](https://freeholdgames.itch.io/)
+      - [Caves of Qud](https://freeholdgames.itch.io/cavesofqud)
+- [reddit.com/r/cavesofqud](https://www.reddit.com/r/cavesofqud/)
+- YouTube
+   - [Caves of Qud](https://www.youtube.com/playlist?app=desktop&list=PLXr3aFsuMON8MbY3iSkoAzxFILd0RC7Hj) by *Big Simple*
+- iXBT.games / [Спустя 17 лет разработки выйдет Caves of Qud, рогалик-эпос в духе Dwarf Fortress. Игра получит финальный квест](https://ixbt.games/news/2024/10/23/spustya-17-let-razrabotki-vyidet-caves-of-qud-rogalik-v-duxe-dwarf-fortress.html)
+
+# Shooters
+
+- Wikipedia
+   - [Shooter game](https://en.wikipedia.org/wiki/Shooter_game)  *are a subgenre of action video games where the focus is on the defeat of the character's enemies using ranged weapons given to the player.*
+- r/gamingsuggestions / [What are some fun simple shooters to just turn off your brain and shoot?](https://www.reddit.com/r/gamingsuggestions/comments/15xlgh4/what_are_some_fun_simple_shooters_to_just_turn/)
+- iXBT
+   - [Extraction-шутер - мертворождённый жанр или нет?](https://www.ixbt.com/live/games/extraction-shuter-mertvorozhdennyy-zhanr-ili-net.html)
+   - [Вспоминаем .kkrieger — 3D-шутер, который весит всего 96 килобайт](https://www.ixbt.com/live/games/kkrieger-3d-shuter-kotoryy-vesit-vsego-96-kilobayt.html)
 
 # Wikipedia
 
@@ -274,6 +330,8 @@
 - [Shovelware](https://en.wikipedia.org/wiki/Shovelware)  *is a term for individual video games or software bundles known more for the quantity of what is included than for the quality or usefulness.*
 - [Deathmatch (video games)](https://en.wikipedia.org/wiki/Deathmatch_(video_games))  *the goal is to kill (or "frag") the other players' characters as many times as possible.*
 - [Video game–related health problems](https://en.wikipedia.org/wiki/Video_game%E2%80%93related_health_problems)
+- [Изометрическая графика в компьютерных играх](https://ru.wikipedia.org/wiki/%D0%98%D0%B7%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA%D0%B0_%D0%B2_%D0%BA%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80%D0%BD%D1%8B%D1%85_%D0%B8%D0%B3%D1%80%D0%B0%D1%85)
+- [Категория:Компьютерные игры с изометрической графикой](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%9A%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80%D0%BD%D1%8B%D0%B5_%D0%B8%D0%B3%D1%80%D1%8B_%D1%81_%D0%B8%D0%B7%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA%D0%BE%D0%B9)
 
 # Подборки
 
@@ -489,30 +547,29 @@
 # Burnout
 
 - Офтоп на DTF / [Разочаровался в играх](https://dtf.ru/flood/2919810-razocharovalsya-v-igrah)
-- StopGame / [Как PS3 вернула мне любовь к играм](https://stopgame.ru/blogs/topic/115989/kak_ps3_vernula_mne_lyubov_k_igram)
+- StopGame.ru
+   - [Игровое выгорание — что это такое и как с этим бороться?](https://stopgame.ru/blogs/topic/115208/igrovoe_vygoranie_chto_eto_takoe_i_kak_s_etim_borotsya)
+   - [Как PS3 вернула мне любовь к играм](https://stopgame.ru/blogs/topic/115989/kak_ps3_vernula_mne_lyubov_k_igram)
 - Хабр / [Как заново полюбить игры? Предпосылки игровой апатии. Почему нам не хочется играть](https://habr.com/ru/articles/841290/)
+- DigitalRazor / [Лечим игровое выгорание, апатия, игры надоели](https://digital-razor.ru/articles/igrovye_kompyutery/razbory/1139135/)
+- Talentsy.ru / [Игровое выгорание: что это такое, причины и как победить усталость от игр](https://talentsy.ru/blog/igrovoe-vygoranie/)
+- Cyber.Sports.ru / [Игровое выгорание и как его победить?](https://m.cyber.sports.ru/tribuna/blogs/pepe_pepe/2982980.html)
+- YouTube / [Как победить игровое выгорание? От состояния потока до самообразования](https://www.youtube.com/watch?v=14qWE9yQn00) (Алексей Макаренков)
 - [Shirley Curry, an 88-year-old YouTuber known as Skyrim Grandma, said she would stop making game videos. She said she was tired and bored with it](https://80.lv/articles/shirley-curry-known-as-skyrim-grandma-stops-making-game-videos/)
 - GamesHub.com / [10 excellent video games to cure your gaming burnout](https://www.gameshub.com/news/features/video-games-burnout-2642777/)
-
-# Dwarf Fortress
-
-- [**Getting Started with Dwarf Fortress**](https://www.oreilly.com/library/view/getting-started-with/9781449339791/) by *Peter Tyson* - 248 pages
-- DTF
-   - [700.000 строк кода и 20 лет разработки Dwarf Fortress | Интервью Тарна Адамса](https://dtf.ru/gamedev/953228-700-000-strok-koda-i-20-let-razrabotki-dwarf-fortress-intervyu-tarna-adamsa)
-- [iXBT.games / Создатели Dwarf Fortress стали миллионерами спустя 20 лет разработки. Игра недавно вышла в Steam](https://ixbt.games/news/2022/12/13/sozdateli-dwarf-fortress-stali-millionerami-spustya-20-let-razrabotki-igry-nedavno-vysla-v-steam.html)
-- [reddit.com/r/dwarffortress](https://www.reddit.com/r/dwarffortress/)
-
-# [Caves of Qud](https://www.cavesofqud.com/)  *is a science fantasy RPG & roguelike epic.*
-
-- [Wikipedia](https://en.wikipedia.org/wiki/Caves_of_Qud)
-- [Steam](https://store.steampowered.com/app/333640/Caves_of_Qud/)
-- itch.io
-   - [Freehold Games](https://freeholdgames.itch.io/)
-      - [Caves of Qud](https://freeholdgames.itch.io/cavesofqud)
-- [reddit.com/r/cavesofqud](https://www.reddit.com/r/cavesofqud/)
-- YouTube
-   - [Caves of Qud](https://www.youtube.com/playlist?app=desktop&list=PLXr3aFsuMON8MbY3iSkoAzxFILd0RC7Hj) by *Big Simple*
-- iXBT.games / [Спустя 17 лет разработки выйдет Caves of Qud, рогалик-эпос в духе Dwarf Fortress. Игра получит финальный квест](https://ixbt.games/news/2024/10/23/spustya-17-let-razrabotki-vyidet-caves-of-qud-rogalik-v-duxe-dwarf-fortress.html)
+- Metafy Blog / [The Causes of Gaming Burnout: Exploring the Root Factors](https://handbook.metafy.gg/blog/the-causes-of-gaming-burnout-exploring-the-root-factors)
+- GameQuitters.com
+   - [Gaming Fatigue and How to Combat It](https://gamequitters.com/gaming-fatigue/)
+   - [How to Recognize and Combat Gaming Burnout](https://gamequitters.com/gaming-burnout/)
+- GameSpace.com / [How to Deal With Gaming Burnout](https://www.gamespace.com/all-articles/news/how-to-deal-with-gaming-burnout/)
+- MakeUseOf.com / [6 Ways to Cope With Gaming Burnout](https://www.makeuseof.com/ways-to-cope-with-gaming-burnout/)
+- TheGamer.com / [How To Combat Gaming Fatigue](https://www.thegamer.com/gaming-fatigue-how-to-prevent/)
+- Hyperion Biotechnology / [Gaming Fatigue 101: What Is It & How Can You Avoid It?](https://hyperionbiotechnology.com/blog-gaming-fatigue-101-what-is-it-how-can-you-avoid-it/)
+- EsportsHealthcare.com / [Gaming fatigue: how to prevent burnout and save your career](https://esportshealthcare.com/gaming-fatigue/)
+- GlassyEyewear.com / [Gaming Fatigue and How to Handle It](https://glassyeyewear.com/blogs/article/gaming-fatigue-and-how-to-handle-it?srsltid=AfmBOooK5-7LtNC6j3k4hjhUV3l1FElmo8bhWoigcKDe6Kytv-ZFDeA-)
+- reddit
+   - r/patientgamers / [How did you manage to cure your gaming burnout?](https://www.reddit.com/r/patientgamers/comments/14dmsyd/how_did_you_manage_to_cure_your_gaming_burnout/)
+   - r/truegaming / [Gaming Fatigue, How did YOU handle it?](https://www.reddit.com/r/truegaming/comments/2eecr6/gaming_fatigue_how_did_you_handle_it/)
 
 # Tetris
 
