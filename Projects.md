@@ -12,6 +12,7 @@
 
 # Blog
 
+- [Racket Documentation](https://docs.racket-lang.org/) / [Simple web journal—a “blog”](https://docs.racket-lang.org/continue/index.html)
 - Хабр / [Создание блога на FastAPI с нуля: JWT, Markdown и современный веб-дизайн](https://habr.com/ru/companies/amvera/articles/863130/)
 
 # Expense Tracker
@@ -25,3 +26,7 @@
 # Ticketing Application
 
 - freeCodeCamp.org / [Use Next.js, Tailwind CSS, and MongoDB to Build a Ticketing Application](https://www.freecodecamp.org/news/use-next-js-tailwind-css-and-mongodb-to-build-a-ticketing-application/)  *Your app will be able to assign and track issues, enable collaboration, and more.*
+
+# Web Server
+
+- [Racket Documentation](https://docs.racket-lang.org/) / [How to build a secure, multi-threaded, servlet-extensible, continuation-based web server](https://docs.racket-lang.org/more/index.html)
