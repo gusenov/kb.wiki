@@ -36,6 +36,7 @@
 
 # Courses
 
+- freeCodeCamp.org / [1200 Free Computer Science Courses from the World’s Top Universities](https://www.freecodecamp.org/news/free-courses-top-cs-universities/)  *courses on everything from databases, data structures, and information systems, to machine learning, quantum computing, and cybersecurity*
 - [Пикабу / Гарвардский курс CS50 на русском. Все серии](https://pikabu.ru/story/garvardskiy_kurs_cs50_na_russkom_vse_serii_5033731)
    - [PDF](garvardskiy_kurs_cs50_na_russkom_vse_serii.pdf)
 - [ossu/computer-science](https://github.com/ossu/computer-science)  *Path to a free self-taught education in Computer Science*
