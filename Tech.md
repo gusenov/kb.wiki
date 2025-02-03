@@ -14,6 +14,7 @@
 - [GitHub Next](https://githubnext.com/)  *investigates the future of software development.*
 - Dice.com / [7 Industries That are Poised to Thrive in 2025 (and Beyond)](https://www.dice.com/career-advice/7-industries-that-are-poised-to-thrive-in-2025-and-beyond)
    - dev.by / [7 технологических направлений, которые будут процветать в 2025 году (и в дальнейшем)](https://devby.io/news/7-tehnologicheskih-napravlenii-kotorye-budut-protsvetat-v-2025-godu-i-v-dalneishem#google_vignette)
+- MIT Technology Review / [Tackling our biggest problems](https://www.technologyreview.com/2023/11/01/1081585/tackling-our-biggest-problems/)
 
 # History
 
