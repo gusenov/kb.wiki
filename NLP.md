@@ -1,3 +1,5 @@
+- Хабр / [Векторизация текста в NLP: от слов к числам](https://habr.com/ru/companies/skillfactory/articles/878112/)
+
 # History
 
 - [Language Models were invented over 110+ years ago by Andrey Markov of the Markov probability and Markov chains fame](https://www.linkedin.com/posts/activity-7241775589781573633-0xP_/)

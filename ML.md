@@ -119,6 +119,7 @@
 
 # Papers
 
+- Хабр / [50 исследований на тему нейросетей, которые помогут вам стать ИИ-инженером от бога](https://habr.com/ru/companies/magnus-tech/articles/867762/)
 - [Could an FFT be used to speed up a CNN. Yep, there’s already literature on that](https://arxiv.org/abs/1312.5851)
 
 # Bayesian Nonparametrics

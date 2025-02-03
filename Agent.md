@@ -15,3 +15,9 @@
    - [Course materials](https://ocw.tudelft.nl/courses/agent-based-modeling-of-complex-adaptive-systems-basic/?view=course-materials)
       - [Lectures](https://ocw.tudelft.nl/courses/agent-based-modeling-of-complex-adaptive-systems-basic/?view=lectures)
          - [Observer Dependence](https://ocw.tudelft.nl/course-lectures/observer-dependence/)
+
+# AI
+
+- Хабр / [Агенты — это «третья волна» революции искусственного интеллекта](https://habr.com/ru/companies/bothub/news/869320/)  *24 дек 2024*
+- Наша Ніва / [ИИ-агенты заменят программы: генеральный директор Microsoft предсказывает революцию в пользовании компьютерами](https://nashaniva.com/ru/358218)  *26.12.2024*
+- ITC.ua / [ИИ-агенты — работают, думают, играют и любят вместо вас](https://itc.ua/articles/yy-agenty-rabotayut-dumayut-ygrayut-y-lyubyat-vmesto-vas-detalno-razbyraem-glavnyj-trend-2025-goda/)  *29.01.2025*

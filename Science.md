@@ -64,6 +64,10 @@
    - [Основы научного исследования](https://openedu.ru/course/mipt/SRF/)
    - [Коммерциализация результатов НИОКР](https://openedu.ru/course/mipt/COMMER_NIOKR/)
 
+# AI
+
+- 3ДНьюс / [Галлюцинации и ошибки ИИ способны привести к научным прорывам](https://3dnews.kz/1116137/uchyonie-schitayut-chto-oshibki-i-obman-ii-mogut-privodit-k-nauchnim-otkritiyam)  *31.12.2024*
+
 # LOLZ
 
 - [All Theories Proven With One Graph](https://web.archive.org/web/20190928214938/http://jir.com/graph_contest/index.html#OneGraph)

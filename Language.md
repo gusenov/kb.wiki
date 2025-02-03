@@ -100,3 +100,7 @@
 
 - Forbes
    - [Учитель на замену: как основатель Duolingo стал миллиардером](https://www.forbes.ru/svoi-biznes/522042-ucitel-na-zamenu-kak-osnovatel-duolingo-stal-milliarderom)
+
+# AI
+
+- SecurityLab.ru / [Вавилонская башня наоборот: ИИ объединил все языки мира с помощью чисел](https://www.securitylab.ru/news/555507.php)

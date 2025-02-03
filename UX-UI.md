@@ -61,3 +61,7 @@
    - [Use Designer Online](https://dhtmlx.com/docs/products/visualDesigner/live/)
 - [amCharts Editor](https://www.amcharts.com/chart-editor/)
    - [Launch editor demo](https://editor4.amcharts.com/am4editor/)
+
+# AI
+
+- freeCodeCamp.org / [From Concept to Code: How to Use AI Tools to Design and Build UI Components](https://www.freecodecamp.org/news/how-to-design-and-build-ui-components-with-ai/)  *how to use Cody to design & build UI components.*

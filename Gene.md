@@ -50,3 +50,6 @@
 # Courses
 
 - [DIY.transcriptomics – RNAseq course.](https://diytranscriptomics.com/)
+# AI
+
+- ВФокусе Mail / [ИИ помог ученым понять «грамматику» генома человека](https://vfokuse.mail.ru/article/ii-pomog-uchenym-ponyat-grammatiku-genoma-cheloveka-64701300/)

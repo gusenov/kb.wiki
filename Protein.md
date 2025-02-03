@@ -95,3 +95,8 @@
    - [DeepMind wants to use its AI to cure neglected diseases](https://www.wired.co.uk/article/deepmind-alphafold-protein-diseases)
 - Forbes
    - [AlphaFold Is The Most Important Achievement In AI—Ever](https://www.forbes.com/sites/robtoews/2021/10/03/alphafold-is-the-most-important-achievement-in-ai-ever/?sh=48ffe5886e0a)
+- SecurityLab.ru / [Что такое AlphaFold: революция в биологии и предсказании белковых структур](https://www.securitylab.ru/analytics/556029.php)
+
+# AI
+
+- 4PDA.to / [ИИ помог сократить время создания нового белка на 500 миллионов лет](https://4pda.to/2025/02/01/438132/ii_pomog_sokratit_vremya_sozdaniya_novogo_belka_na_500_millionov_let/)

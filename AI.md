@@ -202,6 +202,11 @@
 - MIT Technology Review / [Introducing: the AI Hype Index](https://www.technologyreview.com/2024/10/23/1105192/ai-hype-index-nov-dec-2024/)  *October 23, 2024*
 - [Тест Толкина против Тьюринга: Может ли ИИ создать свой Средиземье?](https://www.securitylab.ru/news/553494.php)  *30 октября, 2024*
 - iXBT / [Кризис достоверности в искусственном интеллекте: OpenAI показала, что LLM выдают ложные ответы в 60% случаев](https://www.ixbt.com/news/2024/11/03/openai-llm-60.html)  *03 ноября 2024*
+- OBOZ.UA / [ИИ может уменьшить наш мозг: биолог сделал печальный прогноз для человечества](https://www.obozrevatel.com/nauka-oboz/ii-mozhet-umenshit-nash-mozg-biolog-sdelal-nelestnyij-prognoz-dlya-chelovechestva.htm)  *2.01.2025*
+- iPhones.ru / [Илон Маск заявил, что ИИ стало невозможно обучать новой информации. Её просто не осталось в интернете](https://www.iphones.ru/iNotes/ilon-mask-zayavil-chto-ii-stalo-nevozmozhno-obuchat-novoy-informacii-eyo-prosto-ne-ostalos-v-internete)  *9 января 2025*
+- Naked-Science.ru / [Технологическая сингулярность отменяется? Закончились данные для обучения ИИ](https://naked-science.ru/community/1023089)  *12 января 2025*
+- SecurityLab.ru / [$500 млрд на ветер: почему ИИ никогда не сможет чувствовать как человек](https://www.securitylab.ru/news/555840.php)  *27 января, 2025*
+- ProFinance.Ru / [Рэй Далио предупреждает, что «пузырь» ИИ на Уолл-стрит напоминает эксцессы доткомов](https://www.profinance.ru/news2/2025/01/28/cev0-rej-dalio-preduprezhdaet-chto-puzyr-ii-na-uoll-strit-napominaet-ekstsessy-dotkom.html)  *28.01.2025*
 
 # Energy
 
