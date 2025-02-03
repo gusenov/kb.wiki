@@ -3,6 +3,7 @@
    - [Learn](https://hash.ai/docs/simulation)
    - [GitHub](https://github.com/hashintel/hash)
 - iXBT / [Квантовые симуляторы: Как ученые моделируют микромир с помощью атомов](https://www.ixbt.com/live/science/kvantovye-simulyatory-kak-uchenye-modeliruyut-mikromir-s-pomoschyu-atomov.html)
+- Лайфхакер / [Можно ли создать симуляцию как в фильме «Матрица»](https://lifehacker.ru/simulyaciya-iz-matricy/)
 
 # Wikipedia
 
