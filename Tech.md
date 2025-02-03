@@ -369,6 +369,8 @@
 - Gmail
    - YouTube
       - [Code With Akky](https://www.youtube.com/@CodeWithAkky) / [Gmail clone (full stack)](https://www.youtube.com/playlist?list=PLjMANImCvBonK3JCgFTCYRXCDKcwrrm9b)
+- Google Drive
+   - freeCodeCamp.org / [Build a Google Drive Clone with Laravel, PHP, and Vue.js](https://www.freecodecamp.org/news/build-a-google-drive-clone-with-laravel-php-vuejs/)
 - StackOverflow
    - YouTube
       - [Code With Akky](https://www.youtube.com/@CodeWithAkky) / [StackOverflow Clone in MERN](https://www.youtube.com/playlist?list=PLjMANImCvBokQpQn7h4utyJxN_u3k2NJW)
