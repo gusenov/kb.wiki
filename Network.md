@@ -9,6 +9,11 @@
 - [United States Frequency Allocation Chart](https://www.ntia.doc.gov/page/2011/united-states-frequency-allocation-chart)
    - [PDF](https://www.ntia.doc.gov/files/ntia/publications/january_2016_spectrum_wall_chart.pdf)
 - [zoidbergwill/awesome-ebpf: A curated list of awesome projects related to eBPF.](https://github.com/zoidbergwill/awesome-ebpf)
+- Хабр
+   - Как настраивать сети
+      - [определения, типовые схемы, особенности](https://habr.com/ru/companies/selectel/articles/856280/)
+      - [выделенный и облачный серверы](https://habr.com/ru/companies/selectel/articles/867384/)
+      - [облачные роутеры и публичные IP](https://habr.com/ru/companies/selectel/articles/875782/)
 
 # Overview, birdseye view
 
