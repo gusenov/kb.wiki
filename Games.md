@@ -396,6 +396,8 @@
 ## Quake
 
 - [Linux Quake HOWTO](https://www.opennet.ru/docs/HOWTO/Quake-HOWTO.html)
+- [Portals and Quake](https://30fps.net/pages/pvs-portals-and-quake/)
+   - Хабр / [Порталы: как устроен расчёт видимости в Quake](https://habr.com/ru/articles/876058/)
 
 ## Doom
 
