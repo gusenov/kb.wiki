@@ -361,6 +361,7 @@
    - [Quora / What is Udacity's technology stack?](https://www.quora.com/What-is-Udacitys-technology-stack)
 - Uber
    - [Quora / What technology does Uber use? What do their engineers work with?](https://www.quora.com/What-technology-does-Uber-use-What-do-their-engineers-work-with)
+   - [ro31337/libretaxi](https://github.com/ro31337/libretaxi)  *is open-source Uber proof-of-concept that works through Telegram.*
 - Etsy
    - [Quora / What is Etsy's technology stack?](https://www.quora.com/What-is-Etsys-technology-stack)
 - ChatGPT
