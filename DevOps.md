@@ -33,6 +33,7 @@
 - freeCodeCamp.org
    - [#DevOps](https://www.freecodecamp.org/news/tag/devops/)
       - [How to Setup a CI/CD Pipeline with GitHub Actions and AWS](https://www.freecodecamp.org/news/how-to-setup-a-ci-cd-pipeline-with-github-actions-and-aws)
+   - [How to Create a Basic CI/CD Pipeline with Webhooks on Linux](https://www.freecodecamp.org/news/create-a-basic-cicd-pipeline-with-webhooks-on-linux/)  *create a basic CI/CD pipeline using Python, Webhooks, and Bitbucket on Linux.*
 - [How Amazon and Google view CI/CD in an entirely different way](https://carloarg02.medium.com/how-amazon-and-google-view-ci-cd-in-an-entirely-different-way-824b9c36777e) by *Carlos Arguelles*
    - Хабр / [Разный подход к CI/CD: опыт Amazon и Google](https://habr.com/ru/companies/otus/articles/844008/)
 
