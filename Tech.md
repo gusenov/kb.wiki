@@ -343,6 +343,7 @@
 - [Spotify](https://spotify.com/)
    - [Spotify for Developers](https://developer.spotify.com/)
       - [Third Party Licenses](https://developer.spotify.com/legal/third-party-licenses/)
+   - freeCodeCamp.org / [Create a Full Stack Spotify Clone with Flutter, FastAPI, and PostgreSQL](https://www.freecodecamp.org/news/create-a-full-stack-spotify-clone-with-flutter/)  *You'll learn about the MVVM architecture pattern, data storage, state management, & more.*
 - Wikipedia
    - [Quora / What is Wikipedia's technology stack?](https://www.quora.com/What-is-Wikipedias-technology-stack)
    - [highscalability.com/wikimedia-architecture](http://highscalability.com/wikimedia-architecture) (2007)
