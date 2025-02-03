@@ -59,3 +59,7 @@
 - [FatSecret](https://www.fatsecret.ru/)  *приложения для подсчёта калорий*
 - [Таблица калорийности](https://www.tablicakalorijnosti.ru/)
 - [Calorie table, Food Diary, Food Database](https://fddb.info/db/en/index.html)
+
+# GitHub
+
+- [jrhizor/awesome-nutrition-tracking](https://github.com/jrhizor/awesome-nutrition-tracking)  *List of awesome nutrition tracking software.*
