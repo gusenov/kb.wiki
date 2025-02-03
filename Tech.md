@@ -365,7 +365,7 @@
 - Etsy
    - [Quora / What is Etsy's technology stack?](https://www.quora.com/What-is-Etsys-technology-stack)
 - ChatGPT
-   - [freeCodeCamp.org / ChatGPT Clone](https://www.freecodecamp.org/news/chatgpt-react-course/)  *OpenAI API and React Tutorial*
+   - freeCodeCamp.org / [ChatGPT Clone](https://www.freecodecamp.org/news/chatgpt-react-course/)  *OpenAI API and React Tutorial*
       - [YouTube](https://www.youtube.com/watch?v=98bGwOYoEGg)
 - Gmail
    - YouTube

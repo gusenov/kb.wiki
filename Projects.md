@@ -1,0 +1,27 @@
+- RealPython.com / [13 Project Ideas for Intermediate Python Developers](https://realpython.com/intermediate-python-project-ideas/)
+- The PyCharm Blog / [Django Project Ideas](https://blog.jetbrains.com/pycharm/2024/09/django-project-ideas/)
+- https://vk.com/practice_programming
+
+# Countdown Timer
+
+- freeCodeCamp.org / [How to Build a Countdown Timer with React – A Step-by-Step Guide](https://www.freecodecamp.org/news/build-a-countdown-timer-with-react-step-by-step/)  *You'll create the components and forms, handle start, stop, & reset functionality, format the time, & more.*
+
+# Memory Card Game
+
+- freeCodeCamp.org / [How to Build a Memory Card Game Using React](https://www.freecodecamp.org/news/how-to-build-a-memory-card-game-using-react/)  *You'll add game features like dynamic gameplay, card shuffling, animations, & more.*
+
+# Blog
+
+- Хабр / [Создание блога на FastAPI с нуля: JWT, Markdown и современный веб-дизайн](https://habr.com/ru/companies/amvera/articles/863130/)
+
+# Expense Tracker
+
+- freeCodeCamp.org / [How to Build an Expense Tracker with HTML, CSS, and JavaScript](https://www.freecodecamp.org/news/how-to-build-an-expense-tracker-with-html-css-and-javascript/)
+
+# Inventory List
+
+- freeCodeCamp.org / [How to Create an Inventory List with React useReducer, Axios, and JSON Server](https://www.freecodecamp.org/news/create-an-inventory-list-with-react-usereducer-axios-and-json-server/)  *React is a good tool to know how to use. It's popular for its component-based architecture, uni-directional data binding*
+
+# Ticketing Application
+
+- freeCodeCamp.org / [Use Next.js, Tailwind CSS, and MongoDB to Build a Ticketing Application](https://www.freecodecamp.org/news/use-next-js-tailwind-css-and-mongodb-to-build-a-ticketing-application/)  *Your app will be able to assign and track issues, enable collaboration, and more.*
