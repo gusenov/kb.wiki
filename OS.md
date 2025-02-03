@@ -3,7 +3,6 @@
 - [3ДНьюс / 20 старых ОС, которые можно запустить в браузере](https://3dnews.ru/1067826/20-starih-os-online)
 - [A Journey in Creating an Operating System Kernel: The 539kernel Book](https://539kernel.com/) by *Mohammed Q. Hussain*
 - [OS Development Wiki](https://wiki.osdev.org/Main_Page)
-- [FreeBSD](https://www.freebsd.org/)  *is an operating system used to power modern servers, desktops, and embedded platforms.*
 
 # Books
 
