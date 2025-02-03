@@ -133,3 +133,7 @@
 - [A Critique of Object Algebras](https://www.researchgate.net/publication/2755557_A_Critique_of_Object_Algebras) by *Kazimierz Subieta, Yahiko Kambayashi, Jacek Leszczylowski, Kazumasa Yokota*
 - [An object algebra for object-oriented database systems](https://dl.acm.org/doi/10.1145/173798.173800) by *Reda Alhajj and M. Erol Arkun*
 - [Object algebra and views for multi-objectbases](https://kops.uni-konstanz.de/entities/publication/2590b1eb-a4d0-4b10-a64b-7802676b46a6) by *Marc H. Scholl, Hans-J. Schek*
+
+# DBML
+
+- freeCodeCamp.org / [How to Create Database Documentation Using dbdocs with DBML](https://www.freecodecamp.org/news/create-database-documentation-using-dbdocs-with-dbml/)  *how to use dbdocs + DBML to create docs. You'll install the tools, export your DB schema to DBML, make edits, and generate the documentation.*
