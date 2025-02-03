@@ -1,6 +1,7 @@
 - [Хендбуки Академии Яндекса / ПАНДАН в социальных науках](https://academy.yandex.ru/handbook/data-analysis)
 - [Яндекс Практикум](https://practicum.yandex.ru/) / [Блог](https://practicum.yandex.ru/blog) / [Анализ данных](https://practicum.yandex.ru/blog/data-science/)
 - [MIT Statistics and Data Science Center](https://stat.mit.edu/)  *is an MIT-wide focal point for advancing research and education programs related to statistics and data science.*
+- [75 Data Science Projects with Python](https://thecleverprogrammer.com/2024/12/20/75-data-science-projects-with-python/) by *Aman Kharwal*
 
 # Books
 
