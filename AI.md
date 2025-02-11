@@ -36,6 +36,8 @@
 
 - MIT Technology Review / [A short history of AI, and what it is (and isn’t)](https://www.technologyreview.com/2024/07/16/1095001/a-short-history-of-ai-and-what-it-is-and-isnt/)
 - [the key milestones in AI history](https://www.linkedin.com/posts/andreashorn1_%F0%9D%97%94%F0%9D%98%80-%F0%9D%97%94%F0%9D%97%9C-%F0%9D%97%AF%F0%9D%97%B2%F0%9D%97%B0%F0%9D%97%BC%F0%9D%97%BA%F0%9D%97%B2%F0%9D%98%80-%F0%9D%98%80%F0%9D%97%BC-%F0%9D%97%B6%F0%9D%97%BB%F0%9D%97%B0%F0%9D%97%BF%F0%9D%97%B2%F0%9D%97%AE%F0%9D%98%80%F0%9D%97%B6%F0%9D%97%BB%F0%9D%97%B4%F0%9D%97%B9%F0%9D%98%86-activity-7294261809329397760-hepf/)
+- WIRED / [8 Google Employees Invented Modern AI. Here’s the Inside Story](https://www.wired.com/story/eight-google-employees-invented-modern-ai-transformers-paper/)  *They met by chance, got hooked on an idea, and wrote the “Transformers” paper—the most consequential tech breakthrough in recent history.*
+
 # Wikipedia
 
 - [Category:Applications of artificial intelligence](https://en.wikipedia.org/wiki/Category:Applications_of_artificial_intelligence)
