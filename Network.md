@@ -18,6 +18,16 @@
       - [определения, типовые схемы, особенности](https://habr.com/ru/companies/selectel/articles/856280/)
       - [выделенный и облачный серверы](https://habr.com/ru/companies/selectel/articles/867384/)
       - [облачные роутеры и публичные IP](https://habr.com/ru/companies/selectel/articles/875782/)
+   - Сложно о простом
+      - [Модель OSI и TCP/IP](https://habr.com/ru/articles/820419/)
+         - [Физический уровень (L1) модели OSI](https://habr.com/ru/companies/timeweb/articles/825344/)
+         - [Канальный уровень (L2) модели OSI](https://habr.com/ru/companies/timeweb/articles/826218/)
+         - [Сетевой уровень (L3) модели OSI](https://habr.com/ru/companies/timeweb/articles/830178/)
+         - [Транспортный уровень (L4) модели OSI](https://habr.com/ru/companies/timeweb/articles/830306/)
+         - [Сеансовый уровень (L5), представительный (L6) уровень и прикладной (L7) уровень](https://habr.com/ru/companies/timeweb/articles/830308/)
+         - Самые популярные заголовки уровня
+            - [L2 модели OSI в Ethernet](https://habr.com/ru/companies/timeweb/articles/836038/)
+            - [L3 и L4 модели OSI](https://habr.com/ru/companies/timeweb/articles/846878/)
 
 # Overview, birdseye view
 
