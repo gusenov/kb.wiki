@@ -36,6 +36,7 @@
 # CRISPR
 
 - Stanford Report / [What is CRISPR? A bioengineer explains](https://news.stanford.edu/stories/2024/06/stanford-explainer-crispr-gene-editing-and-beyond)
+- Пикабу / [Важнейшее открытие биологии XX века. Генетические ножницы](https://pikabu.ru/story/vazhneyshee_otkryitie_biologii_xx_veka_geneticheskie_nozhnitsyi_12152036)
 
 # Транспозоны
 
