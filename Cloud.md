@@ -123,3 +123,4 @@
    - Хабр / [Как пустой S3 бакет может вас обанкротить](https://habr.com/ru/companies/wunderfund/articles/879130/)
 - CNews / [Облачные магнаты держат мир в дураках. Облака бесполезны: они отнимают у бизнеса собственную ИТ-инфраструктуру и не экономят ему деньги](https://www.cnews.ru/news/top/2024-09-05_oblachnye_magnaty_derzhat)  *05 Сентября 2024*
 - SecurityLab.ru / [Облака больше не в моде? Почему 37Signals возвращается к собственным серверам](https://www.securitylab.ru/news/553230.php?utm_referrer=https%3A%2F%2Fapp.raindrop.io%2F)  *22 октября, 2024*
+- Хабр / [Что не так с OpenStack и почти всеми российскими публичными облаками](https://habr.com/ru/companies/h3llo_cloud/articles/875644/)  *23 янв 2025*
