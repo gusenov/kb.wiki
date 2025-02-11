@@ -105,6 +105,46 @@
 - How to Become a Pure Mathematician
     - [PDF](How%20to%20Become%20a%20Pure%20Mathematician%20by%20Terry%20Tao.pdf)
     - [Blogger](http://hbpms.blogspot.com/)
+       - [Elementary Stuff:](http://hbpms.blogspot.com/2008/05/stage-1-elementary-stuff.html)  *Here is a list that helps you to refresh and enrich your high school mathematics.*
+          - Geometry
+             - **Elementary Euclidean Geometry: An Undergraduate Introduction** by *C. G. Gibson*
+                - [amazon](https://www.amazon.com/Elementary-Euclidean-Geometry-Undergraduate-Introduction/dp/0521834481) - 192 pages
+             - [**Foundations of geometry for university students and high-school students**](https://web.archive.org/web/20081118035344/http://uk.arxiv.org/abs/math/0702029/) by *Ruslan Sharipov*
+                - [View PDF](https://arxiv.org/pdf/math/0702029) - 221 pages
+             - **Basic Geometry** by *George D. Birkhoff, Ralph Beatley*
+                - [amazon](https://www.amazon.com/Basic-Geometry-George-D-Birkhoff/dp/0821821016) - 294 pages
+             - **Geometry and Its Applications** by *Walter A. Meyer*
+                - [amazon](https://www.amazon.com/Geometry-Applications-Second-Walter-Meyer/dp/0123694272) - 560 pages
+          - Algebra and Trigonometry
+             - [**Basic mathematics: Lecture notes covering basic algebra and trigonometry**](https://web.archive.org/web/20090718143248/http://www.mth.uea.ac.uk/~h720/lecturenotes/OB81lectures.pdf) by *THOMAS WARD* - 23 pages
+             - [**Lecture Notes on Algebra and Trigonometry**](https://web.archive.org/web/20171209131756/http://javeeh.net/lecnotes/algtrg.pdf) by *Jerry Alan Veeh* - 86 pages
+             - [**Basic Algebra and Trigonometry Notes**](https://web.archive.org/web/20080612032423/http://marauder.millersville.edu/~bikenaga/basicalg/balgnote.html) by *Bruce Ikenaga*
+             - **Algebra and Trigonometry** by *Judith A. Beecher, Judith A. Penna, Marvin L. Bittinger*
+                - [amazon](https://www.amazon.com/Algebra-Trigonometry-Beecher-Penna-Bittinger/dp/0321159357) - 1008 pages
+          - Algebra
+             - [**Ossifrage and Algebra**](https://web.archive.org/web/20110727151632/http://www.openmathtext.org/lecture_notes/elementary_algebra_book.pdf) by *David A. SANTOS* - 131 pages
+             - [**College Algebra**](https://web.archive.org/web/20230329010624/http://www.msc.uky.edu/ken/ma109/notes.htm) by *Ken Kubota*
+             - **Higher Algebra** by *S. Barnard, J. M. Child*
+                - [amazon](https://www.amazon.com/HIGHER-ALGEBRA-S-Child-Barnard/dp/B000RGRUFA/) - 585 pages
+          - Trigonometry
+             - [**a short course on trigonometry**](https://web.archive.org/web/20211205143152/http://www2.clarku.edu/~djoyce/trig/) by *David E. Joyce*
+          - Inequalities
+             - [**A < B (A is less than B)**](https://web.archive.org/web/20150108015604/http://www.artofproblemsolving.com/Resources/Papers/KedlayaInequalities.pdf) by *Kiran S. Kedlaya* - 37 pages
+             - [**Olympiad Inequalities**](https://web.archive.org/web/20150108020422/http://www.artofproblemsolving.com/Resources/Papers/MildorfInequalities.pdf) by *Thomas J. Mildorf* - 34 pages
+          - **Elementary Mathematics** by *WWL Chen and XT Duong*
+             - [Macquarie University](https://web.archive.org/web/20090602164105/http://www.maths.mq.edu.au/~wchen/lnemfolder/lnem.html)
+                - [148 pp. (web edition, 2000).](https://web.archive.org/web/20100609201116/http://rutherglen.ics.mq.edu.au/wchen/ln.html)
+             - [WilliamChen-mathematics.info](https://www.williamchen-mathematics.info/lnemfolder/lnem.html)
+          - [**Basic Concepts of Mathematics**](http://www.trillia.com/zakon1.html) by *Elias Zakon* - 198+x pages
+          - **A Course in Pure Mathematics** by *Gow M.M.* - Contains exercises taken from British Universities exams.
+          - **Arithmetic Lecture Notes** by *Santos D.*
+             - OpenMathText.org
+                - [November 12, 2007](https://web.archive.org/web/20071112235641/http://www.openmathtext.org/)
+                - [July 27, 2011](https://web.archive.org/web/20110727151125/http://www.openmathtext.org/)
+                - [a-course-in-arithmetic.pdf](https://web.archive.org/web/20080515124922/http://www.openmathtext.org/lecture_notes/a-course-in-arithmetic.pdf)
+                - [a-course-in-arithmetic2.pdf](https://web.archive.org/web/20110727151717/http://www.openmathtext.org/lecture_notes/a-course-in-arithmetic2.pdf) - 161 pages
+             - [FreeMathTexts.org](http://www.freemathtexts.org/Santos/Pdf.php)
+          - [**Precalculus**](https://web.archive.org/web/20110727151653/http://www.openmathtext.org/lecture_notes/david_santos_precalculus.pdf) by *David A. Santos* - 319 pages
 - Хабр / [Математика для взрослых. Дорожная карта от выпускника Хармфульского клуба математики](https://habr.com/ru/companies/gaz-is/articles/779998/)
 
 # Коллекции
