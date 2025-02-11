@@ -32,6 +32,9 @@
          - [и принципы их работы. ARP, ICMP, IGMP, TCP, UDP, SCTP, DNS и DHCP. Часть 1](https://habr.com/ru/companies/timeweb/articles/848604/)
          - [туннелирования, динамической маршрутизации и принципы их работы. Часть 2](https://habr.com/ru/companies/timeweb/articles/851946/)
          - [и принципы их работы. HTTP, HTTPS, SSL и TLS. Часть 3](https://habr.com/ru/companies/timeweb/articles/857298/)
+      - Как работает интернет
+         - [Часть 1. Что такое коммутатор, маршрутизатор и примеры работы простых сетей](https://habr.com/ru/companies/timeweb/articles/871308/)
+         - [Часть 2. Что такое сеть, маска подсети, сегментация сети с помощью VLAN и маски](https://habr.com/ru/companies/timeweb/articles/874768/)
 
 # Overview, birdseye view
 
