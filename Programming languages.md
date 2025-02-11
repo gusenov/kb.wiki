@@ -71,6 +71,8 @@
    - InfoQ / [Study: Clojure, CoffeeScript and Haskell Are the Most Expressive General-purpose Languages](https://www.infoq.com/news/2013/03/Language-Expressiveness/)
 - YouTube / PapersWeLove / [On the Expressive Power of Programming Languages](https://www.youtube.com/watch?v=43XaZEn2aLc) by Shriram Krishnamurthi
 - The GitHub Blog / [How to use AI coding tools to learn a new programming language](https://github.blog/developer-skills/programming-languages-and-frameworks/how-to-use-ai-coding-tools-to-learn-a-new-programming-language/)
+- [Programming Languages That Blew My Mind](https://yoric.github.io/post/programming-languages-that-blew-my-mind/)
+   - Хабр / [Языки программирования, взорвавшие мой мозг](https://habr.com/ru/companies/ruvds/articles/856496/)
 
 # Wikipedia
 
