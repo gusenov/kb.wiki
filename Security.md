@@ -19,6 +19,10 @@
 - Открытое образование
    - [Меры и средства защиты информации от несанкционированного доступа](https://openedu.ru/course/mipt/ISMMAUA/)
 
+# Magazines
+
+- [Phrack.org](https://phrack.org/)
+
 # Google
 
 - [Google Online Security Blog](https://security.googleblog.com/)
