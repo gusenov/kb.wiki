@@ -10,6 +10,10 @@
 - [Спасет ли квантовый компьютер цивилизацию от самой себя](https://kz.kursiv.media/2024-09-15/mksm-book-quantum-computer/)
 - iXBT / [Как работает квантовый компьютер: от кубитов до алгоритма Шора](https://www.ixbt.com/live/platform/kak-rabotaet-kvantovyy-kompyuter-ot-kubitov-do-algoritma-shora.html)
 
+# What's next
+
+- MIT Technology Review / [What's next for quantum computing](https://www.technologyreview.com/2023/01/06/1066317/whats-next-for-quantum-computing/)
+
 # Wikipedia
 
 - [Энергетический уровень](https://ru.wikipedia.org/wiki/%D0%AD%D0%BD%D0%B5%D1%80%D0%B3%D0%B5%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%83%D1%80%D0%BE%D0%B2%D0%B5%D0%BD%D1%8C)
