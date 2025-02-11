@@ -79,3 +79,7 @@
 # Consulting
 
 - [Trey Hunner](https://treyhunner.com/) help Python developers level-up their skills through [Python Morsels](https://www.pythonmorsels.com/), weekly Python exercise service.
+
+# Object-oriented (OO)
+
+- freeCodeCamp.org / [What is Polymorphism in Python? Explained with an Example](https://www.freecodecamp.org/news/what-is-polymorphism-in-python-example/)  *The word Polymorphism comes from the Greek and means "having many forms".*

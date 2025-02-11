@@ -8,6 +8,8 @@
 
 # Object-oriented (OO)
 
+- Polymorphism
+
 # ORM
 
 # Design Patterns
