@@ -114,3 +114,7 @@
 # VPN
 
 - TechCrunch / [How to make your own encrypted VPN server in 15 minutes](https://techcrunch.com/2024/09/30/how-to-make-your-own-encrypted-vpn-server-in-15-minutes/)
+
+# Interview
+
+- Хабр / [Как подготовиться к собеседованию начинающему сетевому инженеру? Базовые знания](https://habr.com/ru/companies/timeweb/articles/824036/)
