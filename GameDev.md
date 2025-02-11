@@ -790,6 +790,7 @@
 - [Hengo](https://hengoscript.com/)  *Godot Visual Script*
    - [Henrique-Henrique/Hengo](https://github.com/Henrique-Henrique/Hengo)
    - App2top.ru / [Инструмент по визуальному скриптингу для Godot появился в открытом доступе на GitHub](https://app2top.ru/news/instrument-po-vizual-nomu-skriptingu-dlya-godot-poyavilsya-v-otkry-tom-dostupe-na-github-223575.html)
+- Хабр / [Сделать 10 игр на Godot. От Pong до Portal. И вот итог](https://habr.com/ru/articles/880904/)
 
 ## [The Mirror](https://www.themirror.space/)
 
@@ -1311,6 +1312,7 @@
       - [GitHub Game Off II Winners](https://github.blog/2014-01-06-github-game-off-ii-winners/)
       - [GitHub Game Off Winners](https://github.blog/2012-12-18-github-game-off-winners/)
    - [Top five Godot games and source code from Game Off 2022](https://dev.to/github/top-five-godot-games-and-source-code-from-game-off-2022-3690)
+- [The 20 Games Challenge](https://20_games_challenge.gitlab.io/)
 
 # News
 
