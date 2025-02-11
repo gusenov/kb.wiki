@@ -207,6 +207,8 @@
 - Naked-Science.ru / [Технологическая сингулярность отменяется? Закончились данные для обучения ИИ](https://naked-science.ru/community/1023089)  *12 января 2025*
 - SecurityLab.ru / [$500 млрд на ветер: почему ИИ никогда не сможет чувствовать как человек](https://www.securitylab.ru/news/555840.php)  *27 января, 2025*
 - ProFinance.Ru / [Рэй Далио предупреждает, что «пузырь» ИИ на Уолл-стрит напоминает эксцессы доткомов](https://www.profinance.ru/news2/2025/01/28/cev0-rej-dalio-preduprezhdaet-chto-puzyr-ii-na-uoll-strit-napominaet-ekstsessy-dotkom.html)  *28.01.2025*
+- [Нейросети не заменят людей, потому что искусственного интеллекта не существует, - глава Take-Two](https://www.unian.net/games/vladelec-rockstar-utverzhdaet-chto-neyroseti-ne-zamenyat-lyudey-v-razrabotke-igr-12909294.html)  *07.02.25*
+   - *"Машины не учатся. Это просто убедительный способ объяснить людям то, что похоже на магию", - Штраус Зельник.*
 
 # Energy
 
