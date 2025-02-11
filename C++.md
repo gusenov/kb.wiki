@@ -55,6 +55,9 @@
 # History
 
 - [The Evolution of C++: From the 1980s to Modern-Day Powerhouses.](https://www.linkedin.com/posts/aymanalheraki_the-evolution-of-c-from-the-1980s-to-modern-day-activity-7262914173628514304-SLCS/)
+- Хабр
+   - История C и C++
+      - [Часть первая: появление и стандартизация C, C with Classes становится C++](https://habr.com/ru/companies/pvs-studio/articles/860206/)
 
 # Standards
 
