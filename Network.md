@@ -28,6 +28,10 @@
          - Самые популярные заголовки уровня
             - [L2 модели OSI в Ethernet](https://habr.com/ru/companies/timeweb/articles/836038/)
             - [L3 и L4 модели OSI](https://habr.com/ru/companies/timeweb/articles/846878/)
+      - Самые популярные протоколы
+         - [и принципы их работы. ARP, ICMP, IGMP, TCP, UDP, SCTP, DNS и DHCP. Часть 1](https://habr.com/ru/companies/timeweb/articles/848604/)
+         - [туннелирования, динамической маршрутизации и принципы их работы. Часть 2](https://habr.com/ru/companies/timeweb/articles/851946/)
+         - [и принципы их работы. HTTP, HTTPS, SSL и TLS. Часть 3](https://habr.com/ru/companies/timeweb/articles/857298/)
 
 # Overview, birdseye view
 
