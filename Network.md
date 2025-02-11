@@ -9,6 +9,10 @@
 - [United States Frequency Allocation Chart](https://www.ntia.doc.gov/page/2011/united-states-frequency-allocation-chart)
    - [PDF](https://www.ntia.doc.gov/files/ntia/publications/january_2016_spectrum_wall_chart.pdf)
 - [zoidbergwill/awesome-ebpf: A curated list of awesome projects related to eBPF.](https://github.com/zoidbergwill/awesome-ebpf)
+- [Сети для самых маленьких](https://linkmeup.ru/sdsm/page/5/)
+   - [YouTube](https://www.youtube.com/playlist?list=PLHN9m7XN8U8HQ4KdjaLlWtSHQ3PYgQzmV)
+   - Хабр
+      - [Сети для самых маленьких. Часть нулевая. Планирование](https://habr.com/ru/articles/134892/)
 - Хабр
    - Как настраивать сети
       - [определения, типовые схемы, особенности](https://habr.com/ru/companies/selectel/articles/856280/)
