@@ -16,6 +16,10 @@
 - QuantaMagazine.org / [Echoes of Electromagnetism Found in Number Theory](https://www.quantamagazine.org/echoes-of-electromagnetism-found-in-number-theory-20231012/)
 - New-Science.ru / [Физические уравнения, похоже, следуют загадочной математической модели, основанной на лингвистике](https://new-science.ru/fizicheskie-uravneniya-pohozhe-sledujut-zagadochnoj-matematicheskoj-modeli-osnovannoj-na-lingvistike/)
 
+# Roadmap
+
+- [HOW to BECOME a GOOD THEORETICAL PHYSICIST](https://webspace.science.uu.nl/~hooft101/theorist.html)
+
 # Books
 
 - **[LEARN PHYSICS WITH FUNCTIONAL PROGRAMMING. A Hands-on Guide to Exploring Physics with Haskell](https://lpfp.io/)** by *Scott N. Walck* - 648 pages
