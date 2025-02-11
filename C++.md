@@ -50,6 +50,7 @@
    - [C/C++ Programming](https://www3.ntu.edu.sg/home/ehchua/programming/index.html#Cpp)
 - [C++ notes](https://www.dcs.bbk.ac.uk/~roger/cpp/) by *Roger Mitton*
 - Red Hat Developer / [Compare tools for C and C++ error checking](https://developers.redhat.com/blog/2021/05/05/memory-error-checking-in-c-and-c-comparing-sanitizers-and-valgrind)
+- timur.audio / [Contracts for C++ explained in 5 minutes](https://timur.audio/contracts_explained_in_5_mins)
 
 # Standards
 
