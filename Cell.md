@@ -14,3 +14,7 @@
 # History
 
 - SecurityLab.ru / [От хаоса к порядку: как древний союз двух клеток породил жизнь на Земле](https://www.securitylab.ru/news/553412.php)
+
+# Games
+
+- [Нанотехнологии встречают пиксели: учёные переносят клетки в мир Minecraft](https://www.securitylab.ru/news/556254.php)
