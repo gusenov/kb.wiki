@@ -160,6 +160,10 @@
 - **[C++20 STL Cookbook](https://www.packtpub.com/product/c20-stl-cookbook/9781803248714)** by *Bill Weinman* - 450 pages
 - **[C++20 Quick Syntax Reference: A Pocket Guide to the Language, APIs, and Library](https://www.oreilly.com/library/view/c20-quick-syntax/9781484259955/)** by *Mikael Olsson* - 205 pages
 
+# C++26
+
+- MC++ BLOG / [C++26: The Next C++ Standard](https://www.modernescpp.com/index.php/c26-the-next-c-standard/)
+
 # Idioms
 
 - [More C++ Idioms](https://en.wikibooks.org/wiki/More_C%2B%2B_Idioms)
