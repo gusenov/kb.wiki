@@ -350,6 +350,10 @@
    - [GitHub](https://github.com/distcc/distcc)
 - [yrnkrn/zapcc](https://github.com/yrnkrn/zapcc)  *is a caching C++ compiler based on clang, designed to perform faster compilations*
 - Figma Blog / [Speeding Up C++ Build Times](https://www.figma.com/blog/speeding-up-build-times/)
+- Хабр
+   - Сборка проектов Си и Си++: от простого к сложному
+      - [Часть I. Библиотеки](https://habr.com/ru/companies/ruvds/articles/871940/)
+      - [Часть II. Сборщики](https://habr.com/ru/companies/ruvds/articles/875620/)
 
 ## IWYU
 
