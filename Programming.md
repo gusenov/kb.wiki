@@ -1,3 +1,8 @@
+- [[Парадигмы программирования|Programming paradigms]]
+- [[Языки программирования|Programming languages]]
+
+# misc.
+
 - Programming as Theory Building (1985)
    - [HackerNoon / Programming as Theory Building](https://hackernoon.com/programming-as-theory-building-lts3eqr)
    - [Programming as Theory Building](https://software-carpentry.org/blog/2016/10/programming-as-theory-building.html)

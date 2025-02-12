@@ -1,3 +1,10 @@
+- [[English|English]]
+- [[Deutsch|Deutsche]]
+- [[Japanese|Japanese]]
+- [[Русский|Russian]]
+
+# misc.
+
 - [Constructed Languages Stack Exchange](https://conlang.stackexchange.com/)
    - [syntax - What tools exist for creating syntactically correct generated text in new languages?](https://conlang.stackexchange.com/questions/437/what-tools-exist-for-creating-syntactically-correct-generated-text-in-new-langua)
 - [Хабр / Изучение языков — Говорим не только на родном](https://habr.com/ru/hub/learning_languages/)

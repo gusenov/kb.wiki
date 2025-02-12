@@ -1,3 +1,19 @@
+- [[Storage|Storage]]
+- [[Database|Database]]
+- [[OLAP|OLAP]]
+- [[NoSQL|NoSQL]]
+- [[Big Data|Big Data]]
+- [[Data compression|Data compression]]
+- [[Data engineering|Data engineering]]
+- [[Data integration|Data integration]]
+- [[Data processing|Data processing]]
+- [[Наука о данных|Data Science]]
+- [[Визуализация данных|Data visualization]]
+- [[Data structures|Data structures]]
+- [[Data synchronization|Data synchronization]]
+
+# misc.
+
 - [VentureBeat / What is data orchestration? Definition, key stages, automation and best practices](https://venturebeat.com/data-infrastructure/data-orchestration-and-best-practices-everything-you-need-to-know/)
 
 # Wikipedia

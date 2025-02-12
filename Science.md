@@ -1,3 +1,47 @@
+- [[Formal|Formal]] Sciences
+   - [[Logic|Logic]] ⬤
+      - [[Philosophical|Philosophy]]
+      - Informal
+      - [[Symbolic|Symbol]]
+   - [[Mathematics|Math]]
+      - Algebra
+      - Statistics
+      - [[Computer science|CompSci]]
+- Physical Sciences
+   - [[Physics|Physics]] ⬤
+      - [[Quantum|Quantum]]
+      - Classical
+      - Relativistic
+   - [[Chemistry|Chemistry]]
+      - [[Materials|Material]]
+      - Chemical reactions
+- Life Sciences
+   - [[Biology|Biology]]
+      - [[Cellular|Cell]] ⬤
+         - Biochemistry
+         - [[Evolutionary biology|Evolution]]
+      - Functional
+         - Physiology
+         - [[Medicine|Medicine]]
+         - [[Ecology|Ecology]]
+- [[Social|Social]] Sciences
+   - [[Psychology|Psych]] ⬤
+      - Developmental
+      - [[Cognitive|Cognition]]
+   - Sociology
+      - [[Law|Law]]
+      - [[Ethics|Ethics]]
+      - [[Economics|Economics]]
+- Earth & Space
+   - [[Geoscience|Geoscience]] ⬤
+      - Meteorology
+      - Geology
+   - [[Astronomy|Astronomy]]
+      - Planetary science
+      - Cosmology
+
+# misc.
+
 - [ПостНаука](https://postnauka.ru/)
    - [YouTube](https://www.youtube.com/user/postnauka)
 - [New Scientist](https://www.newscientist.com/)
@@ -31,6 +75,8 @@
    
 # Wikipedia
 
+- [Hierarchy of the sciences](https://en.wikipedia.org/wiki/Hierarchy_of_the_sciences)
+   - [Лестница наук](https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D1%81%D1%82%D0%BD%D0%B8%D1%86%D0%B0_%D0%BD%D0%B0%D1%83%D0%BA)
 - [Style guide](https://en.wikipedia.org/wiki/Style_guide)
 - [Template:Academic publishing](https://en.wikipedia.org/wiki/Template:Academic_publishing)
 - [Category:Academic publishing](https://en.wikipedia.org/wiki/Category:Academic_publishing)

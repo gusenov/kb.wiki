@@ -35,10 +35,19 @@
    - How can robots work together?
       - **Inter-robot communication** and **multi-robot coordination** algorithms allow robots to collaborate
          - Communication primitives; multi-robot planners
+- [Robot Operating System (ROS)](https://ros.org/)
+   - [Documentation](https://docs.ros.org/)
 
 # Courses
 
 - [Cognitive Robotics](https://www.cs.cmu.edu/afs/cs/academic/class/15494-s18/index.html)
+
+# Wiki
+
+- [Robot Operating System](https://en.wikipedia.org/wiki/Robot_Operating_System)
+- [List of fictional robots and androids](https://en.wikipedia.org/wiki/List_of_fictional_robots_and_androids)
+- [List of fictional cyborgs](https://en.wikipedia.org/wiki/List_of_fictional_cyborgs)
+- [List of fictional gynoids](https://en.wikipedia.org/wiki/List_of_fictional_gynoids)
 
 # See also
 

@@ -1,3 +1,8 @@
+- [[Bioinformatics|Bioinformatics]]
+- [[BioTech|BioTech]]
+
+# misc.
+
 - Фокcфорд.Учебник / [Биология](https://foxford.ru/wiki/biologiya)
 - YouTube / Cold Spring Harbor Laboratory / [Frogs: A biologist’s best friend](https://www.youtube.com/watch?v=T6wu7XYOP3E)   
 - Overclockers.ru / [Фрактальная геометрия в биологии: новое направление исследований на стыке математики, физики и химии](https://overclockers.ru/blog/Vincent_Van_Punchman/show/152005/Fraktal-naya-geometriya-v-biologii-novoe-napravlenie-issledovanij-na-styke-matematiki-fiziki-i-himii)

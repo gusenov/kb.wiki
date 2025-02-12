@@ -1,3 +1,7 @@
+- [[MedTech|MedTech]]
+
+# misc.
+
 - [Nature Medicine](https://www.nature.com/nm/)
 - [Медач](https://medach.pro/)
 - [anatomystandard.com](https://www.anatomystandard.com/)

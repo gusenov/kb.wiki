@@ -1,3 +1,10 @@
+- [[Linux|Linux]]
+- [[Android|Android]]
+- [[iOS|iOS]]
+- [[Windows|Windows]]
+
+# misc.
+
 - **Hands-on Booting. Learn the Boot Process of Linux, Windows, and Unix** by *Yogesh Babar*
 - **OPERATING SYSTEMS. INTERNALS AND DESIGN PRINCIPLES** by *William Stallings*
 - [3ДНьюс / 20 старых ОС, которые можно запустить в браузере](https://3dnews.ru/1067826/20-starih-os-online)

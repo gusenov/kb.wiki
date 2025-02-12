@@ -27,7 +27,7 @@
    - [[Clojure|Clojure]]
    - [[Racket|Racket]]
 - [[OCaml|OCaml]]
-   - F#
+   - [[F#|F Sharp]]
 - [[Erlang|Erlang]]
 - [[Prolog|Prolog]]
 - D
@@ -45,6 +45,8 @@
 - [[Gleam|Gleam]]
 - [[Smalltalk|Smalltalk]]
 - [[Scheme|Scheme]]
+- [[Dart|Dart]]
+- [[Julia|Julia]]
 
 # misc.
 
