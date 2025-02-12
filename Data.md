@@ -1,4 +1,5 @@
 - [[Storage|Storage]]
+- [[File|File]]
 - [[Database|Database]]
 - [[OLAP|OLAP]]
 - [[NoSQL|NoSQL]]

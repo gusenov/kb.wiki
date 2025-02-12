@@ -1,7 +1,9 @@
 - [[Linux|Linux]]
-- [[Android|Android]]
-- [[iOS|iOS]]
+- [[BSD|BSD]]
 - [[Windows|Windows]]
+- [[Mobile|Mobile]]
+   - [[Android|Android]]
+   - [[iOS|iOS]]
 
 # misc.
 
