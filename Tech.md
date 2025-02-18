@@ -360,6 +360,8 @@
 - Udacity
    - [Quora / What is Udacity's technology stack?](https://www.quora.com/What-is-Udacitys-technology-stack)
 - Uber
+   - Uber Blog / [MySQL At Uber](https://www.uber.com/blog/mysql-at-uber/)
+      - [How does Uber achieve 99.99% availability across 2,000+ MySQL® clusters? Learn how we manage our MySQL fleet at scale, from architecture to control plane optimizations.](https://www.linkedin.com/posts/uberengineering_mysql-at-uber-activity-7290775848993837058-iPnW/)
    - [Quora / What technology does Uber use? What do their engineers work with?](https://www.quora.com/What-technology-does-Uber-use-What-do-their-engineers-work-with)
    - [ro31337/libretaxi](https://github.com/ro31337/libretaxi)  *is open-source Uber proof-of-concept that works through Telegram.*
 - Etsy
