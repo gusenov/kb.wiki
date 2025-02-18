@@ -21,3 +21,8 @@
 - Хабр / [Агенты — это «третья волна» революции искусственного интеллекта](https://habr.com/ru/companies/bothub/news/869320/)  *24 дек 2024*
 - Наша Ніва / [ИИ-агенты заменят программы: генеральный директор Microsoft предсказывает революцию в пользовании компьютерами](https://nashaniva.com/ru/358218)  *26.12.2024*
 - ITC.ua / [ИИ-агенты — работают, думают, играют и любят вместо вас](https://itc.ua/articles/yy-agenty-rabotayut-dumayut-ygrayut-y-lyubyat-vmesto-vas-detalno-razbyraem-glavnyj-trend-2025-goda/)  *29.01.2025*
+
+# Games
+
+- YouTube / [1000 AI NPCs simulate a CIVILIZATION in Minecraft](https://www.youtube.com/watch?v=2tbaCn0Kl90)
+   - [Researchers placed 1,000 AI agents in Minecraft, and they built their own world with government, politics, and economy. The experiment shows AI agents forming roles, voting on laws, and shaping their society—one agent even abandoned her dream for her village.](https://www.linkedin.com/posts/eric-vyacheslav-156273169_this-is-incredible-researchers-placed-1000-activity-7296861097137946624-1Z3r/)
