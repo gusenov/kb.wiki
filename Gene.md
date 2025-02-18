@@ -35,6 +35,9 @@
 
 # CRISPR
 
+- [CRISPR ( Clustered Regularly Interspaced Short Palindromic Repeats) is a type of adaptive immune system found in bacteria that enables them to detect and destroy viral DNA.](https://www.linkedin.com/posts/zhina-bagherzadeh-a545312a1_crispr-cas9-dna-activity-7295157617436319744-Q1q6/)
+   - *A key component of the CRISPR system is a protein called Cas9, which has the ability to search for, cut, and ultimately degrade viral DNA in a specific manner.*
+   - *This technology is inspired by the immune systems of bacteria that defend against viruses. Using guide RNA, this system can specifically bind to the target area in DNA and cut it. After the DNA is cut, cells can begin natural repair processes, which can lead to the deletion, addition, or alteration of genetic sequences.*
 - Stanford Report / [What is CRISPR? A bioengineer explains](https://news.stanford.edu/stories/2024/06/stanford-explainer-crispr-gene-editing-and-beyond)
 - Пикабу / [Важнейшее открытие биологии XX века. Генетические ножницы](https://pikabu.ru/story/vazhneyshee_otkryitie_biologii_xx_veka_geneticheskie_nozhnitsyi_12152036)
 
