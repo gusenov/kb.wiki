@@ -214,6 +214,7 @@
 - ProFinance.Ru / [Рэй Далио предупреждает, что «пузырь» ИИ на Уолл-стрит напоминает эксцессы доткомов](https://www.profinance.ru/news2/2025/01/28/cev0-rej-dalio-preduprezhdaet-chto-puzyr-ii-na-uoll-strit-napominaet-ekstsessy-dotkom.html)  *28.01.2025*
 - [Нейросети не заменят людей, потому что искусственного интеллекта не существует, - глава Take-Two](https://www.unian.net/games/vladelec-rockstar-utverzhdaet-chto-neyroseti-ne-zamenyat-lyudey-v-razrabotke-igr-12909294.html)  *07.02.25*
    - *"Машины не учатся. Это просто убедительный способ объяснить людям то, что похоже на магию", - Штраус Зельник.*
+- [«Человечество может исчезнуть за 10 лет»: лауреат премии Тьюринга бьёт тревогу о рисках ИИ](https://www.ixbt.com/news/2025/02/10/chelovechestvo-mozhet-ischeznut-za-10-let-laureat-premii-tjuringa-bjot-trevogu-o-riskah-ii.html)  *10 февраля 2025*
 
 # Energy
 
