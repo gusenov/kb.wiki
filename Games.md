@@ -97,6 +97,7 @@
    - [Best Video Games of 2024](https://www.nytimes.com/2024/12/05/arts/best-video-games-of-2024.html)
    - [Best Video Games 2023: Baldur’s Gate 3, Resident Evil 4 and More](https://www.nytimes.com/2023/12/02/arts/best-video-games-2023.html)
    - [The Video Games That Got Us Through 2020](https://www.nytimes.com/2020/12/17/arts/video-games-pandemic.html)
+- VGTimes.ru / [Лучшие старые игры с красивой графикой, которые до сих пор впечатляют](https://vgtimes.ru/articles/120282-nestareyuschaya-klassika-igry-proshlyh-let-s-po-prezhnemu-krasivoy-grafikoy.html)
 
 # Blacklist
 
