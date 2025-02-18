@@ -155,6 +155,15 @@
 - [herbal-organic.com](https://www.herbal-organic.com/) 
    - [Herbal Map](https://www.herbal-organic.com/en/identify)
 - welleum.com / [HERB GUIDE](https://www.welleum.com/herbs/)
+- DW.com
+   - [Мята – ромашке не соседка](https://www.dw.com/ru/%D0%BC%D1%8F%D1%82%D0%B0-%D1%80%D0%BE%D0%BC%D0%B0%D1%88%D0%BA%D0%B5-%D0%BD%D0%B5-%D1%81%D0%BE%D1%81%D0%B5%D0%B4%D0%BA%D0%B0/a-368953)
+   - [Лекарственные травы на пути к потребителю](https://www.dw.com/ru/23122001-%D0%BB%D0%B5%D0%BA%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D1%82%D1%80%D0%B0%D0%B2%D1%8B-%D0%BD%D0%B0-%D0%BF%D1%83%D1%82%D0%B8-%D0%BA-%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%B8%D1%82%D0%B5%D0%BB%D1%8E/a-447630)
+   - Лекарственное растение года
+      - 2021
+         - [Кровохлёбка лекарственная](https://www.dw.com/ru/krovohlebka-lekarstvennaa-cvetok-goda-v-germanii/a-55357419)
+         - [Мирра](https://www.dw.com/ru/nemeckie-uchenye-vybrali-lekarstvennoe-rastenie-2021-goda-foto/a-56076442)
+      - 2025
+         - [Тысячелистник](https://www.dw.com/ru/tysacelistnik-lekarstvennoe-rastenie-2025-goda/a-71606385)
 
 # Drugs
 
@@ -171,6 +180,7 @@
 - [PubChem](https://pubchem.ncbi.nlm.nih.gov/)  *Quickly find chemical information from authoritative sources* 
 - [Drugs.com](https://www.drugs.com/)  *Prescription Drug Information*
    - [Drug Interaction Checker](https://www.drugs.com/drug_interactions.html)
+- DW.com / [Таблетки, изменившие мир](https://www.dw.com/ru/tabletki-izmenivsie-mir/g-43132376)
 
 ## KZ
 
