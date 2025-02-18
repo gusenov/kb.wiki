@@ -30,6 +30,7 @@
    - [YouTube](https://www.youtube.com/playlist?list=PL8GhfcywW9YM3OsfxnaxAci6dJgkuOQWn)
 - Хабр
    - [Kubernetes и моделирование на minizinc](https://habr.com/ru/post/578666/)
+   - [Топ вопросов и ответов на собеседовании по Kubernetes](https://habr.com/ru/companies/timeweb/articles/883286/)
 - GitHub
    - [techiescamp/kubernetes-learning-path](https://github.com/techiescamp/kubernetes-learning-path)  *A roadmap to learn Kubernetes from scratch (Beginner to Advanced level)*
       - [Changelog.com](https://changelog.com/news/a-roadmap-to-learn-kubernetes-from-scratch-qMnN)
