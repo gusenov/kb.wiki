@@ -229,6 +229,7 @@
 - [[LCDP|LCDP]]
 - [[Light|Light]]
 - [[Literature|Literature]]
+- [[Mappings|Mappings]]
 - [[Messaging|Messaging]]
 - [[Military|Military]]
 - [[Mini|Mini]]

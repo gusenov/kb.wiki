@@ -1,0 +1,4 @@
+- [**Foundations of geometry for university students and high-school students**](https://web.archive.org/web/20081118035344/http://uk.arxiv.org/abs/math/0702029/) by *Ruslan Sharipov*
+   - [View PDF](https://arxiv.org/pdf/math/0702029) - 221 pages
+      - Sets and mappings
+      - Restriction and extension of mappings
