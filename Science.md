@@ -19,7 +19,7 @@
    - [[Biology|Biology]]
       - [[Cellular|Cell]] ⬤
          - Biochemistry
-         - [[Evolutionary biology|Evolution]]
+         - [[Evolutionary|Evolution]] biology
       - Functional
          - Physiology
          - [[Medicine|Medicine]]
