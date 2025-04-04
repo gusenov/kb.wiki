@@ -27,3 +27,7 @@
 # Games
 
 # Monetization
+
+# Quotes
+
+# Versus
