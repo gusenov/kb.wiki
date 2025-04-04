@@ -74,3 +74,7 @@
 # Open source
 
 - ZDNET / [Switzerland federal government requires releasing its software as open source](https://www.zdnet.com/article/switzerland-now-requires-all-government-software-to-be-open-source/)
+
+# Problems, open problems
+
+- SecurityLab.ru /[Принятие сложности: основное испытание современного программного обеспечения](https://www.securitylab.ru/news/542285.php)
