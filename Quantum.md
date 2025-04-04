@@ -56,3 +56,7 @@
 # Quotes
 
 - instituteofartandideas / ["Quantum mechanics; the basic insight is that it moves in the same direction. Reality itself is not fully constituted, there are gaps in it. Reality is an unfinished project in itself."](https://www.instagram.com/p/DHWc6pvzqvz/?img_index=1) by *Slavoj Zizek*
+
+# What's next
+
+- SecurityLab.ru / [5 лет до точки невозврата: как квантовые компьютеры обрушат мировые банки](https://www.securitylab.ru/news/556951.php)  *3 марта, 2025*
