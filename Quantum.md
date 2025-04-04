@@ -52,3 +52,7 @@
    - [list of Open Quantum Problems](https://oqp.iqoqi.oeaw.ac.at/open-quantum-problems)
       - [Maximally entangled mixed states](https://oqp.iqoqi.oeaw.ac.at/maximally-entangled-mixed-states)
          - PhysicsWorld.com / [Open problem in quantum entanglement theory solved after nearly 25 years](https://physicsworld.com/a/open-problem-in-quantum-entanglement-theory-solved-after-nearly-25-years/)
+
+# Quotes
+
+- instituteofartandideas / ["Quantum mechanics; the basic insight is that it moves in the same direction. Reality itself is not fully constituted, there are gaps in it. Reality is an unfinished project in itself."](https://www.instagram.com/p/DHWc6pvzqvz/?img_index=1) by *Slavoj Zizek*
