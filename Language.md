@@ -111,3 +111,7 @@
 # AI
 
 - SecurityLab.ru / [Вавилонская башня наоборот: ИИ объединил все языки мира с помощью чисел](https://www.securitylab.ru/news/555507.php)
+
+# Extremums
+
+- БЕЛНОВОСТИ / [Какие языки являются самыми сложными в мире: топ-5 - все упоминаются в Книге рекордов Гиннесса](https://www.belnovosti.by/rekordy-i-antirekordy/kakie-yazyki-yavlyayutsya-samymi-slozhnymi-v-mire-top-5-vse-upominayutsya-v)
