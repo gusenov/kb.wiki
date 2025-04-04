@@ -3,6 +3,7 @@
 - PROBUSINESS.IO / [Как стоицизм делает жизнь предпринимателя лучше](https://probusiness.io/business_philosophy/12610-masshtab-rozhdaetsya-izvnutrenney-sobrannosti-kak-filosofiya-stoicizma-pomogaet-predprinimatelyu-stat-vliyatelnym-i-ustoychivym.html)
 - Arzamas / [Настоящее значение философских афоризмов](https://arzamas.academy/materials/1640)
 - BURO. / [Как родной и иностранный языки влияют на восприятие реальности? Отвечает философ](https://www.buro247.ru/community/society/17-nov-2020-language-and-mind.html)
+- Skillbox Media / [Что происходит с мышлением при чтении сложных философских текстов](https://skillbox.ru/media/education/chto-proiskhodit-s-myshleniem-pri-chtenii-slozhnykh-filosofskikh-tekstov/)
 
 # Courses
 
