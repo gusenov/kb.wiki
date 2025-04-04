@@ -35,3 +35,7 @@
 # What's next
 
 - Хабр / [What's Next in JS? От Nuxt до Web3: всё, о чём расскажут на HolyJS 2024 Autumn](https://habr.com/ru/companies/jugru/articles/852448/)
+
+# Versus
+
+- TowardsDataScience.com / [PyScript vs. JavaScript: A Battle of Web Titans](https://towardsdatascience.com/pyscript-vs-javascript-a-battle-of-web-titans/)  *Can Python really replace JavaScript for web development?*
