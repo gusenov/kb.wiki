@@ -1,6 +1,6 @@
 - Императивная
    - [[Объектно-ориентированная парадигма|OO]]
-      - [[Агентно-ориентированная|Agent]]
+      - [[Агентно|Agent]]-ориентированная
    - [[Аспектно-ориентированная|AOP]]
 - [[Декларативная|Declarative]]
    - [[Функциональная|Functional]]
@@ -10,18 +10,18 @@
 - [[Метапрограммирование|Metaprogramming]]
    - Языково-ориентированная
       - [[Предметно-ориентированная|DSL]]
-   - [[Template metaprogramming|Templates]]
+   - [[Template|Templates]] metaprogramming
 - Связанные темы
    - [[Модульность|Modular]]
 - Методы и алгоритмы
-   - [[Автоматное|State Machines]]
-   - [[Потоков данных|Flow]]
-   - [[Событийно-ориентированное|Event]]
-   - [[Сервис-ориентированное|Service]]
-- [[Distributed programming|Distributed]]
-- [[Pipeline programming|Pipeline]]
-- [[Rule-based programming|Rule]]
-- [[Visual programming|Visual]]
+   - [[Автоматное|Automation]]
+   - [[Потоков|Flow]] данных
+   - [[Событийно|Event]]-ориентированное
+   - [[Сервис|Service]]-ориентированное
+- [[Distributed|Distributed]] programming
+- [[Pipeline|Pipeline]] programming
+- [[Rule|Rule]]-based programming
+- [[Visual|Visual]] programming
 
 # Wiki
 
