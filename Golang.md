@@ -88,3 +88,10 @@
 # Profiling
 
 - Хабр / [Как ускорить программу, не переписав ни строчки кода: PGO для Go-разработчиков](https://habr.com/ru/articles/846818/)
+
+# Use cases, case studies
+
+- [go.dev](https://go.dev/)
+   - [Why Go](https://go.dev/solutions/)
+      - [Case Studies](https://go.dev/solutions/case-studies)
+- r/golang / [How Golang is used inside Google?](https://www.reddit.com/r/golang/comments/1068zox/how_golang_is_used_inside_google/)

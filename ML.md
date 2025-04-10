@@ -135,3 +135,7 @@
 
 - [implement Neural Networks entirely from scratch](https://www.linkedin.com/posts/raj-abhijit-dandekar-67a33118a_if-you-want-to-master-neural-networks-don-activity-7213497662262714368-imLv/)
 - Пикабу / [Лучшие курсы по работе с нейросетями](https://pikabu.ru/story/luchshie_kursyi_po_rabote_s_neyrosetyami_11771890)
+
+# Use cases, case studies
+
+- N+1 / [Машинное обучение снизило смертность в канадской больнице. Почти на 30 процентов](https://nplus1.ru/news/2024/09/16/machine-learning-patient-deterioration)  *16.09.24*

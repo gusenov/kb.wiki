@@ -12,7 +12,9 @@
 
 # What's next
 
-- MIT Technology Review / [What's next for quantum computing](https://www.technologyreview.com/2023/01/06/1066317/whats-next-for-quantum-computing/)
+- MIT Technology Review / [What's next for quantum computing](https://www.technologyreview.com/2023/01/06/1066317/whats-next-for-quantum-computing/)  *2023/01/06*
+- SecurityLab.ru / [5 лет до точки невозврата: как квантовые компьютеры обрушат мировые банки](https://www.securitylab.ru/news/556951.php)  *3 марта, 2025*
+- Финам.Ру / [Как квантовые вычисления могут изменить мир технологий?](https://www.finam.ru/publications/item/kak-kvantovye-vychisleniya-mogut-izmenit-mir-tekhnologiy-20250315-1830/)  *15.03.2025*
 
 # Wikipedia
 
@@ -57,7 +59,6 @@
 
 - instituteofartandideas / ["Quantum mechanics; the basic insight is that it moves in the same direction. Reality itself is not fully constituted, there are gaps in it. Reality is an unfinished project in itself."](https://www.instagram.com/p/DHWc6pvzqvz/?img_index=1) by *Slavoj Zizek*
 
-# What's next
+# Use cases, case studies
 
-- SecurityLab.ru / [5 лет до точки невозврата: как квантовые компьютеры обрушат мировые банки](https://www.securitylab.ru/news/556951.php)  *3 марта, 2025*
-- Финам.Ру / [Как квантовые вычисления могут изменить мир технологий?](https://www.finam.ru/publications/item/kak-kvantovye-vychisleniya-mogut-izmenit-mir-tekhnologiy-20250315-1830/)  *15.03.2025*
+- SecurityLab.ru / [5 минут на 1000 авто: квантовый компьютер прошел боевое крещение на заводе Ford](https://www.securitylab.ru/news/557949.php)  *2 апреля, 2025*

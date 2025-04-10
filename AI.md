@@ -228,3 +228,44 @@
 # Monetization
 
 - Курсив / [Как инвестировать в акции компаний искусственного интеллекта](https://kz.kursiv.media/2024-03-01/print1025-lbrv-ai/)  *1 марта 2024*
+
+# Use cases, case studies
+
+- Red Hat / [Understanding AI/ML use cases](https://www.redhat.com/en/topics/ai/ai-ml-use-cases)  *October 23, 2023*
+   - healthcare
+      - Faster diagnosis
+      - Expanded access to healthcare offerings
+      - Drug discovery and clinical research
+   - telecommunications
+      - Quality of service
+      - Audio/visual enhancements
+      - Churn prevention
+   - manufacturing
+      - Robots
+      - Supply chain management
+      - Industrial analytics
+   - government
+      - Improved public services
+      - Data management
+      - Data-driven policymaking
+   - retail and e-commerce
+      - Personalized recommendations
+      - Chatbots
+      - Automated checkout
+   - autonomous vehicles
+      - Vehicle perception and driving assistants
+      - Self-driving cars
+      - Predictive maintenance
+   - education
+      - Intelligent course design
+      - Research assistants
+      - Tutoring
+   - finance
+      - Fraud detection
+      - Invoicing
+      - Investments
+- Coursera / [7 Generative AI Use Cases](https://www.coursera.org/articles/generative-ai-use-cases)  *Jul 25, 2024*
+- Google Cloud Blog / [Real-world gen AI use cases from the world's leading organizations](https://cloud.google.com/transform/101-real-world-generative-ai-use-cases-from-industry-leaders)  *April 10, 2025*
+- AWS / [AI Use Cases and Resources](https://aws.amazon.com/ai/use-cases/)  *AI Use Case Explorer*
+- Microsoft AI / [AI Use Cases for Business Leaders](https://info.microsoft.com/ww-landing-ai-use-cases-for-business-leaders.html)
+- Oracle / [AI Use Cases in Retail, Healthcare, and More](https://www.oracle.com/artificial-intelligence/ai-use-cases-ebook/)
