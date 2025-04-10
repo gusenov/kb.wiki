@@ -45,6 +45,7 @@
       - [RosettaCommons/RFdiffusion](https://github.com/RosettaCommons/RFdiffusion)  *This new tool brought protein designers closer to solving crucial problems in biotechnology, including the development of highly specific protein binders for accelerated vaccine design, engineering of symmetric proteins for gene delivery, and robust motif scaffolding for precise enzyme design.*
 - [Protein Linguistics](https://moalquraishi.wordpress.com/2018/02/15/protein-linguistics/) by *Mohammed AlQuraishi*
 - [‘Sequence based’ strategies use the large language models (LLMs) that power tools such as the chatbot ChatGPT. By treating protein sequences like documents comprising polypeptide ‘words’, these algorithms can discern the patterns that underlie the architectural playbook of realworld proteins. “They really learn the hidden grammar”](https://media.nature.com/original/magazine-assets/d41586-024-00173-x/d41586-024-00173-x.pdf)
+- PHYS.org / [New study discovers how altered protein folding drives multicellular evolution](https://phys.org/news/2024-03-protein-multicellular-evolution.html#google_vignette)  *MARCH 8, 2024*
 
 # Wikipedia
 

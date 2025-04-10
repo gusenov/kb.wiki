@@ -140,6 +140,8 @@
    - [Как рос мой доход в IT: от 17к до $21000 в месяц](https://habr.com/ru/articles/798253/)
    - [Программист заработал $500 тыс. в Amazon, не выполнив за полтора года ни одной задачи](https://habr.com/ru/news/838104/)
 - BBC News Русская служба / [Программиста в США уволили за "аутсорсинг" самого себя](https://www.bbc.com/russian/society/2013/01/130116_developer_outsourcing_himselfself_china)
+- Outsource Accelerator / [Millennial tech worker earns $368,000 juggling three jobs](https://news.outsourceaccelerator.com/millennial-juggling-three-jobs/)  *April 9, 2025*
+   - onliner.by / [Айтишник трудится на трех «удаленках»: вот сколько ему удалось заработать на аутсорсе](https://tech.onliner.by/2025/04/09/ajtishnik-truditsya-na-trex-%E2%80%8Eudalenkax%E2%80%8E-vot-skolko-emu-udalos-zarabotat-na-autsorse)  *09 апреля 2025*
 
 # Burnout
 

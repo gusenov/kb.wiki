@@ -1,0 +1,49 @@
+# misc.
+
+- ModernSciences.org / [A new theory linking evolution and physics has scientists baffled – but is it solving a problem that doesn’t exist?](https://modernsciences.org/a-new-theory-linking-evolution-and-physics-has-scientists-baffled-but-is-it-solving-a-problem-that-doesnt-exist/)  *NOVEMBER 20, 2023*
+- Hi-News.ru / [Эволюция развивается не хаотично, в ней обнаружены закономерности](https://hi-news.ru/eto-interesno/evolyuciya-razvivaetsya-ne-xaotichno-v-nej-obnaruzheny-zakonomernosti.html)  *07.01.2024*
+- SecurityLab.ru / [Новый взгляд на природу: силы, движущие эволюцию, не так случайны, как мы раньше думали](https://www.securitylab.ru/news/545384.php)  *21 января, 2024*
+- 24tv.ua / [В некоторых аспектах эволюции нашли четкие закономерности](https://24tv.ua/tech/ru/v-nekotoryh-aspektah-jevoljucii-nashli-chetkie-zakonomernosti_n2479034)  *23 января 2024*
+- iXBT Live / [Рецепты эволюции: как ошибки копирования генов сформировали разнообразие жизни](https://www.ixbt.com/live/science/recepty-evolyucii-kak-oshibki-kopirovaniya-genov-sformirovali-raznoobrazie-zhizni.html)  *15 апреля 2024*
+- [Why Does Biological Evolution Work? A Minimal Model for Biological Evolution and Other Adaptive Processes](https://writings.stephenwolfram.com/2024/05/why-does-biological-evolution-work-a-minimal-model-for-biological-evolution-and-other-adaptive-processes/) by *Stephen Wolfram* (May 3, 2024)
+   - [Biological evolution. Machine learning. Why do adaptive processes actually work? Finally found what seems like a good minimal model for biological evolution....](https://www.linkedin.com/posts/stephenwolfram_biological-evolutionmachine-learningwhy-activity-7192238568847605760-kFgc/)
+- iXBT Live / [Происхождение жизни под вопросом: генетический код эволюционировал иначе, чем мы думали](https://www.ixbt.com/live/science/proishozhdenie-zhizni-pod-voprosom-geneticheskiy-kod-evolyucioniroval-inache-chem-my-dumali.html)  *13 декабря 2024*
+- Nautil.us / [10 Misconceptions About Evolution](https://nautil.us/10-misconceptions-about-evolution-1183733/)  *January 21, 2025*
+- PHYS.org / [Model shows evolution had many optimal outcomes to choose from](https://phys.org/news/2025-01-evolution-optimal-outcomes.html)  *JANUARY 22, 2025*
+- LiveScience.com / [Evolution itself can evolve, new study argues](https://www.livescience.com/planet-earth/evolution/evolution-itself-can-evolve-new-study-argues)  *February 20, 2025*
+- onliner.by / [Эволюция сама по себе может эволюционировать](https://tech.onliner.by/2025/02/20/evolyuciya-sama-po-sebe-mozhet-evolyucionirovat)  *20 февраля 2025*
+- ВФокусе Mail / [Ученые нашли способность к эволюции у самого процесса эволюции](https://vfokuse.mail.ru/article/uchenye-nashli-sposobnost-k-evolyucii-u-samogo-processa-evolyucii-65104857/)  *3 марта 2025*
+
+# Plants
+
+- FloridaMuseum.ufl.edu / [Vast DNA tree of life for plants revealed by global science team](https://www.floridamuseum.ufl.edu/science/vast-dna-tree-of-life-for-plants-revealed-by-global-science-team/)  *April 24, 2024*
+   - GISMETEO.ru / [Биологи описали эволюцию растений в виде древа жизни](https://www.gismeteo.ru/news/nature/biologi-opisali-evoljuciju-rastenij-v-vide-dreva-zhizni/)
+
+# Insects
+
+- SciTechDaily.com / [Echoes of Evolution: Unveiling Nature’s Repetitive Secrets in Stick Insects](https://scitechdaily.com/echoes-of-evolution-unveiling-natures-repetitive-secrets-in-stick-insects/)  *MAY 24, 2024*
+
+# Birds
+
+- PHYS.org / [How evolution has optimized the magnetic sensor in birds](https://phys.org/news/2024-04-evolution-optimized-magnetic-sensor-birds.html)  *APRIL 24, 2024*
+
+# Human Evolution
+
+- SciTechDaily.com / [Unveiling the Dawn of Complex Life: How a Simple Creature Set the Stage for Human Evolution](https://scitechdaily.com/unveiling-the-dawn-of-complex-life-how-a-simple-creature-set-the-stage-for-human-evolution/)  *APRIL 28, 2024*
+- Inverse.com / [Does Evolution Even Matter Anymore — Or Is Human Progress Just Too Fast for Biology?](https://www.inverse.com/science/human-technology-changing-too-fast-for-evolution)  *JUNE 15, 2024*
+- iXBT Live / [Эволюция 'не забыла': зачем на самом деле нужны мышцы, шевелящие ушами?](https://www.ixbt.com/live/science/evolyuciya-ne-zabyla-zachem-na-samom-dele-nuzhny-myshcy-shevelyaschie-ushami.html)  *31 января 2025*
+- SciTechDaily.com / [Oldest Known Bone Tools Challenge Our Understanding of Human Evolution](https://scitechdaily.com/oldest-known-bone-tools-challenge-our-understanding-of-human-evolution/)  *MARCH 14, 2025*
+
+# Books
+
+- [Information theory, evolution, and the origin of life](https://assets.cambridge.org/97805218/02932/frontmatter/9780521802932_frontmatter.pdf) by *HUBERT P. YOCKEY*
+
+# Games
+
+- Хабр / [Spore – игровая песочница с безграничным потенциалом](https://habr.com/ru/articles/813643/)
+- PHYS.org / [Millions of gamers advance biomedical research by helping to reconstruct microbial evolutionary histories](https://phys.org/news/2024-04-millions-gamers-advance-biomedical-reconstruct.html)  *APRIL 15, 2024*
+- Shazoo.ru / [Симулятор эволюции в глубинах океана Ecosystem вышел из раннего доступа с собственным "синтетическим" ДНК для каждого существа](https://shazoo.ru/2024/11/14/161574/simuliator-evoliucii-v-glubinax-okeana-ecosystem-vysel-iz-rannego-dostupa-s-sobstvennym-sinteticeskim-dnk-dlia-kazdogo-sushhestva)  *14 ноября 2024*
+
+# AI
+
+- TheConversation.com / [How we used AI to trace the evolution of bacteria on Earth](https://theconversation.com/how-we-used-ai-to-trace-the-evolution-of-bacteria-on-earth-253720)  *April 3, 2025*

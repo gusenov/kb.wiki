@@ -24,3 +24,9 @@
 # Q&A
 
 - [Biology Stack Exchange](https://biology.stackexchange.com/)
+
+# Rules
+
+- PHYS.org / [A new 'rule of biology' may have come to light, expanding insight into evolution and aging](https://phys.org/news/2024-05-biology-insight-evolution-aging.html)  *MAY 17, 2024*
+- PopularMechanics.com / [Scientists Found a Paradox in Evolution—and It May Become the Next Rule of Biology](https://www.popularmechanics.com/science/animals/a60848559/rule-of-biology-evolution-paradox/)  *MAY 24, 2024*
+- SecurityLab.ru / [Новый закон биологии: нестабильность как основа жизни](https://www.securitylab.ru/news/548359.php)  *18 мая, 2024*
