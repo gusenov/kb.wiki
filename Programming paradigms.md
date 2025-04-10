@@ -10,7 +10,7 @@
 - [[Метапрограммирование|Metaprogramming]]
    - Языково-ориентированная
       - [[Предметно-ориентированная|DSL]]
-   - [[_Template|TPL]] metaprogramming
+   - [[\Template|TPL]] metaprogramming
 - Связанные темы
    - [[Модульность|Modular]]
 - Методы и алгоритмы
