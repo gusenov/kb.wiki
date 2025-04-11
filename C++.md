@@ -136,10 +136,6 @@
 - **[Professional C++](https://www.wiley.com/en-us/Professional+C%2B%2B%2C+5th+Edition-p-9781119695400)** by *Marc Gregoire* - 1312 pages
    - Part VI: Appendices
       - Appendix A: C++ Interviews
-- **[C++ Windows Programming](https://web.archive.org/web/20230311001228/https://www.packtpub.com/product/c-windows-programming/9781786464224)** by *Stefan Björnander* - 588 pages
-   - the Tetris game, a drawing program, a word processor, and a spreadsheet program
-   - how to develop object-oriented graphical applications
-   - how the Win32 API works, the second part of this book gives a detailed description
 - **[C++ Software Interoperability for Windows Programmers. Connecting to C#, R, and Python Clients](https://link.springer.com/book/10.1007/978-1-4842-7966-3)** by *Adam Gladstone* - 225 pages
    - software interoperability deals with how software components written in one language may be connected to other components written in other languages
    - connect a C++ codebase (our starting point) to client software written in three different languages: C#, R, and Python
@@ -271,6 +267,10 @@
    - [Department of Electrical and Computer Engineering](https://uwaterloo.ca/electrical-computer-engineering/)
       - **[ECE 050 Introduction to Programming](https://ece.uwaterloo.ca/~ece050/)** *This is a course designed to teach a new student how to program in C++. It does not assume any prior knowledge of programming.*
 - [Software Design Using C++](https://cis.stvincent.edu/html/tutorials/swd/index.html) by Br. David Carlson with contributions by Br. Isidore Minerd
+- [Jon Pearce](https://www.cs.sjsu.edu/~pearce/pearce.html)
+   - [Lectures](https://www.cs.sjsu.edu/~pearce/modules/lectures/index.htm)
+      - [C++ Programming](https://www.cs.sjsu.edu/~pearce/modules/lectures/cpp/index.html)
+      - [Pattern-Oriented Programming with C++](https://www.cs.sjsu.edu/~pearce/modules/lectures/pop/front/front.htm)
 
 # Blogs
 

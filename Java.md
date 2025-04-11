@@ -133,6 +133,9 @@
 # Courses
 
 - [Introduction to Programming Using Java](https://math.hws.edu/eck/cs124/javanotes5/index.html) by *David J. Eck*
+- [Jon Pearce](https://www.cs.sjsu.edu/~pearce/pearce.html)
+   - [Lectures](https://www.cs.sjsu.edu/~pearce/modules/lectures/index.htm)
+      - [Java Programming](https://www.cs.sjsu.edu/~pearce/modules/lectures/j2se/index.htm)
 
 # Expert commentary
 

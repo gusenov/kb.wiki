@@ -10,3 +10,9 @@
 
 - [openrewrite/rewrite](https://github.com/openrewrite/rewrite)  *Automated mass refactoring of source code.*
    - [docs](https://docs.openrewrite.org/)
+
+# Courses
+
+- [Jon Pearce](https://www.cs.sjsu.edu/~pearce/pearce.html)
+   - [Lectures](https://www.cs.sjsu.edu/~pearce/modules/lectures/index.htm)
+      - [Refactoring](https://www.cs.sjsu.edu/~pearce/modules/lectures/tdd/index.htm)

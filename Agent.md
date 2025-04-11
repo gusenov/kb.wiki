@@ -15,6 +15,14 @@
    - [Course materials](https://ocw.tudelft.nl/courses/agent-based-modeling-of-complex-adaptive-systems-basic/?view=course-materials)
       - [Lectures](https://ocw.tudelft.nl/courses/agent-based-modeling-of-complex-adaptive-systems-basic/?view=lectures)
          - [Observer Dependence](https://ocw.tudelft.nl/course-lectures/observer-dependence/)
+- [Jon Pearce](https://www.cs.sjsu.edu/~pearce/pearce.html)
+   - [Lectures](https://www.cs.sjsu.edu/~pearce/modules/lectures/index.htm)
+      - Agent-Based Systems
+         - [abs](https://www.cs.sjsu.edu/~pearce/modules/lectures/abs/index.htm)
+      - Eco Computing
+         - [(version 1.0)](https://www.cs.sjsu.edu/~pearce/modules/lectures/eco/index.htm)
+         - [(version 2.0)](https://www.cs.sjsu.edu/~pearce/modules/lectures/eco2/index.htm)
+      - [NetLogo](https://www.cs.sjsu.edu/~pearce/modules/lectures/nlogo/index.htm)
 
 # AI
 

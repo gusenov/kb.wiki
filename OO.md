@@ -1,5 +1,16 @@
 - r/math / [OOP and Algebra](https://www.reddit.com/r/math/comments/j7e5ml/oop_and_algebra/)
-- [Object-Oriented Analysis](https://www.cs.sjsu.edu/~pearce/modules/lectures/ooa/)
+
+# Courses
+
+- [Jon Pearce](https://www.cs.sjsu.edu/~pearce/pearce.html)
+   - [Lectures](https://www.cs.sjsu.edu/~pearce/modules/lectures/index.htm)
+      - Object-Oriented Analysis
+         - [ooa](https://www.cs.sjsu.edu/~pearce/modules/lectures/ooa/)
+         - [ooa2](https://www.cs.sjsu.edu/~pearce/modules/lectures/ooa2/index.htm)
+      - Object-Oriented Design
+         - [ood4](https://www.cs.sjsu.edu/~pearce/modules/lectures/ood4/index.htm)
+      - Object-Oriented Programming
+         - [oop](https://www.cs.sjsu.edu/~pearce/modules/lectures/oop/index.htm)
 
 # Wikipedia
 

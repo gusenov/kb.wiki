@@ -14,6 +14,9 @@
 # Courses
 
 - [HTML Academy: интерактивные онлайн-курсы по HTML, CSS и JavaScript](https://htmlacademy.ru/)
+- [Jon Pearce](https://www.cs.sjsu.edu/~pearce/pearce.html)
+   - [Lectures](https://www.cs.sjsu.edu/~pearce/modules/lectures/index.htm)
+      - [Web Programming](https://www.cs.sjsu.edu/~pearce/modules/lectures/web/index.htm)
 
 # Wikipedia
 

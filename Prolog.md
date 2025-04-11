@@ -7,3 +7,9 @@
 # Books
 
 - **Prolog Programming for Artificial Intelligence** by *Ivan Bratko*
+
+# Courses
+
+- [Jon Pearce](https://www.cs.sjsu.edu/~pearce/pearce.html)
+   - [Lectures](https://www.cs.sjsu.edu/~pearce/modules/lectures/index.htm)
+      - [Prolog](https://www.cs.sjsu.edu/~pearce/modules/lectures/prolog/index.htm)

@@ -138,6 +138,10 @@
    - Miscellaneous
       - [Object Algebras](https://ps-tuebingen-courses.github.io/pl1-lecture-notes/14-object-algebras/object-algebras.html)
 - [CSE505: Concepts of Programming Languages](https://courses.cs.washington.edu/courses/cse505/)
+- [Jon Pearce](https://www.cs.sjsu.edu/~pearce/pearce.html)
+   - [Lectures](https://www.cs.sjsu.edu/~pearce/modules/lectures/index.htm)
+      - Programming Languages: Concepts and Paradigms
+         - [languages3](https://www.cs.sjsu.edu/~pearce/modules/lectures/languages3/index.htm)
 
 # GitHub
 

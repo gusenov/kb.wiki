@@ -55,6 +55,7 @@
 
 
 - [[Hardware|Hardware]]
+- [[Computer|Computer]]
 - [[Electronics|Electronics]]
 - [[Robotics|Robotics]]
 - [[IoT|IoT]]
@@ -250,6 +251,7 @@
 - [[Signal processing|Signal processing]]
 - [[Simulation|Simulation]]
 - [[Software Development|Software Development]]
+- [[SWE|SWE]]
 - [[Software|Software]]
 - [[Standards|Standards]]
 - [[String|String]]

@@ -1,1 +1,14 @@
 - [tb.rg-adguard.net](https://tb.rg-adguard.net)
+
+# Books
+
+- **[C++ Windows Programming](https://web.archive.org/web/20230311001228/https://www.packtpub.com/product/c-windows-programming/9781786464224)** by *Stefan Björnander* - 588 pages
+   - the Tetris game, a drawing program, a word processor, and a spreadsheet program
+   - how to develop object-oriented graphical applications
+   - how the Win32 API works, the second part of this book gives a detailed description
+
+# Courses
+
+- [Jon Pearce](https://www.cs.sjsu.edu/~pearce/pearce.html)
+   - [Lectures](https://www.cs.sjsu.edu/~pearce/modules/lectures/index.htm)
+      - [MFC Programming](https://www.cs.sjsu.edu/~pearce/modules/lectures/mfc/index.html)

@@ -73,3 +73,10 @@
 # Tools
 
 - [GitHub / TopCoder UML Tool](https://github.com/topcoder-platform/topcoder-UML-Tool)
+
+# Courses
+
+- [Jon Pearce](https://www.cs.sjsu.edu/~pearce/pearce.html)
+   - [Lectures](https://www.cs.sjsu.edu/~pearce/modules/lectures/index.htm)
+      - The Unified Modeling Language
+         - [uml](https://www.cs.sjsu.edu/~pearce/modules/lectures/uml/index.htm)
