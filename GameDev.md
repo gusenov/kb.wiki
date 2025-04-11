@@ -653,6 +653,7 @@
       - provide simpler and more monolithic interfaces for artists to be able to do their job without requiring significant time investment in learning the technology
 - SteamDB / [Technologies](https://steamdb.info/tech/)  *Статистика использования игровых движков в играх на Стиме*
 - [OSS Insight](https://ossinsight.io/) / [Game Engine - Ranking](https://ossinsight.io/collections/game-engine/)
+- YouTube / [Which Engine is the Best Game Engine?](https://www.youtube.com/watch?v=-uoaasddkjg) by *Tony Albrecht* (2014)
 
 ## [Unreal Engine](https://www.unrealengine.com/)
 
