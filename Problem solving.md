@@ -4,6 +4,7 @@
 - [Wolfram Challenges: Programming Puzzles for the Wolfram Language](https://challenges.wolframcloud.com/)
 - [Структуры данных и проблемы с алгоритмами](https://www.techiedelight.com/ru/data-structures-and-algorithms-problems/)
 - ABC News / [New research helps unlock the secrets of flow, an important tool for creative and problem solving tasks](https://www.abc.net.au/news/2024-07-13/new-research-helps-unlock-the-secrets-of-flow/104021608)
+- [Object-oriented systems model a problem as a set of interacting objects that enact operations referred to by name.](https://en.wikipedia.org/wiki/Dynamic_dispatch)
 
 # Books
 
