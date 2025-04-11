@@ -46,6 +46,13 @@
 - YouTube
    - [How Fast is Your Computer? | DESIGNING FOR HIGH PERFORMANCE (Mechanical Sympathy)](https://www.youtube.com/watch?v=0reMVgn6kRo)
 
+# Data-oriented design
+
+- Wikipedia
+   - [Data-oriented design](https://en.wikipedia.org/wiki/Data-oriented_design)  *is a program optimization approach motivated by efficient usage of the CPU cache, often used in video game development.*
+- GitHub
+   - [dbartolini/data-oriented-design](https://github.com/dbartolini/data-oriented-design)  *A curated list of data oriented design resources.*
+
 # Intel
 
 - [Twitter / @IntelDevTools](https://twitter.com/IntelDevTools)

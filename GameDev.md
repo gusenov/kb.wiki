@@ -749,6 +749,7 @@
    - [Unity](https://www.youtube.com/@unity)
       - [Game Programming Patterns Tutorials](https://www.youtube.com/playlist?list=PLX2vGYjWbI0TmDVbWNA56NbKKUgyUAQ9i)
          - [Level up your code with game programming patterns: Command pattern | Tutorial](https://www.youtube.com/watch?v=attURV3JWKQ)
+      - [Unity at GDC - A Data Oriented Approach to Using Component Systems](https://www.youtube.com/watch?v=p65Yt20pw0g) by *Mike Acton*
    - [Unity 3D Platformer - Learn to Make a 3D Action Platformer!](https://www.youtube.com/playlist?list=PLiyfvmtjWC_V_H-VMGGAZi7n5E0gyhc37)
    - [Create a Minimalist Infinite Defense Shooter Game in Unity](https://www.youtube.com/playlist?list=PLdUCtB5yHM-lxrUbtnprZlBFHLD4tDke9)
 - [Free Unity 3D Games Programming Course](https://www.homeandlearn.co.uk/games-programming/3d-games-programming.html)
