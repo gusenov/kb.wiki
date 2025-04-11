@@ -1474,7 +1474,7 @@
    - [kovidomi/game-reversing: Beginner learning materials on how to reverse engineer video games](https://github.com/kovidomi/game-reversing)
 - LINIX.ORG.RU / [Реверсинг некоторых форматов игр](https://www.linux.org.ru/forum/development/12827151?cid=12827460)
 
-# Optimization
+# Video Game Optimization
 
 - iXBT
    - [Почему с оптимизацией современных игр всё настолько плохо](https://www.ixbt.com/live/games/pochemu-s-optimizaciey-sovremennyh-igr-vse-nastolko-ploho.html)
@@ -1482,6 +1482,17 @@
 - [A common video game speed optimization is to only draw on screen *what the player is currently looking at*. Why?](https://www.linkedin.com/posts/gregorysmithdataengineer_a-common-video-game-speed-optimization-is-activity-7240806416041611265-xdgq/)
    - *Well, the amount of resources necessary to calculate everything, everywhere, all at once in the game state as it exists in the server is ENORMOUS. So, for better performance and lower costs, us developers/engineers only calculate what that player is currently looking at. This method is what allows us to build extremely large, seemingly endless virtual worlds that can be loaded seamlessly on-demand. It works by quickly calculating new state information and accurately displaying it on your screen when your character moves around... much like our brains do when we move around on Earth.*
    - *Quantum physics & mechanics, "the Observer Effect", is showing to us that our reality works in a very similar way. That reality only exists when there is something there to OBSERVE it. Your perception is everything.*
+- YouTube / Microsoft Research / [Holistic Video Game Optimization](https://www.youtube.com/watch?v=Kbf0czXaJ10)  *2016*
+- Tony Albrecht
+   - [Overbyte](https://web.archive.org/web/20230519023859/https://www.overbyte.com.au/) by *Tony Albrecht*
+      - Optimisation Lesson
+         - [1: Profiling](https://web.archive.org/web/20230308043851/http://www.overbyte.com.au/index.php/overbyte-blog/entry/optimisation-lesson-1-profiling)
+         - [2: The Pipeline](https://web.archive.org/web/20230308043844/http://www.overbyte.com.au/index.php/overbyte-blog/entry/optimisation-lesson-2-the-pipeline)
+         - [3: The Memory Bottleneck](https://web.archive.org/web/20230308043758/http://www.overbyte.com.au/index.php/overbyte-blog/entry/optimisation-lesson-3-the-memory-bottleneck)
+      - [A Profiling Primer](https://web.archive.org/web/20230308043732/http://www.overbyte.com.au/index.php/overbyte-blog/entry/a-profiling-primer)
+   - YouTube / [Holistic Optimisation](https://www.youtube.com/watch?v=I9d1JOC_b3c) by *Tony Albrecht (TGC 2017)*
+   - YouTube / [GCAP19: Monitoring Performance on Massive Games](https://www.youtube.com/watch?v=hwUPqPq8j-c) by *Tony Albrecht*
+   - YouTube / [Optimising your game AFTER it ships](https://www.youtube.com/watch?v=VjgV2ZJX3aU)  *With Tony Albrecht of Riot Games.*
 
 # Profiling
 
