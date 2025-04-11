@@ -1,5 +1,8 @@
+# misc.
+
 - [TikTok / @oneboosted](https://www.tiktok.com/@oneboosted)
 - [Appraisal and evaluation guidance - Logic chains](https://www.london.gov.uk/sites/default/files/4._gla_logic_model_guidance.pdf)
+- [Cat-v.ORG](https://cat-v.org/) / [harmful.cat-v.org/economics](https://harmful.cat-v.org/economics/)  *harmful stuff*
 
 # Wikipedia
 

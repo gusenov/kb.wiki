@@ -55,6 +55,7 @@
 - [Science Learning Hub](https://www.sciencelearn.org.nz/)  *New Zealand science education resources*
 - [HAL](https://hal.science/)  *is a multidisciplinary open archive for the sharing of published and unpublished research.*
 - DW.com / [За бортом англоязычных публикаций: какие знания теряет наука](https://www.dw.com/ru/za-bortom-anglojazychnyh-publikacij-kakie-znanija-terjaet-mirovaja-nauka/a-59518198)
+- [Cat-v.ORG](https://cat-v.org/) / [harmful.cat-v.org/science](https://harmful.cat-v.org/science/)  *harmful stuff*
 
 # Books
 

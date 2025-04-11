@@ -1,3 +1,7 @@
+# misc.
+
+- [Cat-v.ORG](https://cat-v.org/) / [harmful.cat-v.org/society](https://harmful.cat-v.org/society/)  *harmful stuff*
+
 # Wikipedia
 
 - [ActivityPub](https://en.wikipedia.org/wiki/ActivityPub)  *is an open, decentralized social networking protocol*
