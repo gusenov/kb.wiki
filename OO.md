@@ -1,16 +1,19 @@
-- [Oo Is Anthropomorphic](https://wiki.c2.com/?OoIsAnthropomorphic)
-- [Pitfalls of Object Oriented Programming](https://drive.google.com/file/d/1SbmKU0Ev9UjyIpNMOQu7aEMhZBifZkw6/view?pli=1)
 - r/math / [OOP and Algebra](https://www.reddit.com/r/math/comments/j7e5ml/oop_and_algebra/)
 - [Object-Oriented Analysis](https://www.cs.sjsu.edu/~pearce/modules/lectures/ooa/)
 
 # Wikipedia
 
-- [Dynamic dispatch](https://en.wikipedia.org/wiki/Dynamic_dispatch)
-- [Class invariant](https://en.wikipedia.org/wiki/Class_invariant)
+- Encapsulation
+   - [Encapsulation (computer programming)](https://en.wikipedia.org/wiki/Encapsulation_(computer_programming))
+- Inheritance
+   - [Inheritance (object-oriented programming)](https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming))
+- Polymorphism
+   - [Polymorphism (computer science)](https://en.wikipedia.org/wiki/Polymorphism_(computer_science))
+   - [Dynamic dispatch](https://en.wikipedia.org/wiki/Dynamic_dispatch)  *is the process of selecting which implementation of a polymorphic operation ([method](https://en.wikipedia.org/wiki/Method_(computer_programming)) or function) to call at [run time](https://en.wikipedia.org/wiki/Run_time_(program_lifecycle_phase)).*
 - [Динамическая идентификация типа данных](https://ru.wikipedia.org/wiki/%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F_%D1%82%D0%B8%D0%BF%D0%B0_%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85)
 - [Интроспекция (программирование)](https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D1%82%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_(%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5))
-- [Encapsulation (computer programming)](https://en.wikipedia.org/wiki/Encapsulation_(computer_programming))
-- [Поле класса](https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D0%B5_%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B0)
+- [Field (computer science)](https://en.wikipedia.org/wiki/Field_(computer_science))
+   - [Поле класса](https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D0%B5_%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B0)
 - [Object–relational impedance mismatch](https://en.wikipedia.org/wiki/Object%E2%80%93relational_impedance_mismatch)  *is a set of conceptual and technical difficulties that are often encountered when a RDBMS is being served by an application program (or multiple application programs) written in an object-oriented programming language or style, particularly because objects or class definitions must be mapped to database tables defined by a relational schema.*
 - [Object composition](https://en.wikipedia.org/wiki/Object_composition)  *combine objects or data types into more complex ones*
    - *[Object-oriented programming](https://en.wikipedia.org/wiki/Object-oriented_programming) is based on [objects](https://en.wikipedia.org/wiki/Object_(computer_science)) to [encapsulate](https://en.wikipedia.org/wiki/Encapsulation_(computer_programming)) data and behavior. It uses two main techniques for assembling and composing functionality into more complex ones, sub-typing and object composition. Object composition is about combining objects within compound objects, and at the same time, ensuring the encapsulation of each object by using their well-defined [interface](https://en.wikipedia.org/wiki/Interface_(object-oriented_programming)) without visibility of their internals. In this regard, object composition differs from data structures, which do not enforce encapsulation.*
@@ -58,3 +61,22 @@
 - [Feature-Oriented Programming with Object Algebras](https://www.cs.utexas.edu/~wcook/Drafts/2012/FOPwOA.pdf) by ***Bruno C. d. S. Oliveira**, Tijs van der Storm, Alex Loh & William R. Cook*
 - [Scrap your boilerplate with object algebras](https://i.cs.hku.hk/~bruno/papers/oopsla2015.pdf) by *Haoyuan Zhang, Zewei Chu, **Bruno C. d. S. Oliveira**, and Tijs van der StormAuthors Info & Claims*
 - [Streams à la carte: Extensible Pipelines with Object Algebras](https://yanniss.github.io/algebras-ecoop15.pdf) by *Aggelos Biboudis, Nick Palladinos, George Fourtounis, and Yannis Smaragdakis*
+
+# Critique
+
+- Quora / [What are the downsides of object-oriented programming?](https://www.quora.com/What-are-the-downsides-of-object-oriented-programming)
+- r/learnprogramming / [Why do some people say OOP is bad?](https://www.reddit.com/r/learnprogramming/comments/x6rvk9/why_do_some_people_say_oop_is_bad/)
+- wiki.c2.com / [Oo Is Anthropomorphic](https://wiki.c2.com/?OoIsAnthropomorphic) vs [Oo Is Not Anthropomorphic](https://wiki.c2.com/?OoIsNotAnthropomorphic)
+- **Pitfalls of Object Oriented Programming** by *Tony Albrecht*
+   - Google Drive / [Pitfalls2009.pdf](https://drive.google.com/file/d/1SbmKU0Ev9UjyIpNMOQu7aEMhZBifZkw6/view?pli=1)
+   - GitHub / Michaelangel007/game_dev_pdfs / [game_dev_pdfs/c++/Pitfalls_of_Object_Oriented_Programming_GCAP_09.pdf](https://github.com/Michaelangel007/game_dev_pdfs/blob/master/c++/Pitfalls_of_Object_Oriented_Programming_GCAP_09.pdf)
+   - [harmful.cat-v.org/software](https://harmful.cat-v.org/software/) / [Object Oriented Programming is Inherently Harmful](https://harmful.cat-v.org/software/OO_programming/)
+      - [Pitfalls_of_Object_Oriented_Programming_GCAP_09.pdf](https://harmful.cat-v.org/software/OO_programming/_pdf/Pitfalls_of_Object_Oriented_Programming_GCAP_09.pdf)
+         - [Hacker News](https://news.ycombinator.com/item?id=38781277)
+   - YouTube / [Revisited - (TGC 2017)](https://www.youtube.com/watch?v=VAT9E-M-PoE)
+      - [presentation](https://docs.google.com/presentation/d/1ST3mZgxmxqlpCFkdDhtgw116MQdCr2Fax2yjd8Az6zM/edit#slide=id.p)
+- YouTube / [What's Wrong With Object-Oriented Programming?](https://www.youtube.com/watch?v=K_QEOtYVQ7A) by *Yegor Bugayenko*
+
+# Versus
+
+- YouTube / ThePrimeTime / [Functional Programming IS NO BETTER than Object Oriented Programming](https://www.youtube.com/watch?v=FjfgIImzhxc)
