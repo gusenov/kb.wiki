@@ -654,6 +654,7 @@
 - SteamDB / [Technologies](https://steamdb.info/tech/)  *Статистика использования игровых движков в играх на Стиме*
 - [OSS Insight](https://ossinsight.io/) / [Game Engine - Ranking](https://ossinsight.io/collections/game-engine/)
 - YouTube / [Which Engine is the Best Game Engine?](https://www.youtube.com/watch?v=-uoaasddkjg) by *Tony Albrecht* (2014)
+- YouTube / [GCAP 2016: Engines: The Past and Future](https://www.youtube.com/watch?v=IqCPjDGwviY) by *Tony Albrecht*
 
 ## [Unreal Engine](https://www.unrealengine.com/)
 
