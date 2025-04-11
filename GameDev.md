@@ -655,6 +655,7 @@
 - [OSS Insight](https://ossinsight.io/) / [Game Engine - Ranking](https://ossinsight.io/collections/game-engine/)
 - YouTube / [Which Engine is the Best Game Engine?](https://www.youtube.com/watch?v=-uoaasddkjg) by *Tony Albrecht* (2014)
 - YouTube / [GCAP 2016: Engines: The Past and Future](https://www.youtube.com/watch?v=IqCPjDGwviY) by *Tony Albrecht*
+- YouTube / [Solving the Right Problems for Engine Programmers](https://www.youtube.com/watch?v=4B00hV3wmMY) by *Mike Acton‌ (TGC 2017)*
 
 ## [Unreal Engine](https://www.unrealengine.com/)
 
