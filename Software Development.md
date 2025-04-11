@@ -1,7 +1,13 @@
+# misc.
+
 - [**The ReadME Project** is part of GitHub's ongoing effort to amplify the voices of the developer community.](https://github.com/readme)
 - [Карта сайта проекта RSDN](https://rsdn.org/toc/)
 - [DOU](https://dou.ua/)  *Developers Community*
    - [Превращаем пожелания заказчика в Acceptance Criteria: 3 практики](https://dou.ua/lenta/articles/acceptance-criteria-three-practices/)
+- [Cat-v.ORG](https://cat-v.org/)  *software design*
+   - [harmful.cat-v.org/software](https://harmful.cat-v.org/software/)  *harmful stuff*
+      - [Dynamic Linking](https://harmful.cat-v.org/software/dynamic-linking/)
+         - [Hacker News](https://news.ycombinator.com/item?id=4245815)
 
 # Books
 
