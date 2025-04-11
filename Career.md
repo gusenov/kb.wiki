@@ -1,3 +1,5 @@
+# misc.
+
 - [The Scoop: Netflix’s historic introduction of levels for software engineers - The Pragmatic Engineer](https://blog.pragmaticengineer.com/netflix-levels/)
 - [Google Summer of Code](https://summerofcode.withgoogle.com/)  *is a global, online program focused on bringing new contributors into open source software development.*
 - [vc.ru / Как подготовиться к собеседованию на английском?](https://vc.ru/u/1098662-agilefluent/385811-kak-podgotovitsya-k-sobesedovaniyu-na-angliyskom)
@@ -83,6 +85,10 @@
       - *Во Франции средняя зарплата составляет **2 587 евро** в месяц, но хорошая зарплата для комфортной жизни во Франции - около 3 200 евро в месяц для одинокого человека. В Париже вам потребуется не менее 3 400 евро.*
       - *В Испании хорошей зарплатой считается около 2 700 евро в месяц для одинокого человека, но в Мадриде она достигает 3 185 евро, где зарплата примерно на 18% выше средней по стране.*
       - *В Риме хорошая зарплата обычно колеблется от 3 750 до **5 690 евро**.*
+
+# Success story
+
+- Хабр / [Как я стал core-разработчиком Python в 19 лет](https://habr.com/ru/articles/899636/)
 
 # Wikipedia
 
