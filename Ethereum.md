@@ -10,5 +10,12 @@
 
 # Problems, open problems
 
-- forklog / [Виталик Бутерин назвал главную задачу Ethereum](https://forklog.com/news/vitalik-buterin-nazval-glavnuyu-zadachu-ethereum)
-   - [the main problem of Ethereum now is the lack of a unified ecosystem. Ethereum is now like 34 different chains. Ethereum's future goals include achieving more than 100,000 TPS through L2, completing transfers from any chain to any other chain within 2 seconds, a unified user experience, surpassing EVM and achieving secure links.](https://x.com/WuBlockchain/status/1846740082377781573)
+- forklog
+   - [Виталик Бутерин назвал главную задачу Ethereum](https://forklog.com/news/vitalik-buterin-nazval-glavnuyu-zadachu-ethereum)
+      - [the main problem of Ethereum now is the lack of a unified ecosystem. Ethereum is now like 34 different chains. Ethereum's future goals include achieving more than 100,000 TPS through L2, completing transfers from any chain to any other chain within 2 seconds, a unified user experience, surpassing EVM and achieving secure links.](https://x.com/WuBlockchain/status/1846740082377781573)
+   - [Виталик Бутерин выделил ключевую проблему Ethereum-приложений](https://forklog.com/news/vitalik-buterin-vydelil-klyuchevuyu-problemu-ethereum-prilozhenij)
+
+# What's next
+
+- CoinTelegraph.com / [The future of Ethereum scaling lies in hardware, not software](https://cointelegraph.com/news/the-future-of-ethereum-scaling)  *MAR 08, 2025*
+- BeInCrypto.com / [Ethereum: эксперты сравнивают ETH с Amazon и Microsoft](https://ru.beincrypto.com/future-path-ethereum/)  *18 марта 2025*
