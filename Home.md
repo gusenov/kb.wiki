@@ -276,3 +276,4 @@
 - [[План лекций.docx|План лекций.docx]]
 - [[Complexity|Complexity]]
 - [[Automation|Automation]]
+- [[Vibe|Vibe]]

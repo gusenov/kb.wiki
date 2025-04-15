@@ -1,0 +1,7 @@
+- Hackaday.com / [Ask Hackaday: Vibe Coding](https://hackaday.com/2025/04/09/ask-hackaday-vibe-coding/)  *The practice of writing software by describing the problem to an AI large language model and using the code it generates.*
+- HowToGeek.com / [I Tried Using Vibe Coding to Create My Own Productivity App](https://www.howtogeek.com/i-tried-using-vibe-coding-to-create-my-own-productivity-app/)
+
+# Courses
+
+- DeepLearning.AI / [Vibe Coding 101 with Replit](https://www.deeplearning.ai/short-courses/vibe-coding-101-with-replit/)
+   - [Andrew Ng](https://www.linkedin.com/posts/andrewyng_new-short-course-vibe-coding-101-with-replit-activity-7310695523533885440-do3O/)

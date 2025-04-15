@@ -21,3 +21,7 @@
 - [steedos/awesome-low-code](https://github.com/steedos/awesome-low-code)  *Awesome Low-Code Application Platforms*
 - [antdimot/awesome-lowcode](https://github.com/antdimot/awesome-lowcode)  *A collection of Awesome low-code development platform (LCDP).*
 - [zenitysec/awesome-low-code](https://github.com/zenitysec/awesome-low-code)  *Awesome Low Code platforms, vendors, tools and resources*
+
+# Critique
+
+- [No code is dead. Long live vibe coding.](https://kenneth.io/post/no-code-is-dead-long-live-vibe-coding) by *Kenneth Auchenberg*
