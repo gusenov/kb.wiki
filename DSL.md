@@ -3,6 +3,7 @@
 - [Embedded Domain Specific Language](http://wiki.c2.com/?EmbeddedDomainSpecificLanguage) *inherits the generic language constructs of its host language - sequencing, conditionals, iteration, functions, etc. - and adds domain-specific primitives that allow programmers to work at a much higher level of abstraction.*
 - [okmij.org/ftp](https://okmij.org/ftp/)
    - [Tagless-Final Style](https://okmij.org/ftp/tagless-final/index.html)  *is a method of embedding domain-specific languages (DSLs) in a typed functional host language such as Haskell, OCaml, Scala or Coq.*
+- [Domain Modeling](https://www.cs.sjsu.edu/faculty/pearce/modules/lectures/ooa/domain/DomainModeling.htm) by *[Jon Pearce](https://www.cs.sjsu.edu/~pearce/pearce.html)*
 
 # Wikipedia
 

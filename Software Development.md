@@ -106,6 +106,8 @@
    - [Explainers](https://www.ibm.com/think/topics)  *Become an expert on emerging and fundamental tech topics*
       - [What Is the Software Development Life Cycle (SDLC)?](https://www.ibm.com/think/topics/sdlc)
 - Coursera.org / [What Is the Software Development Life Cycle? SDLC Explained](https://www.coursera.org/articles/software-development-life-cycle)
+- [1997 IEEE 1074 Framework](https://web.archive.org/web/20180920153409/http://arantxa.ii.uam.es/~sacuna/is1/normas/IEEE_Std_1074_1997.pdf)
+   - ЖЖ / [IEEE 1074-1997. Как много в этом слове.](https://lafy.livejournal.com/28910.html)
 
 ## Waterfall
 
@@ -118,6 +120,13 @@
 - Wikipedia
    - [Rational unified process](https://en.wikipedia.org/wiki/Rational_unified_process)
 - [The Rational Unified Process](https://www.cs.sjsu.edu/faculty/pearce/modules/lectures/se/rup.htm) by *[Jon Pearce](https://www.cs.sjsu.edu/~pearce/pearce.html)*
+
+## Agile Unified Process
+
+- Wikipedia
+   - [Agile unified process](https://en.wikipedia.org/wiki/Agile_unified_process)  *is a simplified version of the rational unified process (RUP)*
+- [The Agile Unified Process (AUP)](https://web.archive.org/web/20230306111804/https://www.ambysoft.com/unifiedprocess/agileUP.html) by *Scott W. Ambler*
+- [Agile Unified Process](https://www.cs.sjsu.edu/faculty/pearce/modules/lectures/se/aup.htm) by *[Jon Pearce](https://www.cs.sjsu.edu/~pearce/pearce.html)*
 
 ## Agile
 
@@ -133,6 +142,10 @@
          - capacity, 
          - and understanding of the problems to be solved.
    - [Category:Agile software development](https://en.wikipedia.org/wiki/Category:Agile_software_development)
+- [Manifesto for Agile Software Development](https://agilemanifesto.org/)
+   - [Agile-манифест разработки программного обеспечения](https://agilemanifesto.org/iso/ru/manifesto.html)
+- [An Introduction to Agile Methods](https://web.archive.org/web/20080920204254/https://www.wrytradesman.com/articles/IntroToAgileMethods.pdf) by *Steve Hayes* and *Martin Andrews*
+- [AgileModeling.com](https://agilemodeling.com/)  *is a practice-based methodology for effective modeling and documentation.*
 - [The Art of Agile Development](https://www.jamesshore.com/v2/books/aoad2) by *James Shore*
    - [AoAD2 Practice: Incremental Design](https://www.jamesshore.com/v2/books/aoad2/incremental_design)
 - **[Agile Management for Software Engineering. Applying the Theory of Constraints for Business Results](https://www.oreilly.com/library/view/agile-management-for/0131424602/)** by *David J. Anderson* - 352 pages
@@ -162,4 +175,7 @@
 
 ### Scrum
 
+- Wikipedia
+   - [Scrum (software development)](https://en.wikipedia.org/wiki/Scrum_(software_development))  *is an agile team collaboration framework commonly used in software development and other industries.*
+- [Scrum](https://www.cs.sjsu.edu/faculty/pearce/modules/lectures/se/Scrum.htm) by *[Jon Pearce](https://www.cs.sjsu.edu/~pearce/pearce.html)*
 - [Hatjitsu :: Online Scrum Planning Poker for Agile Projects](https://hatjitsu.toolforge.org/)
