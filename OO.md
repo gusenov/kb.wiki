@@ -11,6 +11,7 @@
          - [ood4](https://www.cs.sjsu.edu/~pearce/modules/lectures/ood4/index.htm)
       - Object-Oriented Programming
          - [oop](https://www.cs.sjsu.edu/~pearce/modules/lectures/oop/index.htm)
+         - [oop2](https://www.cs.sjsu.edu/~pearce/modules/lectures/oop2/index.htm)
 
 # Wikipedia
 
@@ -80,7 +81,7 @@
 - wiki.c2.com / [Oo Is Anthropomorphic](https://wiki.c2.com/?OoIsAnthropomorphic) vs [Oo Is Not Anthropomorphic](https://wiki.c2.com/?OoIsNotAnthropomorphic)
 - **Pitfalls of Object Oriented Programming** by *Tony Albrecht*
    - Google Drive / [Pitfalls2009.pdf](https://drive.google.com/file/d/1SbmKU0Ev9UjyIpNMOQu7aEMhZBifZkw6/view?pli=1)
-   - GitHub / Michaelangel007/game_dev_pdfs / [game_dev_pdfs/c++/Pitfalls_of_Object_Oriented_Programming_GCAP_09.pdf](https://github.com/Michaelangel007/game_dev_pdfs/blob/master/c++/Pitfalls_of_Object_Oriented_Programming_GCAP_09.pdf)
+   - GitHub / Michaelangel007/game_dev_pdfs / [c++/Pitfalls_of_Object_Oriented_Programming_GCAP_09.pdf](https://github.com/Michaelangel007/game_dev_pdfs/blob/master/c++/Pitfalls_of_Object_Oriented_Programming_GCAP_09.pdf)
    - [harmful.cat-v.org/software](https://harmful.cat-v.org/software/) / [Object Oriented Programming is Inherently Harmful](https://harmful.cat-v.org/software/OO_programming/)
       - [Pitfalls_of_Object_Oriented_Programming_GCAP_09.pdf](https://harmful.cat-v.org/software/OO_programming/_pdf/Pitfalls_of_Object_Oriented_Programming_GCAP_09.pdf)
          - [Hacker News](https://news.ycombinator.com/item?id=38781277)

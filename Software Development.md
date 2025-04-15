@@ -62,49 +62,6 @@
       - [Become a Programmer](http://programming-motherfucker.com/become.html)
       - [Пиши код!](https://web.archive.org/web/20131217034023/http://%D0%BF%D0%B8%D1%88%D0%B8-%D0%BA%D0%BE%D0%B4-%D0%B1%D0%BB%D1%8F%D1%82%D1%8C.%D1%80%D1%84/)
 
-## Agile
-
-- Wikipedia
-   - [Agile software development](https://en.wikipedia.org/wiki/Agile_software_development) practices include 
-      - requirements discovery and solutions improvement through the collaborative effort of self-organizing and cross-functional teams with their customer(s)/end user(s), 
-      - adaptive planning, 
-      - evolutionary development, 
-      - early delivery, 
-      - continual improvement, 
-      - and flexible responses to changes in 
-         - requirements, 
-         - capacity, 
-         - and understanding of the problems to be solved.
-   - [Category:Agile software development](https://en.wikipedia.org/wiki/Category:Agile_software_development)
-- [The Art of Agile Development](https://www.jamesshore.com/v2/books/aoad2) by *James Shore*
-   - [AoAD2 Practice: Incremental Design](https://www.jamesshore.com/v2/books/aoad2/incremental_design)
-- **[Agile Management for Software Engineering. Applying the Theory of Constraints for Business Results](https://www.oreilly.com/library/view/agile-management-for/0131424602/)** by *David J. Anderson* - 352 pages
-- [Pluralsight / Refine User Stories and Acceptance Criteria with Agile](https://www.pluralsight.com/guides/refine-user-stories-and-acceptance-criteria-with-agile)
-- [Hatjitsu :: Online Scrum Planning Poker for Agile Projects](https://hatjitsu.toolforge.org/)
-
-### Cross Functional
-
-- MountainGoatSoftware.com / [Cross-Functional Collaboration in Agile: What It Does and Doesn't Mean](https://www.mountaingoatsoftware.com/blog/cross-functional-doesnt-mean-everyone-can-do-everything)
-- [“Cross functional teams are a stupid idea – no one can do everything “](https://medium.com/serious-scrum/cross-functional-teams-are-a-stupid-idea-no-one-can-do-everything-9a744819e830) by *Willem-Jan Ageling*
-- r/agile / [Does everyone has to know about everything?](https://www.reddit.com/r/agile/comments/6d2mtg/does_everyone_has_to_know_about_everything/)
-- Project Management Stack Exchange / [scrum - Does running an agile squad mean that all squad members can do any work, or work should be divided based on skill set?](https://pm.stackexchange.com/questions/34933/does-running-an-agile-squad-mean-that-all-squad-members-can-do-any-work-or-work)
-
-### Extreme Programming (XP)
-
-- Wikipedia
-   - [Extreme programming](https://en.wikipedia.org/wiki/Extreme_programming) *beneficial elements of traditional software engineering practices are taken to "extreme" levels*
-      - intended to improve software quality and responsiveness to changing customer requirements
-      - advocates frequent releases in short development cycles, intended to improve productivity and introduce checkpoints at which new customer requirements can be adopted
-      - programming in pairs (code can be reviewed *continuously*) or doing extensive code review
-      - unit testing of all code
-      - not programming features until they are actually needed (YAGNI)
-      - flat management structure
-      - code simplicity and clarity
-      - expecting changes in the customer's requirements as time passes and the problem is better understood
-      - frequent communication with the customer and among programmers
-- [wiki.c2.com/?SystemMetaphor](https://wiki.c2.com/?SystemMetaphor)
-- [DOU / Метафора системы: как повысить качество кода](https://dou.ua/lenta/articles/improving-code-2/)
-
 # Playbook
 
 - [The **Code-With Customer/Partner Engineering Playbook** by the Microsoft Commercial Software Engineering (CSE) team is a good guide to best engineering practices.](https://microsoft.github.io/code-with-engineering-playbook/)
@@ -126,3 +83,83 @@
 
 - LinkedIn / GitHub / [As a developer, if you wanted to impress me, you should _____________.](https://www.linkedin.com/posts/github_as-a-developer-if-you-wanted-to-impress-activity-7166117376344666112-7gXQ/)
 - [charlax/professional-programming](https://github.com/charlax/professional-programming)  *A collection of learning resources for curious software engineers*
+
+# Benchmarks
+
+- Wikipedia
+   - [Capability Maturity Model](https://en.wikipedia.org/wiki/Capability_Maturity_Model)
+      - *The Capability Maturity Model was originally developed as a tool for objectively assessing the ability of government contractors' processes to implement a contracted software project.*
+      - *A maturity model can be used as a benchmark for comparison and as an aid to understanding - for example, for comparative assessment of different organizations where there is something in common that can be used as a basis for comparison. In the case of the CMM, for example, the basis for comparison would be the organizations' software development processes.*
+   - [Capability Maturity Model Integration](https://en.wikipedia.org/wiki/Capability_Maturity_Model_Integration)
+
+# SDLC (Software Development Life Cycle)
+
+- Wikipedia
+   - [Software development process or software development life cycle (SDLC)](https://en.wikipedia.org/wiki/Software_development_process)
+   - [Systems development life cycle](https://en.wikipedia.org/wiki/Systems_development_life_cycle)
+- [Atlassian.com](https://www.atlassian.com/)
+   - [The Agile Coach](https://www.atlassian.com/agile)  *Atlassian's no-nonsense guide to Agile*
+      - [Software Development](https://www.atlassian.com/agile/software-development)
+         - [What is SDLC? Software Development Life Cycle Explained | Atlassian](https://www.atlassian.com/agile/software-development/sdlc)
+- AWS / [What is SDLC? - Software Development Lifecycle Explained](https://aws.amazon.com/what-is/sdlc/)
+- IBM / [Think](https://www.ibm.com/think)  *Tech news, education and events*
+   - [Explainers](https://www.ibm.com/think/topics)  *Become an expert on emerging and fundamental tech topics*
+      - [What Is the Software Development Life Cycle (SDLC)?](https://www.ibm.com/think/topics/sdlc)
+- Coursera.org / [What Is the Software Development Life Cycle? SDLC Explained](https://www.coursera.org/articles/software-development-life-cycle)
+
+## Waterfall
+
+- Wikipedia
+   - [Waterfall model](https://en.wikipedia.org/wiki/Waterfall_model)
+- [The Waterfall Model](https://www.cs.sjsu.edu/faculty/pearce/modules/lectures/se/waterfall.htm) by *[Jon Pearce](https://www.cs.sjsu.edu/~pearce/pearce.html)*
+
+## RUP (rational unified process)
+
+- Wikipedia
+   - [Rational unified process](https://en.wikipedia.org/wiki/Rational_unified_process)
+- [The Rational Unified Process](https://www.cs.sjsu.edu/faculty/pearce/modules/lectures/se/rup.htm) by *[Jon Pearce](https://www.cs.sjsu.edu/~pearce/pearce.html)*
+
+## Agile
+
+- Wikipedia
+   - [Agile software development](https://en.wikipedia.org/wiki/Agile_software_development) practices include 
+      - requirements discovery and solutions improvement through the collaborative effort of self-organizing and cross-functional teams with their customer(s)/end user(s), 
+      - adaptive planning, 
+      - evolutionary development, 
+      - early delivery, 
+      - continual improvement, 
+      - and flexible responses to changes in 
+         - requirements, 
+         - capacity, 
+         - and understanding of the problems to be solved.
+   - [Category:Agile software development](https://en.wikipedia.org/wiki/Category:Agile_software_development)
+- [The Art of Agile Development](https://www.jamesshore.com/v2/books/aoad2) by *James Shore*
+   - [AoAD2 Practice: Incremental Design](https://www.jamesshore.com/v2/books/aoad2/incremental_design)
+- **[Agile Management for Software Engineering. Applying the Theory of Constraints for Business Results](https://www.oreilly.com/library/view/agile-management-for/0131424602/)** by *David J. Anderson* - 352 pages
+- [Pluralsight / Refine User Stories and Acceptance Criteria with Agile](https://www.pluralsight.com/guides/refine-user-stories-and-acceptance-criteria-with-agile)
+- [Agile Models](https://www.cs.sjsu.edu/faculty/pearce/modules/lectures/se/agile.htm) by *[Jon Pearce](https://www.cs.sjsu.edu/~pearce/pearce.html)*
+- Cross Functional
+   - MountainGoatSoftware.com / [Cross-Functional Collaboration in Agile: What It Does and Doesn't Mean](https://www.mountaingoatsoftware.com/blog/cross-functional-doesnt-mean-everyone-can-do-everything)
+   - [“Cross functional teams are a stupid idea – no one can do everything “](https://medium.com/serious-scrum/cross-functional-teams-are-a-stupid-idea-no-one-can-do-everything-9a744819e830) by *Willem-Jan Ageling*
+   - r/agile / [Does everyone has to know about everything?](https://www.reddit.com/r/agile/comments/6d2mtg/does_everyone_has_to_know_about_everything/)
+   - Project Management Stack Exchange / [scrum - Does running an agile squad mean that all squad members can do any work, or work should be divided based on skill set?](https://pm.stackexchange.com/questions/34933/does-running-an-agile-squad-mean-that-all-squad-members-can-do-any-work-or-work)
+
+### Extreme Programming (XP)
+
+- Wikipedia
+   - [Extreme programming](https://en.wikipedia.org/wiki/Extreme_programming) *beneficial elements of traditional software engineering practices are taken to "extreme" levels*
+      - intended to improve software quality and responsiveness to changing customer requirements
+      - advocates frequent releases in short development cycles, intended to improve productivity and introduce checkpoints at which new customer requirements can be adopted
+      - programming in pairs (code can be reviewed *continuously*) or doing extensive code review
+      - unit testing of all code
+      - not programming features until they are actually needed (YAGNI)
+      - flat management structure
+      - code simplicity and clarity
+      - expecting changes in the customer's requirements as time passes and the problem is better understood
+      - frequent communication with the customer and among programmers
+- [wiki.c2.com/?SystemMetaphor](https://wiki.c2.com/?SystemMetaphor)
+- [DOU / Метафора системы: как повысить качество кода](https://dou.ua/lenta/articles/improving-code-2/)
+
+### Scrum
+
+- [Hatjitsu :: Online Scrum Planning Poker for Agile Projects](https://hatjitsu.toolforge.org/)
