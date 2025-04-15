@@ -11,7 +11,6 @@
 - Хабр
    - [Интересные приёмы, взятые из исходников Android](https://habr.com/ru/companies/ruvds/articles/838330/)
    - [Основы View и ViewGroup. Создаём интерфейсы в Android-приложениях](https://habr.com/ru/articles/853348/)
-- [cnlohr/rawdrawandroid](https://github.com/cnlohr/rawdrawandroid)  *Build android apps without any java, entirely in C and Make*
 
 # Books
 
@@ -26,3 +25,12 @@
 
 - [Android version history](https://en.wikipedia.org/wiki/Android_version_history)
 - [List of most popular Android apps](https://en.wikipedia.org/wiki/List_of_most_popular_Android_apps)
+
+# GitHub
+
+- [cnlohr/rawdrawandroid](https://github.com/cnlohr/rawdrawandroid)  *Build android apps without any java, entirely in C and Make*
+
+# From scratch, reinventing a wheel
+
+- [Build Smallest Android App (6KB) From Scratch](https://ajinasokan.com/posts/smallest-app/) by *Ajin Asokan*
+   - [ajinasokan/smallest-android-app-from-scratch](https://github.com/ajinasokan/smallest-android-app-from-scratch)  *Build the smallest 6 KB Android app from scratch*
