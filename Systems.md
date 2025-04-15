@@ -11,6 +11,13 @@
 - Пикабу / [Чем занимается системный аналитик](https://pikabu.ru/story/chem_zanimaetsya_sistemnyiy_analitik_11730979)
 - [Top 50 System Design Terminologies You Must Know](https://medium.com/@TharunKumarReddyPolu/top-50-system-design-terminologies-you-must-know-3c78f5fb99c1) by *Tharun Kumar Reddy Polu*
    - Хабр / [50 терминов системного дизайна, которые должен знать каждый разработчик](https://habr.com/ru/companies/timeweb/articles/846420/)
+- Medium / [System Design For Beginners: Everything You Need in One Article](https://medium.com/@shivambhadani_/system-design-for-beginners-everything-you-need-in-one-article-c74eb702540b) by *Shivam Bhadani*
+   - Хабр / System Design для начинающих: всё, что вам нужно
+      - [Часть 1](https://habr.com/ru/articles/873388/)
+      - [Часть 2](https://habr.com/ru/articles/877312/)
+      - [Часть 3](https://habr.com/ru/articles/885054/)
+      - [Часть 4](https://habr.com/ru/articles/893548/)
+      - [Часть 5](https://habr.com/ru/articles/900396/)
 
 # [ByteByteGo.com](https://bytebytego.com/)  *Ace Your Next System Design Interview*
 
