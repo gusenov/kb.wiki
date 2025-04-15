@@ -29,3 +29,8 @@
 # Chrome
 
 - WIRED / [Everything You Can Do From Google Chrome’s Address Bar (Besides Run Searches)](https://www.wired.com/story/google-chrome-address-bar-omnibox-shortcuts-everything-you-can-do/)
+
+# Opera
+
+- 4PDA.to / [Opera показала будущее веб-сёрфинга](https://4pda.to/2025/04/11/440926/opera_pokazala_buduschee_veb_syorfinga_video/)
+   - *Виртуальный помощник — это полноценный ИИ-агент, способный не только искать информацию, но и выполнять действия на сайтах за пользователя. Например, сделать заказ в интернете или отправить кому-нибудь ссылку.*
