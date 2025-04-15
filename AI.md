@@ -300,3 +300,7 @@
 - AWS / [AI Use Cases and Resources](https://aws.amazon.com/ai/use-cases/)  *AI Use Case Explorer*
 - Microsoft AI / [AI Use Cases for Business Leaders](https://info.microsoft.com/ww-landing-ai-use-cases-for-business-leaders.html)
 - Oracle / [AI Use Cases in Retail, Healthcare, and More](https://www.oracle.com/artificial-intelligence/ai-use-cases-ebook/)
+
+# AI Race
+
+- [Small Language Models Could Redefine The AI Race](https://www.forbes.com/sites/kolawolesamueladebayo/2025/02/21/small-language-models-could-redefine-the-ai-race/)
