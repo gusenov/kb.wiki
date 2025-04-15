@@ -15,7 +15,6 @@
 - [[Графика|Graphics]]
 - [[Издательские дома|Press]]
 - [[Книги|Books]]
-- [[Машинное обучение|ML]]
 - [[Моделирование|Simulation]]
 - [[DevOps|DevOps]]
 - [[Задачи|Programming problems]]
@@ -66,12 +65,6 @@
 
 
 - [[Web|Web]]
-- [[Browsers|Browsers]]
-- [[Full Stack|Full Stack]]
-- [[Back-End|Back-End]]
-- [[Front-End|Front-End]]
-- [[Angular|Angular]]
-- [[React|React]]
 
 
 - [[API|API]]
@@ -88,14 +81,9 @@
 
 
 - [[AI|AI]]
-- [[ML|ML]]
-- [[LLM|LLM]]
-- [[SLM|SLM]]
+
 
 - [[Network|Network]]
-- [[NLP|NLP]]
-- [[Prompt engineering|Prompt engineering]]
-- [[Computer Vision|Computer Vision]]
 
 
 - [[Multimedia|Multimedia]]
@@ -104,6 +92,7 @@
 - [[Music|Music]]
 - [[Animation|Animation]]
 - [[Graphics|Graphics]]
+- [[TV|TV]]
 
 
 - [[XR|XR]]
@@ -167,7 +156,6 @@
 
 
 - [[Flutter|Flutter]]
-- [[Laravel|Laravel]]
 - [[Qt|Qt]]
 
 
@@ -263,17 +251,13 @@
 - [[Tool|Tool]]
 - [[Transaction|Transaction]]
 - [[Transformation|Transformation]]
-- [[TV|TV]]
 - [[Type|Type]]
 - [[UML|UML]]
-- [[WebAssembly|WebAssembly]]
 - [[webcademy-chek-list-uzhe-dzhunior-ili-esche-lamer.pdf|webcademy-chek-list-uzhe-dzhunior-ili-esche-lamer.pdf]]
 - [[what-cs-majors-should-know.pdf|what-cs-majors-should-know.pdf]]
 - [[Worldbuilding|Worldbuilding]]
 - [[XML|XML]]
 - [[Yandex|Yandex]]
-- [[Автомобиль|Автомобиль]]
 - [[План лекций.docx|План лекций.docx]]
 - [[Complexity|Complexity]]
 - [[Automation|Automation]]
-- [[Vibe|Vibe]]

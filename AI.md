@@ -1,3 +1,13 @@
+- [[ML|ML]]
+- [[Computer Vision|Computer Vision]]
+- [[NLP|NLP]]
+- [[LLM|LLM]]
+- [[SLM|SLM]]
+- [[Prompt engineering|Prompt engineering]]
+- [[Vibe|Vibe]]
+
+# misc.
+
 - [Jina AI: MLOps for Multimodal AI, Neural Search, Generative AI, Creative AI](https://jina.ai/)
 - [Stanford / Human-Centered AI](https://hai.stanford.edu/)
    - [Reflections on Foundation Models](https://hai.stanford.edu/news/reflections-foundation-models)
