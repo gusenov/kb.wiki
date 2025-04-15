@@ -2,6 +2,7 @@
    - [Matplotlib](https://hsf-training.github.io/hsf-training-matplotlib/)
 - [BiRT - Business Intelligence Reporting Tool](https://eclipse.github.io/birt-website/) *With BIRT you can create data visualizations, dashboards and reports that can be embedded into web applications and rich clients.*
 - [VTK - The Visualization Toolkit](https://vtk.org/) *is open source software for manipulating and displaying scientific data. It comes with state-of-the-art tools for 3D rendering, a suite of widgets for 3D interaction, and extensive 2D plotting capability.*
+- журнал «Код» / [Библиотека Matplotlib в Python: разбираем построение графиков с примерами](https://thecode.media/biblioteka-matplotlib/)
 
 # Diagrams
 
