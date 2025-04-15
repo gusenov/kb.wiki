@@ -52,3 +52,7 @@
 
 - YouTube / [1000 AI NPCs simulate a CIVILIZATION in Minecraft](https://www.youtube.com/watch?v=2tbaCn0Kl90)
    - [Researchers placed 1,000 AI agents in Minecraft, and they built their own world with government, politics, and economy. The experiment shows AI agents forming roles, voting on laws, and shaping their society—one agent even abandoned her dream for her village.](https://www.linkedin.com/posts/eric-vyacheslav-156273169_this-is-incredible-researchers-placed-1000-activity-7296861097137946624-1Z3r/)
+
+# GitHub
+
+- [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI)  *Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.*
