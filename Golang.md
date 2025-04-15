@@ -24,6 +24,7 @@
       - *One of Go's biggest strengths is its powerful compiler.*
    - [Learn the Basics of Go by Building a Full Stack Web App with React and Go](https://www.freecodecamp.org/news/learn-the-basics-of-go-by-building-a-full-stack-web-app-with-react-and-go/)  *how to set up the project, build APIs, handle server-side logic*
    - [How to Write Benchmark Tests for Your Golang Functions](https://www.freecodecamp.org/news/how-to-write-benchmark-tests-for-your-golang-functions/)
+   - [How to Fuzz Test Golang HTTP Services](https://www.freecodecamp.org/news/how-to-fuzz-test-golang-http-services/)  *As a dev, you won't be able to imagine all possible inputs a program might get. You can test for edge cases but there'll always be things you didn't expect. This is where fuzz testing can help – and here, Alex shows you how to fuzz Go HTTP services.*
 - Grafana Labs / [How I write HTTP services in Go after 13 years](https://grafana.com/blog/2024/02/09/how-i-write-http-services-in-go-after-13-years/) by *Mat Ryer*
    - Хабр / [Как я пишу HTTP-сервисы спустя 13 лет работы с Go](https://habr.com/ru/articles/793166/)
 - Packt / [Is Golang truly community driven and does it really matter?](https://www.packtpub.com/en-cz/learning/how-to-tutorials/is-golang-truly-community-driven-and-does-it-really-matter)  *24 May 2019*
