@@ -5,6 +5,9 @@
 - [FreeCAD.org](https://www.freecad.org/)  *Your own 3D parametric modeler*
 - [Theia 2D to 3D](https://spare-parts-3d.com/theia-beta/)
    - [Французский стартап Spare Parts 3D разработал программу для конвертации «бумажных» чертежей в 3D-модели](https://3dtoday.ru/blogs/news3dtoday/francuzskii-startap-spare-parts-3d-razrabotal-programmu-dlya-konvertacii-bumaznyx-certezei-v-3d-modeli)
+- [picoCAD](https://johanpeitz.itch.io/picocad) by *Johan Peitz*
+   - [r/picocad](https://www.reddit.com/r/picocad/)
+   - [Hacker News](https://news.ycombinator.com/item?id=34101251)
 
 # Tools
 
