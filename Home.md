@@ -90,6 +90,8 @@
 - [[AI|AI]]
 - [[ML|ML]]
 - [[LLM|LLM]]
+- [[SLM|SLM]]
+
 - [[Network|Network]]
 - [[NLP|NLP]]
 - [[Prompt engineering|Prompt engineering]]
