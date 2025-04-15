@@ -21,6 +21,10 @@
 - Baeldung.com / [A Brief History of the Java Programming Language](https://www.baeldung.com/java-history)
    - Хабр / [Краткая история Java](https://habr.com/ru/companies/spring_aio/articles/840336/)
 
+# Object-oriented (OO)
+
+- freeCodeCamp.org / [A Guide to Object-Oriented Programming Principles](https://www.freecodecamp.org/news/a-guide-to-object-oriented-programming-principles/)  *Object-Oriented Programming is a programming paradigm that models real-world entities in the form of objects. These objects are instances of classes, which are like blueprints. In this guide, Anjan teaches you about the 4 principles that underpin OOP.*
+
 # Test-Driven Development (TDD)
 
 - **[Test-Driven Development with Java](https://www.packtpub.com/product/test-driven-development-with-java/9781803236230)** by *Alan Mellor* - 348 pages
