@@ -270,6 +270,31 @@
       - Invoicing
       - Investments
 - Coursera / [7 Generative AI Use Cases](https://www.coursera.org/articles/generative-ai-use-cases)  *Jul 25, 2024*
+- HBR.org / [How People Are Really Using Gen AI in 2025](https://hbr.org/2025/04/how-people-are-really-using-gen-ai-in-2025)  *April 9, 2025*
+   - [Полная версия доклада](https://learn.filtered.com/hubfs/The%202025%20Top-100%20Gen%20AI%20Use%20Case%20Report.pdf)
+   - dev.by / [Программирование вошло в топ-5 сценариев использования генеративного ИИ. Год назад было на дне топ-50](https://devby.io/news/programmirovanie-voshlo-v-top-5-stsenariev-ispolzovaniya-generativnogo-ii)  *14 апреля 2025*
+      - личная и профессиональная поддержка
+         - терапия
+         - организация жизни
+         - поиск цели
+         - Healthier living
+         - General advice
+      - техподдержка и решение проблем
+         - написание кода
+         - улучшение кода
+         - Troubleshooting
+      - создание и редактура контента
+         - генерация идей
+         - Creativity
+         - редактура текста
+      - учёба
+         - Enhanced learning
+         - Personalized learning
+         - Exploring topics of interest
+      - творчество и отдых
+         - Fun and nonsense
+      - исследования, аналитика и принятие решений
+         - Specific search
 - Google Cloud Blog / [Real-world gen AI use cases from the world's leading organizations](https://cloud.google.com/transform/101-real-world-generative-ai-use-cases-from-industry-leaders)  *April 10, 2025*
 - AWS / [AI Use Cases and Resources](https://aws.amazon.com/ai/use-cases/)  *AI Use Case Explorer*
 - Microsoft AI / [AI Use Cases for Business Leaders](https://info.microsoft.com/ww-landing-ai-use-cases-for-business-leaders.html)
