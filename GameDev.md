@@ -128,6 +128,8 @@
 - The Guardian
    - [Games Guardian](https://www.theguardian.com/games)
       - [Are AI-generated video games really on the horizon?](https://www.theguardian.com/games/2025/mar/10/are-ai-generated-video-games-microsoft-muse-google-gamengen)  *2025/mar/10*
+- Google
+   - [“Living games”: Generative AI in the video game industry](https://blog.google/products/google-cloud/generative-ai-video-games/)  *Mar 17, 2025*
 
 ## Midjourney
 
