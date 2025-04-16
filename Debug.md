@@ -27,3 +27,7 @@
    - [YouTube](https://www.youtube.com/playlist?list=PL6dh-k4faL8ok2aD64kEm6zmUPbfTznJy)
    - [GitHub](https://github.com/uds-se/debuggingbook/)
    - [Twitter](https://twitter.com/Debugging_Book)
+
+# AI
+
+- Хабр / [Исследование Microsoft показывает, что модели AI по-прежнему испытывают трудности с отладкой программного обеспечения](https://habr.com/ru/companies/bothub/news/899770/)  *11 апр 2025*
