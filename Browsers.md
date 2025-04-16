@@ -34,3 +34,8 @@
 
 - 4PDA.to / [Opera показала будущее веб-сёрфинга](https://4pda.to/2025/04/11/440926/opera_pokazala_buduschee_veb_syorfinga_video/)
    - *Виртуальный помощник — это полноценный ИИ-агент, способный не только искать информацию, но и выполнять действия на сайтах за пользователя. Например, сделать заказ в интернете или отправить кому-нибудь ссылку.*
+
+# qutebrowser
+
+- GitHub / [qutebrowser/qutebrowser](https://github.com/qutebrowser/qutebrowser/)  *A keyboard-driven, vim-like browser based on Python and Qt.*
+- Хабр / [Вышел браузер с минималистичным графическим интерфейсом qutebrowser 3.5](https://habr.com/ru/news/901020/)
