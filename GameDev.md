@@ -685,6 +685,8 @@
 - Coursera
    - [Epic Games Game Design Professional Certificate](https://www.coursera.org/professional-certificates/epic-games-game-design-professional-certificate)
       - App2top.ru / [Epic Games запустила образовательный курс по гейм-дизайну](https://app2top.ru/news/epic-games-zapustila-obrazovatel-ny-j-kurs-po-gejm-dizajnu-222333.html)
+- Хабр
+   - [Пишем кастомную физику для брелков в Unreal Engine](https://habr.com/ru/articles/901188/)
 
 ### Pixel Streaming
 
