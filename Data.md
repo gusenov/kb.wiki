@@ -66,3 +66,8 @@
 # Playbook
 
 - [Thoughtworks / Modern data engineering playbook](https://www.thoughtworks.com/en-cl/what-we-do/data-and-ai/modern-data-engineering-playbook)
+
+# Critique
+
+- [Data centers contain 90% crap data](https://gerrymcgovern.com/data-centers-contain-90-crap-data/) by *Gerry McGovern*
+   - Хабр / [Исследование: более 90% коммерческих или государственных данных в мире — это цифровой мусор](https://habr.com/ru/news/898794/)
