@@ -120,6 +120,11 @@
 - 3ДНьюс / [Немецкие правоохранительные органы взломали Tor](https://3dnews.ru/1111339/nemetskie-pravoohranitelnie-organi-vzlomali-tor)
 - DW / [Даркнет: сеть Tor все еще безопаснa?](https://www.dw.com/ru/darknet-set-tor-vse-ese-bezopasna/a-70460567)  *11.10.2024*
 
+# AI
+
+- SecurityLab.ru
+   - [ИИ помогает писать код быстрее… особенно если ты хакер и хочешь распространить вредоносный пакет под видом библиотеки, которой не существует](https://www.securitylab.ru/news/558285.php)  *12 апреля, 2025*
+
 # rtfm.co.ua / Хранение конфиденциальных данных
 
 - [Linux и ошибка "The name org.freedesktop.secrets was not provided by any .service files"](https://rtfm.co.ua/linux-nexctloud-klient-qtkeychain-i-oshibka-the-name-org-freedesktop-secrets-was-not-provided-by-any-service-files/)
