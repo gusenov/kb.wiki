@@ -51,7 +51,9 @@
 - DTF / [Скидывайте свой сетапчик, вот мой к примеру](https://dtf.ru/u/515122-anidafio/3078528-skidyvaite-svoi-setapchik-vot-moi-k-primeru)  *13.10.2024*
 - Хабр / [Топ-10 самых быстрых процессоров для работы и игр в 2024 году](https://habr.com/ru/companies/x-com/articles/851352/)  *17 окт 2024*
 - onliner.by / [Чтобы GTA 6 запустилась! На чем собирают ПК белорусы в 2024-м?](https://tech.onliner.by/2024/10/17/na-chem-sobirayut-pk-v-2024)  *17 октября 2024*
-- Overclockers.ru / [Сборка ПК за 14 000 рублей смогла запустить практически все современные игры](https://overclockers.ru/blog/Razg0n_blog/show/186454/Sborka-PK-za-14000-rublej-smogla-zapustit-prakticheski-vse-sovremennye-igry)  *20 окт 2024*
+- Overclockers.ru
+   - [Сборка ПК за 14 000 рублей смогла запустить практически все современные игры](https://overclockers.ru/blog/Razg0n_blog/show/186454/Sborka-PK-za-14000-rublej-smogla-zapustit-prakticheski-vse-sovremennye-igry)  *20 окт 2024*
+   - [Что я узнал, сделав семь удачных и не очень апгрейдов игрового компьютера за 23 года](https://overclockers.ru/blog/Zystax/show/217914/Chto-ya-uznal-sdelav-7-apgrejdov-igrovogo-komp-jutera-za-24-goda)  *8 апреля 2025*
 
 # Meditation
 
