@@ -8,6 +8,11 @@
 - [Slowly booting full Linux on the intel 4004 for fun, art, and absolutely no profit](https://dmitry.gr/?r=05.Projects&proj=35.%20Linux4004) by *Dmitry Grinberg*
 - Hackster.io / [A Linux Machine for a Few Bucks](https://www.hackster.io/news/a-linux-machine-for-a-few-bucks-a1106df407c2)
 
+# Min
+
+- [Build and run a minimal Linux kernel](https://www.subrat.info/build-kernel-and-userspace/)
+   - Хабр / [Собираем и запускаем минимальное ядро Linux](https://habr.com/ru/companies/timeweb/articles/899312/)
+
 # Wikipedia
 
 - [Template:Desktop environments and window managers for X11 and Wayland](https://en.wikipedia.org/wiki/Template:Desktop_environments_and_window_managers_for_X11_and_Wayland)

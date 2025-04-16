@@ -8,6 +8,8 @@
 
 # Extremums
 
+# Min
+
 # Blacklist
 
 # From scratch, reinventing a wheel
