@@ -6,6 +6,7 @@
 - LinkedIn / Upwork / [What’s one book or podcast that has had a significant impact on your leadership style at work?](https://www.linkedin.com/posts/upwork_whats-one-book-or-podcast-that-has-had-a-activity-7213568327061757953-eqna/)
 - [Build Systems, Not Heroes](https://vitonsky.net/blog/2024/10/11/system-approach/)
    - [Радио-Т Подкаст 931](https://radio-t.com/p/2024/10/19/podcast-931/) / О замене кожаных мешком правильными процессами
+- XDA / [6 best open-source options for project management](https://www.xda-developers.com/best-open-source-programs-for-project-management/)
 
 # Wikipedia
 
