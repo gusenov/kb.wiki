@@ -39,10 +39,18 @@
    - [for Windows](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf)
    - [for Linux](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-linux.pdf)
    - [for macOS](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-macos.pdf)
+- [r/vscode](https://www.reddit.com/r/vscode/)
+   - [VSTerm?](https://www.reddit.com/r/vscode/comments/a7hzss/vsterm/)
 
 # [Haystack](https://haystackeditor.com/)  *An IDE built on top of a canvas, Haystack takes care of the tedious and confusing parts of coding for you*
 
-# CLion
+# JetBrains
+
+## IntelliJ IDEA
+
+- The IntelliJ IDEA Blog / [JetBrains Terminal: A New Architecture](https://blog.jetbrains.com/idea/2025/04/jetbrains-terminal-a-new-architecture/)  *April 8, 2025*
+
+## CLion
 
 - Keyboard shortcuts
    - [CLion_ReferenceCard_mac.pdf](https://resources.jetbrains.com/storage/products/clion/docs/CLion_ReferenceCard_mac.pdf)
