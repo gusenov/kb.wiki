@@ -18,6 +18,13 @@
 - [О нашем айти](https://web.archive.org/web/20240223155601/https://ebanoe.it/)
 - [Google Careers](https://www.google.com/about/careers/applications/)  *Find your next job at Google.*
 
+# What's next
+
+- [ТОП-3 профессии, которые изменят мир](https://www.nur.kz/society/2235590-top-3-professii-kotorye-izmenyat-mir/)  *15 апреля 2025*
+   - Искусственный интеллект и наука о данных
+   - Медицина
+   - Биомедицинская инженерия
+
 # Востребованные профессии
 
 - RU
