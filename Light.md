@@ -1,3 +1,5 @@
+- Google Arts & Culture / [Learning Light](https://artsandculture.google.com/experiment/ywEbheTXDCXJCQ)
+   - 4PDA.to / [Google запустила бесплатную онлайн-«студию» для начинающих фотографов](https://4pda.to/2025/04/11/440895/google_zapustila_besplatnuyu_onlajn_studiyu_dlya_nachinayuschikh_fotografov/)
 - [E-light](https://iarc.uncg.edu/elight/index.html)  *is an interactive exploratory interface designed to enable one to draw connections between lighting design software programs and lighting design concepts.*
 
 # Wikipedia
