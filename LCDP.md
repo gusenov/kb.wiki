@@ -22,6 +22,17 @@
 - [antdimot/awesome-lowcode](https://github.com/antdimot/awesome-lowcode)  *A collection of Awesome low-code development platform (LCDP).*
 - [zenitysec/awesome-low-code](https://github.com/zenitysec/awesome-low-code)  *Awesome Low Code platforms, vendors, tools and resources*
 
+# Problems, open problems
+
+- InfoWorld.com / [7 reasons low-code and no-code tools fail to deliver](https://www.infoworld.com/article/3958483/7-reasons-low-code-and-no-code-tools-fail-to-deliver.html)
+   - Losing depth and flexibility
+   - Over-simplified solutions
+   - Failure to scale
+   - Unreliable LLMs
+   - Security risks
+   - Vendor lock-in
+   - Underestimating the technology
+
 # Critique
 
 - [No code is dead. Long live vibe coding.](https://kenneth.io/post/no-code-is-dead-long-live-vibe-coding) by *Kenneth Auchenberg*
