@@ -26,6 +26,8 @@
    - Autodesk Maya
    - ZBrush
    - Rhino
+- Хабр / [«В поисках железа»: что нужно для 3D и рендеринга в 2025](https://habr.com/ru/companies/selectel/articles/900974/)
+   - *«Лучший мотоцикл — тот, который у тебя есть».*
 
 # Pixar
 
