@@ -35,3 +35,5 @@
 # Debugging
 
 # Profiling
+
+# Error Handling

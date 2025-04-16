@@ -83,3 +83,7 @@
 # Object-oriented (OO)
 
 - freeCodeCamp.org / [What is Polymorphism in Python? Explained with an Example](https://www.freecodecamp.org/news/what-is-polymorphism-in-python-example/)  *The word Polymorphism comes from the Greek and means "having many forms".*
+
+# Error Handling
+
+- freeCodeCamp.org / [Error Handling in Python – try, except, else, & finally Explained with Code Examples](https://www.freecodecamp.org/news/error-handling-in-python-introduction/)  *When you're coding in Python, you'll need to know how to handle errors effectively. So Gage wrote this guide to teach you about basic error handling techniques in Python. He covers try, except, else, and finally & demos how they work with code examples.*
