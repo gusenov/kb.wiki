@@ -1,5 +1,7 @@
 - Hackaday.com / [Ask Hackaday: Vibe Coding](https://hackaday.com/2025/04/09/ask-hackaday-vibe-coding/)  *The practice of writing software by describing the problem to an AI large language model and using the code it generates.*
 - HowToGeek.com / [I Tried Using Vibe Coding to Create My Own Productivity App](https://www.howtogeek.com/i-tried-using-vibe-coding-to-create-my-own-productivity-app/)
+- Хабр
+   - [Вайб-кодинг: практика, о которой почему-то не говорят](https://habr.com/ru/companies/h3llo_cloud/articles/900612/)
 
 # Courses
 
