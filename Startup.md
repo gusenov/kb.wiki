@@ -59,3 +59,8 @@
 # Podcasts
 
 - [Indie Bites](https://indiebites.com/)  *Short, bite-sized conversations (15 mins) with indie hackers that have started small, profitable and bootstrapped businesses.*
+
+# AI
+
+- dev.by / [Вайб-кодинг изменил взгляд инвесторов на ИТ-стартаперов. Теперь от них ждут другие скиллы](https://devby.io/news/vaib-koding-izmenil-vzglyad-investorov-na-startaperov-i-ozhidaemye-skilly)  *14 апреля 2025*
+   - *всё больше значения приобретают знание предметной области, деловая хватка и владение ИИ-инструментами*
