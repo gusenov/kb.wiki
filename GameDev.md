@@ -324,6 +324,7 @@
    - [Сам написал, сам полетал: как и зачем я разработал 3D-игру с нуля под компьютеры из 90-х в 2024 году?](https://habr.com/ru/companies/timeweb/articles/827116/)
 - r/gamedev / [For 3D modeling mechanical systems for a game would Solidworks be better than 3DS Max?](https://www.reddit.com/r/gamedev/comments/1z9wos/for_3d_modeling_mechanical_systems_for_a_game/)
 - Quora / [Am I insane for using SolidWorks to design 3D objects for my game?](https://www.quora.com/Am-I-insane-for-using-SolidWorks-to-design-3D-objects-for-my-game)
+- [Visibility Volumes](https://www.linkedin.com/posts/oskar-schramm_the-quake-inspired-trick-that-devs-forgot-activity-7316407216402538496-AjTn/) by *Oskar Schramm*
 
 # Pixel Art
 
@@ -665,6 +666,10 @@
    - [Category:Unreal Engine games](https://en.wikipedia.org/wiki/Category:Unreal_Engine_games)
    - [Epic Games Store](https://en.wikipedia.org/wiki/Epic_Games_Store)
 - [Epic Dev](https://dev.epicgames.com/en-US/home)
+   - [Documentation](https://dev.epicgames.com/documentation/)
+      - [Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine/)
+         - [Visibility and Occlusion Culling](https://dev.epicgames.com/documentation/en-us/unreal-engine/visibility-and-occlusion-culling-in-unreal-engine)
+            - [Precomputed Visibility Volumes](https://dev.epicgames.com/documentation/en-us/unreal-engine/precomputed-visibility-volumes-in-unreal-engine)
    - [Epic Developer Community](https://dev.epicgames.com/community/)
       - [Learning](https://dev.epicgames.com/community/learning)
 - [Unreal Engine Documentation](https://docs.unrealengine.com/)
@@ -687,6 +692,7 @@
       - App2top.ru / [Epic Games запустила образовательный курс по гейм-дизайну](https://app2top.ru/news/epic-games-zapustila-obrazovatel-ny-j-kurs-po-gejm-dizajnu-222333.html)
 - Хабр
    - [Пишем кастомную физику для брелков в Unreal Engine](https://habr.com/ru/articles/901188/)
+- [Culling in UE4/UE5 (Precomputed Visibility Volumes, and Cull Distance Volumes)](https://www.chrismccole.com/blog/culling-in-ue4ue5) by *Chris McCole*
 
 ### Pixel Streaming
 
