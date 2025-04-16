@@ -314,3 +314,8 @@
 # AI Race
 
 - [Small Language Models Could Redefine The AI Race](https://www.forbes.com/sites/kolawolesamueladebayo/2025/02/21/small-language-models-could-redefine-the-ai-race/)
+
+# Benchmarks
+
+- VentureBeat.com / [Beyond ARC-AGI: GAIA and the search for a real intelligence benchmark](https://venturebeat.com/ai/beyond-arc-agi-gaia-and-the-search-for-a-real-intelligence-benchmark/)
+   - Хабр / [Почему традиционные тесты не отражают реальный потенциал ИИ](https://habr.com/ru/companies/bothub/news/900956/)
