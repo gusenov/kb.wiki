@@ -34,3 +34,7 @@
 
 - [Build Smallest Android App (6KB) From Scratch](https://ajinasokan.com/posts/smallest-app/) by *Ajin Asokan*
    - [ajinasokan/smallest-android-app-from-scratch](https://github.com/ajinasokan/smallest-android-app-from-scratch)  *Build the smallest 6 KB Android app from scratch*
+
+# Terminal
+
+- ZDNET.com / [5 things to do with the Linux terminal on your Android phone - including my favorite](https://www.zdnet.com/article/5-things-to-do-with-the-linux-terminal-on-your-android-phone-including-my-favorite/)
