@@ -112,3 +112,7 @@
    - [Exclusive: Watch A Restored Cult Animated Short from Marcell Jankovics](https://www.austinfilm.org/2020/08/exclusive-watch-a-restored-cult-animated-short-from-marcell-jankovics/)
 - Wikipedia
    - [List of films with the longest production time](https://en.wikipedia.org/wiki/List_of_films_with_the_longest_production_time)
+
+# AI
+
+- MIT Technology Review / [How AI can help supercharge creativity](https://www.technologyreview.com/2025/04/10/1114256/ai-creativity-art-collaboration-music/)  *Forget one-click creativity. These artists and musicians are finding new ways to make art using AI, by injecting friction, challenge, and serendipity into the process.*
