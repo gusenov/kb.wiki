@@ -26,6 +26,7 @@
 # Ticketing Application
 
 - freeCodeCamp.org / [Use Next.js, Tailwind CSS, and MongoDB to Build a Ticketing Application](https://www.freecodecamp.org/news/use-next-js-tailwind-css-and-mongodb-to-build-a-ticketing-application/)  *Your app will be able to assign and track issues, enable collaboration, and more.*
+- [Спрос на концерт оказался в разы большим, чем когда-нибудь в истории. В момент продажи сайт не выдержал нагрузки, упала база, и в итоге из-за этого техсбоя очень много билетов были проданы повторно.](https://forbes.kz/articles/dzhennifer-lopes-prineset-milliony-ubytkov-tiketonu-turlov-b0ea9e)
 
 # Web Server
 
