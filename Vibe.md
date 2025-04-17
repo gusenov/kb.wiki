@@ -1,3 +1,5 @@
+- MIT Technology Review / [What is vibe coding, exactly?](https://www.technologyreview.com/2025/04/16/1115135/what-is-vibe-coding-exactly/)
+   - [LinkedIn](https://www.linkedin.com/posts/mit-technology-review_what-is-vibe-coding-exactly-activity-7318292102038118401-3ZFS/)
 - Hackaday.com / [Ask Hackaday: Vibe Coding](https://hackaday.com/2025/04/09/ask-hackaday-vibe-coding/)  *The practice of writing software by describing the problem to an AI large language model and using the code it generates.*
 - HowToGeek.com / [I Tried Using Vibe Coding to Create My Own Productivity App](https://www.howtogeek.com/i-tried-using-vibe-coding-to-create-my-own-productivity-app/)
 - Хабр
