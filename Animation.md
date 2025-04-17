@@ -123,3 +123,8 @@
    - [Modules - Learning Blocks](https://learn.toonboom.com/modules)
       - [Introduction to Animation with Harmony Essentials](https://learn.toonboom.com/modules/introduction-to-animation)
          - [Timeline View](https://learn.toonboom.com/modules/introduction-to-animation/topic/timeline-view)
+
+# [Anime.js](https://animejs.com/)  *JavaScript Animation Engine*
+
+- GitHub / [juliangarnier/anime](https://github.com/juliangarnier/anime)
+- FlowingData.com / [Anime.js, a JavaScript animation engine](https://flowingdata.com/2025/04/10/anime-js-a-javascript-animation-engine/)
