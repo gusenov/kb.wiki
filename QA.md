@@ -57,6 +57,7 @@
 - [Acceptance test-driven development](https://en.wikipedia.org/wiki/Acceptance_test-driven_development) *is a development methodology based on communication between the business customers, the developers, and the testers.*
 - [Random testing](https://en.wikipedia.org/wiki/Random_testing)  *is a black-box software testing technique where programs are tested by generating random, independent inputs.*
 - [Graphical user interface testing](https://en.wikipedia.org/wiki/Graphical_user_interface_testing)
+- [Comparison of GUI testing tools](https://en.wikipedia.org/wiki/Comparison_of_GUI_testing_tools)
 
 # Test Doubles
 
