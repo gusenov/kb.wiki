@@ -202,7 +202,7 @@
 - [[Formula|Formula]]
 - [[Fuzzy|Fuzzy]]
 - [[garvardskiy_kurs_cs50_na_russkom_vse_serii.pdf|garvardskiy_kurs_cs50_na_russkom_vse_serii.pdf]]
-- [[Git|Git]]
+- [[SCM|SCM]]
 - [[google-programmers.pdf|google-programmers.pdf]]
 - [[Government|Government]]
 - [[Graph|Graph]]
