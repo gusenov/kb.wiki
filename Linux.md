@@ -8,6 +8,15 @@
 - [Slowly booting full Linux on the intel 4004 for fun, art, and absolutely no profit](https://dmitry.gr/?r=05.Projects&proj=35.%20Linux4004) by *Dmitry Grinberg*
 - Hackster.io / [A Linux Machine for a Few Bucks](https://www.hackster.io/news/a-linux-machine-for-a-few-bucks-a1106df407c2)
 
+# Extremums
+
+- [These 5 Linux distributions are the worst for beginners](https://www.xda-developers.com/linux-distributions-worst-beginners/)
+   - Gentoo requires substantial technical involvement
+   - Arch Linux appeals to advanced power users
+   - Slackware maintains an old-fashioned system structure
+   - Linux From Scratch involves a complex build process
+   - NixOS introduces a unique package management approach
+
 # Min
 
 - [Build and run a minimal Linux kernel](https://www.subrat.info/build-kernel-and-userspace/)
