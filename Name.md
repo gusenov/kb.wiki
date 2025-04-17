@@ -1,3 +1,7 @@
+# misc.
+
+- r/editors / [What is your file naming structure for versions & revisions?](https://www.reddit.com/r/editors/comments/uxsrok/what_is_your_file_naming_structure_for_versions/)
+
 # Wikipedia
 
 - [Naming](https://en.wikipedia.org/wiki/Naming)  *is assigning a name to something.*
