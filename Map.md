@@ -25,3 +25,8 @@
 # GPS
 
 - SecurityLab.ru / [«Небо – не предел»: история математика, стоявшего у истоков GPS](https://www.securitylab.ru/news/550661.php)
+
+# Quantum
+
+- [Что такое квантовая навигация?](https://www.securitylab.ru/analytics/551493.php)  *28 августа, 2024*
+- ITC.ua / [В 50 раз точнее GPS: создана первая квантовая система навигации, которая сэкономит до $1 млрд в день](https://itc.ua/news/v-50-raz-tochnee-gps-sozdana-pervaya-kvantovaya-systema-navygatsyy-kotoraya-sekonomyt-do-1-mlrd-v-den/)  *16.04.2025*
