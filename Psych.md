@@ -44,3 +44,7 @@
    - [You Will Continue To Suffer If You Have an Emotional Reaction To Everything](https://quoteinvestigator.com/2019/07/26/allow/#google_vignette) by *Quote Investigator*
    - [This inspirational quote was not said by Bruce Lee or Warren Buffett](https://factcheck.afp.com/inspirational-quote-was-not-said-bruce-lee-or-warren-buffett) by *AFP Fact Check*
 - EquipForLifeCoaching.com / [What I can control and what I can't](https://equipforlifecoaching.com/2023/what-i-can-control-and-what-i-cant/)
+
+# AI
+
+- [Нейросети и душа: может ли ChatGPT заменить психолога](https://tengrinews.kz/kazakhstan_news/neyroseti-i-dusha-mojet-li-chatgpt-zamenit-psihologa-567524/)
