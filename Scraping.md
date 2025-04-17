@@ -6,3 +6,8 @@
 # Courses
 
 - [free and open-source course for learning everything web scraping](https://github.com/davidteather/everything-web-scraping) by *David Teather*
+
+# Versus
+
+- Medium / [Go vs. Python Comparison for Web Scraping](https://medium.com/@datajournal/go-vs-python-for-web-scraping-8668e1811a18)
+   - Хабр / [Сравнение Go и Python для веб-скрейпинга](https://habr.com/ru/companies/piter/articles/900972/)
