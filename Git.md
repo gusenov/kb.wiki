@@ -33,8 +33,6 @@
          - [Editing wiki content](https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content)
 - [**Automating Workflows with GitHub Actions. Automate software development workflows and seamlessly deploy your applications using GitHub Actions**](https://www.packtpub.com/product/automating-workflows-with-github-actions/9781800560406) by *Priscila Heller* - 216 pages
 - [**GitHub Skills** meets you where you are and helps you develop new strengths, as well as make developing on GitHub even more efficient](https://skills.github.com/)
-- Repos
-   - [jesseduffield/lazygit: simple terminal UI for git commands](https://github.com/jesseduffield/lazygit)
 
 # GitLab
 
@@ -53,3 +51,9 @@
 # Books
 
 - **[Git for Electronic Circuit Design. CAD and Version Control for Electrical Engineers](https://link.springer.com/book/10.1007/978-1-4842-8124-6)** by *Altay Brusan, Aytac Durmaz* - 238 pages
+
+# Lazygit
+
+- [jesseduffield/lazygit](https://github.com/jesseduffield/lazygit)  *simple terminal UI for git commands*
+- freeCodeCamp.org
+   - [How to Use Lazygit to Improve Your Git Workflow](https://www.freecodecamp.org/news/how-to-use-lazygit-to-improve-your-git-workflow/)
