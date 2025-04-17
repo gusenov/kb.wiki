@@ -16,3 +16,8 @@
 # Books
 
 - **[Building Decision Support Systems using MiniZinc](https://link.springer.com/book/10.1007/978-3-030-41732-1)** by *Mark Wallace* - 224 pages
+
+# AI
+
+- Forbes / [Цифровой сценарист: как ИИ создает иллюзию свободы выбора](https://www.forbes.ru/tekhnologii/534734-cifrovoj-scenarist-kak-ii-sozdaet-illuziu-svobody-vybora)
+   - *нашим выбором все чаще управляют алгоритмы рекомендаций, таргетированная реклама и персонализированный контент из рассылок, созданные искусственным интеллектом*
