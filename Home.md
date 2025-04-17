@@ -262,3 +262,4 @@
 - [[Complexity|Complexity]]
 - [[Automation|Automation]]
 - [[Terminal|Terminal]]
+- [[Emergent|Emergent]]
