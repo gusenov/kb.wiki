@@ -15,6 +15,7 @@
 - [Spatial ability or visuo-spatial ability](https://en.wikipedia.org/wiki/Spatial_ability)  *is the capacity to understand, reason, and remember the visual and spatial relations among objects or space.*
 - [Google Street View](https://en.wikipedia.org/wiki/Google_Street_View)
 - [Google Street View coverage](https://en.wikipedia.org/wiki/Google_Street_View_coverage)
+- [Quantum compass](https://en.wikipedia.org/wiki/Quantum_compass)
 
 # Courses
 
