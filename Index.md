@@ -248,6 +248,8 @@
          - [Internals](https://www.postgresql.org/docs/current/internals.html)
             - [B-Tree Indexes](https://www.postgresql.org/docs/current/btree.html)
                - [Implementation](https://www.postgresql.org/docs/current/btree-implementation.html)
+- Хабр
+   - [Визуальное представление структуры btree индекса PostgreSQL](https://habr.com/ru/articles/900440/)
 
 ### MySQL
 
