@@ -371,6 +371,7 @@
       - [YouTube](https://www.youtube.com/watch?v=98bGwOYoEGg)
 - YouTube
    - [How to Design a System Like YouTube?](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7242197004821442562-ue5f/) by *Alex Xu*
+   - freeCodeCamp.org / [Learn High-Level System Design by Building a YouTube Clone](https://www.freecodecamp.org/news/learn-high-level-system-design-by-building-a-youtube-clone/)  *System design addresses how different parts of a system communicate, manage data, & handle requests. And this course teaches you the key concepts by building a YouTube clone. Along the way you'll incorporate 3 key services: upload, watch, & transcoder.*
 - Gmail
    - YouTube
       - [Code With Akky](https://www.youtube.com/@CodeWithAkky) / [Gmail clone (full stack)](https://www.youtube.com/playlist?list=PLjMANImCvBonK3JCgFTCYRXCDKcwrrm9b)
