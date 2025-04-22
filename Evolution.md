@@ -26,6 +26,7 @@
 # Birds
 
 - PHYS.org / [How evolution has optimized the magnetic sensor in birds](https://phys.org/news/2024-04-evolution-optimized-magnetic-sensor-birds.html)  *APRIL 24, 2024*
+- poisknews.ru / [Конвергентная эволюция мозга. Как птицы и млекопитающие пришли к сходным решениям](https://poisknews.ru/biologiya/konvergentnaya-evolyucziya-mozga-kak-pticzy-i-mlekopitayushhie-prishli-k-shodnym-resheniyam/)  *14 февраля 2025*
 - iXBT / [Почти все птичьи клювы (даже у динозавров) созданы по одной формуле: как математика управляла эволюцией 200 млн лет](https://www.ixbt.com/live/flora_and_fauna/pochti-vse-ptichi-klyuvy-dazhe-u-dinozavrov-sozdany-po-odnoy-formule-kak-matematika-upravlyala-evolyuciey-200-mln-let.html)  *21 апреля 2025*
 
 # Human Evolution
