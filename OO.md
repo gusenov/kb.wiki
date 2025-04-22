@@ -92,3 +92,7 @@
 # Versus
 
 - YouTube / ThePrimeTime / [Functional Programming IS NO BETTER than Object Oriented Programming](https://www.youtube.com/watch?v=FjfgIImzhxc)
+
+# misc.
+
+- [Just as the goto statement became the bad boy of Structured Programming, the switch statement has become the bad boy of Object-Oriented Programming. Object-Oriented Programming is about data-driven control. Programmer's shouldn't be in the business of specifying the flow of control. Instead, programmers should be in the business of specifying data. The data should decide the flow of control. This is the purpose of overloading, subsumption, and dynamic dispatch.](https://www.cs.sjsu.edu/faculty/pearce/modules/lectures/tdd/smells.htm)
