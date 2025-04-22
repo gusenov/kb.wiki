@@ -122,3 +122,7 @@
 
 - **[System Design Interview : Mastering Basic Introduction to System Analysis and Design](https://www.amazon.com/System-Design-Interview-Mastering-Introduction-ebook/dp/B09DQ5RY26)** by *Groks King* - 169 pages
 - **[System Design Interview Fundamentals](https://www.amazon.com/System-Design-Interview-Fundamentals-Rylan/dp/B09BF9K98C)** by *Rylan Liu* - 418 pages
+
+# Use cases, case studies
+
+- DEV Community / [14 Case Studies: Master System Design in a Month](https://dev.to/alexr/14-case-studies-master-system-design-in-a-month-2jk2)
