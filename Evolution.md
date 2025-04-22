@@ -37,6 +37,7 @@
 # Books
 
 - [Information theory, evolution, and the origin of life](https://assets.cambridge.org/97805218/02932/frontmatter/9780521802932_frontmatter.pdf) by *HUBERT P. YOCKEY*
+- Карьера Пресс / [История человеческого тела, Эволюция, здоровье и болезни](https://careerpress.ru/book/istoriya-chelovecheskogo-tela/) *(Дэниел Либерман)*
 
 # Games
 
