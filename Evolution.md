@@ -18,6 +18,8 @@
 
 - FloridaMuseum.ufl.edu / [Vast DNA tree of life for plants revealed by global science team](https://www.floridamuseum.ufl.edu/science/vast-dna-tree-of-life-for-plants-revealed-by-global-science-team/)  *April 24, 2024*
    - GISMETEO.ru / [Биологи описали эволюцию растений в виде древа жизни](https://www.gismeteo.ru/news/nature/biologi-opisali-evoljuciju-rastenij-v-vide-dreva-zhizni/)
+- Oxford Academic / Evolution / [The evolution of reproductive leaf dimorphism in two globally distributed fern families is neither stepwise nor irreversible, unless further specialization evolves](https://academic.oup.com/evolut/article/79/2/164/7866821)
+   - GISMETEO.ru / [Некоторые растения и животные эволюционируют «назад»](https://www.gismeteo.ru/news/science/nekotorye-rasteniya-i-zhivotnye-evoljucionirujut-nazad/)  *22 декабря 2024*
 
 # Insects
 
