@@ -1356,7 +1356,9 @@
 - Overclockers.ru
    - [Сооснователи Rockstar Братья Хаузеры вошли в топ-5 самых богатых разработчиков игр Великобритании](https://overclockers.ru/blog/amogus54/show/175087/Brat-ya-Hauzery-iz-Rockstar-voshli-v-top-5-samyh-bogatyh-razrabotchikov-igr-Velikobritanii)
    - [Выручка инди-игр в Steam сравнялась с доходами ААА-проектов впервые в истории](https://overclockers.ru/blog/amogus54/show/185936/Vyruchka-indi-igr-v-Steam-sravnyalas-s-dohodami-AAA-proektov-vpervye-v-istorii)
-- Хабр / [Как создавались валюты для онлайн-игр](https://habr.com/ru/companies/onlinepatent/articles/848804/)
+- Хабр
+   - [Как создавались валюты для онлайн-игр](https://habr.com/ru/companies/onlinepatent/articles/848804/)
+   - [Как я заработал первый миллион за год с нуля в геймдеве, продавая ассеты на UE Marketplace](https://habr.com/ru/articles/895150/) *([Khamzat](https://habr.com/ru/users/Azr4el/articles/))*
 - App2top.ru
    - [Как разработчику получать деньги от Steam, находясь в России — Слава Грис об основных способах и подводных камнях](https://app2top.ru/platforms/steam-v-rossii-vyplaty-razrabotchiku-sposoby-slava-gris-219767.html)
    - [«Ведьмак 3» заработал в Steam $50 млн чуть больше чем за год. Стор снизил ему комиссию](https://app2top.ru/money/ved-mak-3-zarabotal-v-steam-50-mln-chut-bol-she-chem-za-god-stor-snizil-emu-komissiyu-160428.html)
