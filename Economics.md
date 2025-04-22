@@ -29,3 +29,7 @@
 
 - Открытое образование
    - [Цифровая экономика - современная промышленная революция](https://openedu.ru/course/mipt/DIGEC/)
+
+# AI
+
+- MIT Technology Review / [What will AI mean for economic inequality?](https://www.technologyreview.com/2024/08/27/1096133/ai-economic-inequality-jobs-low-income/)  *Prominent AI researchers expect the arrival of artificial general intelligence anywhere between “the next couple of years” and “possibly never.” At the same time, leading economists disagree about the potential impact of AI: Some anticipate a future of perpetually accelerating productivity, while others project more modest gains. But most experts agree that technological advancement, however buoyant, is no guarantee that everyone benefits.*
