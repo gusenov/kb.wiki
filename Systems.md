@@ -7,7 +7,9 @@
 
 - [twirpx.com / Теория систем / Системный анализ / Системная инженерия](https://www.twirpx.com/files/science/interdisciplinary/systems/)
 - [**Systems Engineering Demystified. A practitioner's handbook for developing complex systems using a model-based approach**](https://www.packtpub.com/product/systems-engineering-demystified/9781838985806) by *Jon Holt* - 468 pages
-- Хабр / [Собеседование по System Design: как запроектировать и не потеряться](https://habr.com/ru/companies/yandex_praktikum/articles/834230/)
+- Хабр
+   - [Собеседование по System Design: как запроектировать и не потеряться](https://habr.com/ru/companies/yandex_praktikum/articles/834230/)
+   - [Лучшие практики создания отказоустойчивых систем](https://habr.com/ru/articles/896638/)
 - Пикабу / [Чем занимается системный аналитик](https://pikabu.ru/story/chem_zanimaetsya_sistemnyiy_analitik_11730979)
 - [Top 50 System Design Terminologies You Must Know](https://medium.com/@TharunKumarReddyPolu/top-50-system-design-terminologies-you-must-know-3c78f5fb99c1) by *Tharun Kumar Reddy Polu*
    - Хабр / [50 терминов системного дизайна, которые должен знать каждый разработчик](https://habr.com/ru/companies/timeweb/articles/846420/)
