@@ -1,3 +1,7 @@
+# Overview, birdseye view
+
+- [Testing Overview](https://www.cs.sjsu.edu/faculty/pearce/modules/lectures/tdd/overview2.htm) by *[Jon Pearce](https://www.cs.sjsu.edu/~pearce/pearce.html)*
+
 - [Perforce / Guide to Software Quality](https://www.perforce.com/resources/guide-to-software-quality)
 - [Онлайн курсы тестировщиков программного обеспечения](https://www.portnov.com/ru/)
 - [Tutorials Point / Software Testing Tutorial](https://www.tutorialspoint.com/software_testing/)
