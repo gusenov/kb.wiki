@@ -115,3 +115,11 @@
 # Extremums
 
 - БЕЛНОВОСТИ / [Какие языки являются самыми сложными в мире: топ-5 - все упоминаются в Книге рекордов Гиннесса](https://www.belnovosti.by/rekordy-i-antirekordy/kakie-yazyki-yavlyayutsya-samymi-slozhnymi-v-mire-top-5-vse-upominayutsya-v)
+
+# Games
+
+- SPORT24.ru / [Эти компьютерные игры создали для изучения иностранных языков: лучший способ совместить приятное с полезным](https://sport24.ru/cybersport/article-eti-kompyuternyye-igry-sozdali-dlya-izucheniya-inostrannykh-yazykov-luchshiy-sposob-sovmestit-priyatnoye-s-poleznym)
+   - Noun Town
+   - Influent Language Learning Game
+   - Lingotopia
+   - Mondly: Learn Languages in VR
