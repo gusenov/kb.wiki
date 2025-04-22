@@ -369,6 +369,8 @@
 - ChatGPT
    - freeCodeCamp.org / [ChatGPT Clone](https://www.freecodecamp.org/news/chatgpt-react-course/)  *OpenAI API and React Tutorial*
       - [YouTube](https://www.youtube.com/watch?v=98bGwOYoEGg)
+- YouTube
+   - [How to Design a System Like YouTube?](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7242197004821442562-ue5f/) by *Alex Xu*
 - Gmail
    - YouTube
       - [Code With Akky](https://www.youtube.com/@CodeWithAkky) / [Gmail clone (full stack)](https://www.youtube.com/playlist?list=PLjMANImCvBonK3JCgFTCYRXCDKcwrrm9b)
