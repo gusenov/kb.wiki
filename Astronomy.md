@@ -21,3 +21,7 @@
 # Problems, open problems
 
 - Overclockers.ru / [NASA предлагает 3 000 000 долларов любому, кто решит проблему переработки мусора в космосе](https://overclockers.ru/blog/RoadToKnowledge/show/186008/NASA-predlagaet-3-000-000-dollarov-ljubomu-kto-reshit-vsego-lish-odnu-vazhnuju-zadachu-v-kosmose)
+
+# AI
+
+- Хабр / [Старшеклассник разработал алгоритм ИИ и так обнаружил 1,5 млн потенциально новых астрономических объектов](https://habr.com/ru/news/902588/)  *2025-04-21*
