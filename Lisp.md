@@ -11,6 +11,7 @@
 
 - **[The Common Lisp Condition System. Beyond Exception Handling with Control Flow Mechanisms](https://link.springer.com/book/10.1007/978-1-4842-6134-7#about)** by *Michał “phoe” Herda* - 300 pages
 
-# Expert commentary
+# Expert commentary, expert pick 
 
+- [Создатель объектно-ориентированного программирования Алан Кей назвал LISP величайшим из когда-либо созданных языков программирования, а многие другие программисты с особым религиозным трепетом величают его не иначе как "язык Бога".](https://habr.com/ru/articles/767864/)
 - ["I think going in a different direction, coming more from academia, we have a language like Haskell, which we call a functional programming language. That means function in a mathematical sense, not in the sense the other languages are dysfunctional. But a function mathematically has an input and an output and it maps to, you know, with a great deal of mathematical certainty what those are. Haskell is one of those languages that mathematician-type-minded people love; it's sort of a language for geniuses, by geniuses. So you should probably know about it, if only to be able to say, "Well, is this kind of like Haskell?" And if so, then you know you have to hire some really smart people to program in it. Haskell is sort of a modern kind of Lisp in that sense."](https://www.youtube.com/watch?v=LR8fQiskYII) (Larry Wall)
