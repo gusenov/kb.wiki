@@ -6,5 +6,6 @@
 
 - [Naming](https://en.wikipedia.org/wiki/Naming)  *is assigning a name to something.*
 - [Nomenclature](https://en.wikipedia.org/wiki/Nomenclature)  *is a system of names or terms, or the rules for forming these terms in a particular field of arts or sciences.*
+- [Номенклатура](https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D0%BC%D0%B5%D0%BD%D0%BA%D0%BB%D0%B0%D1%82%D1%83%D1%80%D0%B0)
 - [Naming convention](https://en.wikipedia.org/wiki/Naming_convention)  *is a convention (generally agreed scheme) for naming things.*
 - [Category:Naming conventions](https://en.wikipedia.org/wiki/Category:Naming_conventions)
