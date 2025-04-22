@@ -46,4 +46,5 @@
 
 # AI
 
+- SciTechDaily.com / [Fast-Forwarding Evolution: AI Mimics 500 Million Years of Biology](https://scitechdaily.com/fast-forwarding-evolution-ai-mimics-500-million-years-of-biology/)  *JANUARY 20, 2025*
 - TheConversation.com / [How we used AI to trace the evolution of bacteria on Earth](https://theconversation.com/how-we-used-ai-to-trace-the-evolution-of-bacteria-on-earth-253720)  *April 3, 2025*
