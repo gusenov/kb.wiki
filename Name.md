@@ -9,3 +9,7 @@
 - [Номенклатура](https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D0%BC%D0%B5%D0%BD%D0%BA%D0%BB%D0%B0%D1%82%D1%83%D1%80%D0%B0)
 - [Naming convention](https://en.wikipedia.org/wiki/Naming_convention)  *is a convention (generally agreed scheme) for naming things.*
 - [Category:Naming conventions](https://en.wikipedia.org/wiki/Category:Naming_conventions)
+
+# Quotes
+
+- "He taught Adam the names of all things, then He presented them to the angels and said, “Tell Me the names of these, if what you say is true?”" ([Quran.com](https://quran.com/2/31))
