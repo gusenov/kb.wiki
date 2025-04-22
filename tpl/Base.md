@@ -4,7 +4,11 @@
 
 # What's next
 
+# Cheat sheet
+
 # Overview, birdseye view
+
+# [Key|core|essential] concepts, terminology, nomenclature
 
 # Extremums
 

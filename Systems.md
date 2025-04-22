@@ -3,6 +3,17 @@
 - [[Системы, работающие в реальном масштабе времени|Real-Time]]
 - [[Разработка приложений для встроенных систем|Embedded]]
 
+# Cheat sheet
+
+- ByteByteGo
+   - [A cheat sheet for system designs](https://www.linkedin.com/posts/bytebytego_systemdesign-coding-interviewtips-activity-7238031562401804288-oV1H/)
+   - [We are often asked to design for high availability, high scalability, and high throughput. What do they mean exactly?](https://www.linkedin.com/posts/bytebytego_systemdesign-coding-interviewtips-activity-7235877283293466624-9Xqs/)
+
+# [Key|core|essential] concepts, terminology, nomenclature
+
+- [Top 20 System Design Concepts You Should Know](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7320110326635520001-mdMb/) by *Alex Xu*
+- [System design is key to building scalable, reliable, and efficient applications. Let's look at a breakdown of essential concepts](https://www.linkedin.com/posts/goyalshalini_system-design-is-key-to-building-scalable-activity-7302938456576409600-fbWw/) by *Shalini GoyalShalini Goyal*
+
 # misc.
 
 - [twirpx.com / Теория систем / Системный анализ / Системная инженерия](https://www.twirpx.com/files/science/interdisciplinary/systems/)
@@ -20,6 +31,8 @@
       - [Часть 3](https://habr.com/ru/articles/885054/)
       - [Часть 4](https://habr.com/ru/articles/893548/)
       - [Часть 5](https://habr.com/ru/articles/900396/)
+- [System design addresses how different parts of a system communicate, manage data, & handle requests.](https://www.linkedin.com/posts/free-code-camp_system-design-addresses-how-different-parts-activity-7314980615685120000-GoZa/)
+- [Which latency numbers you should know?](https://www.linkedin.com/posts/bytebytego_systemdesign-coding-interviewtips-activity-7312693031994884097-ky84/) by *ByteByteGo*
 
 # [ByteByteGo.com](https://bytebytego.com/)  *Ace Your Next System Design Interview*
 
@@ -108,6 +121,7 @@
    - [Twitter / @alexxubyte](https://twitter.com/alexxubyte)
 - **[A collection of System Design Interview Questions](https://www.amazon.com/gp/product/B01IL2W45W/)** by *[Antonio Gulli](https://www.amazon.com/Antonio-Gulli/e/B00IVUHQX0/)* (Eng Director for the Office of the CTO)
 - [Udemy / Mastering the System Design Interview](https://www.udemy.com/course/system-design-interview-prep/)
+- [System design interviews aren't about memorizing complex case studies. It's more about mastering the core concepts.](https://www.linkedin.com/posts/progressivethinker_systemdesign-activity-7301827878185299968-N78F/) by *Pallavi A.Pallavi A.*
 
 # Courses
 
