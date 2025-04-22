@@ -57,3 +57,7 @@
 - Открытое образование
    - [Гибкие методологии разработки высокотехнологичных продуктов](https://openedu.ru/course/mipt/AGILE_/)
 - НОУ ИНТУИТ / [Процессы управления информационными технологиями](https://intuit.ru/studies/courses/2298/598/info)
+
+# Problems, open problems
+
+- Ведомости / [Три стратегии управления пьющими трудовыми коллективами в России](https://www.vedomosti.ru/management/articles/2015/06/10/595921-tri-strategii-upravleniya-pyuschimi-trudovimi-kollektivami-v-rossii)
