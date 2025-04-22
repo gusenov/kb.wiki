@@ -2,6 +2,14 @@
 
 - [Testing Overview](https://www.cs.sjsu.edu/faculty/pearce/modules/lectures/tdd/overview2.htm) by *[Jon Pearce](https://www.cs.sjsu.edu/~pearce/pearce.html)*
 
+# [Key|core|essential] concepts, terminology, nomenclature
+
+- [GoogleTest](https://github.com/google/googletest) / [Primer](https://google.github.io/googletest/primer.html)
+   - [Beware of the Nomenclature](https://google.github.io/googletest/primer.html#beware-of-the-nomenclature)
+   - [Basic Concepts](https://google.github.io/googletest/primer.html#basic-concepts)
+
+# misc.
+
 - [Perforce / Guide to Software Quality](https://www.perforce.com/resources/guide-to-software-quality)
 - [Онлайн курсы тестировщиков программного обеспечения](https://www.portnov.com/ru/)
 - [Tutorials Point / Software Testing Tutorial](https://www.tutorialspoint.com/software_testing/)
