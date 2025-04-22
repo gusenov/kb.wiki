@@ -8,6 +8,7 @@
 - [picoCAD](https://johanpeitz.itch.io/picocad) by *Johan Peitz*
    - [r/picocad](https://www.reddit.com/r/picocad/)
    - [Hacker News](https://news.ycombinator.com/item?id=34101251)
+- [a geometric modeling system (GMS). Such systems might form the kernel of a CAD/CAM system.](https://www.cs.sjsu.edu/faculty/pearce/modules/lectures/tdd/testing.htm)
 
 # Tools
 
