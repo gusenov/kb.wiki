@@ -1,4 +1,6 @@
 - [React Studio](https://reactstudio.com/)
+- Хабр
+   - [Отрицание, торг, депрессия и принятие: путь фронтендера к Feature-Sliced Design на React](https://habr.com/ru/articles/904426/)
 
 # Test-Driven Development (TDD)
 
