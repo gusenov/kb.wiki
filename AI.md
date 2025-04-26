@@ -241,7 +241,8 @@
 - OBOZ.UA / [ИИ может уменьшить наш мозг: биолог сделал печальный прогноз для человечества](https://www.obozrevatel.com/nauka-oboz/ii-mozhet-umenshit-nash-mozg-biolog-sdelal-nelestnyij-prognoz-dlya-chelovechestva.htm)  *2.01.2025*
 - YouTube / [Curt Jaimungal](https://www.youtube.com/@TheoriesofEverything) / [Why The "Godfather of AI" Now Fears His Own Creation | Geoffrey Hinton](https://www.youtube.com/watch?v=b_DUft-BdIE)  *Jan 18, 2025*
    - [@ALT-STRIP](https://www.youtube.com/@ALT-STRIP) / [Профессор Джеффри Хинтон (2025) - о развитии и рисках искусственного интеллекта](https://www.youtube.com/watch?v=dg80BmU4tIc)
-- [«Человечество может исчезнуть за 10 лет»: лауреат премии Тьюринга бьёт тревогу о рисках ИИ](https://www.ixbt.com/news/2025/02/10/chelovechestvo-mozhet-ischeznut-za-10-let-laureat-premii-tjuringa-bjot-trevogu-o-riskah-ii.html)  *10 февраля 2025*
+- iXBT / [«Человечество может исчезнуть за 10 лет»: лауреат премии Тьюринга бьёт тревогу о рисках ИИ](https://www.ixbt.com/news/2025/02/10/chelovechestvo-mozhet-ischeznut-za-10-let-laureat-premii-tjuringa-bjot-trevogu-o-riskah-ii.html)  *10 февраля 2025*
+- Спорт-Экспресс / [Как нейросети вредят планете: вред ChatGPT для экологии](https://www.sport-express.net/zozh/hobby/reviews/kak-neyroseti-vredyat-planete-vred-chatgpt-dlya-ekologii-2320442/)  *23 апр 2025*
 
 # Energy
 
