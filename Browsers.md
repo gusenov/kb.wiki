@@ -39,3 +39,7 @@
 
 - GitHub / [qutebrowser/qutebrowser](https://github.com/qutebrowser/qutebrowser/)  *A keyboard-driven, vim-like browser based on Python and Qt.*
 - Хабр / [Вышел браузер с минималистичным графическим интерфейсом qutebrowser 3.5](https://habr.com/ru/news/901020/)
+
+# AI
+
+- 3ДНьюс / [Perplexity разрабатывает браузер с тотальной слежкой за пользователями для дорогой «гиперперсонализированной» рекламы](https://3dnews.ru/1121882/perplexity-razrabativaet-brauzer-s-totalnoy-slegkoy-za-polzovatelyami-dlya-dorogoy-giperpersonalizirovannoy-reklami)  *25.04.2025*
