@@ -66,3 +66,7 @@
    - *how to build an agentic system using Langbase's prompt chaining*
    - *you'll learn about the Langbase SDK, Pipes, adding logic*
 
+# Monetization
+
+- Forbes / [Как Мэй Хабиб заработала $285 млн на ИИ-агентах, способных заменить 90% работников](https://www.forbes.ru/forbes-woman/535714-kak-mej-habib-zarabotala-285-mln-na-ii-agentah-sposobnyh-zamenit-90-rabotnikov)
+
