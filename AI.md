@@ -243,6 +243,8 @@
    - [@ALT-STRIP](https://www.youtube.com/@ALT-STRIP) / [Профессор Джеффри Хинтон (2025) - о развитии и рисках искусственного интеллекта](https://www.youtube.com/watch?v=dg80BmU4tIc)
 - iXBT / [«Человечество может исчезнуть за 10 лет»: лауреат премии Тьюринга бьёт тревогу о рисках ИИ](https://www.ixbt.com/news/2025/02/10/chelovechestvo-mozhet-ischeznut-za-10-let-laureat-premii-tjuringa-bjot-trevogu-o-riskah-ii.html)  *10 февраля 2025*
 - Спорт-Экспресс / [Как нейросети вредят планете: вред ChatGPT для экологии](https://www.sport-express.net/zozh/hobby/reviews/kak-neyroseti-vredyat-planete-vred-chatgpt-dlya-ekologii-2320442/)  *23 апр 2025*
+- iXBT / [ИИ-угрозы оказались ближе, чем кажется: люди боятся не восстания машин, а алгоритмов](https://www.ixbt.com/news/2025/04/25/iiugrozy-okazalis-blizhe-chem-kazhetsja-ljudi-bojatsja-ne-vosstanija-mashin-a-algoritmov.html)  *25 апреля 2025*
+   - *людей тревожат не гипотетические «восстания машин», а уже существующие проблемы — например, автоматизация рабочих мест или алгоритмическая предвзятость при приёме на работу*
 
 # Energy
 
