@@ -2,6 +2,7 @@
 - freeCodeCamp.org / [#DevOps](https://www.freecodecamp.org/news/tag/devops/)
 - [From Code to Production: A Step-by-Step Journey](https://www.linkedin.com/posts/alireza-zabetan_from-code-to-production-a-step-by-step-activity-7232473672731574273-U-SQ/)
 - DEV Community / [What are Golden Paths in Platform Engineering?](https://dev.to/cyclops-ui/what-are-golden-paths-in-platform-engineering-3m20)
+- Tproger.ru / [Топ-10 инструментов DevOps, которые упростят вашу жизнь и избавят от ночных релизов](https://tproger.ru/articles/top-10-instrumentov-devops--kotorye-uprostyat-vawu-zhizn-i-izbavyat-ot-nochnyh-relizov)  *21 апр 2025*
 
 # Books
 
