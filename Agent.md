@@ -70,3 +70,7 @@
 
 - Forbes / [Как Мэй Хабиб заработала $285 млн на ИИ-агентах, способных заменить 90% работников](https://www.forbes.ru/forbes-woman/535714-kak-mej-habib-zarabotala-285-mln-na-ii-agentah-sposobnyh-zamenit-90-rabotnikov)
 
+# Problems, open problems
+
+- dev.by / [ИИ-агенты слишком часто ошибаются — компании теряют деньги и клиентов](https://devby.io/news/ii-agenty-slishkom-chasto-oshibautsya-kompanii-teryaut-dengi-i-klientov)
+   - *главную проблема: чем сложнее задача и чем больше шагов требуется для ее выполнения, тем выше вероятность ошибок*
