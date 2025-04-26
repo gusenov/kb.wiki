@@ -54,6 +54,7 @@
 - Overclockers.ru
    - [Сборка ПК за 14 000 рублей смогла запустить практически все современные игры](https://overclockers.ru/blog/Razg0n_blog/show/186454/Sborka-PK-za-14000-rublej-smogla-zapustit-prakticheski-vse-sovremennye-igry)  *20 окт 2024*
    - [Что я узнал, сделав семь удачных и не очень апгрейдов игрового компьютера за 23 года](https://overclockers.ru/blog/Zystax/show/217914/Chto-ya-uznal-sdelav-7-apgrejdov-igrovogo-komp-jutera-za-24-goda)  *8 апреля 2025*
+- УНИАН / [Лучшая игровая сборка 2025 - эксперт составил топ-5 связок CPU и GPU](https://www.unian.net/techno/hardware/luchshaya-igrovaya-sborka-2025-ekspert-sostavil-top-5-svyazok-cpu-i-gpu-12988998.html)  *25.04.25*
 
 # Meditation
 
