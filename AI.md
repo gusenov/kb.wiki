@@ -53,6 +53,10 @@
 
 - Хабр / [Искусственный интеллект в 2025 году: что происходит на самом деле и куда мы идем](https://habr.com/ru/articles/902602/)  *22 апр 2025*
 
+# What's next
+
+- dev.by / [Конец человеческих данных: Google заявила о начале новой эпохи ИИ](https://devby.io/news/konets-chelovecheskih-dannyh-google-zayavila-o-nachale-novoi-epohi-ii)  *23 апреля 2025*
+   - *будущие ИИ-модели будут учиться, взаимодействуя с реальным миром и самостоятельно генерируя данные.*
 # Wikipedia
 
 - [Category:Applications of artificial intelligence](https://en.wikipedia.org/wiki/Category:Applications_of_artificial_intelligence)
