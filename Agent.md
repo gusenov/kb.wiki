@@ -61,3 +61,8 @@
 # misc.
 
 - HuggingFace.co / [Tiny Agents: a MCP-powered agent in 50 lines of code](https://huggingface.co/blog/tiny-agents)
+- freeCodeCamp.org / [How to Build Autonomous Agents using Prompt Chaining with AI Primitives (No Frameworks)](https://www.freecodecamp.org/news/build-autonomous-agents-using-prompt-chaining-with-ai-primitives/)
+   - *Autonomous agents can make decisions & take actions on their own to achieve goals, often using LLMs.*
+   - *how to build an agentic system using Langbase's prompt chaining*
+   - *you'll learn about the Langbase SDK, Pipes, adding logic*
+
