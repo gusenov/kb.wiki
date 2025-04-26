@@ -5,6 +5,10 @@
    - [Типы или интерфейсы в TypeScript: что и когда использовать?](https://habr.com/ru/articles/844990/)
    - [Когда нужен TypeScript: введение в мир надежного программирования](https://habr.com/ru/companies/alfa/articles/849850/)
 
+# Typing
+
+- [Typia.io](https://typia.io/)  *is a transformer library converting TypeScript types to runtime function.*
+
 # Books
 
 - **[TypeScript Basics. Learn TypeScript from Scratch and Solidify Your Skills with Projects](https://link.springer.com/book/10.1007/978-1-4842-9523-6)** by *Nabendu Biswas* - 165 pages
