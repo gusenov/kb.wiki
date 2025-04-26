@@ -39,14 +39,10 @@
 
 # Wikipedia
 
-- [Transformer (machine learning model)](https://en.wikipedia.org/wiki/Transformer_(machine_learning_model))
 - [Template:Differentiable computing](https://en.wikipedia.org/wiki/Template:Differentiable_computing)
 - [Differentiable programming](https://en.wikipedia.org/wiki/Differentiable_programming)
 - [TensorFlow](https://ru.wikipedia.org/wiki/TensorFlow) (Google)
 - [PyTorch](https://ru.wikipedia.org/wiki/PyTorch) (Facebook)
-- [Transformer (machine learning model)](https://en.wikipedia.org/wiki/Transformer_(machine_learning_model))
-   - [Трансформер (модель машинного обучения)](https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%BE%D1%80%D0%BC%D0%B5%D1%80_(%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C_%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F))
-      - Трансформеры используются в Яндекс.Переводчике, Яндекс.Новостях, Google Переводчике, [GPT-3](https://en.wikipedia.org/wiki/GPT-3).
 - [One-shot learning](https://en.wikipedia.org/wiki/One-shot_learning)
 - [Multimodal learning](https://en.wikipedia.org/wiki/Multimodal_learning)
 - [Foundation models](https://en.wikipedia.org/wiki/Foundation_models)  *is a large artificial intelligence model trained on a vast quantity of unlabeled data at scale (usually by self-supervised learning) resulting in a model that can be adapted to a wide range of downstream tasks.*
@@ -111,8 +107,14 @@
 
 # Transformers
 
+- Wikipedia
+   - [Transformer (machine learning model)](https://en.wikipedia.org/wiki/Transformer_(machine_learning_model))
+      - [Трансформер (модель машинного обучения)](https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%BE%D1%80%D0%BC%D0%B5%D1%80_(%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C_%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F))
+         - Трансформеры используются в Яндекс.Переводчике, Яндекс.Новостях, Google Переводчике, [GPT-3](https://en.wikipedia.org/wiki/GPT-3).
 - YouTube
    - [Transformers from the Ground Up](https://www.youtube.com/watch?v=OGGhpLBeCuI&ab_channel=PyData) by *Sebastian Raschka*
+- Medium / [Drawing the Transformer Network from Scratch (Part 1)](https://medium.com/data-science/drawing-the-transformer-network-from-scratch-part-1-9269ed9a2c5e) by *Thomas Kurbiel*
+   - [LinkedIn](https://www.linkedin.com/posts/andreashorn1_%F0%9D%97%9C%F0%9D%97%BB-%F0%9D%97%B0%F0%9D%97%AE%F0%9D%98%80%F0%9D%97%B2-%F0%9D%98%86%F0%9D%97%BC%F0%9D%98%82-%F0%9D%98%84%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%B2-%F0%9D%98%84%F0%9D%97%BC%F0%9D%97%BB%F0%9D%97%B1%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%B6%F0%9D%97%BB%F0%9D%97%B4-activity-7321201391245377536-QY9d/)
 
 # Courses
 
