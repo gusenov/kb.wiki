@@ -49,6 +49,10 @@
 - WIRED / [8 Google Employees Invented Modern AI. Here’s the Inside Story](https://www.wired.com/story/eight-google-employees-invented-modern-ai-transformers-paper/)  *They met by chance, got hooked on an idea, and wrote the “Transformers” paper—the most consequential tech breakthrough in recent history.*
 - Хабр / [История ИИ на пальцах — от перцептрона до GPT-4o](https://habr.com/ru/articles/900228/)
 
+# Today
+
+- Хабр / [Искусственный интеллект в 2025 году: что происходит на самом деле и куда мы идем](https://habr.com/ru/articles/902602/)  *22 апр 2025*
+
 # Wikipedia
 
 - [Category:Applications of artificial intelligence](https://en.wikipedia.org/wiki/Category:Applications_of_artificial_intelligence)
