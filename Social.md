@@ -31,3 +31,7 @@
       - [Building Artificial Societies](https://www.cs.sjsu.edu/~pearce/modules/lectures/abs/as/index.htm)
       - Social Networking in Artificial Societies
          - [sna2](https://www.cs.sjsu.edu/~pearce/modules/lectures/sna2/index.htm)
+
+# AI
+
+- poisknews.ru / [Поразительно неумелый ИИ: почему даже лучшие ИИ еще не умеют «читать» окружение как человек](https://poisknews.ru/iskusstvennyj-intellekt/porazitelno-neumelyj-ii-pochemu-dazhe-luchshie-ii-eshhe-ne-umeyut-chitat-okruzhenie-kak-chelovek/)  *24 апреля 2025*
