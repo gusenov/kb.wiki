@@ -321,6 +321,10 @@
 - VentureBeat.com / [Beyond ARC-AGI: GAIA and the search for a real intelligence benchmark](https://venturebeat.com/ai/beyond-arc-agi-gaia-and-the-search-for-a-real-intelligence-benchmark/)
    - Хабр / [Почему традиционные тесты не отражают реальный потенциал ИИ](https://habr.com/ru/companies/bothub/news/900956/)
 
+# Demo
+
+- РБК Тренды / [10 видео, сгенерированных с помощью ИИ: от видеоарта до трейлеров](https://trends.rbc.ru/trends/industry/66e1544a9a794740a7fa7e48)  *07.01.2025*
+
 # LOLZ
 
 - [Trying to keep up with AI News](https://www.linkedin.com/posts/ivett-%C3%B6rd%C3%B6g-03aa9035_ai-agi-llm-activity-7319979626426957825-DmkN/)
