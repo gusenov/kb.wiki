@@ -57,3 +57,7 @@
 # GitHub
 
 - [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI)  *Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.*
+
+# misc.
+
+- HuggingFace.co / [Tiny Agents: a MCP-powered agent in 50 lines of code](https://huggingface.co/blog/tiny-agents)
