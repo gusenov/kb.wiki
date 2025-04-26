@@ -244,6 +244,7 @@
 # Monetization
 
 - Курсив / [Как инвестировать в акции компаний искусственного интеллекта](https://kz.kursiv.media/2024-03-01/print1025-lbrv-ai/)  *1 марта 2024*
+- [30-летняя соосновательница Scale AI Люси Го из США стала самой молодой в мире женщиной-миллиардером](https://www.zakon.kz/mir/6475343-samoy-molodoy-zhenshchinoymilliarderom-stala-osnovatelnitsa-iistartapa.html)  *26 апреля 2025*
 
 # Use cases, case studies
 
