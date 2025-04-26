@@ -19,6 +19,10 @@
    - [Python](https://www.jetbrains.com/guide/python/)
    - [Django](https://www.jetbrains.com/guide/django/)
 
+# Typing
+
+- RealPython.com / [Duck Typing in Python: Writing Flexible and Decoupled Code](https://realpython.com/duck-typing-python/)
+
 # Wikipedia
 
 - [Jinja (template engine)](https://en.wikipedia.org/wiki/Jinja_(template_engine))  *is a web template engine for the Python programming language.*
@@ -87,3 +91,11 @@
 # Error Handling
 
 - freeCodeCamp.org / [Error Handling in Python – try, except, else, & finally Explained with Code Examples](https://www.freecodecamp.org/news/error-handling-in-python-introduction/)  *When you're coding in Python, you'll need to know how to handle errors effectively. So Gage wrote this guide to teach you about basic error handling techniques in Python. He covers try, except, else, and finally & demos how they work with code examples.*
+
+# Logging
+
+- RealPython.com / [Logging in Python: Introduction (Video)](https://realpython.com/videos/logging-python-introduction/)
+
+# Persistence
+
+- RealPython.com / [The Python pickle Module: How to Persist Objects in Python](https://realpython.com/python-pickle-module/)

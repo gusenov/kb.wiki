@@ -2,6 +2,8 @@
 
 # Syntax
 
+# Typing
+
 # Coding Conventions
 
 # Data Structures and Algorithms (DSA)
