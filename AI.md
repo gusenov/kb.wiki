@@ -240,6 +240,7 @@
 - Overclockers.ru / [Для своего искусственного интеллекта Microsoft запустит отдельную атомную электростанцию](https://overclockers.ru/blog/letsplay/show/181234/Dlya-svoego-iskusstvennogo-intellekta-Microsoft-postroit-otdel-nuju-atomnuju-elektrostanciju)  *21 сен 2024*
 - iXBT / [Новый алгоритм целочисленного сложения способен снизить энергопотребление ИИ на 95%](https://www.ixbt.com/news/2024/10/13/novyj-algoritm-celochislennogo-slozhenija-sposoben-jenergopotreblenie-ii-na-95.html)  *13 октября 2024*
 - [Как искусственный интеллект привел к ренессансу атомной энергетики](https://kz.kursiv.media/2024-10-26/mhvr-nuclear-green-ai/)  *26 октября 2024*
+- 3ДНьюс / [Через пять лет ИИ-суперкомпьютер потребует для работы 9 атомных реакторов и будет стоить как три годовых бюджета Москвы](https://3dnews.ru/1121870/cherez-pyat-let-iisuperkompyuter-potrebuet-dlya-raboti-9-atomnih-rektorov-ibudet-stoit-kak-tri-godovih-byudgeta-moskvi)  *25.04.2025*
 
 # Monetization
 
