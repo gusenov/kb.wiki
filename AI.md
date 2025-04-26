@@ -57,6 +57,9 @@
 
 - dev.by / [Конец человеческих данных: Google заявила о начале новой эпохи ИИ](https://devby.io/news/konets-chelovecheskih-dannyh-google-zayavila-o-nachale-novoi-epohi-ii)  *23 апреля 2025*
    - *будущие ИИ-модели будут учиться, взаимодействуя с реальным миром и самостоятельно генерируя данные.*
+- 3ДНьюс / [Профессор РАН спрогнозировал появление в скором времени ИИ-аватаров людей](https://3dnews.ru/1121899/professor-ran-sprognoziroval-poyavlenie-v-skorom-vremeni-iiavatarov-lyudey)  *26.04.2025*
+   - *ИИ-ассистент фактически будет являться слепком личности, который за годы взаимодействия с человеком впитает в себя его профессиональные, коммуникационные и прочие навыки и по сути будет полноценным членом человеческого общества.*
+
 # Wikipedia
 
 - [Category:Applications of artificial intelligence](https://en.wikipedia.org/wiki/Category:Applications_of_artificial_intelligence)
