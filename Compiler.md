@@ -18,6 +18,8 @@
    - [bstarynk/bismon: persistent monitor (for static source code analysis, GCC based)](https://github.com/bstarynk/bismon)  *might later become a successor to GCC MELT*
 - [You should make a new programming language](https://ntietz.com/blog/you-should-make-a-new-terrible-programming-language/)
    - Хабр / [Вам следует написать новый (ужасный) язык программирования](https://habr.com/ru/companies/ruvds/articles/835974/)
+- LinkedIn / [Graphs are fundamental in compilers](https://www.linkedin.com/posts/compilers-lab_graph-compiler-theory-activity-7319048830363037696-4_MP/)
+   - *Almost every major stage of a modern compiler leverages graph algorithms: control flow graphs, data flow analyses, register allocation, dependence graphs...*
 
 # Books
 
