@@ -27,6 +27,9 @@
       - [SF3D is super-fast image to 3D](https://www.linkedin.com/posts/gradio_sf3d-is-super-fast-image-to-3d-generates-activity-7224839698366480384-52Pd/)
       - [SF3D - Single Image to 3D Mesh](https://www.linkedin.com/posts/gradio_sf3d-single-image-to-3d-mesh-in-less-than-activity-7225131452760215553-h5ki/)
       - [A Gradio WebUI of Rodin Gen-1.5 Image-to-3D Geometry Generation🚀](https://www.linkedin.com/posts/gradio_a-gradio-webui-of-rodin-gen-15-image-to-activity-7232695632581312512-HPPx/)
+- MIT / [“Periodic table of machine learning” could fuel AI discovery](https://news.mit.edu/2025/machine-learning-periodic-table-could-fuel-ai-discovery-0423)  *shows how more than 20 classical algorithms are connected. The new framework sheds light on how scientists could fuse strategies from different methods to improve existing AI models or create new*
+   - [LinkedIn](https://www.linkedin.com/posts/mit-csail_mit-researchers-created-a-periodic-table-activity-7320794684878950401-q-ew/)
+- SecurityLab.ru / [Таблица Менделеева для нейросетей: MIT разложил ИИ по полочкам](https://www.securitylab.ru/news/558691.php)
 
 # GitHub
 
