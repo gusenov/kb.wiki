@@ -34,6 +34,7 @@
    - *how many ways the variables of a given Boolean formula can be consistently replaced by the values TRUE or FALSE in such a way that the formula evaluates to TRUE*
 - [Constraint satisfaction problem](https://en.wikipedia.org/wiki/Constraint_satisfaction_problem)  *are mathematical questions defined as a set of objects whose state must satisfy a number of constraints or limitations.*
 - [Category:Constraint programming](https://en.wikipedia.org/wiki/Category:Constraint_programming)
+- [Object Constraint Language](https://en.wikipedia.org/wiki/Object_Constraint_Language)  *is a declarative language describing rules applying to Unified Modeling Language (UML) models developed at IBM and is now part of the UML standard.*
 
 # Operations research
 
