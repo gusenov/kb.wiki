@@ -29,3 +29,4 @@
 # Quantum
 
 - SciTechDaily.com / [Quantum Computing Breakthrough Brings Us Closer to Universal Simulation](https://scitechdaily.com/quantum-computing-breakthrough-brings-us-closer-to-universal-simulation/)  *FEBRUARY 10, 2025*
+- New-Science.ru / [Квантовые компьютеры моделируют рождение частиц в расширяющейся Вселенной](https://new-science.ru/kvantovye-kompjutery-modelirujut-rozhdenie-chastic-v-rasshiryajushhejsya-vselennoj/)  *10.02.2025*
