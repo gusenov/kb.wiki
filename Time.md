@@ -8,3 +8,4 @@
 # Quantum
 
 - iXBT.com / [Время течёт в обе стороны? Физики экспериментально подтвердили две стрелы времени в квантовом мире](https://www.ixbt.com/live/science/vremya-techet-v-obe-storony-fiziki-eksperimentalno-podtverdili-dve-strely-vremeni-v-kvantovom-mire.html)  *13 февраля 2025*
+- Инк. / [Квантовый эксперимент показал, что разницы между прошлым и будущим — нет](https://incrussia.ru/news/kvantovyj-eksperiment-pokazal-chto-raznitsy-mezhdu-proshlym-i-budushhim-net/)  *20 февраля 2025*
