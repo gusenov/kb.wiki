@@ -25,3 +25,7 @@
 # AI
 
 - Хабр / [Старшеклассник разработал алгоритм ИИ и так обнаружил 1,5 млн потенциально новых астрономических объектов](https://habr.com/ru/news/902588/)  *2025-04-21*
+
+# Quantum
+
+- SciTechDaily.com / [Quantum Computing Breakthrough Brings Us Closer to Universal Simulation](https://scitechdaily.com/quantum-computing-breakthrough-brings-us-closer-to-universal-simulation/)  *FEBRUARY 10, 2025*
