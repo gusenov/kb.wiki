@@ -1,4 +1,5 @@
 - [SEO is Dead, Long Live LLMO](https://jina.ai/news/seo-is-dead-long-live-llmo/)
+- TheVerge.com / [Kagi is a better search engine than Google — but it costs $10 a month](https://www.theverge.com/web/631636/kagi-review-best-search-engine)
 
 # Books
 
@@ -8,6 +9,7 @@
 
 - [Template:Internet search](https://en.wikipedia.org/wiki/Template:Internet_search)
 - [Category:Search algorithms](https://en.wikipedia.org/wiki/Category:Search_algorithms)
+- [Kagi (search engine)](https://en.wikipedia.org/wiki/Kagi_(search_engine))
 
 # Elasticsearch
 
