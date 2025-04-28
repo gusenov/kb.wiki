@@ -266,4 +266,5 @@
 - [[Emergent|Emergent]]
 - [[Superconductivity|Superconductivity]]
 - [[Gravity|Gravity]]
+- [[Chip|Chip]]
 - [[Blockchain|Blockchain]]

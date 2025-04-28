@@ -13,6 +13,7 @@
 # What's next
 
 - MIT Technology Review / [What's next for quantum computing](https://www.technologyreview.com/2023/01/06/1066317/whats-next-for-quantum-computing/)  *2023/01/06*
+- BBC.com / [Станет ли человечество бессмертным в квантовую эру — прогноз физика-теоретика Митио Каку](https://www.bbc.com/russian/articles/cd19e9jkjlzo)  *20 апреля 2024*
 - SecurityLab.ru / [5 лет до точки невозврата: как квантовые компьютеры обрушат мировые банки](https://www.securitylab.ru/news/556951.php)  *3 марта, 2025*
 - Финам.Ру / [Как квантовые вычисления могут изменить мир технологий?](https://www.finam.ru/publications/item/kak-kvantovye-vychisleniya-mogut-izmenit-mir-tekhnologiy-20250315-1830/)  *15.03.2025*
 
@@ -40,8 +41,17 @@
 
 # Race
 
-- [Marketplace / Inside the high stakes of the quantum computing race](https://www.marketplace.org/shows/marketplace-tech/inside-the-high-stakes-of-the-quantum-computing-race/)\
-- [The New Yorker / The World-Changing Race to Develop the Quantum Computer](https://www.newyorker.com/magazine/2022/12/19/the-world-changing-race-to-develop-the-quantum-computer)
+- [Marketplace / Inside the high stakes of the quantum computing race](https://www.marketplace.org/shows/marketplace-tech/inside-the-high-stakes-of-the-quantum-computing-race/)  *NOV 11, 2022*
+- [The New Yorker / The World-Changing Race to Develop the Quantum Computer](https://www.newyorker.com/magazine/2022/12/19/the-world-changing-race-to-develop-the-quantum-computer)  *2022/12/19*
+- CBS News / [The race to develop quantum computers](https://www.youtube.com/watch?v=bffQ9Z_p0Zk)  *Dec 4, 2023*
+- Forbes / [Квантовая готовность: ждет ли бизнес новая технологическая революция](https://www.forbes.ru/mneniya/523766-kvantovaa-gotovnost-zdet-li-biznes-novaa-tehnologiceskaa-revolucia)  *28 октября 2024*
+- Хабр / [Квантовое будущее, превосходство и вот это все — что происходит, кто участвует в гонке и какие есть успехи](https://habr.com/ru/companies/beeline_cloud/articles/902520/)  *20 апр 2025*
+- LowyInstitute.org / [Quantum game changer](https://www.lowyinstitute.org/the-interpreter/quantum-game-changer)  *20 Feb 2025*
+   - ChannelNewsAsia.com / [Commentary: Quantum computing is a major front in US-China tech war](https://www.channelnewsasia.com/commentary/us-china-tech-war-quantum-computing-ai-chips-4949416)
+
+# Quantum supremacy
+
+- 3ДНьюс / [«Это Святой Грааль квантовых вычислений» — D-Wave достигла квантового превосходства](https://3dnews.kz/1119636/eto-svyatoy-graal-kvantovih-vichisleniy-dwave-dostigla-kvantovogo-prevoshodstva/amp)  *12.03.2025*
 
 # Courses
 
@@ -61,6 +71,12 @@
 
 # Use cases, case studies
 
+- onliner.by / [Google предлагает $5 миллионов тому, кто придумает, зачем нужны квантовые компьютеры](https://tech.onliner.by/2024/03/04/quantum-11)  *2024/03/04*
+- 4PDA.to / [Google заплатит $5 млн за «вакансию» для квантового компьютера](https://4pda.to/2024/03/07/425208/google_zaplatit_5_mln_za_vakansiyu_dlya_kvantovogo_kompyutera/)  *2024/03/07*
 - SecurityLab.ru / [5 минут на 1000 авто: квантовый компьютер прошел боевое крещение на заводе Ford](https://www.securitylab.ru/news/557949.php)  *2 апреля, 2025*
 - 3ДНьюс / [В Китае квантовый компьютер впервые применили для точной настройки ИИ](https://3dnews.kz/1120995/v-kitae-kvantoviy-kompyuter-vpervie-primenili-dlya-tochnoy-nastroyki-ii)  *09.04.2025*
 - Overclockers.ru / [В Китае впервые применили квантовый компьютер для тонкой настройки крупной модели ИИ](https://overclockers.ru/blog/Global_Chronicles/show/218187/Kitajskij-kvantovyj-komp-juter-sovershil-proryv-v-rabote-s-iskusstvennym-intellektom)  *9 апр 2025*
+
+# LOLZ
+
+- CERN / [CERN scientists find evidence of quantum entanglement in sheep](https://home.cern/news/news/cern/cern-scientists-find-evidence-quantum-entanglement-sheep)  *1 APRIL, 2025*
