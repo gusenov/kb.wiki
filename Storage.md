@@ -9,4 +9,7 @@
    - [Part 4: Advanced Functionalities and Internal Parallelism](https://codecapsule.com/2014/02/12/coding-for-ssds-part-4-advanced-functionalities-and-internal-parallelism/)
    - [Part 5: Access Patterns and System Optimizations](https://codecapsule.com/2014/02/12/coding-for-ssds-part-5-access-patterns-and-system-optimizations/)
    - [Part 6: A Summary – What every programmer should know about solid-state drives](https://codecapsule.com/2014/02/12/coding-for-ssds-part-6-a-summary-what-every-programmer-should-know-about-solid-state-drives/)
-   
+
+# Quantum
+
+- УНИАН / [Квантовые компьютеры - ученые решили проблему 10-летней давности](https://www.unian.net/curiosities/kvantovye-kompyutery-uchenye-reshili-problemu-10-letney-davnosti-12826629.html)  *20.11.24*
