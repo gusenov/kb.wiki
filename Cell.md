@@ -10,6 +10,7 @@
 - MIT Technology Review / [How AI can help us understand how cells work—and help cure diseases](https://www.linkedin.com/posts/mit-technology-review_how-ai-can-help-us-understand-how-cells-workand-activity-7236963319851491328-v757/)
 - PHYS.org
    - [New discovery of a mechanism that controls cell division](https://phys.org/news/2024-05-discovery-mechanism-cell-division.html)
+- iXBT / [Математика взломала код жизни: Раскрыт механизм появления сложных клеток 2.6 млрд лет назад](https://www.ixbt.com/live/science/matematika-vzlomala-kod-zhizni-raskryt-mehanizm-poyavleniya-slozhnyh-kletok-26-mlrd-let-nazad.html)
 
 # History
 
