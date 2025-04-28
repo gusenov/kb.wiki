@@ -115,6 +115,8 @@
    - [Transformers from the Ground Up](https://www.youtube.com/watch?v=OGGhpLBeCuI&ab_channel=PyData) by *Sebastian Raschka*
 - Medium / [Drawing the Transformer Network from Scratch (Part 1)](https://medium.com/data-science/drawing-the-transformer-network-from-scratch-part-1-9269ed9a2c5e) by *Thomas Kurbiel*
    - [LinkedIn](https://www.linkedin.com/posts/andreashorn1_%F0%9D%97%9C%F0%9D%97%BB-%F0%9D%97%B0%F0%9D%97%AE%F0%9D%98%80%F0%9D%97%B2-%F0%9D%98%86%F0%9D%97%BC%F0%9D%98%82-%F0%9D%98%84%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%B2-%F0%9D%98%84%F0%9D%97%BC%F0%9D%97%BB%F0%9D%97%B1%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%B6%F0%9D%97%BB%F0%9D%97%B4-activity-7321201391245377536-QY9d/)
+- [LessWrong.com](https://www.lesswrong.com/)
+   - [Can you get AGI from a Transformer?](https://www.lesswrong.com/posts/SkcM4hwgH3AP6iqjs/can-you-get-agi-from-a-transformer) by *Steven Byrnes*
 
 # Courses
 
