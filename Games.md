@@ -285,6 +285,7 @@
 - iXBT
    - [Extraction-шутер - мертворождённый жанр или нет?](https://www.ixbt.com/live/games/extraction-shuter-mertvorozhdennyy-zhanr-ili-net.html)
    - [Вспоминаем .kkrieger — 3D-шутер, который весит всего 96 килобайт](https://www.ixbt.com/live/games/kkrieger-3d-shuter-kotoryy-vesit-vsego-96-kilobayt.html)
+- Хабр / [Как мы написали самый¹ быстрый 2.5D шутерный движок за историю человечества и как он работает](https://habr.com/ru/articles/904680/)
 
 # Wikipedia
 
