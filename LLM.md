@@ -28,6 +28,7 @@
 
 - [SWE-bench](https://www.swebench.com/)  *Can Language Models Resolve Real-World GitHub Issues?*
 - LLMARENA / [Оценка систем LLM: основные метрики, бенчмарки и лучшие практики](https://llmarena.team/blog/ocenka-sistem-llm-osnovnye-metriki-benchmarki-i-luchshie-praktiki)
+- Хабр / [Языковые модели ИИ тестируют на способность рассуждать в игре «Phoenix Wright: Ace Attorney»](https://habr.com/ru/companies/bothub/news/904828/)
 
 # Courses
 
