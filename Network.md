@@ -139,3 +139,7 @@
 # Interview
 
 - Хабр / [Как подготовиться к собеседованию начинающему сетевому инженеру? Базовые знания](https://habr.com/ru/companies/timeweb/articles/824036/)
+
+# Quantum
+
+- iXBT.com / [Прорыв в квантовых технологиях: создано первое соединение для квантового интернета](https://www.ixbt.com/live/science/proryv-v-kvantovyh-tehnologiyah-sozdano-pervoe-soedinenie-dlya-kvantovogo-interneta.html)  *17 апреля 2024*
