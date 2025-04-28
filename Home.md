@@ -264,4 +264,5 @@
 - [[Automation|Automation]]
 - [[Terminal|Terminal]]
 - [[Emergent|Emergent]]
+- [[Superconductivity|Superconductivity]]
 - [[Blockchain|Blockchain]]
