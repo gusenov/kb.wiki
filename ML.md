@@ -117,6 +117,7 @@
    - [LinkedIn](https://www.linkedin.com/posts/andreashorn1_%F0%9D%97%9C%F0%9D%97%BB-%F0%9D%97%B0%F0%9D%97%AE%F0%9D%98%80%F0%9D%97%B2-%F0%9D%98%86%F0%9D%97%BC%F0%9D%98%82-%F0%9D%98%84%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%B2-%F0%9D%98%84%F0%9D%97%BC%F0%9D%97%BB%F0%9D%97%B1%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%B6%F0%9D%97%BB%F0%9D%97%B4-activity-7321201391245377536-QY9d/)
 - [LessWrong.com](https://www.lesswrong.com/)
    - [Can you get AGI from a Transformer?](https://www.lesswrong.com/posts/SkcM4hwgH3AP6iqjs/can-you-get-agi-from-a-transformer) by *Steven Byrnes*
+   - [Modern Transformers are AGI, and Human-Level](https://www.lesswrong.com/posts/gP8tvspKG79RqACTn/modern-transformers-are-agi-and-human-level) by *abramdemski*
 
 # Courses
 
