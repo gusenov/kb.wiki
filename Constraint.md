@@ -10,6 +10,9 @@
       - [Хабр / Zython (python-wrapper для minizinc) после года разработки](https://habr.com/ru/post/649951/)
 - YouTube
    - [An Introduction To Constraint Programming](https://www.youtube.com/watch?v=1FJy-ubE7UE) by *Jacob Allen*
+- projects.eclipse.org
+   - [Model Development Tools (MDT)](https://projects.eclipse.org/projects/modeling.mdt)
+      - [Eclipse OCL (Object Constraint Language)](https://projects.eclipse.org/projects/modeling.mdt.ocl)
 
 # Books
 
