@@ -116,6 +116,7 @@
 
 - MIT Technology Review / [Eric Schmidt: This is how AI will transform how science gets done](https://www.technologyreview.com/2023/07/05/1075865/eric-schmidt-ai-will-transform-science/)  *July 5, 2023*
 - 3ДНьюс / [Галлюцинации и ошибки ИИ способны привести к научным прорывам](https://3dnews.kz/1116137/uchyonie-schitayut-chto-oshibki-i-obman-ii-mogut-privodit-k-nauchnim-otkritiyam)  *31.12.2024*
+- N+1 / [Глубина, я не твой. На что способен Deep Research и как он повлияет на науку](https://nplus1.ru/blog/2025/04/11/deep-research)  *2025/04/11*
 
 # LOLZ
 
