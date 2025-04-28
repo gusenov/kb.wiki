@@ -1,5 +1,6 @@
 - [Behind the scenes of minimal APIs](https://andrewlock.net/series/behind-the-scenes-of-minimal-apis/) (.NET)
 - ByteByteGo / [What does API gateway do?](https://www.linkedin.com/posts/bytebytego_systemdesign-coding-interviewtips-activity-7234418153793998848-6Vvw/)
+- TheNewStack.io / [Introduction to API Management](https://thenewstack.io/introduction-to-api-management/)
 
 # Naming conventions
 
