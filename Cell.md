@@ -19,3 +19,7 @@
 # Games
 
 - [Нанотехнологии встречают пиксели: учёные переносят клетки в мир Minecraft](https://www.securitylab.ru/news/556254.php)
+
+# Quantum
+
+- naukatv.ru / [Квантовые исследования проливают новый свет на то, как общаются клетки](https://naukatv.ru/news/kvantovoe_issledovanie_prolivaet_novyj_svet_na_to_kak_obschayutsya_kletki)  *25.12.2024*
