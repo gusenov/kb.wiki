@@ -108,6 +108,7 @@
 - Coursera.org / [What Is the Software Development Life Cycle? SDLC Explained](https://www.coursera.org/articles/software-development-life-cycle)
 - [1997 IEEE 1074 Framework](https://web.archive.org/web/20180920153409/http://arantxa.ii.uam.es/~sacuna/is1/normas/IEEE_Std_1074_1997.pdf)
    - ЖЖ / [IEEE 1074-1997. Как много в этом слове.](https://lafy.livejournal.com/28910.html)
+- TheNewStack.io / [How AI Is Reshaping the Software Development Life Cycle](https://thenewstack.io/how-ai-is-reshaping-the-software-development-life-cycle/)
 
 ## Waterfall
 
