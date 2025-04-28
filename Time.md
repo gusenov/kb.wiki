@@ -4,3 +4,7 @@
 - [Lead time](https://en.wikipedia.org/wiki/Lead_time)  *is the latency between the initiation and completion of a process.*
 - [Template:Parts of a day](https://en.wikipedia.org/wiki/Template:Parts_of_a_day)
    - [Шаблон:Сутки](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%A1%D1%83%D1%82%D0%BA%D0%B8)
+
+# Quantum
+
+- iXBT.com / [Время течёт в обе стороны? Физики экспериментально подтвердили две стрелы времени в квантовом мире](https://www.ixbt.com/live/science/vremya-techet-v-obe-storony-fiziki-eksperimentalno-podtverdili-dve-strely-vremeni-v-kvantovom-mire.html)  *13 февраля 2025*
