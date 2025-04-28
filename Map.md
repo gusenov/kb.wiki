@@ -29,4 +29,5 @@
 # Quantum
 
 - [Что такое квантовая навигация?](https://www.securitylab.ru/analytics/551493.php)  *28 августа, 2024*
+- SecurityLab.ru / [Квантовая навигация: революция в ориентации в пространстве без GPS](https://www.securitylab.ru/news/556918.php)  *1 марта, 2025*
 - ITC.ua / [В 50 раз точнее GPS: создана первая квантовая система навигации, которая сэкономит до $1 млрд в день](https://itc.ua/news/v-50-raz-tochnee-gps-sozdana-pervaya-kvantovaya-systema-navygatsyy-kotoraya-sekonomyt-do-1-mlrd-v-den/)  *16.04.2025*
