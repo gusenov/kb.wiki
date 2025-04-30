@@ -4,6 +4,8 @@
 - [English Language Learners Stack Exchange](https://ell.stackexchange.com/)
 - [Primary Resources](https://www.primaryresources.co.uk/)  *Free teaching resources, lesson plans, teaching ideas & worksheets for primary and elementary teachers*
 - [Полезные обороты для английского](https://demin.ws/blog/russian/2012/07/26/useful-english-phrases/) (Александр Дëмин)
+- [engVid](https://www.engvid.com/)
+   - *есть просто шедевральные уроки, особенно в разделе slang*
 
 # Social Networks
 
