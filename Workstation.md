@@ -97,12 +97,6 @@ AppleInsider.ru / [[Фото дня] Зачем основатель Facebook з
 
 ![](https://files.vgtimes.ru/posts/2025-03/1741270112_izobrazhenie_2025-03-06_170927637.webp)
 
-# Bloomberg
-
-[Рабочее место в Блумберге](https://demin.ws/blog/russian/2012/12/25/my-office-desk-at-bloomberg/) (Александр Дëмин)
-
-![Рабочее место в Блумберге](https://demin.ws/blog/russian/2012/12/25/my-office-desk-at-bloomberg/office-desk-at-bloomberg.jpg)
-
 # Gabe Newell
 
 Gabe Newell — основатель компании Steam, которая занимается разработкой и цифровой дистрибуцией видеоигр.
@@ -120,8 +114,6 @@ Droider.ru / [Gabe Newell: 5 любопытных фактов из жизни �
 ![](https://droider.ru/wp-content/uploads/2014/11/TuHbw.jpg)
 
 # Game-makers
-
-# misc.
 
 - [WorkStation: The spaces where 22 different game-makers build worlds](https://web.archive.org/web/20210825032607/https://www.gamasutra.com/view/news/277643/WorkStation_The_spaces_where_22_different_gamemakers_build_worlds.php)
    - Хабр / [Где создаются миры: рабочие места 22 разработчиков игр](https://habr.com/ru/articles/351506/)
@@ -214,14 +206,11 @@ Wan Hazmer
 
 ![Wan Hazmer](https://web.archive.org/web/20210825032607im_/https://www.gamasutra.com/db_area/images/news/277643/Wan%20Hazmer.JPG)
 
-# Mr. Robot
+# Bloomberg
 
-WIRED.com / [We're Not Just Fact-Checking Mr. Robot—We're Hack-Checking It](https://www.wired.com/2016/07/mr-robot-hack-check-s2e2/)
+[Рабочее место в Блумберге](https://demin.ws/blog/russian/2012/12/25/my-office-desk-at-bloomberg/) (Александр Дëмин)
 
-Фотография — кадр из четвёртой серии второго сезона сериала «Мистер робот», где главный герой Эллиот продолжает погружаться в хтонические пучины хакерской деятельности.
-Два минималистичных монитора, логотип E на системном блоке и много болванок.
-
-![](https://media.wired.com/photos/5926da99f3e2356fd800aa90/3:2/w_1600,c_limit/MrRobotHackTA.jpg)
+![Рабочее место в Блумберге](https://demin.ws/blog/russian/2012/12/25/my-office-desk-at-bloomberg/office-desk-at-bloomberg.jpg)
 
 # misc.
 
@@ -241,3 +230,12 @@ WIRED.com / [We're Not Just Fact-Checking Mr. Robot—We're Hack-Checking It](ht
 - Лайфхакер
    - [Как организовать рабочее пространство для ноутбука и монитора](https://lifehacker.ru/organizovat-prostranstvo-dlya-noutbuka-i-monitora/)
    - [Как обустроить рабочую зону у компьютера](https://lifehacker.ru/kak-obustroit-rabochuyu-zonu-kompyutera/)
+
+# Mr. Robot
+
+WIRED.com / [We're Not Just Fact-Checking Mr. Robot—We're Hack-Checking It](https://www.wired.com/2016/07/mr-robot-hack-check-s2e2/)
+
+Фотография — кадр из четвёртой серии второго сезона сериала «Мистер робот», где главный герой Эллиот продолжает погружаться в хтонические пучины хакерской деятельности.
+Два минималистичных монитора, логотип E на системном блоке и много болванок.
+
+![](https://media.wired.com/photos/5926da99f3e2356fd800aa90/3:2/w_1600,c_limit/MrRobotHackTA.jpg)
