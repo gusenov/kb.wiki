@@ -31,3 +31,12 @@
 - [Berkeley DB](https://en.wikipedia.org/wiki/Berkeley_DB)  *(typical flat-file database)*
 - [AWK](https://en.wikipedia.org/wiki/AWK)  *(classical flat-file processor)*
 - [Everything is a file](https://en.wikipedia.org/wiki/Everything_is_a_file)  *is an idea that Unix, and its derivatives, handle input/output to and from resources such as documents, hard-drives, modems, keyboards, printers and even some inter-process and network communications as simple streams of bytes exposed through the filesystem name space.*
+
+# File managers
+
+- Wiki
+   - [Template:File managers](https://en.wikipedia.org/wiki/Template:File_managers)
+      - [Шаблон:Файловые менеджеры — Википедия](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%A4%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D1%8B%D0%B5_%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%D1%8B)
+   - [Comparison of file managers](https://en.wikipedia.org/wiki/Comparison_of_file_managers)
+   - [Frigate](https://ru.wikipedia.org/wiki/Frigate)
+- [Двухпанельные файловые менеджеры](https://demin.ws/blog/russian/2009/02/11/two-panel-file-managers/) (Александр Дëмин)
