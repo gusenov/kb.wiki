@@ -1365,6 +1365,7 @@
    - [«Ведьмак 3» заработал в Steam $50 млн чуть больше чем за год. Стор снизил ему комиссию](https://app2top.ru/money/ved-mak-3-zarabotal-v-steam-50-mln-chut-bol-she-chem-za-god-stor-snizil-emu-komissiyu-160428.html)
 - Forbes.ru / [Доигрался: как сооснователь Valve превратил успех Half-Life в состояние в $10 млрд](https://www.forbes.ru/tekhnologii/523724-doigralsa-kak-soosnovatel-valve-prevratil-uspeh-half-life-v-sostoanie-v-10-mlrd)
 - Droider.ru
+   - [Новым министром финансов Греции стал штатный экономист Valve](https://droider.ru/post/novyim-ministrom-finansov-gretsii-stal-shtatnyiy-ekonomist-valve-27-01-2015/)  *27 января 2015*
    - [Gabe Newell богаче Дональда Трампа](https://droider.ru/post/geyb-nyuell-bogache-donalda-trampa-16-01-2017/)  *16 января 2017*
 
 # Open Source
