@@ -21,3 +21,7 @@
 # Quantum
 
 - УНИАН / [Квантовые компьютеры - ученые решили проблему 10-летней давности](https://www.unian.net/curiosities/kvantovye-kompyutery-uchenye-reshili-problemu-10-letney-davnosti-12826629.html)  *20.11.24*
+
+# misc.
+
+- Overclockers.ru / [Ученые записали терабайты данных на миллиметровый кристалл](https://overclockers.ru/blog/RoadToKnowledge/show/208993/Uchenye-pridumali-kak-zapisyvat-terabajty-dannyh-na-pamyat-millimetrovogo-razmera)  *17 фев 2025*
