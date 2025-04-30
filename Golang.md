@@ -76,6 +76,7 @@
 - [Anatomy of Channels in Go - Concurrency in Go](https://medium.com/rungo/anatomy-of-channels-in-go-concurrency-in-go-1ec336086adb) by *Uday Hiwarale*
    - Хабр / [Анатомия каналов в Go](https://habr.com/ru/articles/490336/)
 - **[Effective Concurrency in Go](https://www.packtpub.com/product/effective-concurrency-in-go/9781804619070)** by *Burak Serdar* - 212 pages
+- [The Beauty of Concurrency in Go](https://web.archive.org/web/20181002014622/https://pragprog.com/magazines/2012-06/the-beauty-of-concurrency-in-go) by *Alexander Demin*
 
 # Gorilla Mux
 
