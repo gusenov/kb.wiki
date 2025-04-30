@@ -99,3 +99,7 @@
 # Persistence
 
 - RealPython.com / [The Python pickle Module: How to Persist Objects in Python](https://realpython.com/python-pickle-module/)
+
+# Memory Management
+
+- Хабр / [Управление памятью в Python: как язык заботится о ресурсах за вас и когда стоит вмешаться](https://habr.com/ru/companies/ibs/articles/905376/)
