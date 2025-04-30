@@ -12,6 +12,8 @@
 - LinkedIn / JetBrains / [How much time do developers spend understanding code?](https://www.linkedin.com/posts/jetbrains_how-much-time-do-developers-spend-understanding-activity-7244033794381332483-WlsN/)
    - *developers spend 60% to 70% of their time understanding code*
    - *To make any meaningful change in a codebase, developers first need to build a mental model of the code, which can be particularly challenging for large, complex systems. As codebases grow, so does the cognitive load required to understand them, leading to an increased focus on code comprehension as a critical part of the development process. Respondents to the poll note that understanding code is not an isolated activity. Good code understanding makes other tasks, like debugging and refactoring, easier.*
+- [Clean Coders : Level up your code.](https://www.cleancoders.com/)
+   - [YouTube](https://www.youtube.com/c/Cleancoders)
 
 # Extremums
 
