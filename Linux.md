@@ -7,6 +7,7 @@
 - freeCodeCamp.org / [Lightweight Linux Distributions For Older PCs](https://www.freecodecamp.org/news/lightweight-linux-distributions-for-your-pc/)
 - [Slowly booting full Linux on the intel 4004 for fun, art, and absolutely no profit](https://dmitry.gr/?r=05.Projects&proj=35.%20Linux4004) by *Dmitry Grinberg*
 - Hackster.io / [A Linux Machine for a Few Bucks](https://www.hackster.io/news/a-linux-machine-for-a-few-bucks-a1106df407c2)
+- Skillbox Media / [Страх и ненависть Линуса Торвальдса: кому создатель Linux рекомендует выпить йаду](https://skillbox.ru/media/code/strakh-i-nenavist-linusa-torvaldsa/)
 
 # Extremums
 
