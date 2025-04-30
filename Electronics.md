@@ -1,4 +1,8 @@
+# misc.
+
 - [В современном подходе изготовления полупроводников обычно используют метод осаждения из газовой фазы — атомы оседают на пластине кремния и превращаются в 2D-структуры.](https://4pda.to/2023/01/21/408830/v_mit_pridumali_poluprovodnik_narushayuschij_zakon_mura/)
+
+- [Пайка для начинающих](https://demin.ws/blog/russian/2012/07/28/soldering-for-beginners/) (Александр Дëмин)
 
 # Books
 
