@@ -1,3 +1,4 @@
+- [golang/example](https://github.com/golang/example)  *Go example projects*
 - **Hands-On Software Architecture with Golang. Design and architect highly scalable and robust applications using Go** by *Jyotiswarup Raiturkar*
 - **NETWORK PROGRAMMING WITH GO. Code Secure and Reliable Network Services from Scratch** by *Adam Woodbeck*
 - **[Event-Driven Architecture in Golang. Building complex systems with asynchronicity and eventual consistency](https://www.packtpub.com/product/event-driven-architecture-in-golang/9781803238012)** by *Michael Stack* - 384 pages (event-driven microservices)
@@ -23,11 +24,12 @@
    - [How Statically and Dynamically Linked Go Binaries Work](https://www.freecodecamp.org/news/golang-statically-and-dynamically-linked-go-binaries/) by *Alex Pliutau*
       - *One of Go's biggest strengths is its powerful compiler.*
    - [Learn the Basics of Go by Building a Full Stack Web App with React and Go](https://www.freecodecamp.org/news/learn-the-basics-of-go-by-building-a-full-stack-web-app-with-react-and-go/)  *how to set up the project, build APIs, handle server-side logic*
-   - [How to Write Benchmark Tests for Your Golang Functions](https://www.freecodecamp.org/news/how-to-write-benchmark-tests-for-your-golang-functions/)
+   - [How to Write Benchmark Tests for Your Golang Functions](https://www.freecodecamp.org/news/how-to-write-benchmark-tests-for-your-golang-functions/)  *If you want to test the performance of your Go code, you can write some benchmark tests. These analyze the speed and memory usage of various functions and code blocks.*
    - [How to Fuzz Test Golang HTTP Services](https://www.freecodecamp.org/news/how-to-fuzz-test-golang-http-services/)  *As a dev, you won't be able to imagine all possible inputs a program might get. You can test for edge cases but there'll always be things you didn't expect. This is where fuzz testing can help – and here, Alex shows you how to fuzz Go HTTP services.*
-- Grafana Labs / [How I write HTTP services in Go after 13 years](https://grafana.com/blog/2024/02/09/how-i-write-http-services-in-go-after-13-years/) by *Mat Ryer*
-   - Хабр / [Как я пишу HTTP-сервисы спустя 13 лет работы с Go](https://habr.com/ru/articles/793166/)
-- Packt / [Is Golang truly community driven and does it really matter?](https://www.packtpub.com/en-cz/learning/how-to-tutorials/is-golang-truly-community-driven-and-does-it-really-matter)  *24 May 2019*
+
+# Typing
+
+- [Структурная типизация и «утиная» типизация в Go](https://phpqa.ru/post/strukturnaya-tipizaciya-i-utinaya-tipizaciya-v-go)
 
 # Coding Conventions
 
@@ -51,8 +53,17 @@
 
 # Test-Driven Development (TDD)
 
+- JetBrains / The GoLand Blog / [Comprehensive Guide to Testing in Go](https://blog.jetbrains.com/go/2022/11/22/comprehensive-guide-to-testing-in-go/)
 - Nulab / [Learn](https://nulab.com/learn/) / [Test driven development in Go](https://nulab.com/learn/software-development/test-driven-development-in-go/)
 - **[Test-Driven Development in Go](https://www.packtpub.com/product/test-driven-development-in-go/9781803247878)** by *Adelina Simion* - 338 pages
+- Medium / [Testing in Go — Some tools you can use](https://medium.com/@andrewdavisescalona/testing-in-go-some-tools-you-can-use-f3e79b398d8d) by *Andrew Davis Escalona*
+- r/golang / [Testing frameworks, which to use?](https://www.reddit.com/r/golang/comments/t3cbsv/testing_frameworks_which_to_use/)
+
+## Testify
+
+- [stretchr/testify](https://github.com/stretchr/testify)  *A toolkit with common assertions and mocks that plays nicely with the standard library*
+- JetBrains / GoLand Documentation / [Using the Testify toolkit](https://www.jetbrains.com/help/go/using-the-testify-toolkit.html)
+- Хабр / [Четыре простых лайфхака при написании тестов на Go + testify](https://habr.com/ru/companies/joom/articles/666440/)
 
 # Domain-Driven
 
@@ -83,10 +94,40 @@
 - [gorilla/mux](https://github.com/gorilla/mux)  *Package gorilla/mux is a powerful HTTP router and URL matcher for building Go web servers with 🦍*
 - LogRocket Blog / [An intro to routing in Go with Gorilla Mux](https://blog.logrocket.com/routing-go-gorilla-mux/)
 
+# SQL
+
+- JetBrains / The GoLand Blog / [Comparing database/sql, GORM, sqlx, and sqlc](https://blog.jetbrains.com/go/2023/04/27/comparing-db-packages/)
+- Habr / [Как запускать SQL в Go с максимальным комфортом](https://habr.com/ru/amp/publications/692062/)
+
+## sqlx
+
+- [jmoiron/sqlx](https://github.com/jmoiron/sqlx)  *general purpose extensions to golang's database/sql*
+- [Illustrated Guide to SQLX](https://jmoiron.github.io/sqlx/)
+- Medium / [Simplify Database Operations in Golang with SQLX](https://kadirseckin.medium.com/simplify-database-operations-in-golang-with-sqlx-bbbfed23bb1f) by *Kadir Doğuş Seçkin*
+- r/golang / [Is sqlx still the top choice for auto mapping database query results to a struct?](https://www.reddit.com/r/golang/comments/udr64z/is_sqlx_still_the_top_choice_for_auto_mapping/)
+- Medium / [Как упростить работу с базами данных в Golang с SQLX](https://medium.com/nuances-of-programming/%D0%BA%D0%B0%D0%BA-%D1%83%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%B8%D1%82%D1%8C-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%83-%D1%81-%D0%B1%D0%B0%D0%B7%D0%B0%D0%BC%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B2-golang-%D1%81-sqlx-80e6592e12ce) (Андрей Шагин)
+
 # ORM
 
-- LogRocket Blog / [Comparing the 7 best ORM packages in Go](https://blog.logrocket.com/comparing-orm-packages-go/)
-- Alibaba Cloud / [Golang ORM Comparison](https://topic.alibabacloud.com/a/golang-orm-comparison_1_38_30917126.html)
+- Versus
+   - r/golang / [Golang - To ORM or not to ORM?](https://www.reddit.com/r/golang/comments/df9ey8/golang_to_orm_or_not_to_orm/)
+   - Quora / [In Golang should I use an ORM or SQL to interact with the database?](https://www.quora.com/In-Golang-should-I-use-an-ORM-or-SQL-to-interact-with-the-database)
+   - [Golang, ORMs, and why I am still not using one.](https://www.hydrogen18.com/blog/golang-orms-and-why-im-still-not-using-one.html)
+   - Medium / [You don’t need orm in Go](https://medium.com/@enverbisevac/you-dont-need-orm-in-go-9216fb74cdfd) by *Enver Bisevac*
+- Comparison
+   - LogRocket Blog / [Comparing the 7 best ORM packages in Go](https://blog.logrocket.com/comparing-orm-packages-go/)
+   - Alibaba Cloud / [Golang ORM Comparison](https://topic.alibabacloud.com/a/golang-orm-comparison_1_38_30917126.html)
+
+## Bun
+
+- [uptrace/bun](https://github.com/uptrace/bun)  *SQL-first Golang ORM*
+- DEV Community / [Bun: SQL-first Golang ORM](https://dev.to/vmihailenco/bun-sql-first-golang-orm-2dpm)
+- Medium / [SQL In Go Using the Bun Module](https://theofficialurban.medium.com/sql-in-go-using-the-bun-module-db7f40da66ea) by *𝔘𝔯𝔟𝔞𝔫*
+- Хабр / [Bun: дружественный к SQL Golang ORM](https://habr.com/ru/articles/663332/)
+
+# Debugging
+
+- [WAY29/icecream-go](https://github.com/WAY29/icecream-go)  *A Go port of Python's IceCream:🍦 Never use print() to debug again.*
 
 # Profiling
 
@@ -98,3 +139,41 @@
    - [Why Go](https://go.dev/solutions/)
       - [Case Studies](https://go.dev/solutions/case-studies)
 - r/golang / [How Golang is used inside Google?](https://www.reddit.com/r/golang/comments/1068zox/how_golang_is_used_inside_google/)
+- r/golang / [What problem did Go actually solve for Google](https://www.reddit.com/r/golang/comments/176b5pn/what_problem_did_go_actually_solve_for_google/)
+   - Fast local compile times
+      - C++ projects had to use a cluster to speed up compile times
+   - Easier to write correct concurrent code
+
+# Error Handling
+
+- Хабр / [Ошибки в Go: Обработка, Обертки и Лучшие Практики](https://habr.com/ru/articles/904712/)
+
+# Microservices
+
+- Хабр
+   - [Базовая архитектура сервиса на GO](https://habr.com/ru/articles/887102/)
+   - Шаблон Go-микросервиса для начинающих от .NET разработчика
+      - [Часть 1](https://habr.com/ru/articles/818201/)
+      - [Часть 2](https://habr.com/ru/articles/820385/)
+
+# HTTP services
+
+- [chi](https://go-chi.io/#/)  *A lightweight, idiomatic and composable router for building Go HTTP services.*
+- Grafana Labs / [How I write HTTP services in Go after 13 years](https://grafana.com/blog/2024/02/09/how-i-write-http-services-in-go-after-13-years/) by *Mat Ryer*
+   - Хабр / [Как я пишу HTTP-сервисы спустя 13 лет работы с Go](https://habr.com/ru/articles/793166/)
+
+# Critique
+
+- Packt / [Is Golang truly community driven and does it really matter?](https://www.packtpub.com/en-cz/learning/how-to-tutorials/is-golang-truly-community-driven-and-does-it-really-matter)  *24 May 2019*
+- Hacker News / [Why people in Google hate Go?](https://news.ycombinator.com/item?id=38126571)  *Nov 3, 2023*
+- ITNEXT.io / [Go evolves in the wrong direction](https://itnext.io/go-evolves-in-the-wrong-direction-7dfda8a1a620) by *Aliaksandr Valialkin* (Jun 11, 2024)
+   - Хабр / [Go развивается в неверном направлении](https://habr.com/ru/companies/piter/articles/823496/)
+   - [Радио-Т 915 Подкаст](https://radio-t.com/p/2024/06/22/podcast-915/) / Go идет не в ту сторону
+- Medium / [Why Big Tech Is Quietly Abandoning Golang](https://medium.com/@akshatkapil2249/why-big-tech-is-quietly-abandoning-golang-09328a520a4c) by *Debugged Thoughts* (Apr 22, 2025)
+   - Хабр / [Почему Big Tech тихонько уходит от Go](https://habr.com/ru/articles/905248/)
+      - Простота Go не справляется со сложностью. Простота Go становится ограничением. Rust и Kotlin, предлагают более богатые абстракции.
+
+# Courses
+
+- ITC.ua / [Изучаем язык программирования Golang/Go: курсы для новичков и не только](https://itc.ua/articles/yzuchaem-yazyk-programmyrovanyya-golang-go-kursy-dlya-novychkov-y-ne-tolko/)
+- Яндекс Практикум / [Онлайн-курс «Go-разработчик с нуля»: обучение бэкенд-разработке на Go](https://practicum.yandex.ru/go-developer-basic/)
