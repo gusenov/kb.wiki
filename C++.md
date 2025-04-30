@@ -676,6 +676,8 @@
 
 # Critique
 
+- YouTube / O'Reilly / ["Public Static Void"](https://www.youtube.com/watch?v=5kj5ApnhPAE) by *Rob Pike (OSCON 2010)*
+   - [Роб Пайк критикует С++ и Java](https://demin.ws/blog/russian/2010/08/19/rob-pike-criticise-cpp-and-java/) (Александр Дëмин)
 - CppDepend.com / [Even the White House wants you to abandon C and C++, It's time to focus on C++ safety and join the Bjarne initiative.](https://cppdepend.com/blog/even-the-white-house-wants-you-to-abandon-c-and-c-dont-do-it/)
 - dev.by / [Создатель С++ ответил на критику американских властей](https://devby.io/news/sozdatel-s-otvetil-na-kritiku-amerikanskih-vlastei#google_vignette)
 - Хабр / [Ода хейта C++](https://habr.com/ru/articles/811369/)
