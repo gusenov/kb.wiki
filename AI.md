@@ -335,8 +335,9 @@
 
 # Benchmarks
 
-- VentureBeat.com / [Beyond ARC-AGI: GAIA and the search for a real intelligence benchmark](https://venturebeat.com/ai/beyond-arc-agi-gaia-and-the-search-for-a-real-intelligence-benchmark/)
+- VentureBeat.com / [Beyond ARC-AGI: GAIA and the search for a real intelligence benchmark](https://venturebeat.com/ai/beyond-arc-agi-gaia-and-the-search-for-a-real-intelligence-benchmark/)  *April 13, 2025*
    - Хабр / [Почему традиционные тесты не отражают реальный потенциал ИИ](https://habr.com/ru/companies/bothub/news/900956/)
+- [В математическом бенчмарке FrontierMath модель o3 от OpenAI показала результаты ниже заявленных](https://overclockers.ru/blog/technoboom/show/220407/Model-o3-ot-OpenAI-pokazala-v-benchmarkah-rezul-taty-huzhe-zayavlennyh)  *21 апр 2025*
 
 # Demo
 
