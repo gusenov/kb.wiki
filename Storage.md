@@ -4,6 +4,8 @@
    - [Unix and Unix-like systems](https://en.wikipedia.org/wiki/Device_file#Unix_and_Unix-like_systems)
       - [Block devices](https://en.wikipedia.org/wiki/Device_file#BLOCKDEV)  *provide buffered access to hardware devices, and provide some abstraction from their specifics.*
 - [Storage area network (SAN)](https://en.wikipedia.org/wiki/Storage_area_network)  *is a computer network which provides access to consolidated, block-level data storage.*
+- [Network-attached storage (NAS)](https://en.wikipedia.org/wiki/Network-attached_storage)  *is a file-level computer data storage server connected to a computer network providing data access to a heterogeneous group of clients.*
+
 # SSD
 
 - Coding for SSDs
