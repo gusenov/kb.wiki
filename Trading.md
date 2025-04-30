@@ -8,6 +8,7 @@
    - [Простое увлечение теорией вероятности превратило создателя Susquehanna в легенду рынка опционов](https://www.profinance.ru/news/2024/10/21/cdwe-prostoe-uvlechenie-teoriej-veroyatnosti-prevratilo-sozdatelya-susquehanna-v-lege.html)  *21.10.24*
 - smart-lab.ru
    - [Хобби для пенсионера: Как 77-летний трейдер заработал миллионы на фондовом рынке](https://smart-lab.ru/blog/1070613.php)  *13 октября 2024*
+- [Трейдинговые системы для чайников](https://demin.ws/blog/russian/2010/03/04/trading-systems-for-dummies/) (Александр Дëмин)
 
 # History
 
