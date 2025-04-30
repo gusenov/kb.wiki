@@ -1,6 +1,7 @@
 - LinkedIn / MY.GAMES / [what creating a game actually consists of](https://www.linkedin.com/posts/mygames_gamedev-activity-7252559154924429312--WuR/)
 - [FronkonGames/Awesome-Gamedev](https://github.com/FronkonGames/Awesome-Gamedev)  *A curated collection of resources to game development.*
 - GameDeveloper.com / [Dependency Graphs In Games](https://www.gamedeveloper.com/programming/dependency-graphs-in-games)
+- Skillbox Media / [Разработчик, талантливый бизнесмен и создатель Steam. Gabe Newell в цитатах](https://skillbox.ru/media/gamedev/geyb-nyuell-v-tsitatakh/)
 
 # Books
 
@@ -1363,6 +1364,8 @@
    - [Как разработчику получать деньги от Steam, находясь в России — Слава Грис об основных способах и подводных камнях](https://app2top.ru/platforms/steam-v-rossii-vyplaty-razrabotchiku-sposoby-slava-gris-219767.html)
    - [«Ведьмак 3» заработал в Steam $50 млн чуть больше чем за год. Стор снизил ему комиссию](https://app2top.ru/money/ved-mak-3-zarabotal-v-steam-50-mln-chut-bol-she-chem-za-god-stor-snizil-emu-komissiyu-160428.html)
 - Forbes.ru / [Доигрался: как сооснователь Valve превратил успех Half-Life в состояние в $10 млрд](https://www.forbes.ru/tekhnologii/523724-doigralsa-kak-soosnovatel-valve-prevratil-uspeh-half-life-v-sostoanie-v-10-mlrd)
+- Droider.ru
+   - [Gabe Newell богаче Дональда Трампа](https://droider.ru/post/geyb-nyuell-bogache-donalda-trampa-16-01-2017/)  *16 января 2017*
 
 # Open Source
 
