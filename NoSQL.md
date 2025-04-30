@@ -13,6 +13,7 @@
 - [Studytonight](https://www.studytonight.com/)
    - [MongoDB Tutorial](https://www.studytonight.com/mongodb/)
 - Amazon / [What is MongoDB? – Non-relational Database](https://aws.amazon.com/documentdb/what-is-mongodb/)
+- Хабр / [Тестирование CAP-теоремы на примере MongoDB](https://habr.com/ru/companies/tbank/articles/903714/)
 
 # Amazon DocumentDB
 
