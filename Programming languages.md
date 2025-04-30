@@ -75,6 +75,12 @@
 - The GitHub Blog / [How to use AI coding tools to learn a new programming language](https://github.blog/developer-skills/programming-languages-and-frameworks/how-to-use-ai-coding-tools-to-learn-a-new-programming-language/)
 - [Programming Languages That Blew My Mind](https://yoric.github.io/post/programming-languages-that-blew-my-mind/)
    - Хабр / [Языки программирования, взорвавшие мой мозг](https://habr.com/ru/companies/ruvds/articles/856496/)
+- [Задача для освоения новых языков](https://demin.ws/blog/russian/2011/11/19/problem-to-try-new-languages/) ([Александр Дëмин](https://github.com/begoon))
+   - [версия на Питоне](https://demin.ws/blog/russian/2009/09/04/multi-threaded-tcpip-debugger/)  *Мультипотоковый отладчик TCP/IP соединений*
+   - На Erlang’e
+      - [TCP/IP proxy на Erlang'e](https://demin.ws/blog/russian/2011/11/22/tcpip-proxy-in-erlang/)
+      - [Улучшенный TCP/IP proxy на Erlang'e](https://demin.ws/blog/russian/2011/11/26/improved-tcpip-proxy-in-erlang/)
+   - [TCP/IP proxy на Go](https://demin.ws/blog/russian/2012/04/21/tcpip-proxy-in-go/)
 
 # Wikipedia
 
