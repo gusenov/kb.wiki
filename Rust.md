@@ -25,6 +25,7 @@
 # Command-Line
 
 - **[Command-Line Rust. A Project-Based Primer for Writing Rust CLIs](https://www.oreilly.com/library/view/command-line-rust/9781098109424/)** by *Ken Youens-Clark* - 396 pages
+- [A curated list of command-line utilities written in Rust](https://gist.github.com/sts10/daadbc2f403bdffad1b6d33aff016c0a)
 
 # Courses
 
