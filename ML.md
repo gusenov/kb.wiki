@@ -143,6 +143,7 @@
 
 - [implement Neural Networks entirely from scratch](https://www.linkedin.com/posts/raj-abhijit-dandekar-67a33118a_if-you-want-to-master-neural-networks-don-activity-7213497662262714368-imLv/)
 - Пикабу / [Лучшие курсы по работе с нейросетями](https://pikabu.ru/story/luchshie_kursyi_po_rabote_s_neyrosetyami_11771890)
+- Naked-Science.ru / [Ученые обнаружили предел полезности данных для обучения нейросетей](https://naked-science.ru/article/column/dannyh-dlya-obucheniya-ne)
 
 # Use cases, case studies
 
