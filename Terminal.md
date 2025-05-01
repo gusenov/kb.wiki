@@ -1,3 +1,8 @@
+# Rules
+
+- ["Rules" that terminal programs follow](https://jvns.ca/blog/2024/11/26/terminal-rules/)
+   - Хабр / [«Правила», которым следуют терминальные программы](https://habr.com/ru/articles/867114/)
+
 # [kitty](https://sw.kovidgoyal.net/kitty/)  *The fast, feature-rich, GPU based terminal emulator*
 
 - Wikipedia / [kitty (terminal emulator)](https://en.wikipedia.org/wiki/Kitty_(terminal_emulator))  *is a free and open-source GPU-accelerated terminal emulator for Linux, macOS, and some BSD distributions.*
