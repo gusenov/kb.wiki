@@ -7,6 +7,7 @@
 - **[Implementing Event-Driven Microservices Architecture in .NET 7](https://www.packtpub.com/product/implementing-event-driven-microservices-architecture-in-net-7/9781803232782)** by *Joshua Garverick , Omar Dean McIver* - 326 pages
 - **[Machine Learning in Microservices](https://www.packtpub.com/product/machine-learning-in-microservices/9781804617748)** by *Mohamed Abouahmed , Omar Ahmed* - 270 pages
 - [Microservice Roadmap](https://www.linkedin.com/posts/sina-riyahi_backend-fullstack-developer-activity-7238833758898970626-f1Q8/)
+- VentureBeat.com / [Why microservices might be finished as monoliths return with a vengeance](https://venturebeat.com/data-infrastructure/why-microservices-might-be-finished-as-monoliths-return-with-a-vengeance/)
 
 # GitHub
 
