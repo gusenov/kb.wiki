@@ -30,3 +30,8 @@
 # Courses
 
 - Stepik / [Rust 🦀: Начальный уровень](https://stepik.org/course/195449/promo)
+
+# Versus
+
+- SecurityLab.ru / [Rust против C: Unix-утилиты выбирают безопасность](https://www.securitylab.ru/news/557144.php)
+
