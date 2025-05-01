@@ -10,6 +10,10 @@
 - [Спасет ли квантовый компьютер цивилизацию от самой себя](https://kz.kursiv.media/2024-09-15/mksm-book-quantum-computer/)
 - iXBT / [Как работает квантовый компьютер: от кубитов до алгоритма Шора](https://www.ixbt.com/live/platform/kak-rabotaet-kvantovyy-kompyuter-ot-kubitov-do-algoritma-shora.html)
 
+# History
+
+- R&D.CNews / [10 ключевых моментов в истории, определивших будущее квантовых компьютеров](https://zoom.cnews.ru/rnd/article/item/10_klyuchevyh_momentov_v_istoriiopredelivshih_budushchee_kvantovyh)
+
 # What's next
 
 - MIT Technology Review / [What's next for quantum computing](https://www.technologyreview.com/2023/01/06/1066317/whats-next-for-quantum-computing/)  *2023/01/06*
