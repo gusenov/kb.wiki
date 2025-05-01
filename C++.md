@@ -63,6 +63,10 @@
 
 - [A taxonomy of C++ types](https://blog.knatten.org/2025/04/25/a-taxonomy-of-c-types/) by *Anders Schau Knatten*
 
+# Memory Management
+
+- Хабр / [16 байт вместо 32: управляем layout'ом в C++](https://habr.com/ru/companies/otus/articles/899784/)
+
 # Standards
 
 - Stack Overflow
