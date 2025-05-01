@@ -1,1 +1,2 @@
 - ByteByteGo.com / [Domain-Driven Design (DDD) Demystified](https://blog.bytebytego.com/p/domain-driven-design-ddd-demystified)
+- Хабр / [Domain-Driven Design: чистая архитектура снизу доверху](https://habr.com/ru/companies/sberbank/articles/781612/)
