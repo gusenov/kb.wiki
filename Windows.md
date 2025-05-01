@@ -12,3 +12,7 @@
 - [Jon Pearce](https://www.cs.sjsu.edu/~pearce/pearce.html)
    - [Lectures](https://www.cs.sjsu.edu/~pearce/modules/lectures/index.htm)
       - [MFC Programming](https://www.cs.sjsu.edu/~pearce/modules/lectures/mfc/index.html)
+
+# Logging
+
+- Хабр / [Три слона, на которых держится логирование в Windows](https://habr.com/ru/companies/securityvison/articles/862352/)
