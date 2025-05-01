@@ -35,3 +35,7 @@
 
 - SecurityLab.ru / [Rust против C: Unix-утилиты выбирают безопасность](https://www.securitylab.ru/news/557144.php)
 
+# Critique
+
+- CNews / [Rust – это яд, а не лекарство. Разработчики Linux: отказ от С и переход на другой язык – путь в бездну](https://www.cnews.ru/news/top/2025-02-06_rust_yada_ne_lekarstvorazrabotchiki)
+
