@@ -13,6 +13,12 @@
 
 - [**Designing and Prototyping Interfaces with Figma. Learn essential UX/UI design principles by creating interactive prototypes for mobile, tablet, and desktop**](https://www.packtpub.com/product/designing-and-prototyping-interfaces-with-figma/9781800564183) by *Fabio Staiano* - 382 pages
 
+## Design System
+
+- Figma Blog / [Design system 102: How to build a design system](https://www.figma.com/blog/design-systems-102-how-to-build-your-design-system/)
+- YouTube / [@Figma](https://www.youtube.com/@Figma) / [Introduction to design systems](https://www.youtube.com/playlist?list=PLXDU_eVOJTx6vqOWJSWH87Zb5-riiG63A)
+- Udemy / [Build a Design System from scratch (Full HD)](https://www.udemy.com/course/design-system-from-scratch/)
+
 # Wikipedia
 
 - [Readability](https://en.wikipedia.org/wiki/Readability)
