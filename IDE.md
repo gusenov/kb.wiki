@@ -74,6 +74,8 @@
    - YouTube
       - [Vim Life](https://www.youtube.com/playlist?list=PLm323Lc7iSW9CtibHhhQErDh167XfL4EU)
       - [Vim As Your Editor](https://www.youtube.com/playlist?list=PLm323Lc7iSW_wuxqmKx_xxNtJC_hJbQ7R)
+- [LazyVim/LazyVim](https://github.com/LazyVim/LazyVim)  *Neovim config for the lazy*
+- Catalins.Tech / [Say Goodbye to Your IDE: Meet LazyVim](https://catalins.tech/lazyvim/)
 
 # Emacs
 
