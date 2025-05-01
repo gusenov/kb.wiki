@@ -269,3 +269,4 @@
 - [[Chip|Chip]]
 - [[Blockchain|Blockchain]]
 - [[Workstation|Workstation]]
+- [[Color|Color]]

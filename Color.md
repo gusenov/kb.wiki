@@ -1,0 +1,1 @@
+- iXBT / [Учёные создали цвет, которого не существует в природе: Встречайте "Оло"](https://www.ixbt.com/live/science/uchenye-sozdali-cvet-kotorogo-ne-suschestvuet-v-prirode-vstrechayte-olo.html)
