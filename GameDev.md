@@ -809,6 +809,8 @@
    - [Henrique-Henrique/Hengo](https://github.com/Henrique-Henrique/Hengo)
    - App2top.ru / [Инструмент по визуальному скриптингу для Godot появился в открытом доступе на GitHub](https://app2top.ru/news/instrument-po-vizual-nomu-skriptingu-dlya-godot-poyavilsya-v-otkry-tom-dostupe-na-github-223575.html)
 - Хабр / [Сделать 10 игр на Godot. От Pong до Portal. И вот итог](https://habr.com/ru/articles/880904/)
+- [r/godot](https://www.reddit.com/r/godot/)
+   - [Godot only uses one core of the cpu.](https://www.reddit.com/r/godot/comments/1en59cw/godot_only_uses_one_core_of_the_cpu/)
 
 ## [The Mirror](https://www.themirror.space/)
 
