@@ -4,6 +4,7 @@
 - Хабр
    - [Типы или интерфейсы в TypeScript: что и когда использовать?](https://habr.com/ru/articles/844990/)
    - [Когда нужен TypeScript: введение в мир надежного программирования](https://habr.com/ru/companies/alfa/articles/849850/)
+- Code-Basics.com / Уроки Typescript / [Структурная типизация](https://code-basics.com/ru/languages/typescript/lessons/structural-typing)
 - DEV Community / [Building simple event-driven applications with Pub/Sub](https://dev.to/encore/building-simple-event-driven-applications-with-pubsub-k57)
 
 # Typing
