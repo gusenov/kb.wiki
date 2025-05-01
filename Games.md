@@ -53,6 +53,7 @@
 - onliner.by / [Чтобы GTA 6 запустилась! На чем собирают ПК белорусы в 2024-м?](https://tech.onliner.by/2024/10/17/na-chem-sobirayut-pk-v-2024)  *17 октября 2024*
 - Overclockers.ru
    - [Сборка ПК за 14 000 рублей смогла запустить практически все современные игры](https://overclockers.ru/blog/Razg0n_blog/show/186454/Sborka-PK-za-14000-rublej-smogla-zapustit-prakticheski-vse-sovremennye-igry)  *20 окт 2024*
+   - [Эксперт определил лучшие связки CPU и GPU для игр на конец 2024 года](https://overclockers.ru/blog/Razg0n_blog/show/192814/Opredeleny-luchshie-svyazki-CPU-i-GPU-dlya-igr-na-konec-2024-goda)  *22 ноя 2024*
 - VGTimes.ru / [В Сети появились фото игрового компьютера Илона Маска](https://vgtimes.ru/news/121825-v-seti-poyavilis-foto-igrovogo-kompyutera-ilona-maska.html)  *6 Марта 2025*
    - яркая RGB-система
    - 49-дюймовый Samsung Odyssey G9 с разрешением 5120×1440 пикселей
