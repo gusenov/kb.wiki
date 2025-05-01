@@ -98,6 +98,7 @@
 - **[The Complete Coding Interview Guide in Java. An effective guide for aspiring Java developers to ace their programming interviews](https://www.packtpub.com/product/the-complete-coding-interview-guide-in-java/9781839212062)** by *Anghel Leonard* - 788 pages
 - Medium / [JP Morgan Java Developer Interview](https://medium.com/coding-odyssey/jp-morgan-java-developer-interview-d9ee16c2260d)
    - Хабр / [Реальный кейс: 22 вопроса на техническом интервью на вакансию Java Lead в JP Morgan в 2025 году](https://habr.com/ru/companies/ssp-soft/articles/882872/)
+- Хабр / [3 вопроса на собеседование о многопоточности в Java](https://habr.com/ru/companies/otus/articles/896178/)
 
 # Project Object Model (POM)
 
