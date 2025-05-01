@@ -8,6 +8,10 @@
 - [freeCodeCamp.org](https://www.youtube.com/@freecodecamp) / [Learn Rust Programming - Complete Course](https://www.youtube.com/watch?v=BpPEoZW5IiY)
 - Medium / [We have polymorphism at home 🦀!](https://medium.com/@alighahremani1377/we-have-polymorphism-at-home-d9f21f5565bf) by *Ali ghahremani*
 
+# [Key|core|essential] concepts, terminology, nomenclature
+
+- InfoWorld.com / [4 key concepts for Rust beginners](https://www.infoworld.com/article/3612162/4-key-concepts-for-rust-beginners.html)
+
 # Community
 
 - Хабр / [Rust](https://habr.com/ru/hub/rust/)
