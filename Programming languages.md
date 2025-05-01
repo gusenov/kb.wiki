@@ -1,52 +1,61 @@
-- [[Go|Golang]]
-- [[C|C]]
-   - [[C++|C++]]
-      - [[Rust|Rust]] ([promising replacement for C and C++, particularly for systems-level programming, infrastructure projects, embedded software development](https://www.zdnet.com/article/programming-languages-its-time-to-stop-using-c-and-c-for-new-projects-says-microsoft-azure-cto/))
-- [[Java|Java]]
-   - Groovy
-   - [[Scala|Scala]]
-   - [[Kotlin|Kotlin]] (считается преемником Java)
-- [[C#|C Sharp]]
-- [[Python|Python]]
-- [[JavaScript|JavaScript]]
-   - [[TypeScript|TypeScript]] (способен полностью заменить JavaScript)
-- [[R|R]]
-- MATLAB
-   - [[Octave|Octave]]
-- [[Objective-C|Objective-C]]
-   - [[Swift|Swift]] (преемник Objective-C)
-- [[Ruby|Ruby]]
-- [[PHP|PHP]]
-- [[SQL|SQL]]
-   - PL/SQL
-   - Transact-SQL
-- [[Bourne shell|bash]]
-- [[PowerShell|PowerShell]]
-- [[Haskell|Haskell]]
-- [[Lisp|Lisp]]
-   - [[Clojure|Clojure]]
-   - [[Racket|Racket]]
-- [[OCaml|OCaml]]
-   - [[F#|F Sharp]]
-- [[Erlang|Erlang]]
-- [[Prolog|Prolog]]
-- D
-- [[Perl|Perl]]
-- [[Pascal|Pascal]]
-   - Object Pascal
-      - [[Delphi|Delphi]]
-- [[BASIC|BASIC]]
-   - Visual Basic
-      - Visual Basic .NET
-- [[Assembly language|Assembly]]
-- [[Ada|Ada]]
-- [[COBOL|COBOL]]
-- [[Zig|Zig]]
-- [[Gleam|Gleam]]
-- [[Smalltalk|Smalltalk]]
-- [[Scheme|Scheme]]
-- [[Dart|Dart]]
-- [[Julia|Julia]]
+- **[[Go|Golang]]**
+- **[[C|C]]**
+   - **[[C++|C++]]**
+      - *[является своего рода преемником оригинального языка программирования C](https://www.cnews.ru/news/top/2022-07-21_google_sozdaet_ubijtsu_s)*
+      - *[C++ появился в 1985 году на компиляторе Cfront. Бьёрн взял за основу С и добавил к нему механизмы абстракции, конструкторы, деструкторы и тому подобное.](https://skillbox.ru/media/code/test-ugaday-izvestnogo-programmista-po-ego-rabochemu-stolu/)*
+      - **[[Rust|Rust]]**
+         - *[promising replacement for C and C++, particularly for systems-level programming, infrastructure projects, embedded software development](https://www.zdnet.com/article/programming-languages-its-time-to-stop-using-c-and-c-for-new-projects-says-microsoft-azure-cto/)*
+      - **[[Carbon|Carbon]]**
+         - *[позиционируют его одновременно и как замену, и как преемника C++](https://www.cnews.ru/news/top/2022-07-21_google_sozdaet_ubijtsu_s)*
+- **[[Java|Java]]**
+   - **Groovy**
+   - **[[Scala|Scala]]**
+   - **[[Kotlin|Kotlin]]**
+      - *[считается преемником Java](https://www.cnews.ru/news/top/2022-07-21_google_sozdaet_ubijtsu_s)*
+- **[[C#|C Sharp]]**
+- **[[Python|Python]]**
+- **[[JavaScript|JavaScript]]**
+   - **[[Dart|Dart]]**
+      - *[полноценная альтернатива JavaScript](https://www.cnews.ru/news/top/2022-07-21_google_sozdaet_ubijtsu_s)*
+   - **[[TypeScript|TypeScript]]**
+      - *[способен полностью заменить JavaScript](https://www.cnews.ru/news/top/2022-07-21_google_sozdaet_ubijtsu_s)*
+- **[[R|R]]**
+- **MATLAB**
+   - **[[Octave|Octave]]**
+- **[[Objective-C|Objective-C]]**
+   - **[[Swift|Swift]]**
+      - [преемник Objective-C](https://www.cnews.ru/news/top/2022-07-21_google_sozdaet_ubijtsu_s)
+- **[[Ruby|Ruby]]**
+- **[[PHP|PHP]]**
+- **[[SQL|SQL]]**
+   - **PL/SQL**
+   - **Transact-SQL**
+- **[[Bourne shell|bash]]**
+- **[[PowerShell|PowerShell]]**
+- **[[Haskell|Haskell]]**
+- **[[Lisp|Lisp]]**
+   - **[[Clojure|Clojure]]**
+   - **[[Racket|Racket]]**
+- **[[OCaml|OCaml]]**
+   - **[[F#|F Sharp]]**
+- **[[Erlang|Erlang]]**
+- **[[Prolog|Prolog]]**
+- **D**
+- **[[Perl|Perl]]**
+- **[[Pascal|Pascal]]**
+   - **Object Pascal**
+      - **[[Delphi|Delphi]]**
+- **[[BASIC|BASIC]]**
+   - **Visual Basic**
+      - **Visual Basic .NET**
+- **[[Assembly language|Assembly]]**
+- **[[Ada|Ada]]**
+- **[[COBOL|COBOL]]**
+- **[[Zig|Zig]]**
+- **[[Gleam|Gleam]]**
+- **[[Smalltalk|Smalltalk]]**
+- **[[Scheme|Scheme]]**
+- **[[Julia|Julia]]**
 
 # misc.
 
