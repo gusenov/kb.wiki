@@ -46,7 +46,7 @@
    - **Object Pascal**
       - **[[Delphi|Delphi]]**
 - **[[BASIC|BASIC]]**
-   - **Visual Basic**
+   - **[[Visual Basic|VB]]**
       - **Visual Basic .NET**
 - **[[Assembly language|Assembly]]**
 - **[[Ada|Ada]]**
