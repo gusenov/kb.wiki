@@ -6,6 +6,7 @@
 - [Uses This / Benjamin Mako Hill](https://usesthis.com/interviews/benjamin.mako.hill/)
 - [20 Popular Open Source Projects Started or Supported By Big Companies](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7234224452601860096-8Nel/) by *Alex Xu*
 - The GitHub Blog / [Software as a public good](https://github.blog/open-source/social-impact/software-as-a-public-good/)
+- VisualCapitalist.com / [Ranked: The World’s Most Popular Apps by Downloads](https://www.visualcapitalist.com/cp/most-popular-apps-by-downloads/)  *November 9, 2023*
 
 # Books
 
