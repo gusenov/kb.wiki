@@ -16,6 +16,10 @@
 - [JetBrains](https://www.jetbrains.com/) / [Guide](https://www.jetbrains.com/guide/) / [Git](https://www.jetbrains.com/guide/tags/git/)
 - [𝗠𝗼𝘀𝘁 𝗨𝘀𝗲𝗱 𝗚𝗶𝘁 𝗰𝗼𝗺𝗺𝗮𝗻𝗱𝘀](https://www.linkedin.com/feed/update/urn:li:activity:7245629827775373312/)
 
+# History, evolution
+
+- Хабр / [Git исполнилось 20 лет](https://habr.com/ru/news/898606/)  *8 апр 2025*
+
 # Branching model
 
 - [Atlassian Support / Branch types](https://support.atlassian.com/bitbucket-cloud/docs/branch-a-repository/#Branch-types)
