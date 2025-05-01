@@ -2,7 +2,6 @@
 - [Shape Interrogation for Computer Aided Design and Manufacturing](https://web.mit.edu/hyperbook/Patrikalakis-Maekawa-Cho/mathe.html)
    - *Shape interrogation is the process of extraction of information from a geometric model.*
 - Хабр / [СМИ: российские девелоперы потеряли доступ к части проектной документации из-за блокировки облачных аккаунтов Autodesk](https://habr.com/ru/news/828830/)
-- [FreeCAD.org](https://www.freecad.org/)  *Your own 3D parametric modeler*
 - [Theia 2D to 3D](https://spare-parts-3d.com/theia-beta/)
    - [Французский стартап Spare Parts 3D разработал программу для конвертации «бумажных» чертежей в 3D-модели](https://3dtoday.ru/blogs/news3dtoday/francuzskii-startap-spare-parts-3d-razrabotal-programmu-dlya-konvertacii-bumaznyx-certezei-v-3d-modeli)
 - [picoCAD](https://johanpeitz.itch.io/picocad) by *Johan Peitz*
@@ -14,6 +13,11 @@
 
 - [Antimony is a computer-aided design (CAD) tool from a parallel universe in which CAD software evolved from Lisp machines rather than drafting tables.](https://www.mattkeeter.com/projects/antimony/3/)
    - [GitHub](https://github.com/mkeeter/antimony)
+
+# FreeCAD
+
+- [FreeCAD.org](https://www.freecad.org/)  *Your own 3D parametric modeler*
+- CNews / [После 23 лет разработки вышла первая стабильная версия бесплатного «убийцы» AutoCAD](https://www.cnews.ru/news/top/2024-11-20_dostupna_pervaya_v_istorii)  *20 ноября 2024*
 
 # Wikipedia
 
