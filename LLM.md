@@ -29,7 +29,8 @@
 
 - [SWE-bench](https://www.swebench.com/)  *Can Language Models Resolve Real-World GitHub Issues?*
 - LLMARENA / [Оценка систем LLM: основные метрики, бенчмарки и лучшие практики](https://llmarena.team/blog/ocenka-sistem-llm-osnovnye-metriki-benchmarki-i-luchshie-praktiki)
-- Хабр / [Языковые модели ИИ тестируют на способность рассуждать в игре «Phoenix Wright: Ace Attorney»](https://habr.com/ru/companies/bothub/news/904828/)
+- ITC.ua / [Математики разработали сложные задачи для проверки мышления Gemini, Claude и GPT-4o — они провалили почти все тесты](https://itc.ua/news/matematyky-razrabotaly-slozhnye-zadachy-dlya-proverky-myshlenyya-gemini-claude-y-gpt-4o-ony-provalyly-pochty-vse-testy/)  *20.11.2024*
+- Хабр / [Языковые модели ИИ тестируют на способность рассуждать в игре «Phoenix Wright: Ace Attorney»](https://habr.com/ru/companies/bothub/news/904828/)  *27 апр 2025*
 
 # Courses
 
