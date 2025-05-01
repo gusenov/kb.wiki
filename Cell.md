@@ -23,3 +23,4 @@
 # Quantum
 
 - naukatv.ru / [Квантовые исследования проливают новый свет на то, как общаются клетки](https://naukatv.ru/news/kvantovoe_issledovanie_prolivaet_novyj_svet_na_to_kak_obschayutsya_kletki)  *25.12.2024*
+- 3ДНьюс / [Биология опередила технологии на миллиарды лет: у живых клеток нашлась способность к квантовым вычислениям](https://3dnews.ru/1121994/biologiya-operedila-tekhnologii-na-milliardy-let-u-zhivykh-kletok-nashlas-sposobnost-k-kvantovym-vychisleniyam)  *28.04.2025*
