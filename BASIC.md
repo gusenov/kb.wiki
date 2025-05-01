@@ -4,3 +4,4 @@
 
 - ZDNET / [BASIC turns 60: Why simplicity was this programming language's blessing and its curse](https://www.zdnet.com/article/basic-turns-60-why-simplicity-was-this-programming-languages-blessing-and-its-curse/)
 - [Языку программирования BASIC исполнилось 60 лет](https://3dnews.ru/1104165/yaziku-programmirovaniya-basic-ispolnilos-60-let)
+- r/c64 / [A historical question: why does BASIC have line numbers in the first place?](https://www.reddit.com/r/c64/comments/mdzp4k/a_historical_question_why_does_basic_have_line/)
