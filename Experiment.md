@@ -5,6 +5,7 @@
 - freeCodeCamp.org
    - [Data Science Essentials – Crash Course in A/B Testing with Case Study](https://www.youtube.com/watch?v=KZe0C0Qq4p0)
 - Хабр
+   - [Ваш первый A/B-тест: гайд для тех, кто ещё ничего не пробовал](https://habr.com/ru/companies/otus/articles/859334/)
    - [50 оттенков линейной регрессии, или почему всё, что вы знаете об A/B тестах, помещается в одно уравнение](https://habr.com/ru/companies/X5Tech/articles/846298/)
 - [How to Perform A/B Testing with Hypothesis Testing in Python: A Comprehensive Guide](https://towardsdatascience.com/how-to-perform-a-b-testing-with-hypothesis-testing-in-python-a-comprehensive-guide-17b555928c7e) by *Sabrine Bendimerad*
 - Netflix TechBlog
