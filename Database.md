@@ -124,6 +124,16 @@
 
 - SkillFactory.ru / [Redis — что это за СУБД: для чего нужна и как работает](https://blog.skillfactory.ru/glossary/redis/)
 
+## single-threaded
+
+- Quora / [Is Redis single threaded?](https://www.quora.com/Is-Redis-single-threaded)
+- ByteByteGo / [Why is single-threaded 𝐑𝐞𝐝𝐢𝐬 so 𝐟𝐚𝐬𝐭?](https://www.linkedin.com/posts/bytebytego_systemdesign-coding-interviewtips-activity-7258329169980178432-u58_/)
+- Medium
+   - [Why is Redis So Fast Despite Being Single-Threaded?](https://medium.com/@aditimishra_541/why-is-redis-so-fast-despite-being-single-threaded-dc06ba33fc75) by *Aditi Mishra*
+   - [How Redis achieve concurrent operation with single thread](https://codescoddler.medium.com/how-redis-achieve-concurrent-operation-with-single-thread-e0c8d5e33bc3) by *Namrata*
+- Stack Overflow
+   - [multithreading - Redis is single-threaded, then how does it do concurrent I/O?](https://stackoverflow.com/questions/10489298/redis-is-single-threaded-then-how-does-it-do-concurrent-i-o)
+
 # ODBMS
 
 - Издательство «Открытые системы» / [Объектно-ориентированные базы данных: достижения и проблемы](https://www.osp.ru/os/2004/03/184042)
