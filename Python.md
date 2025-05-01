@@ -22,6 +22,8 @@
 # Typing
 
 - RealPython.com / [Duck Typing in Python: Writing Flexible and Decoupled Code](https://realpython.com/duck-typing-python/)
+- [mypy-lang.org](https://www.mypy-lang.org/)  *is an optional static type checker for Python that aims to combine the benefits of dynamic (or "duck") typing and static typing.*
+   - [python/mypy](https://github.com/python/mypy)  *Optional static typing for Python*
 
 # Wikipedia
 
