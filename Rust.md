@@ -6,6 +6,7 @@
 - [Tproger / Rust](https://tproger.ru/tag/rust/)
 - [Docs.rs](https://docs.rs/)
 - [freeCodeCamp.org](https://www.youtube.com/@freecodecamp) / [Learn Rust Programming - Complete Course](https://www.youtube.com/watch?v=BpPEoZW5IiY)
+- Medium / [We have polymorphism at home 🦀!](https://medium.com/@alighahremani1377/we-have-polymorphism-at-home-d9f21f5565bf) by *Ali ghahremani*
 
 # Community
 

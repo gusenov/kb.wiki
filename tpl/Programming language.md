@@ -10,7 +10,7 @@
 
 # Object-oriented (OO)
 
-- Polymorphism
+## Polymorphism
 
 # ORM
 
