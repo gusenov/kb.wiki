@@ -95,6 +95,7 @@
 # Logging
 
 - RealPython.com / [Logging in Python: Introduction (Video)](https://realpython.com/videos/logging-python-introduction/)
+- Хабр / [Тонкости работы с логгированием в Python: краткий гайд для разработчиков](https://habr.com/ru/articles/899244/)
 
 # Persistence
 
