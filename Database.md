@@ -7,6 +7,10 @@
 - [The IntelliJ IDEA Blog / Application vs. Database: Who Actually Owns Your Data Model?](https://blog.jetbrains.com/idea/2024/06/new-livestream-java-22-and-intellij-ideanew-livestream-4/)
 - [JetBrains](https://www.jetbrains.com/) / [Guide](https://www.jetbrains.com/guide/) / [Databases](https://www.jetbrains.com/guide/databases/)
 
+# History, evolution
+
+- Хабр / [Как благодаря полётам в космос, лесозаготовкам и облакам появились современные СУБД](https://habr.com/ru/companies/mws/articles/876768/)
+
 # Overview, birdseye view
 
 - [What Goes Around Comes Around... And Around...](https://db.cs.cmu.edu/papers/2024/whatgoesaround-sigmodrec2024.pdf)
