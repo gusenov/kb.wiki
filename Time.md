@@ -1,3 +1,5 @@
+- iXBT / [Так может ли существовать машина времени? 5 способов (теоретически) взломать время и что нам мешает](https://www.ixbt.com/live/science/tak-mozhet-li-suschestvovat-mashina-vremeni-5-sposobov-teoreticheski-vzlomat-vremya-i-chto-nam-meshaet.html)  *26 апреля 2025*
+
 # Wikipedia
 
 - [Turnaround time](https://en.wikipedia.org/wiki/Turnaround_time)  *is the amount of time taken to complete a process or fulfill a request.*
