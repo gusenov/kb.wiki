@@ -1,5 +1,14 @@
 - [Компьютерное зрение: что это, где применяется - задачи и технологии компьютерного зрения](https://practicum.yandex.ru/blog/chto-takoe-kompyuternoe-zrenie/)
 
+# History
+
+- Хабр
+   - Эволюция архитектур нейросетей в компьютерном зрении
+      - [классификация изображений](https://habr.com/ru/companies/slsoft/articles/855602/)
+      - [сегментация изображений](https://habr.com/ru/companies/slsoft/articles/864994/)
+      - [детекция объектов](https://habr.com/ru/companies/slsoft/articles/869766/)
+   - [История YOLO – самой известной архитектуры компьютерного зрения](https://habr.com/ru/articles/865834/)
+
 # Wikipedia
 
 - [Region Based Convolutional Neural Networks (R-CNN)](https://en.wikipedia.org/wiki/Region_Based_Convolutional_Neural_Networks)  *are a family of machine learning models for computer vision and specifically object detection.*
