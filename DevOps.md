@@ -5,6 +5,7 @@
 - Tproger.ru / [Топ-10 инструментов DevOps, которые упростят вашу жизнь и избавят от ночных релизов](https://tproger.ru/articles/top-10-instrumentov-devops--kotorye-uprostyat-vawu-zhizn-i-izbavyat-ot-nochnyh-relizov)  *21 апр 2025*
 - spacelift.io / [16 DevOps Metrics You Should Be Tracking [DORA & Other]](https://spacelift.io/blog/devops-metrics)
    - Хабр / [16 главных DevOps-метрик (DORA и не только!) — на чем сосредоточиться и как использовать](https://habr.com/ru/companies/otus/articles/903352/)
+- Forbes / [Platform Engineering Is The New DevOps](https://www.forbes.com/sites/justinwarren/2024/11/21/platform-engineering-is-the-new-devops/)  *Nov 21, 2024*
 
 # Books
 
