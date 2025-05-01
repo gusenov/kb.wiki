@@ -3,6 +3,10 @@
 - [Дорожная карта: от Middle C# developer до Senior C#](https://tproger.ru/articles/dorozhnaya-karta-iz-c-middle-razrabotchika-v-senior-c-erid-ljn8kvpnf/)
 - Хабр / [Как на C# написать программу в одно выражение?](https://habr.com/ru/articles/840254/)
 
+# History, evolution
+
+- Хабр / [История C#: эволюция версий, .NET, Unity, Blazor, MAUI](https://habr.com/ru/companies/pvs-studio/articles/905080/)
+
 # Memory Management
 
 - Хабр / [Как управлять памятью в C#: StructLayout](https://habr.com/ru/companies/otus/articles/897264/)
