@@ -4,3 +4,7 @@
 # Wikipedia
 
 - [Abstract: The Art of Design](https://en.wikipedia.org/wiki/Abstract:_The_Art_of_Design)  *is a Netflix original documentary series highlighting artists in the field of design.*
+
+# History
+
+- Skillbox Media / [История дизайна в 2000–2010-е годы: промышленность и архитектура](https://skillbox.ru/media/design/istoriya-dizayna-v-20002010-e-gody-chast-pervaya-promyshlennost-i-arhitektura/)
