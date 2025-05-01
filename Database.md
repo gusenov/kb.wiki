@@ -138,3 +138,7 @@
 # DBML
 
 - freeCodeCamp.org / [How to Create Database Documentation Using dbdocs with DBML](https://www.freecodecamp.org/news/create-database-documentation-using-dbdocs-with-dbml/)  *how to use dbdocs + DBML to create docs. You'll install the tools, export your DB schema to DBML, make edits, and generate the documentation.*
+
+# Benchmarks
+
+- [ClickBench — a Benchmark For Analytical DBMS](https://benchmark.clickhouse.com/)
