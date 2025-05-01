@@ -1,6 +1,7 @@
 - [Cake](https://github.com/evilsocket/cake)  *is a Rust framework for distributed inference of large models like LLama3 based on Candle.*
 - YouTube / @TheOfficialACM / [Understanding the LLM Development Cycle: Building, Training, and Finetuning](https://www.youtube.com/watch?v=fONQAsQ2Nn4)
 - middleware.io / [What is LLM Observability?](https://middleware.io/blog/llm-observability/) By *Vivek Tilva*
+- Hackaday.com / [An Animated Walkthrough Of How Large Language Models Work](https://hackaday.com/2024/11/20/an-animated-walkthrough-of-how-large-language-models-work/)
 
 # MCP (Model Context Protocol)
 
