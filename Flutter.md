@@ -6,3 +6,8 @@
 - **[Managing State in Flutter Pragmatically. Discover how to adopt the best state management approach for scaling your Flutter app](https://www.packtpub.com/product/managing-state-in-flutter-pragmatically/9781801070775)** by *Waleed Arshad* - 246 pages
 - **[Cross-Platform UIs with Flutter. Unlock the ability to create native multiplatform UIs using a single code base with Flutter 3](https://www.packtpub.com/product/cross-platform-uis-with-flutter/9781801810494)** by *Ryan Edge Alberto Miola* - 260 pages
 - **[Flutter and Dart Cookbook](https://www.oreilly.com/library/view/flutter-and-dart/9781098119508/)** by *Rich Rose* - 200 pages
+
+# Apps
+
+- [X-Wei/flutter_catalog](https://github.com/X-Wei/flutter_catalog)  *An app showcasing Flutter components, with side-by-side source code view.*
+   - [Google Play](https://play.google.com/store/apps/details?id=io.github.x_wei.flutter_catalog&pli=1)
