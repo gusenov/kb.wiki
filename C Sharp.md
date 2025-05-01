@@ -3,6 +3,10 @@
 - [Дорожная карта: от Middle C# developer до Senior C#](https://tproger.ru/articles/dorozhnaya-karta-iz-c-middle-razrabotchika-v-senior-c-erid-ljn8kvpnf/)
 - Хабр / [Как на C# написать программу в одно выражение?](https://habr.com/ru/articles/840254/)
 
+# Memory Management
+
+- Хабр / [Как управлять памятью в C#: StructLayout](https://habr.com/ru/companies/otus/articles/897264/)
+
 # Books
 
 - [**C# 10 Quick Syntax Reference. A Pocket Guide to the Language, APIs, and Library**](https://link.springer.com/book/10.1007/978-1-4842-7981-6#about) by *Mikael Olsson* - 196 pages
