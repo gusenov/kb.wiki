@@ -74,6 +74,10 @@
 
 - YouTube / ByteByteGo / [How Does Linux Boot Process Work?](https://www.youtube.com/watch?v=XpFsMB6FoOs)
 
+# Logging
+
+- ZDNET.com / [The Linux log files you should know and how to use them](https://www.zdnet.com/article/the-linux-log-files-you-should-know-and-how-to-use-them/)
+
 # systemd
 
 - The Register / [Version 256 of systemd boasts '42% less Unix philosophy'](https://www.theregister.com/2024/06/13/version_256_systemd/)
