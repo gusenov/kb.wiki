@@ -35,23 +35,92 @@
 - [PHP Succinctly](https://www.syncfusion.com/ebooks/php_succinctly)
 - [Delphi Succinctly](https://www.syncfusion.com/ebooks/delphi)
 
+# DB
+
+- [Database Design Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/database-design-succinctly)
+- RDBMS
+   - [Postgres Succinctly](https://www.syncfusion.com/ebooks/postgres)
+- NoSQL
+   - [Cassandra Succinctly](https://www.syncfusion.com/ebooks/cassandra)
+   - [HBase Succinctly](https://www.syncfusion.com/ebooks/hbase)
+   - [MongoDB 3 Succinctly](https://www.syncfusion.com/ebooks/mongodb_3_succinctly)
+
+# OS
+
+- Linux
+   - [Linux Succinctly](https://www.syncfusion.com/ebooks/linux)
+   - [Ubuntu Server Succinctly](https://www.syncfusion.com/ebooks/ubuntu_server_succinctly)
+
+# Mobile
+
+- Android
+   - [Android Programming Succinctly](https://www.syncfusion.com/ebooks/android)
+- iOS
+   - [iOS Succinctly](https://www.syncfusion.com/ebooks/ios)
+- Flutter
+   - [Flutter Succinctly](https://www.syncfusion.com/ebooks/flutter-succinctly)
+   - [Flutter UI Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/flutter-ui-succinctly)
+- Ionic
+   - [Ionic Succinctly](https://www.syncfusion.com/ebooks/ionic_succinctly)
+   - [Ionic 4 Succinctly](https://www.syncfusion.com/ebooks/ionic-4-succinctly)
+
+# Web
+
+- Angular
+   - [AngularJS Succinctly](https://www.syncfusion.com/ebooks/angularjs)
+   - [Angular 2 Succinctly](https://www.syncfusion.com/ebooks/angular2_succinctly)
+   - [Angular Succinctly](https://www.syncfusion.com/ebooks/angular-succinctly)
+   - [AngularDart Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/angulardart-succinctly)
+   - [Angular Testing Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/angular-testing-succinctly)
+- React
+   - [React.js Succinctly](https://www.syncfusion.com/ebooks/reactjs_succinctly)
+   - [React Succinctly](https://www.syncfusion.com/ebooks/react-succinctly)
+- Vue
+   - [Vue.js Succinctly](https://www.syncfusion.com/ebooks/vuejs-succinctly)
+   - [Nuxt.js Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/nuxtjs-succinctly)
+- Svelte
+   - [Svelte Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/svelte-succinctly)
+
+# Desktop
+
+- Windows
+   - [Windows 8.1 Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/windows-8-1-succinctly)
+   - [More Windows 8.1 Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/more-windows-8-1-succinctly)
+   - [Windows Store Apps Succinctly](https://www.syncfusion.com/ebooks/windowsstoreapps)
+   - [MSIX Succinctly](https://www.syncfusion.com/ebooks/msix-succinctly)
+   - [Developing Windows Services Succinctly](https://www.syncfusion.com/ebooks/windowsservices)
+
+# Game Development
+
+- [Unity Game Development Succinctly](https://www.syncfusion.com/ebooks/unity_game_development_succinctly)
+- MonoGame
+   - [MonoGame Succinctly](https://www.syncfusion.com/ebooks/monogame_succinctly)
+   - [MonoGame Role-Playing Game Development Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/monogame-role-playing-game-development-succinctly)
+
+# Visual Studio
+
+- [Visual Studio 2013 Succinctly](https://www.syncfusion.com/ebooks/visualstudio2013)
+- [Visual Studio 2015 Succinctly](https://www.syncfusion.com/ebooks/visualstudio2015)
+- [Visual Studio 2017 Succinctly](https://www.syncfusion.com/ebooks/vs2017_succinctly)
+- [Visual Studio 2019 Succinctly](https://www.syncfusion.com/ebooks/visual-studio-2019-succinctly)
+- [Visual Studio 2022 Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/visual-studio-2022-succinctly)
+- [Visual Studio Add-Ins Succinctly](https://www.syncfusion.com/ebooks/visualstudio)
+- [Visual Studio for Mac Succinctly](https://www.syncfusion.com/ebooks/visual-studio-for-mac-succinctly)
+- [Visual Studio Code Succinctly](https://www.syncfusion.com/ebooks/visual_studio_code_succinctly)
+
+# ASP.NET
+
+- ASP.NET Core
+   - [ASP.NET Core Succinctly](https://www.syncfusion.com/ebooks/asp_net_core_succinctly)
+   - [ASP.NET Core 2 Succinctly](https://www.syncfusion.com/ebooks/aspnet-core-2-succinctly)
+   - [ASP.NET Core 3.1 Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/asp-net-core-3-1-succinctly)
+   - [ASP.NET Core 6 Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/asp-net-core-6-succinctly)
+
 # Misc.
 
 - [jQuery Succinctly](https://www.syncfusion.com/ebooks/jquery)
 - [Knockout.js Succinctly](https://www.syncfusion.com/ebooks/knockoutjs)
 
-- [AngularJS Succinctly](https://www.syncfusion.com/ebooks/angularjs)
-- [Angular 2 Succinctly](https://www.syncfusion.com/ebooks/angular2_succinctly)
-- [Angular Succinctly](https://www.syncfusion.com/ebooks/angular-succinctly)
-- [AngularDart Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/angulardart-succinctly)
-- [Angular Testing Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/angular-testing-succinctly)
-
-- [React.js Succinctly](https://www.syncfusion.com/ebooks/reactjs_succinctly)
-- [React Succinctly](https://www.syncfusion.com/ebooks/react-succinctly)
-
-- [Vue.js Succinctly](https://www.syncfusion.com/ebooks/vuejs-succinctly)
-- [Ionic Succinctly](https://www.syncfusion.com/ebooks/ionic_succinctly)
-- [Ionic 4 Succinctly](https://www.syncfusion.com/ebooks/ionic-4-succinctly)
 - [Aurelia Succinctly](https://www.syncfusion.com/ebooks/aurelia_succinctly)
 
 - [Node.js Succinctly](https://www.syncfusion.com/ebooks/nodejs)
@@ -67,13 +136,6 @@
 - [Direct2D Succinctly](https://www.syncfusion.com/ebooks/direct2d)
 - [Direct3D Succinctly](https://www.syncfusion.com/ebooks/direct3d)
 - [AutoCAD Succinctly](https://www.syncfusion.com/ebooks/autocad_succinctly)
-- [Unity Game Development Succinctly](https://www.syncfusion.com/ebooks/unity_game_development_succinctly)
-- [MonoGame Succinctly](https://www.syncfusion.com/ebooks/monogame_succinctly)
-
-- [Postgres Succinctly](https://www.syncfusion.com/ebooks/postgres)
-- [Cassandra Succinctly](https://www.syncfusion.com/ebooks/cassandra)
-- [HBase Succinctly](https://www.syncfusion.com/ebooks/hbase)
-- [MongoDB 3 Succinctly](https://www.syncfusion.com/ebooks/mongodb_3_succinctly)
 
 - [Machine Learning Using C# Succinctly](https://www.syncfusion.com/ebooks/machine)
 - [Neural Networks with JavaScript Succinctly](https://www.syncfusion.com/ebooks/neural-networks-with-javascript-succinctly)
@@ -91,15 +153,8 @@
 - [Google Maps API Succinctly](https://www.syncfusion.com/ebooks/google_maps_api_succinctly)
 - [Bing Maps V8 Succinctly](https://www.syncfusion.com/ebooks/bing_maps_v8_succinctly)
 
-- [Visual Studio Code Succinctly](https://www.syncfusion.com/ebooks/visual_studio_code_succinctly)
 - [Rider Succinctly](https://www.syncfusion.com/ebooks/rider-succinctly)
-- [Visual Studio 2013 Succinctly](https://www.syncfusion.com/ebooks/visualstudio2013)
-- [Visual Studio 2015 Succinctly](https://www.syncfusion.com/ebooks/visualstudio2015)
-- [Visual Studio 2017 Succinctly](https://www.syncfusion.com/ebooks/vs2017_succinctly)
-- [Visual Studio 2019 Succinctly](https://www.syncfusion.com/ebooks/visual-studio-2019-succinctly)
-- [Visual Studio Add-Ins Succinctly](https://www.syncfusion.com/ebooks/visualstudio)
 - [ReSharper Succinctly](https://www.syncfusion.com/ebooks/resharper)
-- [Visual Studio for Mac Succinctly](https://www.syncfusion.com/ebooks/visual-studio-for-mac-succinctly)
 - [T4 Succinctly](https://www.syncfusion.com/ebooks/t4succinctly)
 
 
@@ -115,15 +170,13 @@
 - [ASP.NET Web API Succinctly](https://www.syncfusion.com/ebooks/aspnet_web_api_succinctly)
 - [ASP.NET MVC Succinctly](https://www.syncfusion.com/ebooks/aspnet_mvc_succinctly)
 - [ASP.NET Multitenant Applications Succinctly](https://www.syncfusion.com/ebooks/aspnet_multitenant_applications_succinctly)
-- [ASP.NET Core Succinctly](https://www.syncfusion.com/ebooks/asp_net_core_succinctly)
 - [ASP.NET WebHooks Succinctly](https://www.syncfusion.com/ebooks/aspnet_webhooks_succinctly)
-- [ASP.NET Core 2 Succinctly](https://www.syncfusion.com/ebooks/aspnet-core-2-succinctly)
-- [ASP.NET Core 3.1 Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/asp-net-core-3-1-succinctly)
 - [Real-Time ASP.NET Core 3 Apps with SignalR Succinctly](https://www.syncfusion.com/ebooks/real_time_asp_net_core_3_apps_with_signalr_succinctly)
 - [Blazor Succinctly](https://www.syncfusion.com/ebooks/blazor-succinctly)
 - [Blazor WebAssembly Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/blazor-webassembly-succinctly)
 - [Custom Blazor Oqtane Modules Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/custom-blazor-oqtane-modules-succinctly)
 - [Razor Components Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/razor-components-succinctly)
+- [ASP.NET Core APIs Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/asp-net-core-api-succinctly)
 
 - [External Collaboration with Azure AD B2B Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/external-collaboration-with-azure-ad-b2b-succinctly)
 - [Azure DevOps Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/azure-devops-succinctly)
@@ -138,6 +191,10 @@
 - [Application Insights Succinctly](https://www.syncfusion.com/ebooks/application_insights_succinctly)
 - [HDInsight Succinctly](https://www.syncfusion.com/ebooks/hdinsight)
 - [Azure Pipelines Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/azure-pipelines-succinctly)
+- [Azure Durable Functions Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/azure-durable-functions-succinctly)
+- [Azure Virtual Desktop Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/azure-virtual-desktop-succinctly)
+- [Azure Maps Using Blazor Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/azure-maps-using-blazor-succinctly)
+- [Azure Bot Service Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/azure-bot-service-succinctly)
 
 - [SQL Server Analysis Services Succinctly](https://www.syncfusion.com/ebooks/sqlserver)
 - [SQL Server for C# Developers Succinctly](https://www.syncfusion.com/ebooks/sql_server_for_c_sharp_developers_succinctly)
@@ -151,9 +208,6 @@
 - [Entity Framework Core Succinctly](https://www.syncfusion.com/ebooks/entity_frame_work_core_succinctly)
 
 - [Windows Phone 8 Development Succinctly](https://www.syncfusion.com/ebooks/windowsphone8)
-- [Android Programming Succinctly](https://www.syncfusion.com/ebooks/android)
-- [Flutter Succinctly](https://www.syncfusion.com/ebooks/flutter-succinctly)
-- [Flutter UI Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/flutter-ui-succinctly)
 - [Writing Native Mobile Apps in a Functional Language Succinctly](https://www.syncfusion.com/ebooks/writing_native_mobile_apps_in_a_functional_language_succinctly)
 - [Xamarin.Forms for macOS Succinctly](https://www.syncfusion.com/ebooks/xamarin_forms_for_mac_os_succinctly)
 - [Xamarin.Forms Succinctly](https://www.syncfusion.com/ebooks/xamarin-forms-succinctly)
@@ -186,13 +240,6 @@
 
 - [Data Structures Succinctly Part 1](https://www.syncfusion.com/ebooks/datastructurespart1)
 - [Data Structures Succinctly Part 2](https://www.syncfusion.com/ebooks/datastructurespart2)
-
-- [Linux Succinctly](https://www.syncfusion.com/ebooks/linux)
-- [Ubuntu Server Succinctly](https://www.syncfusion.com/ebooks/ubuntu_server_succinctly)
-
-- [iOS Succinctly](https://www.syncfusion.com/ebooks/ios)
-- [Windows 8.1 Succinctly](https://www.syncfusion.com/ebooks/windows8.1)
-- [More Windows 8.1 Succinctly](https://www.syncfusion.com/ebooks/morewindows8.1)
 
 - [Imperative to Functional Programming Succinctly](https://www.syncfusion.com/ebooks/imperative)
 - [Asynchronous Programming Succinctly](https://www.syncfusion.com/ebooks/asynchronous_programming_succinctly)
@@ -232,10 +279,6 @@
 
 - [PDF Succinctly](https://www.syncfusion.com/ebooks/pdf)
 
-- [Windows Store Apps Succinctly](https://www.syncfusion.com/ebooks/windowsstoreapps)
-- [MSIX Succinctly](https://www.syncfusion.com/ebooks/msix-succinctly)
-- [Developing Windows Services Succinctly](https://www.syncfusion.com/ebooks/windowsservices)
-
 - [Microsoft Unity Succinctly](https://www.syncfusion.com/ebooks/microsoftunity)
 
 - [Public Speaking for Geeks Succinctly](https://www.syncfusion.com/ebooks/public_speaking_for_geeks_succinctly)
@@ -253,3 +296,9 @@
 - [Electron Succinctly](https://www.syncfusion.com/ebooks/electron-succinctly)
 - [NuGet In-House Succinctly](https://www.syncfusion.com/ebooks/nuget-in-house-succinctly)
 - [Robotic Process Automation Succinctly](https://www.syncfusion.com/ebooks/robotic-process-automation-succinctly)
+- [Successful Remote Working Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/successful-remote-working-succinctly)
+- [.NET MAUI Community Toolkit Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/dotnet-maui-community-toolkit-succinctly)
+- [ML.NET Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/ml-dotnet-succinctly)
+- [.NET MAUI Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/dotnet-maui-succinctly)
+- [Power Automate Desktop Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/power-automate-desktop-succinctly)
+- [Real-World .NET MAUI Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/real-world-dotnetmaui-succinctly)
