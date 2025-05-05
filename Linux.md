@@ -95,6 +95,7 @@
 
 - SecurityLab.ru / [Настоящая кроха: Tiny Core Linux 15 занимает всего 24 МБ после установки](https://www.securitylab.ru/news/546489.php)
 - CNews / [Тяжеловесные ОС уже не в моде. Создан полноценный Linux-дистрибутив, который «весит» всего 24 МБ. Видео](https://www.cnews.ru/news/top/2024-03-05_tyazhelovesnye_os_uzhe_ne_v)
+- trashbox.ru / [Tiny Core Linux — маленьким нетбукам маленькая ОС](https://trashbox.ru/topics/192132/tiny-core-linux-malenkim-netbukam-malenkaya-os)
 
 # Astra Linux
 
