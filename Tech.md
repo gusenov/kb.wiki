@@ -401,6 +401,8 @@
    - TechCrunch / [How the NYT is building a modern tech stack to drive every part of its media biz](https://techcrunch.com/2023/02/08/how-the-nyt-is-building-a-modern-tech-stack-to-drive-every-part-of-its-media-biz/)
 - Instagram
    - freeCodeCamp.org / [Code and Deploy an Instagram Clone with React and Firebase](https://www.freecodecamp.org/news/code-and-deploy-an-instagram-clone-with-react-and-firebase/)  *learn about handling user interactions, authentication, data storage, search*
+- Slack
+   - InfoQ / [Slack's Migration to a Cellular Architecture](https://www.infoq.com/presentations/slack-cellular-architecture/)
 
 # Critique
 
