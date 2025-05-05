@@ -4,6 +4,7 @@
 - HowToGeek.com / [I Tried Using Vibe Coding to Create My Own Productivity App](https://www.howtogeek.com/i-tried-using-vibe-coding-to-create-my-own-productivity-app/)
 - Хабр
    - [Вайб-кодинг: практика, о которой почему-то не говорят](https://habr.com/ru/companies/h3llo_cloud/articles/900612/)
+   - [Меня заставили повайбкодить](https://habr.com/ru/articles/905710/)
 
 # Courses
 
