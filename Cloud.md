@@ -127,3 +127,7 @@
 - Хабр / [Что не так с OpenStack и почти всеми российскими публичными облаками](https://habr.com/ru/companies/h3llo_cloud/articles/875644/)  *23 янв 2025*
 - ServerNews.ru / [Linux — это дорого и сложно: AWS и Google Cloud заявили, что вырваться из экосистемы Microsoft невероятно трудно](https://servernews.ru/1121514)  *19.04.2025*
 - CNews / [Облака бесполезны в борьбе с хакерами. Они неспособны защитить даже тех клиентов, которые платят за безопасность](https://safe.cnews.ru/news/top/2025-04-29_oblaka_bespolezny_v_borbe)  *29 апреля 2025*
+
+## Overkill
+
+- [Stop Using AWS.](https://sliplane.io/blog/you-dont-need-aws-to-build-something-great) by Jonas Scholz  *May 03, 2025*
