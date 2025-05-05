@@ -2,6 +2,7 @@
    - [Advanced C# Programming Course](https://www.youtube.com/watch?v=YT8s-90oDC0)
 - [Дорожная карта: от Middle C# developer до Senior C#](https://tproger.ru/articles/dorozhnaya-karta-iz-c-middle-razrabotchika-v-senior-c-erid-ljn8kvpnf/)
 - Хабр / [Как на C# написать программу в одно выражение?](https://habr.com/ru/articles/840254/)
+- Хабр / [C#, Кодогенерация и DDD Часть 1 — Настраиваем проект и запускаем простой кодогенератор](https://habr.com/ru/articles/906778/)  *как можно легко и быстро делать на C# любые однотипные действия просто навешивая атрибуты на доменные сущности*
 
 # History, evolution
 
