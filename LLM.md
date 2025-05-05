@@ -25,11 +25,13 @@
       - [This tutorial walks you through how to implement GPT from scratch in just 60 lines of numpy. You will then load the trained GPT model weights released by OpenAI into the implementation and generate some text.](https://www.linkedin.com/posts/eric-vyacheslav-156273169_this-tutorial-walks-you-through-how-to-implement-activity-7229487287577784320-OUit/)
       - [GPT in 60 Lines of NumPy](https://jaykmody.com/blog/gpt-from-scratch/) by *Jay Mody*
 
-# Benchmarks
+# Evaluation, metrics, benchmarks
 
 - [SWE-bench](https://www.swebench.com/)  *Can Language Models Resolve Real-World GitHub Issues?*
-- LLMARENA / [Оценка систем LLM: основные метрики, бенчмарки и лучшие практики](https://llmarena.team/blog/ocenka-sistem-llm-osnovnye-metriki-benchmarki-i-luchshie-praktiki)
+- SuperAnnotate.com / [LLM Evaluation: Metrics, Frameworks, and Best Practices](https://www.superannotate.com/blog/llm-evaluation-guide)  *July 18, 2024*
 - ITC.ua / [Математики разработали сложные задачи для проверки мышления Gemini, Claude и GPT-4o — они провалили почти все тесты](https://itc.ua/news/matematyky-razrabotaly-slozhnye-zadachy-dlya-proverky-myshlenyya-gemini-claude-y-gpt-4o-ony-provalyly-pochty-vse-testy/)  *20.11.2024*
+- Confident-AI.com / [Evaluating LLM Systems: Essential Metrics, Benchmarks, and Best Practices](https://www.confident-ai.com/blog/evaluating-llm-systems-metrics-benchmarks-and-best-practices)  *April 22, 2025*
+   - LLMARENA / [Оценка систем LLM: основные метрики, бенчмарки и лучшие практики](https://llmarena.team/blog/ocenka-sistem-llm-osnovnye-metriki-benchmarki-i-luchshie-praktiki)
 - Хабр / [Языковые модели ИИ тестируют на способность рассуждать в игре «Phoenix Wright: Ace Attorney»](https://habr.com/ru/companies/bothub/news/904828/)  *27 апр 2025*
 
 # Courses
