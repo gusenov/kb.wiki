@@ -74,3 +74,8 @@
 
 - dev.by / [ИИ-агенты слишком часто ошибаются — компании теряют деньги и клиентов](https://devby.io/news/ii-agenty-slishkom-chasto-oshibautsya-kompanii-teryaut-dengi-i-klientov)
    - *главную проблема: чем сложнее задача и чем больше шагов требуется для ее выполнения, тем выше вероятность ошибок*
+
+# Evaluation, metrics, benchmarks
+
+- SuperAnnotate.com / [AI agent evaluation: Complete overview](https://www.superannotate.com/blog/ai-agent-evaluation)  *March 7, 2025*
+   - Хабр / [Хочешь умного агента? Научись оценивать его правильно](https://habr.com/ru/articles/902608/)
