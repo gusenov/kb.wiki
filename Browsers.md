@@ -45,3 +45,8 @@
 # AI
 
 - 3ДНьюс / [Perplexity разрабатывает браузер с тотальной слежкой за пользователями для дорогой «гиперперсонализированной» рекламы](https://3dnews.ru/1121882/perplexity-razrabativaet-brauzer-s-totalnoy-slegkoy-za-polzovatelyami-dlya-dorogoy-giperpersonalizirovannoy-reklami)  *25.04.2025*
+
+# Monetization
+
+- Хабр / [Mozilla: Firefox прекратит существование без поддержки Google](https://habr.com/ru/news/906546/)  *3 мая 2025*
+   - *Google [платит](https://www.neowin.net/news/senior-mozilla-exec-explains-how-firefox-dies-without-google-and-its-not-just-the-money/) Mozilla и Apple крупные суммы, чтобы сделать свой поисковик опцией по умолчанию. Некоторые эксперты подсчитали, что эта сумма составляет до 80% бюджета Firefox, хотя сама Mozilla ещё в 2011 году заявила, что «конкретные условия этого коммерческого соглашения подчиняются традиционным требованиям конфиденциальности» и что она «не имеет права их раскрывать». Согласно отчётам, речь идёт о сумме около $300 млн.*
