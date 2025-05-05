@@ -100,3 +100,7 @@
 # Astra Linux
 
 - CNews / [Владелец Astra Linux заработает на бирже 11,6 миллиарда](https://www.cnews.ru/news/top/2024-04-19_vladelets_astra_linux_zarabotaet)
+
+# Red Hat Linux
+
+- Хабр / [Red Hat Linux 3.0.3 — Linux из 1996 года](https://habr.com/ru/articles/906676/)
