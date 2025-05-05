@@ -14,6 +14,7 @@
 - [Онлайн курсы тестировщиков программного обеспечения](https://www.portnov.com/ru/)
 - [Tutorials Point / Software Testing Tutorial](https://www.tutorialspoint.com/software_testing/)
 - [JetBrains Aqua](https://www.jetbrains.com/aqua/) *A powerful IDE for test automation*
+- Хабр / [Большая подборка тестовых площадок («песочниц») и ресурсов для начинающих и опытных QA](https://habr.com/ru/articles/906152/)
 
 # Books
 
