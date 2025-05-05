@@ -74,3 +74,7 @@
       - [TeamCity – 15 years of CI](https://www.youtube.com/playlist?list=PLQ176FUIyIUYEM7bZwjzblZgZSnryYcYg)
       - [TeamCity Tutorials](https://www.youtube.com/playlist?list=PLQ176FUIyIUZVX0oSnlZh3mfqE3ZWDEZh)
       - [TeamCity Kotlin DSL tutorials](https://www.youtube.com/playlist?list=PLQ176FUIyIUaW-RqAJLbSZe59l6r7t8wp)
+
+# AI
+
+- TheNewStack.io / [6 Ways AI Is Upending the DevOps Lifecycle](https://thenewstack.io/six-ways-ai-is-upending-the-devops-lifecycle/)
