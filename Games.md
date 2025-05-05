@@ -594,6 +594,7 @@
 
 - iPhones.ru / [Взял чужую игру и переделал в культовый хит. Как появился Minecraft, в который играет весь мир](https://www.iphones.ru/iNotes/istoriya-minecraft-kto-pridumal-glavnuyu-igru-sovremennoy--industrii#google_vignette)
 - GeekBrains / [В чем суть Майнкрафта: свобода творчества и развитие](https://gb.ru/blog/sut-mainkrafta/)
+- 3ДНьюс / [Minecraft запустили на 20-летней видеокарте с 8 Мбайт видеопамяти](https://3dnews.ru/1122274/minecraft-zapustili-na-20letney-videokarte-s-8-mbayt-videopamyati)
 
 # KZ
 
