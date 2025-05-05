@@ -85,6 +85,7 @@
 
 - [Xcode Cloud](https://developer.apple.com/xcode-cloud/)
 - [XcodeReleases.com](https://xcodereleases.com/)
+- Хабр / [Apple работает с Anthropic над инструментом кодирования с помощью ИИ для Xcode](https://habr.com/ru/news/906554/)  *3 мая 2025*
 
 # Eclipse
 
