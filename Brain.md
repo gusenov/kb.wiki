@@ -1,4 +1,5 @@
 - хайтек+ / [Ученый-физик предложил искать истоки человеческого сознания в другом измерении](https://hightech.plus/2024/09/20/uchenii-fizik-predlozhil-iskat-istoki-chelovecheskogo-soznaniya-v-drugom-izmerenii)
+- N+1 / [Представлен трехмерный атлас мозга мыши с разрешением 15 микрометров. Для его создания использовали три метода визуализации](https://nplus1.ru/news/2025/05/05/dig-into-mouse-brain)  *05.05.25*
 
 # Wikipedia
 
