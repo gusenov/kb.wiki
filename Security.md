@@ -202,3 +202,4 @@
 - [eXeL@B](https://web.archive.org/web/20200927044728/https://exelab.ru/)  *Исследование (РЕВЕРСИНГ) программ*
 - [VXHeaven.org](https://web.archive.org/web/20170817143838/http://vxheaven.org/)  *information about computer viruses*
 - [WEB-HACK.ru](https://web.archive.org/web/20101111082826/http://www.web-hack.ru/)  *Сетевая Безопасность*
+- [BioCyborG](https://web.archive.org/web/20131121191921/http://biocyborg.narod.ru/)  *посвящен вопросам защиты и программного обеспечения*
