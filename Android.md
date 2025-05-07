@@ -15,6 +15,7 @@
    - [r/androiddev](https://www.reddit.com/r/androiddev/comments/9o6v80/writing_your_first_android_app_in_assembly/)
    - Хабр / [Пишем Android-приложение на ассемблере](https://habr.com/ru/companies/skillbox/articles/441798/)
    - Tproger.ru / [Как мы писали Android-приложение на ассемблере](https://tproger.ru/translations/android-assembler)
+- Лайфхакер / [Google случайно раскрыла большой редизайн Android — крупнейший в истории ОС](https://lifehacker.ru/utechka-material-3-expressive/)
 
 # Books
 
