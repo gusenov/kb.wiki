@@ -1,3 +1,7 @@
+# misc.
+
+- Хабр / [Пределы Формальных Систем: Теоремы Гёделя о Неполноте и Их Значение для Математики](https://habr.com/ru/articles/895684/)
+
 # Wikipedia
 
 - [Category:Formal methods tools](https://en.wikipedia.org/wiki/Category:Formal_methods_tools)
