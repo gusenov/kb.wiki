@@ -41,6 +41,7 @@
 - [LAION](https://laion.ai/)  *Large-scale Artificial Intelligence Open Network*
    - [LAION-5B](https://laion.ai/blog/laion-5b/)  *A dataset consisting of 5.85 billion multilingual CLIP-filtered image-text pairs.*
 - [JetBrains](https://www.jetbrains.com/) / [Guide](https://www.jetbrains.com/guide/) / [Artificial Intelligence](https://www.jetbrains.com/guide/ai/)
+- [How to Think Computationally about AI, the Universe and Everything](https://writings.stephenwolfram.com/2023/10/how-to-think-computationally-about-ai-the-universe-and-everything/) by *Stephen Wolfram*
 
 # History
 
