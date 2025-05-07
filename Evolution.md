@@ -29,6 +29,7 @@
 - LiveScience.com / [Evolution itself can evolve, new study argues](https://www.livescience.com/planet-earth/evolution/evolution-itself-can-evolve-new-study-argues)  *February 20, 2025*
 - onliner.by / [Эволюция сама по себе может эволюционировать](https://tech.onliner.by/2025/02/20/evolyuciya-sama-po-sebe-mozhet-evolyucionirovat)  *20 февраля 2025*
 - ВФокусе Mail / [Ученые нашли способность к эволюции у самого процесса эволюции](https://vfokuse.mail.ru/article/uchenye-nashli-sposobnost-k-evolyucii-u-samogo-processa-evolyucii-65104857/)  *3 марта 2025*
+- iXBT / [Клетка-хозяин заставила бактерию делиться по своим правилам — учёные нашли ключевой механизм эволюции](https://www.ixbt.com/news/2025/03/20/kletkahozjain-zastavila-bakteriju-delitsja-po-svoim-pravilam--uchjonye-nashli-kljuchevoj-mehanizm-jevoljucii.html)  *20 марта 2025*
 
 # Plants
 
