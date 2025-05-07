@@ -208,6 +208,10 @@
 
 - SecurityLab.ru / [Разгадка √2: от кризиса к триумфу математической мысли](https://www.securitylab.ru/news/549439.php)
 - SecurityLab.ru / [Почему 2 — лучшее число: cекреты от гениального математика](https://www.securitylab.ru/news/552195.php)
+- PI
+   - WIRED / [Can’t Wrap Your Head Around Pi? Here’s a Cool Visual to Help](https://www.wired.com/story/cant-wrap-your-head-around-pi-heres-a-cool-visual-to-help/)
+   - LiveScience.com / [How do we know pi is an irrational number?](https://www.livescience.com/physics-mathematics/mathematics/how-do-we-know-pi-is-an-irrational-number)
+   - SecurityLab.ru / [Записать конечным количеством символов невозможно: математик о природе пи](https://www.securitylab.ru/news/557342.php)
 - SecurityLab.ru / [Тайный код Вселенной: Как число 137 управляет мирозданием](https://www.securitylab.ru/news/544920.php)
 - MIT Technology Review / [Is this number prime? There’s a game for that.](https://www.technologyreview.com/2021/07/18/1029440/prime-number-game/)
 - iXBT / [Квантовая механика: предел сложности? Достаточно ли комплексных чисел для описания Вселенной?](https://www.ixbt.com/live/science/kvantovaya-mehanika-predel-slozhnosti-dostatochno-li-kompleksnyh-chisel-dlya-opisaniya-vselennoy.html)
