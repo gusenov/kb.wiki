@@ -56,6 +56,7 @@
 - [HAL](https://hal.science/)  *is a multidisciplinary open archive for the sharing of published and unpublished research.*
 - DW.com / [За бортом англоязычных публикаций: какие знания теряет наука](https://www.dw.com/ru/za-bortom-anglojazychnyh-publikacij-kakie-znanija-terjaet-mirovaja-nauka/a-59518198)
 - [Cat-v.ORG](https://cat-v.org/) / [harmful.cat-v.org/science](https://harmful.cat-v.org/science/)  *harmful stuff*
+- Хабр / [Сколько статей в год публикуют Нобелевские лауреаты? Или три предложения для остановки потопа академических публикаций](https://habr.com/ru/articles/890014/)  *11 мар 2025*
 
 # Books
 
