@@ -30,6 +30,8 @@
 - Computer Science Stack Exchange / [terminology - What exactly is computation?](https://cs.stackexchange.com/questions/43938/what-exactly-is-computation)
 - reddit
    - r/explainlikeimfive / [ELI5: What is computation? Is it a physical phenomenon?](https://www.reddit.com/r/explainlikeimfive/comments/o6jxbe/eli5_what_is_computation_is_it_a_physical/)
+   - r/askphilosophy / [What is computation? What's the difference between calculus and computation? What does it mean to be computable?](https://www.reddit.com/r/askphilosophy/comments/a3dos1/what_is_computation_whats_the_difference_between/)
+
 # Blogs
 
 - [Matt Might / Blog](https://matt.might.net/articles/)
