@@ -328,7 +328,8 @@
    - Открытое образование
       - [Введение в теорию вероятностей](https://openedu.ru/course/mipt/PROBTH/)
       - [Случайные процессы](https://openedu.ru/course/mipt/STOCH/)
-- SecurityLab.ru / [Простая формула, меняющая мир: как теорема Байеса помогает нам заглянуть в будущее](https://www.securitylab.ru/news/552938.php?utm_referrer=https%3A%2F%2Fapp.raindrop.io%2F)
+- SecurityLab.ru / [Простая формула, меняющая мир: как теорема Байеса помогает нам заглянуть в будущее](https://www.securitylab.ru/news/552938.php)
+- Skillbox Media / [Парадокс Монти Холла: объяснение загадки о трёх дверях простыми словами](https://skillbox.ru/media/code/paradoks-monti-holla/)
 
 ## Statistics
 
