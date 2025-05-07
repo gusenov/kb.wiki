@@ -83,3 +83,4 @@
    - 4PDA / [3D-печать живых клеток открывает путь к медицине будущего](https://4pda.to/2024/09/01/431941/3d_pechat_zhivykh_kletok_otkryvaet_put_k_meditsine_buduschego/)
 - PHYS.ORG / [Marriage of synthetic biology and 3D printing produces programmable living materials](https://phys.org/news/2024-05-marriage-synthetic-biology-3d-programmable.html)
 - Habr / [3D-печать органов человека](https://habr.com/ru/amp/publications/194064/)
+- Mobile-review.com / [3D-биопечать: когда фантастика становится реальностью для медицины](https://mobile-review.com/all/articles/misc/3d-biopechat-kogda-fantastika-stanovitsya-realnostyu-dlya-medicziny/)  *6 МАЯ 2025*
