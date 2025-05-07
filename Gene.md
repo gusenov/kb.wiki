@@ -16,6 +16,7 @@
 - poisknews.ru / [Расшифровать, чтобы спасти. Ученые секвенировали геном «функционально вымершей» лягушки](https://poisknews.ru/genetika/rasshifrovat-chtoby-spasti-uchenye-sekvenirovali-genom-funkczionalno-vymershej-lyagushki/)  *2 мая 2025*
 - naukatv.ru / [Расшифровка геномов человекообразных обезьян даст подсказки, что делает нас людьми](https://naukatv.ru/news/rasshifrovka_genomov_chelovekoobraznykh_obezyan_dast_podskazki_chto_delaet_nas_lyudmi)  *10.04.2025*
 - SecurityLab.ru / [ДНК-конструктор для ИИ: система Evo 2 научилась писать геномы с нуля](https://www.securitylab.ru/news/556975.php)  *4 марта, 2025*
+- iXBT / [Суперкомпьютер учится восстанавливать поврежденную ДНК: как машинное обучение приближает нас к идеальной репарации генома?](https://www.ixbt.com/live/science/superkompyuter-uchitsya-vosstanavlivat-povrezhdennuyu-dnk-kak-mashinnoe-obuchenie-priblizhaet-nas-k-idealnoy-reparacii-genoma.html)  *13 марта 2025*
 
 # Wikipedia
 
