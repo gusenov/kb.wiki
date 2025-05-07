@@ -1,0 +1,10 @@
+- iXBT / [Почему у атома на самом деле нет ни поверхности, ни формы?](https://www.ixbt.com/live/science/pochemu-u-atoma-na-samom-dele-net-ni-poverhnosti-ni-formy.html)  *17 апреля 2025*
+- iXBT / [Что не так с фотографиями атомов?](https://www.ixbt.com/live/science/chto-ne-tak-s-fotografiyami-atomov.html)  *29 апреля 2025*
+- [University of Cambridge](https://www.cam.ac.uk/)
+   - [Department of Materials Science & Metallurgy](https://www.msm.cam.ac.uk/)
+      - [Engineering Atoms](https://www.eng-atoms.msm.cam.ac.uk/)
+         - [What do we do?](https://www.eng-atoms.msm.cam.ac.uk/why)
+            - [What is an Atom?](https://www.eng-atoms.msm.cam.ac.uk/why/AtomTheory)
+      - [Rolls-Royce UTC](https://www.rrutc.msm.cam.ac.uk/)
+         - [Outreach](https://www.rrutc.msm.cam.ac.uk/outreach)
+            - [What is an Atom?](https://www.rrutc.msm.cam.ac.uk/outreach/what-do-we-do/what-is-an-atom)
