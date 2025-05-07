@@ -32,7 +32,7 @@
 
 # Critique
 
-# Demo
+# Demo, showcase
 
 # Books
 
