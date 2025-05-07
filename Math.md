@@ -22,6 +22,7 @@
    - [stuff, structure, property](https://ncatlab.org/nlab/show/stuff,+structure,+property)
    - [internalization](https://ncatlab.org/nlab/show/internalization)
 - [Художественные работы А.Т.ФОМЕНКО](https://chronologia.org/art/)
+- Хабр / [Непостижимая эффективность математики в естественных науках](https://habr.com/ru/articles/903066/)
 
 # for Programmers
 
