@@ -14,6 +14,7 @@
    - *The new dogma now reads. **DNA <—> RNA—> Control—> Protein—> Phenotype***
 - Хабр / [Технологии секвенирования и геном человека](https://habr.com/ru/articles/872044/)
 - poisknews.ru / [Расшифровать, чтобы спасти. Ученые секвенировали геном «функционально вымершей» лягушки](https://poisknews.ru/genetika/rasshifrovat-chtoby-spasti-uchenye-sekvenirovali-genom-funkczionalno-vymershej-lyagushki/)  *2 мая 2025*
+- naukatv.ru / [Расшифровка геномов человекообразных обезьян даст подсказки, что делает нас людьми](https://naukatv.ru/news/rasshifrovka_genomov_chelovekoobraznykh_obezyan_dast_podskazki_chto_delaet_nas_lyudmi)  *10.04.2025*
 
 # Wikipedia
 
