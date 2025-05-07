@@ -2,6 +2,7 @@
    - *Randomness can be used as a solution to “analysis paralysis” when confronted with an excess of choice.*
    - *Offering consumers fewer choices rather than more seems counterintuitive, but it can be beneficial.*
    - *For instance, research has shown that less choice can result in markedly better sales.*
+- Хабр / [Царица наук приходит в менеджмент: нечеткая математическая логика в принятии управленческих решений](https://habr.com/ru/companies/ru_mts/articles/903742/)
 
 # Wikipedia
 
