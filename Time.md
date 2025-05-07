@@ -1,5 +1,4 @@
 - YouTube / [ОСНОВА](https://www.youtube.com/@vedensky) / [СЕМИХАТОВ: Загадка времени и Микромира](https://www.youtube.com/watch?v=6ae0Q5Q_6xo)
-- iXBT / [Так может ли существовать машина времени? 5 способов (теоретически) взломать время и что нам мешает](https://www.ixbt.com/live/science/tak-mozhet-li-suschestvovat-mashina-vremeni-5-sposobov-teoreticheski-vzlomat-vremya-i-chto-nam-meshaet.html)  *26 апреля 2025*
 
 # Wikipedia
 
@@ -12,3 +11,8 @@
 
 - iXBT.com / [Время течёт в обе стороны? Физики экспериментально подтвердили две стрелы времени в квантовом мире](https://www.ixbt.com/live/science/vremya-techet-v-obe-storony-fiziki-eksperimentalno-podtverdili-dve-strely-vremeni-v-kvantovom-mire.html)  *13 февраля 2025*
 - Инк. / [Квантовый эксперимент показал, что разницы между прошлым и будущим — нет](https://incrussia.ru/news/kvantovyj-eksperiment-pokazal-chto-raznitsy-mezhdu-proshlym-i-budushhim-net/)  *20 февраля 2025*
+
+# Машина времени
+
+- iXBT / [Так может ли существовать машина времени? 5 способов (теоретически) взломать время и что нам мешает](https://www.ixbt.com/live/science/tak-mozhet-li-suschestvovat-mashina-vremeni-5-sposobov-teoreticheski-vzlomat-vremya-i-chto-nam-meshaet.html)  *26 апреля 2025*
+- R&D.CNews / [Квантовая машина времени реальна? Новое исследование бросает вызов всему, что мы знаем](https://zoom.cnews.ru/rnd/article/item/kvantovaya_mashina_vremeni_realna_novoe_issledovanie_brosaet)  *10.04.2025*

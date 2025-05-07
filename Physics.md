@@ -106,12 +106,6 @@
 - [Quanta Magazine / Scientists Discover Exotic New Patterns of Synchronization](https://www.quantamagazine.org/physicists-discover-exotic-patterns-of-synchronization-20190404/)
 - ["Synchronization: From Simple to Complex" (Alexander Balanov, Natalia Janson, Dmitry Postnov, Olga Sosnovtseva)](https://books.google.kz/books?id=Fx_6pPCxXWAC)
 
-# Entropy
-
-- [Big Think / The physics of entropy and the origin of life](https://bigthink.com/series/great-question/entropy-origin-of-life/)
-- **[A Student’s Guide to Entropy](https://www.cambridge.org/core/books/students-guide-to-entropy/105B3C2DA0A2DB3F5332ECD773FA5524)** by *DON S. LEMONS* - 200 pages
-- iXBT.com / [Что такое энтропия?](https://www.ixbt.com/live/science/chto-takoe-entropiya.html)
-
 # Courses
 
 - Открытое образование
