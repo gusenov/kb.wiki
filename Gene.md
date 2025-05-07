@@ -13,6 +13,7 @@
    - *The previous paradigm was given in what is called the central dogma. **DNA—> RNA—> Protein—> Phenotype***
    - *The new dogma now reads. **DNA <—> RNA—> Control—> Protein—> Phenotype***
 - Хабр / [Технологии секвенирования и геном человека](https://habr.com/ru/articles/872044/)
+- poisknews.ru / [Расшифровать, чтобы спасти. Ученые секвенировали геном «функционально вымершей» лягушки](https://poisknews.ru/genetika/rasshifrovat-chtoby-spasti-uchenye-sekvenirovali-genom-funkczionalno-vymershej-lyagushki/)  *2 мая 2025*
 
 # Wikipedia
 
