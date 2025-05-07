@@ -3,6 +3,7 @@
 - [E-light](https://iarc.uncg.edu/elight/index.html)  *is an interactive exploratory interface designed to enable one to draw connections between lighting design software programs and lighting design concepts.*
 - iXBT / [Физики нашли ответ на вековой парадокс света: Куда "прячется" свет при интерференции?](https://www.ixbt.com/live/science/fiziki-nashli-otvet-na-vekovoy-paradoks-sveta-kuda-pryachetsya-svet-pri-interferencii.html)
 - iXBT / [Свет ускоряется в спираль: Почему он так похож на галактики и ракушки?](https://www.ixbt.com/live/science/svet-uskoryaetsya-v-spiral-pochemu-on-tak-pohozh-na-galaktiki-i-rakushki.html)
+- SecurityLab.ru / [Свет — это не то, что движется в пространстве, а само пространство в движении](https://www.securitylab.ru/news/558237.php)
 
 # Wikipedia
 
