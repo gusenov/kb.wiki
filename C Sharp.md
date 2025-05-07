@@ -3,6 +3,8 @@
 - [Дорожная карта: от Middle C# developer до Senior C#](https://tproger.ru/articles/dorozhnaya-karta-iz-c-middle-razrabotchika-v-senior-c-erid-ljn8kvpnf/)
 - Хабр / [Как на C# написать программу в одно выражение?](https://habr.com/ru/articles/840254/)
 - Хабр / [C#, Кодогенерация и DDD Часть 1 — Настраиваем проект и запускаем простой кодогенератор](https://habr.com/ru/articles/906778/)  *как можно легко и быстро делать на C# любые однотипные действия просто навешивая атрибуты на доменные сущности*
+- [Pattern Matching in C#: A Simple Guide with Real-World Examples](https://www.arungudelli.com/csharp-tips/pattern-matching-in-csharp/) by *Arunkumar Gudelli*
+   - Хабр / [Сопоставление с образцом на C#: объяснение и примеры](https://habr.com/ru/articles/907264/)
 
 # History, evolution
 
