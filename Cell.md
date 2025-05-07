@@ -13,6 +13,10 @@
 - iXBT / [Математика взломала код жизни: Раскрыт механизм появления сложных клеток 2.6 млрд лет назад](https://www.ixbt.com/live/science/matematika-vzlomala-kod-zhizni-raskryt-mehanizm-poyavleniya-slozhnyh-kletok-26-mlrd-let-nazad.html)
 - naukatv.ru / [Новое исследование намекает, как организмы стали многоклеточными](https://naukatv.ru/news/mekhanicheskoe_szhatie_vyzyvaet_mnogokletochnuyu_organizatsiyu_u_arkhej)  *11.04.2025*
 
+# Rules
+
+- iXBT / [Переворот в биологии? Ученые пересматривают представление о правилах деления клеток](https://www.ixbt.com/live/science/perevorot-v-biologii-uchenye-peresmatrivayut-predstavlenie-o-pravilah-deleniya-kletok.html)
+
 # History
 
 - SecurityLab.ru / [От хаоса к порядку: как древний союз двух клеток породил жизнь на Земле](https://www.securitylab.ru/news/553412.php)
