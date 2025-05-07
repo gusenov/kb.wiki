@@ -297,6 +297,7 @@
       - [Высшая математика. Математический анализ](https://openedu.ru/course/mipt/MATAN/)
 - YouTube / [The Math Sorcerer](https://www.youtube.com/@TheMathSorcerer) / [The Easiest Calculus Book In The World](https://www.youtube.com/watch?v=m7dAhwe0ZTY)
 - freeCodeCamp.org / [Learn College Calculus and Implement with Python](https://www.freecodecamp.org/news/learn-college-calculus-and-implement-with-python/)  *Calculus is a powerful tool for understanding change, motion, and growth - and it's good to know as a dev. In this new College Calculus course, Ed teaches you the key concepts through the lens of Python. You'll learn about limits, derivative rules, slope interpretation, various theorems, and how to apply symbolic math libraries like SymPy for graphing & computation.*
+- Хабр / [Производная: математический инструмент для описания реальности](https://habr.com/ru/articles/897710/)
 
 ## Integration
 
