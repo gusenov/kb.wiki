@@ -1,3 +1,4 @@
+- YouTube / [ОСНОВА](https://www.youtube.com/@vedensky) / [СЕМИХАТОВ: Загадка времени и Микромира](https://www.youtube.com/watch?v=6ae0Q5Q_6xo)
 - iXBT / [Так может ли существовать машина времени? 5 способов (теоретически) взломать время и что нам мешает](https://www.ixbt.com/live/science/tak-mozhet-li-suschestvovat-mashina-vremeni-5-sposobov-teoreticheski-vzlomat-vremya-i-chto-nam-meshaet.html)  *26 апреля 2025*
 
 # Wikipedia
