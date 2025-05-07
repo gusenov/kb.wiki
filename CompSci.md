@@ -25,6 +25,9 @@
 - Medium / [Is everything computation?](https://medium.com/@anirbanc88/is-everything-computation-7d75e9cd8338) by *Anirban Chatterjee*
 - Quora / [What are some clear statements of the 'everything is computation' idea applied to physics and physical systems?](https://www.quora.com/What-are-some-clear-statements-of-the-everything-is-computation-idea-applied-to-physics-and-physical-systems)
 
+# [Key|core|essential] concepts, terminology, nomenclature
+
+- Computer Science Stack Exchange / [terminology - What exactly is computation?](https://cs.stackexchange.com/questions/43938/what-exactly-is-computation)
 # Blogs
 
 - [Matt Might / Blog](https://matt.might.net/articles/)
