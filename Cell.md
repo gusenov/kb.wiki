@@ -11,6 +11,7 @@
 - PHYS.org
    - [New discovery of a mechanism that controls cell division](https://phys.org/news/2024-05-discovery-mechanism-cell-division.html)
 - iXBT / [Математика взломала код жизни: Раскрыт механизм появления сложных клеток 2.6 млрд лет назад](https://www.ixbt.com/live/science/matematika-vzlomala-kod-zhizni-raskryt-mehanizm-poyavleniya-slozhnyh-kletok-26-mlrd-let-nazad.html)
+- naukatv.ru / [Новое исследование намекает, как организмы стали многоклеточными](https://naukatv.ru/news/mekhanicheskoe_szhatie_vyzyvaet_mnogokletochnuyu_organizatsiyu_u_arkhej)  *11.04.2025*
 
 # History
 
