@@ -28,6 +28,8 @@
 # [Key|core|essential] concepts, terminology, nomenclature
 
 - Computer Science Stack Exchange / [terminology - What exactly is computation?](https://cs.stackexchange.com/questions/43938/what-exactly-is-computation)
+- reddit
+   - r/explainlikeimfive / [ELI5: What is computation? Is it a physical phenomenon?](https://www.reddit.com/r/explainlikeimfive/comments/o6jxbe/eli5_what_is_computation_is_it_a_physical/)
 # Blogs
 
 - [Matt Might / Blog](https://matt.might.net/articles/)
