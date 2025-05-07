@@ -423,6 +423,7 @@
 ## Group theory
 
 - SecurityLab.ru / [Теория групп: как простая математика объясняет устройство вселенной](https://www.securitylab.ru/news/551846.php)
+- Хабр / [Язык мироздания — теория групп и теория категорий](https://habr.com/ru/articles/879808/)
 
 # Mathematical optimization / mathematical programming
 
