@@ -124,3 +124,7 @@
    - Influent Language Learning Game
    - Lingotopia
    - Mondly: Learn Languages in VR
+
+# Apps
+
+- dev.by / [Беларус создал собственное языковое приложение и выучил литовский за 5 месяцев](https://devby.io/news/happymagenta-wrd)
