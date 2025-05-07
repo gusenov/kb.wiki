@@ -12,6 +12,7 @@
 - Forbes.com / [A New Dogma Of Molecular Biology: A Paradigm Shift](https://www.forbes.com/sites/williamhaseltine/2024/12/03/a-new-dogma-of-molecular-biology-a-paradigm-shift/)
    - *The previous paradigm was given in what is called the central dogma. **DNA—> RNA—> Protein—> Phenotype***
    - *The new dogma now reads. **DNA <—> RNA—> Control—> Protein—> Phenotype***
+- Хабр / [Технологии секвенирования и геном человека](https://habr.com/ru/articles/872044/)
 
 # Wikipedia
 
