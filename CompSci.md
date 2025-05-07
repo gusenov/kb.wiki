@@ -15,8 +15,15 @@
 - [ossu/computer-science](https://github.com/ossu/computer-science)  *Path to a free self-taught education in Computer Science!*
 - Medium / [On the Nature of Computation](https://medium.com/@dyordan2/on-the-nature-of-computation-71f58b3780f7) by *Dobri Yordanov*
 - Physics Stack Exchange / [computational physics - How can the universe be a computation?](https://physics.stackexchange.com/questions/595235/how-can-the-universe-be-a-computation)
+
+# Everything Is Computation
+
 - WIRED / [Everything You See Is a Computational Process, If You Know How to Look](https://www.wired.com/story/everything-you-see-is-a-computational-process-if-you-know-how-to-look/)
    - [LinkedIn](https://www.linkedin.com/posts/association-for-computing-machinery_everything-you-see-is-a-computational-process-activity-7228769989837701121-5k6W/)
+- Edge.org / [Everything Is Computation](https://www.edge.org/response-detail/26733) by *Joscha Bach*
+- ZDNET.com / [For Turing Award winner, everything is computation and some problems are unsolvable](https://www.zdnet.com/article/for-turing-award-winner-everything-is-computation-and-some-problems-are-unsolvable/)
+- Medium / [Is everything computation?](https://medium.com/@anirbanc88/is-everything-computation-7d75e9cd8338) by *Anirban Chatterjee*
+- Quora / [What are some clear statements of the 'everything is computation' idea applied to physics and physical systems?](https://www.quora.com/What-are-some-clear-statements-of-the-everything-is-computation-idea-applied-to-physics-and-physical-systems)
 
 # Blogs
 
