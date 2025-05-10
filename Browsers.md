@@ -18,6 +18,10 @@
          - [devtools-protocol](https://github.com/ChromeDevTools/devtools-protocol)
             - [Use the protocol viewer for navigating the protocol.](https://chromedevtools.github.io/devtools-protocol/)
 
+# Firefox
+
+- Хабр / [Firefox наконец-то возвращает поддержку веб-приложений](https://habr.com/ru/companies/cloud4y/news/904260/)  *28 апр 2025*
+
 # Books
 
 - **[Building Browser Extensions. Create Modern Extensions for Chrome, Safari, Firefox, and Edge](https://buildingbrowserextensions.com/)** by *Matt Frisbie* - 538 pages
