@@ -334,8 +334,9 @@
 
 - 3ДНьюс / [Комиссия Конгресса США предложила властям повторить Манхэттенский проект, но теперь для создания ИИ уровня человека](https://3dnews.ru/1114299/amerikanskie-vlasti-obsugdayut-initsiativu-masshtaba-proekta-manhetten-v-oblasti-ii)  *20.11.2024*
 - [Small Language Models Could Redefine The AI Race](https://www.forbes.com/sites/kolawolesamueladebayo/2025/02/21/small-language-models-could-redefine-the-ai-race/)  *2025/02/21*
+- SecurityLab.ru / [OpenAI предлагает план: как США могут выиграть гонку ИИ](https://www.securitylab.ru/news/557329.php)  *14 марта, 2025*
 - [Когда ИИ - главное оружие. Казахстан включается в мировую гонку](https://tengrinews.kz/progress/ii-glavnoe-orujie-kazahstan-vklyuchaetsya-mirovuyu-gonku-568258/)  *21 апреля 2025*
-- Forbes / [Ценовые войны в индустрии искусственного интеллекта и кто в них побеждает](https://www.forbes.ru/mneniya/535612-cenovye-vojny-v-industrii-iskusstvennogo-intellekta-i-kto-v-nih-pobezdaet)
+- Forbes / [Ценовые войны в индустрии искусственного интеллекта и кто в них побеждает](https://www.forbes.ru/mneniya/535612-cenovye-vojny-v-industrii-iskusstvennogo-intellekta-i-kto-v-nih-pobezdaet)  *25 апреля 2025*
 
 # Benchmarks
 
