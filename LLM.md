@@ -4,6 +4,8 @@
 - Hackaday.com / [An Animated Walkthrough Of How Large Language Models Work](https://hackaday.com/2024/11/20/an-animated-walkthrough-of-how-large-language-models-work/)
 - [A ChatGPT clone, in 3000 bytes of C, backed by GPT-2](https://nicholas.carlini.com/writing/2023/chat-gpt-2-in-c.html) by *Nicholas Carlini*
    - Хабр / [Клон ChatGPT в 3000 байтах на C, основанный на GPT-2](https://habr.com/ru/articles/879662/)
+- Хабр / [Google представили Titan: архитектуру нейросетей, которая может стать новой серебряной пулей LLM](https://habr.com/ru/news/874170/)
+   - *Все современные LLM построены на архитектуре трансформера. GPT-4o от OpenAI, Gemini от Google, Claude Sonet от Anthropic, Grok от xAI...*
 
 # MCP (Model Context Protocol)
 
