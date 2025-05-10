@@ -11,6 +11,7 @@
 - iXBT.com
    - [Что такое энтропия?](https://www.ixbt.com/live/science/chto-takoe-entropiya.html)  *3 декабря 2024*
    - [Гравитация – это иллюзия? Энтропия – ключ к объединению квантовой физики и теории относительности Эйнштейна?](https://www.ixbt.com/live/science/gravitaciya-eto-illyuziya-entropiya-klyuch-k-obedineniyu-kvantovoy-fiziki-i-teorii-otnositelnosti-eynshteyna.html)  *4 марта 2025*
+- [Software Entropy](https://www.cs.sjsu.edu/faculty/pearce/modules/lectures/tdd/intro.htm) by *[Jon Pearce](https://www.cs.sjsu.edu/~pearce/pearce.html)*
 
 # Spirals
 
