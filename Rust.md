@@ -34,6 +34,8 @@
 # Versus
 
 - SecurityLab.ru / [Rust против C: Unix-утилиты выбирают безопасность](https://www.securitylab.ru/news/557144.php)
+- [Matt Godbolt sold me on Rust (by showing me C++)](https://www.collabora.com/news-and-blog/blog/2025/05/06/matt-godbolt-sold-me-on-rust-by-showing-me-c-plus-plus/) by *Gustavo Noronha*
+   - Хабр / [Как Мэтт Годболт «продал» мне Rust (рассказав о C++)](https://habr.com/ru/articles/908032/)
 
 # Critique
 
