@@ -1,6 +1,18 @@
+# misc.
+
 - [Simplilearn / Data Structure Tutorial](https://www.simplilearn.com/tutorials/data-structure-tutorial)
 - [Quora / Which is the most amazing data structure?](https://www.quora.com/Which-is-the-most-amazing-data-structure)
+
+# Probabilistic data structures
+
 - **[Bloom Filter. A Data Structure for Computer Networking, Big Data, Cloud Computing, Internet of Things, Bioinformatics and Beyond](https://shop.elsevier.com/books/bloom-filter/patgiri/978-0-12-823520-1)** by *Ripon Patgiri, Sabuzima Nayak, Naresh Babu Muppalaneni* - 228 pages
+- [Some probabilistic data structures you must know as a software engineer](https://www.linkedin.com/posts/nk-systemdesign-one_here-are-some-probabilistic-data-structures-activity-7326210523727867905-jE4k/)
+   - Bloom Filter
+   - Cuckoo Filter
+   - HyperLogLog
+   - Count-Min Sketch
+   - MinHash
+   - SkipList
 
 # Wikipedia
 
