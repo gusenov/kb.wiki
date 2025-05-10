@@ -1,3 +1,5 @@
+- [[Telegram|Telegram]]
+
 # misc.
 
 - [Cat-v.ORG](https://cat-v.org/) / [harmful.cat-v.org/society](https://harmful.cat-v.org/society/)  *harmful stuff*
