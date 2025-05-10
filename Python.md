@@ -19,6 +19,10 @@
    - [Python](https://www.jetbrains.com/guide/python/)
    - [Django](https://www.jetbrains.com/guide/django/)
 
+# Ecosystem
+
+- RealPython.com / [Python Development Tools](https://realpython.com/tutorials/tools/)  *the most common tools used in the Python ecosystem*
+
 # Typing
 
 - RealPython.com / [Duck Typing in Python: Writing Flexible and Decoupled Code](https://realpython.com/duck-typing-python/)

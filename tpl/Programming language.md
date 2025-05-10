@@ -2,6 +2,10 @@
 
 # Syntax
 
+# Standard library
+
+# Ecosystem
+
 # Typing
 
 # Coding Conventions
@@ -17,8 +21,6 @@
 # Design Patterns
 
 # Test-Driven Development (TDD)
-
-# Standard library
 
 # Command-Line
 
