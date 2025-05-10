@@ -44,6 +44,8 @@
 - OpenAI
    - TechCrunch.com / [OpenAI launches Operator, an AI agent that performs tasks autonomously](https://techcrunch.com/2025/01/23/openai-launches-operator-an-ai-agent-that-performs-tasks-autonomously/)  *January 23, 2025*
    - 3ДНьюс / [OpenAI собралась продавать доступ к ИИ-агентам уровня кандидата наук за $20 000 в месяц](https://3dnews.ru/1119331/openai-sobralas-prodavat-dostup-k-iiagentam-urovnya-kandidata-nauk-za-20-000-v-mesyats)
+- Google
+   - Хабр / [Gemini Code Assist, помощник по кодированию на основе AI от Google, получает агентские возможности](https://habr.com/ru/companies/bothub/news/899214/)  *9 апр 2025*
 - Amazon
    - 3ДНьюс / [Amazon представила ИИ-агента Nova Act, который заменит человека в интернет-серфинге](https://3dnews.ru/1120569/amazon-predstavila-iiagenta-nova-act-kotoriy-zamenit-cheloveka-v-internetserfinge)  *31.03.2025*
 - Monica

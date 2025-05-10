@@ -629,3 +629,7 @@
 # Monetization
 
 - Хабр / [Как мы заработали 250 000 руб, запустив ИИ приложение для обучения математике в США](https://habr.com/ru/articles/848534/)
+
+# AI
+
+- YouTube / @Google / [Math & physics with AI | Gemini](https://www.youtube.com/watch?v=K4pX1VAxaAI)  *Dec 6, 2023*

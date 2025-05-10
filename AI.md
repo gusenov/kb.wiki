@@ -5,6 +5,7 @@
 - [[SLM|SLM]]
 - [[Prompt engineering|Prompt engineering]]
 - [[Vibe|Vibe]]
+- [[Gemini|Gemini]]
 
 # misc.
 

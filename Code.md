@@ -15,6 +15,14 @@
 - [Clean Coders : Level up your code.](https://www.cleancoders.com/)
    - [YouTube](https://www.youtube.com/c/Cleancoders)
 
+# AI
+
+## Gemini
+
+- ServerNews.ru / [ИИ Google Gemini поможет переписать приложения для мейнфреймов и перенести их в облако](https://servernews.ru/1120943)  *09.04.2025*
+- Google Developers Blog / [Gemini 2.5 Pro Preview: even better coding performance](https://developers.googleblog.com/en/gemini-2-5-pro-io-improved-coding-performance/)  *MAY 6, 2025*
+- dev.by / [Google прокачала Gemini в кодинге и веб-разработке](https://devby.io/news/obnovlennaya-gemini-stala-esche-luchshe-v-kodinge-i-veb-razrabotke)  *7 мая 2025*
+
 # Extremums
 
 - freeCodeCamp.org / [The biggest codebases in history](https://www.freecodecamp.org/news/the-biggest-codebases-in-history-a128bb3eea73/)
