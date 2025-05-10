@@ -88,6 +88,7 @@
    - YouTube / [Revisited - (TGC 2017)](https://www.youtube.com/watch?v=VAT9E-M-PoE)
       - [presentation](https://docs.google.com/presentation/d/1ST3mZgxmxqlpCFkdDhtgw116MQdCr2Fax2yjd8Az6zM/edit#slide=id.p)
 - YouTube / [What's Wrong With Object-Oriented Programming?](https://www.youtube.com/watch?v=K_QEOtYVQ7A) by *Yegor Bugayenko*
+- Хабр / [ООП — это скам](https://habr.com/ru/articles/907756/)
 
 # Versus
 
