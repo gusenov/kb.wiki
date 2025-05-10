@@ -155,6 +155,7 @@
 - **[Game Development with Rust and WebAssembly. Learn how to run Rust on the web while building a game](https://www.packtpub.com/product/game-development-with-rust-and-webassembly/9781801070973)** by *Eric Smith* - 476 pages
 - [Bevy - A data-driven game engine built in Rust](https://bevyengine.org/)
    - [Learn](https://bevyengine.org/learn/)
+- Хабр / [Миграция с Bevy на Unity](https://habr.com/ru/articles/905544/)
 - [Are we game yet?](https://arewegameyet.rs/)
    - [GitHub](https://github.com/rust-gamedev/arewegameyet)
 - [Leaving Rust gamedev after 3 years](https://loglog.games/blog/leaving-rust-gamedev/)
