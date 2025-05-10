@@ -2,6 +2,8 @@
 - YouTube / @TheOfficialACM / [Understanding the LLM Development Cycle: Building, Training, and Finetuning](https://www.youtube.com/watch?v=fONQAsQ2Nn4)
 - middleware.io / [What is LLM Observability?](https://middleware.io/blog/llm-observability/) By *Vivek Tilva*
 - Hackaday.com / [An Animated Walkthrough Of How Large Language Models Work](https://hackaday.com/2024/11/20/an-animated-walkthrough-of-how-large-language-models-work/)
+- [A ChatGPT clone, in 3000 bytes of C, backed by GPT-2](https://nicholas.carlini.com/writing/2023/chat-gpt-2-in-c.html) by *Nicholas Carlini*
+   - Хабр / [Клон ChatGPT в 3000 байтах на C, основанный на GPT-2](https://habr.com/ru/articles/879662/)
 
 # MCP (Model Context Protocol)
 
