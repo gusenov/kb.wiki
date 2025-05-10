@@ -39,6 +39,7 @@
 # Critique
 
 - YouTube / Theo - t3․gg / [Why is everyone so unhappy with JavaScript?](https://www.youtube.com/watch?v=EEUiPjLY1c0)
+- Хабр / [Почему JS (и TS) это плохой язык](https://habr.com/ru/articles/905480/)
 
 # Versus
 
