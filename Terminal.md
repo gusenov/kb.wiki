@@ -70,3 +70,9 @@
 # [Oh My Posh](https://ohmyposh.dev/)  *A prompt theme engine for any shell.*
 
 - GitHub / [JanDeDobbeleer/oh-my-posh](https://github.com/jandedobbeleer/oh-my-posh)  *The most customisable and low-latency cross platform/shell prompt renderer*
+
+# [Warp](https://www.warp.dev/)
+
+- [GitHub](https://github.com/warpdotdev)
+- Хабр
+   - [Warp — терминал будущего](https://habr.com/ru/articles/907764/)
