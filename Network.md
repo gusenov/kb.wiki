@@ -103,6 +103,7 @@
 - [Adaptive bitrate streaming](https://en.wikipedia.org/wiki/Adaptive_bitrate_streaming)
 - [Network simulation](https://en.wikipedia.org/wiki/Network_simulation)  *is a technique whereby a software program replicates the behavior of a real network.*
    - [List of network simulators](https://en.wikipedia.org/wiki/Network_simulation#List_of_network_simulators)
+- [Gemini (protocol)](https://en.wikipedia.org/wiki/Gemini_(protocol))  *is an application-layer internet communication protocol for accessing remote documents, similar to HTTP and Gopher.*
 
 # Mobile networks
 
