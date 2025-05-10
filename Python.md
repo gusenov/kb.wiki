@@ -11,6 +11,7 @@
    - [Writing a symbolizer (a function that can go from address to function name) for the Cinder JIT](https://bernsteinbear.com/blog/cinder-jit-symbolizer/) by *Max Bernstein*
 - Real Python
    - [Profiling in Python](https://realpython.com/python-profiling/)  *How to Find Performance Bottlenecks*
+   - [Write More Pythonic Code (Learning Path)](https://realpython.com/learning-paths/writing-pythonic-code/)  *most valuable best practices so you can write clean, readable, and Pythonic code*
 - [NumPy](https://numpy.org/)  *The fundamental package for scientific computing with Python*
 - [SciPy](https://scipy.org/)  *Fundamental algorithms for scientific computing in Python*
 - [Matplotlib](https://matplotlib.org/)  *Visualization with Python*
