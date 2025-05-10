@@ -8,6 +8,7 @@
       - [PDF](webcademy-chek-list-uzhe-dzhunior-ili-esche-lamer.pdf)
 - [frontend.turing.edu](https://frontend.turing.edu/)
 - Хабр / [Что должен знать Junior Frontend разработчик в 2024 году](https://habr.com/ru/articles/855640/)
+- freeCodeCamp.org / [Create a front end portfolio project with Next.js and Three.js](https://www.freecodecamp.org/news/create-a-front-end-portfolio-project-with-nextjs-and-threejs/)  *As a developer, you should have an eye-catching portfolio that helps demo your skills. And this course helps you build your own using Next.js and Three.js You'll add 3D elements, slick animations, dynamic stats, and more. Plus it'll be responsive, too.*
 
 # Interview
 
