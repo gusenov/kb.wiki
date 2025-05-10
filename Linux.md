@@ -9,6 +9,12 @@
 - Hackster.io / [A Linux Machine for a Few Bucks](https://www.hackster.io/news/a-linux-machine-for-a-few-bucks-a1106df407c2)
 - Skillbox Media / [Страх и ненависть Линуса Торвальдса: кому создатель Linux рекомендует выпить йаду](https://skillbox.ru/media/code/strakh-i-nenavist-linusa-torvaldsa/)
 
+# Sandbox
+
+- [Firejail](https://firejail.wordpress.com/)  *security sandbox*
+   - [netblue30/firejail](https://github.com/netblue30/firejail)  *Linux namespaces and seccomp-bpf sandbox*
+- r/linuxquestions / [Firejail, worth as a sandbox?](https://www.reddit.com/r/linuxquestions/comments/f6d5pg/firejail_worth_as_a_sandbox/)
+
 # Extremums
 
 - [These 5 Linux distributions are the worst for beginners](https://www.xda-developers.com/linux-distributions-worst-beginners/)
@@ -83,8 +89,10 @@
 - The Register / [Version 256 of systemd boasts '42% less Unix philosophy'](https://www.theregister.com/2024/06/13/version_256_systemd/)
 - SecurityLab.ru / [Эра перемен в Linux: Systemd 256 ломает каноны и удивляет новыми командами](https://www.securitylab.ru/news/549216.php)
 
-# Arch Linux
+# [Arch Linux](https://archlinux.org/)
 
+- [ArchWiki](https://wiki.archlinux.org/)
+   - [Firejail](https://wiki.archlinux.org/title/Firejail)  *is an easy to use [Setuid](https://wiki.archlinux.org/title/Setuid) sandbox program that reduces the risk of security breaches by restricting the running environment of untrusted applications using Linux namespaces, seccomp-bpf and Linux capabilities.*
 - xakep.ru / [Диета для Arch Linux. Запускаем Arch на компьютерах с малым объемом памяти](https://xakep.ru/2024/06/28/arch-lowram/)
 
 # [Alpine Linux](https://www.alpinelinux.org/)
@@ -104,3 +112,13 @@
 # Red Hat Linux
 
 - Хабр / [Red Hat Linux 3.0.3 — Linux из 1996 года](https://habr.com/ru/articles/906676/)
+
+# [Gentoo Linux](https://www.gentoo.org/)
+
+- [Gentoo Wiki](https://wiki.gentoo.org/)
+   - [Firejail](https://wiki.gentoo.org/wiki/Firejail)  *is a SUID sandboxing program.*
+
+# [Manjaro](https://manjaro.org/)
+
+- [wiki.manjaro.org](https://wiki.manjaro.org/)
+- [Firejail](https://wiki.manjaro.org/index.php/Firejail)  *is a very easy to use piece of software, initially developed to make Firefox more secure by isolating it (putting it in a sandbox) from the rest of your system.*
