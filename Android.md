@@ -47,3 +47,7 @@
 # Terminal
 
 - ZDNET.com / [5 things to do with the Linux terminal on your Android phone - including my favorite](https://www.zdnet.com/article/5-things-to-do-with-the-linux-terminal-on-your-android-phone-including-my-favorite/)
+
+# AI
+
+- [Have you wondered how artificial intelligence can transform your Android apps?](https://www.linkedin.com/posts/androiddev_androidai-ugcPost-7246565153377263616-Gucf/)
