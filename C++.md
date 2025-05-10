@@ -59,6 +59,10 @@
    - История C и C++
       - [Часть первая: появление и стандартизация C, C with Classes становится C++](https://habr.com/ru/companies/pvs-studio/articles/860206/)
 
+# Ecosystem
+
+- [У C++ до сих пор экосистема из 80ых, ее просто нет в едином виде.](https://habr.com/ru/articles/908032/#comment_28280498)
+
 # Typing
 
 - [A taxonomy of C++ types](https://blog.knatten.org/2025/04/25/a-taxonomy-of-c-types/) by *Anders Schau Knatten*
