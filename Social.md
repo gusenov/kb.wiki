@@ -34,4 +34,5 @@
 
 # AI
 
+- Хабр / [OpenAI создает свою социальную сеть — The Verge](https://habr.com/ru/news/901146/)  *15 апр*
 - poisknews.ru / [Поразительно неумелый ИИ: почему даже лучшие ИИ еще не умеют «читать» окружение как человек](https://poisknews.ru/iskusstvennyj-intellekt/porazitelno-neumelyj-ii-pochemu-dazhe-luchshie-ii-eshhe-ne-umeyut-chitat-okruzhenie-kak-chelovek/)  *24 апреля 2025*
