@@ -1,3 +1,7 @@
+# misc.
+
+- [Top 10 Message Broker](https://www.linkedin.com/posts/sina-riyahi_top-10-message-broker-google-cloud-pub-activity-7326152072326787073-zp8S/)
+
 # FastStream
 
 - [airtai/faststream](https://github.com/airtai/faststream)  *FastStream is a powerful and easy-to-use Python framework for building asynchronous services interacting with event streams such as Apache Kafka, RabbitMQ, NATS and Redis.*
