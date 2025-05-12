@@ -407,3 +407,7 @@
 # Critique
 
 - [Технологии «Черного зеркала» в жизни](https://tech.onliner.by/2025/04/27/pyat-pugayushhix-texnologij-iz-chernogo-zerkala-kotorye-sushhestvuyut-v-realnoj-zhizni)  *2025/04/27*
+
+# LOLZ
+
+- Colossal / [Percussive Maintenance: A Supercut of People Banging on Broken Technology in Film and TV](https://www.thisiscolossal.com/2013/09/percussive-maintenance/)

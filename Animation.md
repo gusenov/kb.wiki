@@ -6,6 +6,7 @@
 - [12 principles (Gif)](https://twitter.com/KaiokenBlast/status/1314967191717117958)
 - KDAB / [What makes for good animation?](https://www.kdab.com/makes-good-animation/)
 - 80.lv / [Bizarre 3D+Live2D Combination That Was Ahead of Its Time](https://80.lv/articles/this-unusual-combination-of-3d-and-live2d-was-ahead-of-its-time/)
+- [How to do procedural 2D aim animation in GameMaker using only pixel art](https://www.linkedin.com/posts/hitmarker_how-to-do-procedural-2d-aim-animation-by-activity-7252355144812564483-Hm0N/)
 
 # History
 

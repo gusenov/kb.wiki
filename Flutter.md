@@ -11,3 +11,7 @@
 
 - [X-Wei/flutter_catalog](https://github.com/X-Wei/flutter_catalog)  *An app showcasing Flutter components, with side-by-side source code view.*
    - [Google Play](https://play.google.com/store/apps/details?id=io.github.x_wei.flutter_catalog&pli=1)
+
+# AI
+
+- Хабр / [Как я научился использовать LLM для написания Flutter приложений](https://habr.com/ru/articles/908104/)  *9 мая 2025*

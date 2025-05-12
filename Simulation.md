@@ -4,6 +4,8 @@
    - [GitHub](https://github.com/hashintel/hash)
 - iXBT / [Квантовые симуляторы: Как ученые моделируют микромир с помощью атомов](https://www.ixbt.com/live/science/kvantovye-simulyatory-kak-uchenye-modeliruyut-mikromir-s-pomoschyu-atomov.html)
 - Лайфхакер / [Можно ли создать симуляцию как в фильме «Матрица»](https://lifehacker.ru/simulyaciya-iz-matricy/)
+- poisknews.ru / [Мы живем в программе? Ученый считает, что наша Вселенная — это компьютерная симуляция](https://poisknews.ru/ekspertiza/my-zhivyom-v-programme-uchyonyj-schitaet-chto-nasha-vselennaya-eto-kompyuternaya-simulyacziya/)
+- [Самую масштабную симуляцию Вселенной создали в США](https://www.zakon.kz/nauka/6458007-samuyu-masshtabnuyu-simulyatsiyu-vselennoy-sozdali-v-ssha.html)  *27 ноября 2024*
 
 # Wikipedia
 

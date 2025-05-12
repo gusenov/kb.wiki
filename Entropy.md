@@ -9,6 +9,7 @@
    - Хабр / [Энтропия – это мера того, как мало мы на самом деле знаем](https://habr.com/ru/articles/871356/)
 - [Big Think / The physics of entropy and the origin of life](https://bigthink.com/series/great-question/entropy-origin-of-life/)
 - iXBT.com
+   - [Что такое энтропия и почему она так важна?](https://www.ixbt.com/live/science/chto-takoe-entropiya-i-pochemu-ona-tak-vazhna.html)  *21 ноября 2024*
    - [Что такое энтропия?](https://www.ixbt.com/live/science/chto-takoe-entropiya.html)  *3 декабря 2024*
    - [Гравитация – это иллюзия? Энтропия – ключ к объединению квантовой физики и теории относительности Эйнштейна?](https://www.ixbt.com/live/science/gravitaciya-eto-illyuziya-entropiya-klyuch-k-obedineniyu-kvantovoy-fiziki-i-teorii-otnositelnosti-eynshteyna.html)  *4 марта 2025*
 - [Software Entropy](https://www.cs.sjsu.edu/faculty/pearce/modules/lectures/tdd/intro.htm) by *[Jon Pearce](https://www.cs.sjsu.edu/~pearce/pearce.html)*

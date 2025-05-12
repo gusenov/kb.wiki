@@ -1,3 +1,5 @@
+# misc.
+
 - Forbes
    - [The Next Frontier For Large Language Models Is Biology](https://www.forbes.com/sites/robtoews/2023/07/16/the-next-frontier-for-large-language-models-is-biology/?sh=1c2917946f05)
       - *language of biology*
@@ -47,6 +49,7 @@
 - [‘Sequence based’ strategies use the large language models (LLMs) that power tools such as the chatbot ChatGPT. By treating protein sequences like documents comprising polypeptide ‘words’, these algorithms can discern the patterns that underlie the architectural playbook of realworld proteins. “They really learn the hidden grammar”](https://media.nature.com/original/magazine-assets/d41586-024-00173-x/d41586-024-00173-x.pdf)
 - PHYS.org / [New study discovers how altered protein folding drives multicellular evolution](https://phys.org/news/2024-03-protein-multicellular-evolution.html#google_vignette)  *MARCH 8, 2024*
 - iXBT / [Учёные научились редактировать белки, не нарушая их работу](https://www.ixbt.com/news/2025/05/06/uchjonye-nauchilis-redaktirovat-belki-ne-narushaja-ih-rabotu.html)  *6 мая 2025*
+- NEWSru.co.il / [Белок-мутант, созданный в Израиле, успешно поглощает СО2 из атмосферы](https://www.newsru.co.il/science_hitech/13feb2025/rubisco.html)  *13 февраля 2025*
 
 # Wikipedia
 
@@ -101,4 +104,7 @@
 
 # AI
 
-- 4PDA.to / [ИИ помог сократить время создания нового белка на 500 миллионов лет](https://4pda.to/2025/02/01/438132/ii_pomog_sokratit_vremya_sozdaniya_novogo_belka_na_500_millionov_let/)
+- naukatv.ru / [ИИ создал несуществующий в природе белок, имитировав 500 млн лет эволюции](https://naukatv.ru/news/novaya_svetyaschayasya_molekula_izobretennaya_iskusstvennym_intellektom_potrebovala_by_500_millionov_let_dlya_evolyutsii_v_prirode_govoryat_uchenye)  *29.01.2025*
+- 4PDA.to / [ИИ помог сократить время создания нового белка на 500 миллионов лет](https://4pda.to/2025/02/01/438132/ii_pomog_sokratit_vremya_sozdaniya_novogo_belka_na_500_millionov_let/)  *1.02.25*
+- NEWSru.co.il / [Биологи разработали ИИ-модель, распознающую белки в живой клетке](https://www.newsru.co.il/science_hitech/7apr2025/ai_proteins.html)  *07 апреля 2025*
+- cursorinfo.co.il / [ИИ учится читать белки с точностью до одной клетки](https://cursorinfo.co.il/israel-news/otkrytie-iz-instituta-vejtsmana-ii-uchitsya-chitat-belki-s-tochnostyu-do-odnoj-kletki/)  *12 апреля 2025*

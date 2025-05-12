@@ -3,6 +3,10 @@
    - [**Android Jetpack** is a suite of libraries to help developers follow best practices, reduce boilerplate code, and write code that works consistently across Android versions and devices so that developers can focus on the code they care about.](https://developer.android.com/jetpack)
       - [Libraries](https://developer.android.com/jetpack/androidx/explorer)
          - [Room persistence library  |  Create, store, and manage persistent data backed by a SQLite database.](https://developer.android.com/jetpack/androidx/releases/room)
+   - [Design & Plan](https://developer.android.com/design/)
+      - [UI Design](https://developer.android.com/design/ui/)
+         - [Mobile](https://developer.android.com/design/ui/mobile/)
+            - [Picture-in-picture](https://developer.android.com/design/ui/mobile/guides/home-screen/picture-in-picture)
 - Udemy
    - [Jetpack Compose Crash course for Android with Kotlin](https://www.udemy.com/course/jetpack-compose-masterclass/)
 - freeCodeCamp.org
@@ -16,6 +20,7 @@
    - Хабр / [Пишем Android-приложение на ассемблере](https://habr.com/ru/companies/skillbox/articles/441798/)
    - Tproger.ru / [Как мы писали Android-приложение на ассемблере](https://tproger.ru/translations/android-assembler)
 - Лайфхакер / [Google случайно раскрыла большой редизайн Android — крупнейший в истории ОС](https://lifehacker.ru/utechka-material-3-expressive/)
+- 4PDA.to / [В Android для смартфонов появится планшетная функция](https://4pda.to/2025/05/07/441835/v_android_dlya_smartfonov_poyavitsya_planshetnaya_funktsiya/)  *7.05.25*
 
 # Books
 

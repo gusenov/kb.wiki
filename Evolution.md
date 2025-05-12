@@ -29,6 +29,7 @@
 - LiveScience.com / [Evolution itself can evolve, new study argues](https://www.livescience.com/planet-earth/evolution/evolution-itself-can-evolve-new-study-argues)  *February 20, 2025*
 - onliner.by / [Эволюция сама по себе может эволюционировать](https://tech.onliner.by/2025/02/20/evolyuciya-sama-po-sebe-mozhet-evolyucionirovat)  *20 февраля 2025*
 - ВФокусе Mail / [Ученые нашли способность к эволюции у самого процесса эволюции](https://vfokuse.mail.ru/article/uchenye-nashli-sposobnost-k-evolyucii-u-samogo-processa-evolyucii-65104857/)  *3 марта 2025*
+- iXBT / [Земля взяла эволюцию в свои руки: представлена новая модель эволюции разумной жизни на планете](https://www.ixbt.com/news/2025/03/09/zemlja-vzjala-jevoljuciju-v-svoi-ruki-predstavlena-novaja-model-jevoljucii-razumnoj-zhizni-na-planete.html)  *09 марта 2025*
 - iXBT / [Клетка-хозяин заставила бактерию делиться по своим правилам — учёные нашли ключевой механизм эволюции](https://www.ixbt.com/news/2025/03/20/kletkahozjain-zastavila-bakteriju-delitsja-po-svoim-pravilam--uchjonye-nashli-kljuchevoj-mehanizm-jevoljucii.html)  *20 марта 2025*
 
 # Plants
@@ -46,6 +47,7 @@
 
 - PHYS.org / [How evolution has optimized the magnetic sensor in birds](https://phys.org/news/2024-04-evolution-optimized-magnetic-sensor-birds.html)  *APRIL 24, 2024*
 - poisknews.ru / [Конвергентная эволюция мозга. Как птицы и млекопитающие пришли к сходным решениям](https://poisknews.ru/biologiya/konvergentnaya-evolyucziya-mozga-kak-pticzy-i-mlekopitayushhie-prishli-k-shodnym-resheniyam/)  *14 февраля 2025*
+- SecurityLab.ru / [Маленький мозг, большие идеи: как птицы обманули эволюцию](https://www.securitylab.ru/news/558110.php)  *7 апреля 2025*
 - iXBT / [Почти все птичьи клювы (даже у динозавров) созданы по одной формуле: как математика управляла эволюцией 200 млн лет](https://www.ixbt.com/live/flora_and_fauna/pochti-vse-ptichi-klyuvy-dazhe-u-dinozavrov-sozdany-po-odnoy-formule-kak-matematika-upravlyala-evolyuciey-200-mln-let.html)  *21 апреля 2025*
 - poisknews.ru / [Птичья эволюция как на ладони. Карта охватила 150 млн лет истории](https://poisknews.ru/ornitologiya/ptichya-evolyucziya-kak-na-ladoni-karta-ohvatila-150-mln-let-istorii/)  *1 мая 2025*
 

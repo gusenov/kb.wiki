@@ -1,3 +1,5 @@
+# misc.
+
 - [ABA English](https://www.abaenglish.com)
 - [British Council](https://www.britishcouncil.org)
    - [EnglishScore – take a free English test](https://www.britishcouncil.org/english/learn-online/englishscore)
@@ -6,6 +8,14 @@
 - [Полезные обороты для английского](https://demin.ws/blog/russian/2012/07/26/useful-english-phrases/) (Александр Дëмин)
 - [engVid](https://www.engvid.com/)
    - *есть просто шедевральные уроки, особенно в разделе slang*
+- Мел / [«Замедлитесь, чтобы ускориться». Полиглотка, говорящая на 6 языках, — об изучении английского](https://mel.fm/blog/milana-korneva1/93217-zamedlites-chtoby-uskoritsya-poliglotka-govoryashchaya-na-6-yazykakh--ob-izuchenii-anglyskogo)
+- Лайфхакер / [5 советов, как сделать свой английский более естественным](https://lifehacker.ru/kak-govorit-po-angliiski-estestvenno/)
+
+# Pronunciation
+
+- Lingorado.com
+   - [Главный секрет английского произношения](https://lingorado.com/secret-of-english-pronunciation/)
+   - [Как прижать язык в английское положение](https://lingorado.com/tongue-position-exercise/)
 
 # Social Networks
 
@@ -70,6 +80,7 @@
 - Т—Ж
    - [Как я изучала английский язык по книгам Артура Конан Дойля](https://journal.tinkoff.ru/learn-english-po-knigam-konan-doilia/)
 - https://vk.com/english_language_books
+- [ПОДБОРКА СОВЕТСКИХ УЧЕБНИКОВ АНГЛИЙСКОГО ЯЗЫКА](https://vk.com/wall-138529195_7854)
 
 # Коллекции
 
@@ -106,6 +117,8 @@
    - [Английский язык с Lingualeo](https://play.google.com/store/apps/details?id=com.lingualeo.android)
    - [Duolingo: изучай языки](https://play.google.com/store/apps/details?id=com.duolingo)
    - [Memrise: изучение языков](https://play.google.com/store/apps/details?id=com.memrise.android.memrisecompanion)
+- Overclockers.ru / [Google анонсирует инструмент для изучения английского языка в своем приложении](https://overclockers.ru/blog/Proxvosst/show/116707/google-anonsiruet-instrument-dlya-izucheniya-anglijskogo-yazyka-v-svoem-prilozhenii)  *25 окт 2023*
+- Хабр / [Я устал от приложений для изучения английских слов и сделал свою таблицу](https://habr.com/ru/articles/898628/)
 
 # Bots
 
@@ -162,6 +175,10 @@
    - Ghana
    - Uganda
 
+# Teaching
+
+- Мел / [«Я включаю им фильм „Дьявол носит Prada“»: преподаватель английского — о том, как учить зумеров](https://mel.fm/blog/anastasiya-fomicheva/58907-ya-vklyuchayu-im-film-dyavol-nosit-prada-prepodavatel-anglyskogo--o-tom-kak-uchit-zumerov)
+
 # Monetization
 
 - Euronews / [Keen to teach English abroad? These are the places you’ll get paid the most](https://www.euronews.com/travel/2024/05/03/keen-to-teach-english-abroad-these-are-the-places-youll-get-paid-the-most)  *03/05/2024*
@@ -195,3 +212,12 @@
 # Wikipedia
 
 - [Teaching English as a second or foreign language](https://en.wikipedia.org/wiki/Teaching_English_as_a_second_or_foreign_language)  *teaching English to students whose first language is not English.*
+
+# Interview Prep
+
+- Forbes.ru / [Пять минут позора: как подготовиться к интервью на английском и перестать бояться](https://www.forbes.ru/mneniya/518790-pat-minut-pozora-kak-podgotovit-sa-k-interv-u-na-anglijskom-i-perestat-boat-sa)
+
+# AI
+
+- TheVerge.com / [Google adds AI conversation practice for English language learners](https://www.theverge.com/2024/4/26/24141631/google-search-ai-conversational-language-translation-english)  *Apr 27, 2024*
+- Overclockers.ru / [Google выпустит персонального преподавателя английского языка на основе ИИ](https://overclockers.ru/blog/dobs/show/154650/Google-vypustit-personal-nogo-prepodavatelya-anglijskogo-yazyka)  *28 апр 2024*

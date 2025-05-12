@@ -18,6 +18,10 @@
 - MIT Technology Review / [Inside the US government’s brilliantly boring websites](https://www.technologyreview.com/2024/06/26/1093656/us-government-website-design-accessibility/)
    - [LinkedIn](https://www.linkedin.com/posts/mit-technology-review_inside-the-us-governments-brilliantly-boring-activity-7215662047303208960-eDkW/)
 
+# Extremums
+
+- Naked-Science.ru / [Инфографика: самые посещаемые сайты в мире](https://naked-science.ru/community/1077319)  *2025-05-11*
+
 # Books
 
 - **[The Jamstack Book. Beyond static sites with JavaScript, APIs, and markup](https://www.manning.com/books/the-jamstack-book)** by *Raymond Camden, Brian Rinald* - 280 pages

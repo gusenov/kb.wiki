@@ -13,3 +13,7 @@
 # Quotes
 
 - "He taught Adam the names of all things, then He presented them to the angels and said, “Tell Me the names of these, if what you say is true?”" ([Quran.com](https://quran.com/2/31))
+
+# LOLZ
+
+- Пикабу / [Пробелы в именах файлов](https://pikabu.ru/story/oldyi_zdes_12698258)

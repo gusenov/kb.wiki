@@ -1,4 +1,7 @@
+# misc.
+
 - [tb.rg-adguard.net](https://tb.rg-adguard.net)
+- Хабр / [Как создается операционная система](https://habr.com/ru/articles/46757/)  *11 дек 2008*
 
 # Books
 

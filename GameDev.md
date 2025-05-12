@@ -164,6 +164,7 @@
       - [часть 2](https://habr.com/ru/articles/812661/)
       - [часть 3](https://habr.com/ru/articles/813139/)
       - [часть 4](https://habr.com/ru/articles/813597/)
+- Хабр / [Создаём арканоид в VGA-текстовом режиме на Rust без std и alloc (своя мини ОС)](https://habr.com/ru/articles/907162/)
 
 ## C++
 
@@ -1539,6 +1540,10 @@
    - [Saved game](https://en.wikipedia.org/wiki/Saved_game)  *is a piece of digitally stored information about the progress of a player in a video game.*
 - 4PDA.to / [Автор Fallout: New Vegas раскритиковал ручные сохранения в играх](https://4pda.to/2024/09/19/432886/otrava_dlya_gejmerskogo_dukha_avtor_fallout_new_vegas_raskritikoval_ruchnye_sokhraneniya_v_igrakh/)
    - *По большому счёту, они позволяют игрокам избежать наказания за неверное решение, отчего в целом снижается азарт и падает внимательность: сложно относиться к игре всерьёз, если знаешь, что по нажатию одной кнопки можно запросто отменить любую свою ошибку.*
+
+# Launcher
+
+- iXBT / [Наш лаунчер неудобен, и мы это знаем — глава Epic Games](https://ixbt.games/news/2025/05/08/nas-launcer-neudoben-i-my-eto-znaem-glava-epic-games.html)  *2025/05/08*
 
 # Blockchain
 

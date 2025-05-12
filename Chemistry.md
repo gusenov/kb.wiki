@@ -67,3 +67,7 @@
 - [Searching Chemical Action and Network (SCAN)](https://scan.sci.hokudai.ac.jp/)
    - [GitHub](https://github.com/scan-team/)
    - phys.org / [A user-friendly platform for virtual exploration of chemical reactions](https://phys.org/news/2023-06-user-friendly-platform-virtual-exploration-chemical.html)
+
+# Career
+
+- LSM.LV / [«Хочешь ездить на "феррари" — иди в химики» — специалист о перспективах профессии](https://rus.lsm.lv/statja/novosti/analitika/08.05.2025-xoces-ezdit-na-ferrari-idi-v-ximiki-specialist-o-perspektivax-professii.a598172/)

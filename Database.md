@@ -1,3 +1,7 @@
+- [[MySQL|MySQL]]
+
+# misc.
+
 - [DB-Engines Ranking](https://db-engines.com/en/ranking)  *popularity ranking of database management systems*
 - [Индексирование в базах данных](http://bourabai.ru/dbt/dbms/001.htm)
 - [wiki.c2.com/?TableOrientedProgramming](https://wiki.c2.com/?TableOrientedProgramming)
@@ -99,10 +103,6 @@
 - [Oracle Essentials: Oracle9i, Oracle8i and Oracle8](https://www.oreilly.com/library/view/oracle-essentials-oracle9i/0596001797/)
    - [Data Structures](https://www.oreilly.com/library/view/oracle-essentials-oracle9i/0596001797/ch04.html)
       - [Basic Data Structures](https://www.oreilly.com/library/view/oracle-essentials-oracle9i/0596001797/ch04s02.html)
-
-# MySQL
-
-- JOBSITY.com / [5 Reasons Why MySQL Is Still The Go-To Database Management System](https://www.jobsity.com/blog/5-reasons-why-mysql-is-still-the-go-to-database-management-system)
 
 # PostgreSQL
 

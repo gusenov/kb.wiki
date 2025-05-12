@@ -6,6 +6,8 @@
    - [Когда нужен TypeScript: введение в мир надежного программирования](https://habr.com/ru/companies/alfa/articles/849850/)
 - Code-Basics.com / Уроки Typescript / [Структурная типизация](https://code-basics.com/ru/languages/typescript/lessons/structural-typing)
 - DEV Community / [Building simple event-driven applications with Pub/Sub](https://dev.to/encore/building-simple-event-driven-applications-with-pubsub-k57)
+- Piccalilli / [Advanced TypeScript manipulation features for the real world](https://piccalil.li/blog/advanced-typescript-manipulation-features-for-the-real-world/) by *Jordan Seiler*
+   - Хабр / [Продвинутые методы использования TypeScript в реальных проектах](https://habr.com/ru/companies/timeweb/articles/906842/)
 
 # Typing
 

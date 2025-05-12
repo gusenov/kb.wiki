@@ -1,3 +1,9 @@
+# History
+
+- Хабр / [Почему нужно знать историю фронтенда, даже если просто пишешь на React](https://habr.com/ru/companies/netologyru/articles/907706/)
+
+# misc.
+
 - **Modern Front-end Architecture. Optimize Your Front-end Development with Components, Storybook, and Mise en Place Philosophy** by *Ryan Lanciaux*
 - [**Modern Front-End Development for Rails. Hotwire, Stimulus, Turbo, and React**](https://pragprog.com/titles/nrclient/modern-front-end-development-for-rails/) by *Noel Rappin* - 396 pages
 - **[Modern Frontend Development with Node.js](https://www.packtpub.com/product/modern-frontend-development-with-nodejs/9781804618295)** by *Florian Rappl* - 208 pages

@@ -16,3 +16,8 @@
 
 - [Free Pascal wiki](https://wiki.freepascal.org/)
    - [ZenGL/ru](https://wiki.freepascal.org/ZenGL/ru)
+- Хабр / [Релиз Lazarus 4.0 — среды разработки для FreePascal](https://habr.com/ru/news/908124/)  *10 мая 2025*
+
+# LOLZ
+
+- Башорг.рф / [Программирование на Турбо-Паскале](https://xn--80abh7bk0c.xn--p1ai/quote/763)

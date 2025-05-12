@@ -84,3 +84,4 @@
 - PHYS.ORG / [Marriage of synthetic biology and 3D printing produces programmable living materials](https://phys.org/news/2024-05-marriage-synthetic-biology-3d-programmable.html)
 - Habr / [3D-печать органов человека](https://habr.com/ru/amp/publications/194064/)
 - Mobile-review.com / [3D-биопечать: когда фантастика становится реальностью для медицины](https://mobile-review.com/all/articles/misc/3d-biopechat-kogda-fantastika-stanovitsya-realnostyu-dlya-medicziny/)  *6 МАЯ 2025*
+- Korrespondent.net / [Ученые разработали технологию 3D-печати внутри тела с помощью звука](https://korrespondent.net/tech/science/4780168-uchenye-razrabotaly-tekhnolohyui-3D-pechaty-vnutry-tela-s-pomoschui-zvuka)  *9 мая 2025*

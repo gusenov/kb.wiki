@@ -8,6 +8,7 @@
 - [Struggling with abstraction? Look to language!](https://www.linkedin.com/pulse/struggling-abstraction-look-language-mo-silvera/) by *Mo Silvera*
 - [Programming without a stack trace: When abstractions become illusions](https://architectelevator.com/architecture/stacktrace-abstraction/) by *Gregor Hohpe*
 - naukatv.ru / [Младенцы начинают мыслить абстрактно уже в 15 месяцев: исследование](https://naukatv.ru/news/k_15_mesyatsam_mladentsy_nachinayut_uznavat_novye_slova_dlya_oboznacheniya_predmetov_dazhe_tekh_kotorye_oni_nikogda_ne_videli)
+- GISMETEO.ru / [Вороны разбираются в геометрии: ученые раскрыли способности птиц к абстрактному мышлению](https://www.gismeteo.ru/news/animals/vorony-razbirajutsya-v-geometrii-uchenye-raskryli-sposobnosti-ptic-k-abstraktnomu-myshleniju/)
 
 # Wikipedia
 

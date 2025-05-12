@@ -23,6 +23,7 @@
 # Ecosystem
 
 - RealPython.com / [Python Development Tools](https://realpython.com/tutorials/tools/)  *the most common tools used in the Python ecosystem*
+- Хабр / [Ускоряем разработку: инструменты экосистемы Python](https://habr.com/ru/companies/ru_mts/articles/907622/)
 
 # Typing
 

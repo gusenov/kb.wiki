@@ -1,6 +1,7 @@
 - [React Studio](https://reactstudio.com/)
 - Хабр
    - [Отрицание, торг, депрессия и принятие: путь фронтендера к Feature-Sliced Design на React](https://habr.com/ru/articles/904426/)
+- freeCodeCamp.org / [JavaScript Refresher for React Beginners – Key JS Concepts to Know](https://www.freecodecamp.org/news/javascript-refresher-for-react-beginners/)  *template literals, arrow functions, destructuring, map, filter, reduce*
 
 # Test-Driven Development (TDD)
 
@@ -30,3 +31,7 @@
 # Versus
 
 - freeCodeCamp.org / [Next.js vs React – Differences and How to Choose the Right One for Your Project](https://www.freecodecamp.org/news/nextjs-vs-react-differences/)
+
+# Interview Prep
+
+- Хабр / [Одна React-задача, демонстрирующая ключевые навыки на собеседовании](https://habr.com/ru/articles/871792/)

@@ -96,3 +96,8 @@
 
 - Software Engineering Stack Exchange
    - ['algorithms' Questions](https://softwareengineering.stackexchange.com/questions/tagged/algorithms)
+
+# Interview Prep
+
+- Хабр / [Как пройти алгоритмическое собеседование: полный гид по алгоритмам, сложностям и стратегиям](https://habr.com/ru/articles/883030/)
+- Хабр / [Как подготовиться к алгоритмическому собеседованию в Яндекс](https://habr.com/ru/articles/902908/)

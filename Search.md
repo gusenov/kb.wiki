@@ -1,5 +1,6 @@
 - [SEO is Dead, Long Live LLMO](https://jina.ai/news/seo-is-dead-long-live-llmo/)
 - TheVerge.com / [Kagi is a better search engine than Google — but it costs $10 a month](https://www.theverge.com/web/631636/kagi-review-best-search-engine)
+- The Washington Post / [I quit Google search to use alternatives. It was surprisingly easy.](https://www.washingtonpost.com/technology/2025/05/09/quit-google-search/)  *2025/05/09*
 
 # Books
 
@@ -23,3 +24,7 @@
 # Lucene
 
 - [Lucene in Action](https://www.manning.com/books/lucene-in-action-second-edition) by *Michael McCandless, Erik Hatcher, and Otis Gospodnetić* - 532 pages
+
+# AI
+
+- 3ДНьюс / [Сэм Альтман признал, что ChatGPT не заменит Google в качестве основной поисковой системы](https://3dnews.ru/1122601/sem-altman-priznal-chto-chatgpt-ne-zamenit-google-v-kachestve-osnovnoy-poiskovoy-sistemy)  *10.05.2025*

@@ -38,3 +38,5 @@
 
 - Хабр / [OpenAI создает свою социальную сеть — The Verge](https://habr.com/ru/news/901146/)  *15 апр*
 - poisknews.ru / [Поразительно неумелый ИИ: почему даже лучшие ИИ еще не умеют «читать» окружение как человек](https://poisknews.ru/iskusstvennyj-intellekt/porazitelno-neumelyj-ii-pochemu-dazhe-luchshie-ii-eshhe-ne-umeyut-chitat-okruzhenie-kak-chelovek/)  *24 апреля 2025*
+- dev.by / [Цукерберг знает, как решить проблему вашего одиночества](https://devby.io/news/tsukerberg-ii-boty-zamenyat-nam-druzei-i-psihoterapevtov)  *8 мая 2025*
+- Point.md / [Цукерберг считает, что ИИ заменит друзей и психолога](https://point.md/ru/novosti/v-mire/tsukerberg-schitaet-chto-ii-zamenit-druzei-i-psikhologa/)  *11 мая 2025*

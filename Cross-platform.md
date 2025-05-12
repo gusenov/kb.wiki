@@ -2,6 +2,8 @@
    - [Wikipedia](https://ru.wikipedia.org/wiki/LeechCraft)  
       - *свободная кроссплатформенная модульная рабочая среда, включающая в себя браузер, IM-клиент, аудиоплеер, клиент для чтения лент новостей, BitTorrent-клиент и другие модули.*
 - KDAB / [Mastering Cross-platform Desktop Apps](https://www.kdab.com/mastering-cross-platform-desktop-apps/)
+- Хабр / [Пишем один «exe», который работает на 3-х разных ОС без перекомпиляции](https://habr.com/ru/companies/timeweb/articles/906158/)
+- [jart/cosmopolitan](https://github.com/jart/cosmopolitan)  *build-once run-anywhere c library*
 
 # Wikipedia
 

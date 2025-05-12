@@ -15,6 +15,8 @@
          - [Ядерные реакции на Солнце и в звездах](http://nuclphys.sinp.msu.ru/astro/astro12.htm)
 - QuantaMagazine.org / [Echoes of Electromagnetism Found in Number Theory](https://www.quantamagazine.org/echoes-of-electromagnetism-found-in-number-theory-20231012/)
 - New-Science.ru / [Физические уравнения, похоже, следуют загадочной математической модели, основанной на лингвистике](https://new-science.ru/fizicheskie-uravneniya-pohozhe-sledujut-zagadochnoj-matematicheskoj-modeli-osnovannoj-na-lingvistike/)
+- Naked-Science.ru / [Физики считают, что для измерения всего достаточно одной константы — секунды](https://naked-science.ru/article/physics/we-only-need-time)  *19.12.2024*
+- Пикабу / [Общая теория относительности для самых маленьких](https://pikabu.ru/story/teoriya_otnositelnosti_12197682)
 
 # Roadmap
 
@@ -97,14 +99,6 @@
 - [Garry's Mod](https://gmod.facepunch.com/)
    - [Garry's Mod Wiki](https://wiki.facepunch.com/gmod/)
    - [Wikipedia](https://en.wikipedia.org/wiki/Garry%27s_Mod)
-
-# Synchronization
-
-- YouTube
-   - [Veritasium](https://www.youtube.com/@veritasium) / [The Surprising Secret of Synchronization](https://www.youtube.com/watch?v=t-_VPRCtiUg)
-      - [Vert Dider](https://www.youtube.com/@VertDiderScience) / [Как из хаоса рождается порядок?](https://www.youtube.com/watch?v=HmmYtopGx7Y)
-- [Quanta Magazine / Scientists Discover Exotic New Patterns of Synchronization](https://www.quantamagazine.org/physicists-discover-exotic-patterns-of-synchronization-20190404/)
-- ["Synchronization: From Simple to Complex" (Alexander Balanov, Natalia Janson, Dmitry Postnov, Olga Sosnovtseva)](https://books.google.kz/books?id=Fx_6pPCxXWAC)
 
 # Courses
 

@@ -1,3 +1,5 @@
+# misc.
+
 - 3ДНьюс / [Генами человека можно управлять с помощью электричества, показал эксперимент](https://3dnews.ru/1091030/genami-cheloveka-mogno-upravlyat-s-pomoshchyu-elektrichestva-pokazal-eksperiment)
    - *умные часы или фитнесс-браслет смогут управлять вашим метаболизмом, а не просто измерять пульс и подсчитывать количество шагов.*
    - *активностью генов в клетках человека можно управлять электрическими импульсами.*
@@ -17,6 +19,12 @@
 - naukatv.ru / [Расшифровка геномов человекообразных обезьян даст подсказки, что делает нас людьми](https://naukatv.ru/news/rasshifrovka_genomov_chelovekoobraznykh_obezyan_dast_podskazki_chto_delaet_nas_lyudmi)  *10.04.2025*
 - SecurityLab.ru / [ДНК-конструктор для ИИ: система Evo 2 научилась писать геномы с нуля](https://www.securitylab.ru/news/556975.php)  *4 марта, 2025*
 - iXBT / [Суперкомпьютер учится восстанавливать поврежденную ДНК: как машинное обучение приближает нас к идеальной репарации генома?](https://www.ixbt.com/live/science/superkompyuter-uchitsya-vosstanavlivat-povrezhdennuyu-dnk-kak-mashinnoe-obuchenie-priblizhaet-nas-k-idealnoy-reparacii-genoma.html)  *13 марта 2025*
+- Хабр / [Транскриптомный анализ: как посчитать гены?](https://habr.com/ru/articles/874558/)
+- N+1 / [Каталог функций человеческих генов выложили в открытый доступ. Он охватывает почти 82 процента генов, кодирующих белки](https://nplus1.ru/news/2025/02/27/functionome-adds-to-omics)  *27.02.25*
+
+# History
+
+- health.mail.ru / [Историю происхождения генетического кода пересмотрели. Что с ней не так](https://health.mail.ru/news/3917831-istoriyu-proishozhdeniya-geneticheskogo-koda-peresmotreli-chto-s-nej-ne-tak/)  *24 декабря 2024*
 
 # Wikipedia
 

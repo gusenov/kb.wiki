@@ -48,6 +48,8 @@
    - Хабр / [Gemini Code Assist, помощник по кодированию на основе AI от Google, получает агентские возможности](https://habr.com/ru/companies/bothub/news/899214/)  *9 апр 2025*
 - Amazon
    - 3ДНьюс / [Amazon представила ИИ-агента Nova Act, который заменит человека в интернет-серфинге](https://3dnews.ru/1120569/amazon-predstavila-iiagenta-nova-act-kotoriy-zamenit-cheloveka-v-internetserfinge)  *31.03.2025*
+- Hugging Face
+   - Хабр / [Hugging Face выпускает бесплатного ИИ-агента Open Computer Agent](https://habr.com/ru/companies/bothub/news/907516/)  *7 мая 2025*
 - Monica
    - MIT Technology Review / [Everyone in AI is talking about Manus. We put it to the test.](https://www.technologyreview.com/2025/03/11/1113133/manus-ai-review/)  *March 11, 2025*
 

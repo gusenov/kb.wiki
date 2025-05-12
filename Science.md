@@ -15,7 +15,7 @@
    - [[Chemistry|Chemistry]]
       - [[Materials|Material]]
       - Chemical reactions
-- Life Sciences
+- [[Life|Life]] Sciences
    - [[Biology|Biology]]
       - [[Cellular|Cell]] ⬤
          - Biochemistry
@@ -57,6 +57,14 @@
 - DW.com / [За бортом англоязычных публикаций: какие знания теряет наука](https://www.dw.com/ru/za-bortom-anglojazychnyh-publikacij-kakie-znanija-terjaet-mirovaja-nauka/a-59518198)
 - [Cat-v.ORG](https://cat-v.org/) / [harmful.cat-v.org/science](https://harmful.cat-v.org/science/)  *harmful stuff*
 - Хабр / [Сколько статей в год публикуют Нобелевские лауреаты? Или три предложения для остановки потопа академических публикаций](https://habr.com/ru/articles/890014/)  *11 мар 2025*
+- WIRED / [Inside arXiv—the Most Transformative Platform in All of Science](https://www.wired.com/story/inside-arxiv-most-transformative-code-science/)
+   - Хабр / [Как устроен arXiv — самая преобразующая платформа во всей науке](https://habr.com/ru/articles/908348/)
+- [Научная карта России](https://xn--80aaaa2cpb1ase8b7f.xn--p1ai/)
+   - Хабр / [VK и МГУ запустили интерактивную карту научных открытий России](https://habr.com/ru/news/880372/)
+
+# Papers
+
+- SecurityLab.ru / [Топ научных статей века: ни одной сенсации, зато куча того, что работает](https://www.securitylab.ru/news/558383.php)
 
 # Books
 
@@ -117,6 +125,8 @@
 
 - MIT Technology Review / [Eric Schmidt: This is how AI will transform how science gets done](https://www.technologyreview.com/2023/07/05/1075865/eric-schmidt-ai-will-transform-science/)  *July 5, 2023*
 - 3ДНьюс / [Галлюцинации и ошибки ИИ способны привести к научным прорывам](https://3dnews.kz/1116137/uchyonie-schitayut-chto-oshibki-i-obman-ii-mogut-privodit-k-nauchnim-otkritiyam)  *31.12.2024*
+- Forbes.ru / [ИИ в НИИ: как нейросети становятся полноценными членами исследовательской команды](https://www.forbes.ru/tekhnologii/530242-ii-v-nii-kak-nejroseti-stanovatsa-polnocennymi-clenami-issledovatel-skoj-komandy)  *06 февраля 2025*
+- SecurityLab.ru / [LLM4SD: ИИ доказал, что умеет мыслить как настоящий ученый](https://www.securitylab.ru/news/557066.php)  *6 марта, 2025*
 - N+1 / [Глубина, я не твой. На что способен Deep Research и как он повлияет на науку](https://nplus1.ru/blog/2025/04/11/deep-research)  *2025/04/11*
 
 # LOLZ

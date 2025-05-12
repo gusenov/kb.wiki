@@ -36,6 +36,7 @@
 - Хабр
    - [От клика до железа: хроника одного запроса. Часть 1](https://habr.com/ru/companies/nspk/articles/897598/)  *от интерфейса в браузере до запуска локального exe*
 - [𝗚𝗼𝗼𝗴𝗹𝗲 𝗵𝗮𝘀 𝗶𝗻𝘁𝗲𝗴𝗿𝗮𝘁𝗲𝗱 𝗚𝗲𝗺𝗶𝗻𝗶 𝗡𝗮𝗻𝗼 𝗶𝗻𝘁𝗼 𝘁𝗵𝗲 𝗱𝗲𝘃 𝘃𝗲𝗿𝘀𝗶𝗼𝗻 𝗼𝗳 𝗖𝗵𝗿𝗼𝗺𝗲](https://www.linkedin.com/posts/andreashorn1_google-gemininano-ai-activity-7216705855570780160-7Drs/)
+- forklog.com / [Google внедрила скам-детектор на базе ИИ в Chrome](https://forklog.com/news/ai/google-vnedrila-skam-detektor-na-baze-ii-v-chrome)  *09.05.2025*
 
 # Opera
 

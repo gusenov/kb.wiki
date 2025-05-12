@@ -9,6 +9,7 @@
 
 - n8n Blog / [9 Zapier Tools Alternatives for Workflow Automation](https://blog.n8n.io/free-zapier-alternatives/)
 - XDA / [5 of the best self-hosted services to automate your life](https://www.xda-developers.com/self-hosted-services-to-automate-your-life/)
+- Хабр / [n8n – от шаблонов и nodes до автоматизации AI agent и Telegram бота](https://habr.com/ru/companies/amvera/articles/908332/)
 
 # Games
 

@@ -1,0 +1,9 @@
+# misc.
+
+- iXBT / [Мы живем в тени другой реальности? Новая теория утверждает, что наш космос – это мембрана на краю другой Вселенной](https://www.ixbt.com/live/science/my-zhivem-v-teni-drugoy-realnosti-novaya-teoriya-utverzhdaet-chto-nash-kosmos-eto-membrana-na-krayu-drugoy-vselennoy.html)  *22 марта 2025*
+
+# Origin
+
+- cursorinfo.co.il / [Новое открытие о зарождении Вселенной совершили ученые](https://cursorinfo.co.il/hi-tech/novoe-otkrytie-o-zarozhdenii-vselennoj-sovershili-uchenye/)  *17 января 2025*
+   - *Ученые выдвигают гипотезу, что в ранней Вселенной вода могла быть повсеместно распространена из-за масштабных космических взрывов, которые затопили космос.*
+- iXBT / [Как начинался Космос? Новая теория ускоренного расширения Вселенной предлагает инфляцию без инфлатона](https://www.ixbt.com/live/science/kak-nachinalsya-kosmos-novaya-teoriya-uskorennogo-rasshireniya-vselennoy-predlagaet-inflyaciyu-bez-inflatona.html)  *18 января 2025*

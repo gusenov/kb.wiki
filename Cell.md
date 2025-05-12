@@ -12,6 +12,7 @@
    - [New discovery of a mechanism that controls cell division](https://phys.org/news/2024-05-discovery-mechanism-cell-division.html)
 - iXBT / [Математика взломала код жизни: Раскрыт механизм появления сложных клеток 2.6 млрд лет назад](https://www.ixbt.com/live/science/matematika-vzlomala-kod-zhizni-raskryt-mehanizm-poyavleniya-slozhnyh-kletok-26-mlrd-let-nazad.html)
 - naukatv.ru / [Новое исследование намекает, как организмы стали многоклеточными](https://naukatv.ru/news/mekhanicheskoe_szhatie_vyzyvaet_mnogokletochnuyu_organizatsiyu_u_arkhej)  *11.04.2025*
+- Overclockers.ru / [Ученые научили клетки записывать свою историю жизнедеятельности в ДНК](https://overclockers.ru/blog/Fantoci/show/193707/Uchenye-nauchili-kletki-zapisyvat-svoju-istoriju-zhiznedeyatel-nosti-v-DNK)  *27 ноя 2024*
 
 # Rules
 

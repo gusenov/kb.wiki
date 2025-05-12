@@ -1,3 +1,5 @@
+# misc.
+
 - [3Blue1Brown](https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw)
 - [BetterExplained – Math lessons that click](https://betterexplained.com/)
 - 1С
@@ -23,6 +25,7 @@
    - [internalization](https://ncatlab.org/nlab/show/internalization)
 - [Художественные работы А.Т.ФОМЕНКО](https://chronologia.org/art/)
 - Хабр / [Непостижимая эффективность математики в естественных науках](https://habr.com/ru/articles/903066/)
+- SecurityLab.ru / [Формула, рождённая в хаосе: как аниме-фанат опередил профессиональных математиков](https://www.securitylab.ru/news/556990.php)  *решение проблемы суперпермутаций*
 
 # for Programmers
 
@@ -56,6 +59,13 @@
       - Мир четырехмерных многогранников
       - Гипотеза HRT и линейная независимость функций
       - Парадокс Шенфлиса
+- iXBT / [Почему математика – это все еще Terra Incognita: Какие математические задачи не по зубам гениям уже 25 лет (и поможет ли ИИ)?](https://www.ixbt.com/live/science/pochemu-matematika-eto-vse-esche-terra-incognita-kakie-matematicheskie-zadachi-ne-po-zubam-geniyam-uzhe-25-let-i-pomozhet-li-ii.html)
+   - Гипотеза Ходжа
+   - Гипотеза Бёрча и Свиннертон-Дайера
+   - Существование и гладкость решений уравнений Навье-Стокса
+   - Проблема P vs NP
+   - Гипотеза Римана
+   - Проблема существования массовой щели Янга-Миллса
 
 # Wikipedia
 
@@ -206,6 +216,9 @@
 
 # Numbers
 
+- QuantaMagazine.com / [How the Human Brain Contends With the Strangeness of Zero](https://www.quantamagazine.org/how-the-human-brain-contends-with-the-strangeness-of-zero-20241018/)
+   - Хабр / [Как человеческий мозг справляется с таким странным понятием, как ноль](https://habr.com/ru/articles/883356/)
+- SecurityLab.ru / [Вы тоже считали, что ноль — это ничто? Очень зря](https://www.securitylab.ru/news/559202.php)
 - SecurityLab.ru / [Разгадка √2: от кризиса к триумфу математической мысли](https://www.securitylab.ru/news/549439.php)
 - SecurityLab.ru / [Почему 2 — лучшее число: cекреты от гениального математика](https://www.securitylab.ru/news/552195.php)
 - PI
@@ -633,3 +646,4 @@
 # AI
 
 - YouTube / @Google / [Math & physics with AI | Gemini](https://www.youtube.com/watch?v=K4pX1VAxaAI)  *Dec 6, 2023*
+- xenaproject.wordpress.com / [Can AI do maths yet? Thoughts from a mathematician.](https://xenaproject.wordpress.com/2024/12/22/can-ai-do-maths-yet-thoughts-from-a-mathematician/)  *December 22, 2024*

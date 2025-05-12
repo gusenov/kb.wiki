@@ -1,6 +1,8 @@
 - [VentureBeat / Google Sheets adds ML](https://venturebeat.com/ai/top-5-stories-of-the-week-ml-meets-google-sheets-aws-eyes-trends-dangers-of-chatgpt-and-more/)
 - [vc.ru / Стартап Glide создаёт мобильные приложения из Google-таблиц — без кода и навыков программирования](https://vc.ru/services/151954-startap-glide-sozdaet-mobilnye-prilozheniya-iz-google-tablic-bez-koda-i-navykov-programmirovaniya)
 - [Etsy / Spreadsheets](https://www.etsy.com/market/spreadsheets)
+- [Sergek-Research/PTTJS](https://github.com/Sergek-Research/PTTJS)  *Plain Text Table JavaScript (PTTJS) format tooling*
+   - Хабр / [PTTJS — формат текстового хранения комплексных таблиц](https://habr.com/ru/articles/908394/)
 
 # Microsoft Excel
 

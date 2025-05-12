@@ -52,6 +52,7 @@
    - [GitHub](https://github.com/bloomberg)
 - [Spring](https://spring.io/)
    - [Projects](https://spring.io/projects/)
+- [Единый реестр российских программ для электронных вычислительных машин и баз данных](https://reestr.digital.gov.ru/reestr/)
 
 # Wikipedia
 

@@ -10,3 +10,7 @@
 - Google Cloud Blog
    - [How Google is preparing for a post-quantum world](https://cloud.google.com/blog/products/identity-security/how-google-is-preparing-for-a-post-quantum-world)
    - [Why Google now uses post-quantum cryptography for internal comms](https://cloud.google.com/blog/products/identity-security/why-google-now-uses-post-quantum-cryptography-for-internal-comms)
+
+# AI
+
+- science.mail.ru / [ИИ против «Энигмы»: алгоритмы решают историческую криптозадачу за минуты](https://science.mail.ru/news/1816-ii-vzlomal-ehnigmu-za-minuty/)

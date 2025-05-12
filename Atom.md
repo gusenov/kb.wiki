@@ -8,3 +8,5 @@
       - [Rolls-Royce UTC](https://www.rrutc.msm.cam.ac.uk/)
          - [Outreach](https://www.rrutc.msm.cam.ac.uk/outreach)
             - [What is an Atom?](https://www.rrutc.msm.cam.ac.uk/outreach/what-do-we-do/what-is-an-atom)
+- ФОКУС / [Фундаментальная основа Вселенной: физики рассказали, соприкасаются ли атомы друг с другом](https://focus.ua/technologies/684014-fundamentalnaya-osnova-vselennoy-fiziki-rasskazali-soprikasayutsya-li-atomy-drug-s-drugom)  *16 декабря 2024*
+- SecurityLab.ru / [В поисках тёмного состояния: как заставить атомные ядра «замолчать»](https://www.securitylab.ru/news/556418.php)  *13 февраля, 2025*

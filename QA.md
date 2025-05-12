@@ -15,6 +15,8 @@
 - [Tutorials Point / Software Testing Tutorial](https://www.tutorialspoint.com/software_testing/)
 - [JetBrains Aqua](https://www.jetbrains.com/aqua/) *A powerful IDE for test automation*
 - Хабр / [Большая подборка тестовых площадок («песочниц») и ресурсов для начинающих и опытных QA](https://habr.com/ru/articles/906152/)
+- ArtOfTesting.com / [Types of Testing | Top 100 Software Testing Types](https://artoftesting.com/types-of-testing)
+   - Хабр / [100 видов тестирования ПО](https://habr.com/ru/articles/908136/)
 
 # Books
 

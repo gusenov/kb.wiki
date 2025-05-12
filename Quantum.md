@@ -12,6 +12,7 @@
 
 # History
 
+- iXBT / [Могли ли древние греки открыть квантовый мир? Почему квантовая механика 'ждала' XX века?](https://www.ixbt.com/live/science/mogli-li-drevnie-greki-otkryt-kvantovyy-mir-pochemu-kvantovaya-mehanika-zhdala-xx-veka.html)
 - R&D.CNews / [10 ключевых моментов в истории, определивших будущее квантовых компьютеров](https://zoom.cnews.ru/rnd/article/item/10_klyuchevyh_momentov_v_istoriiopredelivshih_budushchee_kvantovyh)
 
 # What's next

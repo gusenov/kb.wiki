@@ -1,6 +1,7 @@
 - [LeetCode - Online Programming Learning Platform](https://leetcode.com/)
    - [Problems](https://leetcode.com/problemset/all/)
       - [Subtree of Another Tree](https://leetcode.com/problems/subtree-of-another-tree/)
+- freeCodeCamp.org / [Prepare for Technical Interviews Using Neetcode 150 – the 150 most essential LeetCode problems](https://www.freecodecamp.org/news/prepare-for-technical-interviews-using-neetcode-150)
 - [Wolfram Challenges: Programming Puzzles for the Wolfram Language](https://challenges.wolframcloud.com/)
 - [Структуры данных и проблемы с алгоритмами](https://www.techiedelight.com/ru/data-structures-and-algorithms-problems/)
 - ABC News / [New research helps unlock the secrets of flow, an important tool for creative and problem solving tasks](https://www.abc.net.au/news/2024-07-13/new-research-helps-unlock-the-secrets-of-flow/104021608)
