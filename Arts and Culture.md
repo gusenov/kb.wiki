@@ -82,6 +82,8 @@
 - [Japanese popular culture](https://en.wikipedia.org/wiki/Japanese_popular_culture)
    - [Японская поп-культура](https://ru.wikipedia.org/wiki/%D0%AF%D0%BF%D0%BE%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%BE%D0%BF-%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0)
 - [Pop icon](https://en.wikipedia.org/wiki/Pop_icon)
+- [Internet art](https://en.wikipedia.org/wiki/Internet_art)
+   - [Нет-арт](https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D1%82-%D0%B0%D1%80%D1%82)
 
 # Wiktionary
 
