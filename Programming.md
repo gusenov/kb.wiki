@@ -19,6 +19,7 @@
       - [vk.com/@itmozg-matrica-kompetentnosti-programmista](https://vk.com/@itmozg-matrica-kompetentnosti-programmista)
       - [ч.I.](https://github.com/omreps/programmer-competency-matrix)
       - [ч.II.](https://github.com/omreps/programmer-competency-matrix/blob/master/partII.md)
+- [Теоретический минимум для программиста](https://sharpc.livejournal.com/67583.html)
 - Хекслет / [Матрица компетентности программиста](https://kz.hexlet.io/blog/posts/infographics-programmer-competency-matrix)
    - [PDF-версия](https://ia800401.us.archive.org/7/items/CompetencyMatrix_201706/Competency%20matrix.pdf)
 
