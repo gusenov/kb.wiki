@@ -14,3 +14,7 @@
 
 - Medium / [Go vs. Python Comparison for Web Scraping](https://medium.com/@datajournal/go-vs-python-for-web-scraping-8668e1811a18)
    - Хабр / [Сравнение Go и Python для веб-скрейпинга](https://habr.com/ru/companies/piter/articles/900972/)
+
+# AI
+
+- [This Agent is scraping the web like a human!](https://www.linkedin.com/posts/avi-chawla_this-agent-is-scraping-the-web-like-a-human-ugcPost-7318579937576108032-MOo8/)
