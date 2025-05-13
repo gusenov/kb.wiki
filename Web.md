@@ -69,6 +69,8 @@
       - **Development and Testing Process**  *involves checking your application on different devices and screen sizes*
       - **User Interface Design**  *requires you to design intuitive navigation and interaction elements that work well on touchscreens and desktop interfaces.*
       - **Deployment and Updates**  *deploy and update a single version of your application for all devices.*
+- Хабр
+   - [Отзывчивый дизайн для веб-приложений: как обеспечить доступность на всех устройствах? Принципы отзывчивого дизайна](https://habr.com/ru/companies/beget/articles/899732/)
 
 # Roadmaps
 
