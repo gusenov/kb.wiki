@@ -17,6 +17,8 @@
 - [Аналитика сферы IT](https://web.archive.org/web/20230128042140/https://itpravda.com/)
 - [О нашем айти](https://web.archive.org/web/20240223155601/https://ebanoe.it/)
 - [Google Careers](https://www.google.com/about/careers/applications/)  *Find your next job at Google.*
+- Хабр / [Как мы создавали и внедряли свою матрицу компетенций](https://habr.com/ru/companies/reksoft/articles/770946/)
+   - [Google Sheets](https://docs.google.com/spreadsheets/d/1pNpi49LxiPlIp_dmtcM3doD5hhH9MIf9yX5GiaNwlQM/edit#gid=1335088504)
 
 # What's next
 

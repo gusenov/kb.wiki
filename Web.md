@@ -17,6 +17,8 @@
    - [resources about the Frameworkless approach](https://github.com/frameworkless-movement/awesome-frameworkless)
 - MIT Technology Review / [Inside the US government’s brilliantly boring websites](https://www.technologyreview.com/2024/06/26/1093656/us-government-website-design-accessibility/)
    - [LinkedIn](https://www.linkedin.com/posts/mit-technology-review_inside-the-us-governments-brilliantly-boring-activity-7215662047303208960-eDkW/)
+- INTERVOLGA.ru / [Обновленная матрица компетенций веб-программиста – редакция 2020 года](https://www.intervolga.ru/blog/life/matritsa-kompetentsiy-veb-programmista-2020/)
+- CMSMagazine.ru / [Матрица компетенций веб-разработчика. LAMP, Bitrix, Frontend](https://cmsmagazine.ru/journal/items-web-developer-competency-matrix/)
 
 # Extremums
 

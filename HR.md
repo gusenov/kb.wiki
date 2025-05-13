@@ -1,0 +1,2 @@
+- ITExpert.work / [Что такое матрица компетенций программиста и как ее составить?](https://itexpert.work/ru/kak-sozdat-matriczu-kompetenczij-dlya-oczenki-sotrudnikov-i-kandidatov/)
+- ispring.ru / [Матрица компетенций персонала — 5 шагов по её созданию](https://www.ispring.ru/elearning-insights/matrica-kompetencij-personala)

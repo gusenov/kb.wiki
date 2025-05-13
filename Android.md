@@ -15,6 +15,7 @@
 - Хабр
    - [Интересные приёмы, взятые из исходников Android](https://habr.com/ru/companies/ruvds/articles/838330/)
    - [Основы View и ViewGroup. Создаём интерфейсы в Android-приложениях](https://habr.com/ru/articles/853348/)
+   - [Матрица Судьбы (компетенций) Android-программиста](https://habr.com/ru/articles/735516/)
 - Medium / [Writing Your First Android App, in Assembly](https://urish.medium.com/writing-your-first-android-app-in-assembly-30e8e0f8c3fe) by *Uri Shaked*
    - [r/androiddev](https://www.reddit.com/r/androiddev/comments/9o6v80/writing_your_first_android_app_in_assembly/)
    - Хабр / [Пишем Android-приложение на ассемблере](https://habr.com/ru/companies/skillbox/articles/441798/)
