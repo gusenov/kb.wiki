@@ -9,11 +9,18 @@
       - [scan here](https://pages.cs.wisc.edu/~remzi/Naur.pdf)
    - [Medium / Jimmy Zhang / Peter Naur On Why Programs Are More Than Just Text](https://medium.com/@JimmyZhang/peter-naur-on-why-programs-are-more-than-just-text-67e3febb84f3)
    - [Hacker News](https://news.ycombinator.com/item?id=10833278)
-- [Xakep / Что нужно знать каждому программисту по версии Google](https://xakep.ru/2014/12/01/google-programmers/)
-   - [PDF](google-programmers.pdf)
 - [Programming Fundamentals. A Modular Structured Approach](https://press.rebus.community/programmingfundamentals/) by *Kenneth Leroy Busbee and Dave Braunschweig*
 - reddit
    - [r/learnprogramming](https://www.reddit.com/r/learnprogramming/)
+- Xakep.ru / [Что нужно знать каждому программисту по версии Google](https://xakep.ru/2014/12/01/google-programmers/)
+   - [PDF](google-programmers.pdf)
+- [Programmer Competency Matrix](https://web.archive.org/web/20130411140855/http://www.indiangeek.net/wp-content/uploads/Programmer%20competency%20matrix.htm)
+   - Хабр / [Матрица компетентности программиста](https://habr.com/ru/articles/37707/)
+      - [vk.com/@itmozg-matrica-kompetentnosti-programmista](https://vk.com/@itmozg-matrica-kompetentnosti-programmista)
+      - [ч.I.](https://github.com/omreps/programmer-competency-matrix)
+      - [ч.II.](https://github.com/omreps/programmer-competency-matrix/blob/master/partII.md)
+- Хекслет / [Матрица компетентности программиста](https://kz.hexlet.io/blog/posts/infographics-programmer-competency-matrix)
+   - [PDF-версия](https://ia800401.us.archive.org/7/items/CompetencyMatrix_201706/Competency%20matrix.pdf)
 
 # Wikipedia
 
