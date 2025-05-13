@@ -8,6 +8,10 @@
 - [[React|React]]
 - [[CMS|CMS]]
 
+# History
+
+- SecurityLab.ru / [35 лет ошибке 404: как баг стал иконой интернета](https://www.securitylab.ru/news/558042.php)
+
 # misc.
 
 - [MetaLamp / Обучение front-end и back-end разработке](https://www.metalamp.io/education)
