@@ -26,6 +26,8 @@
 
 # Extremums
 
+- Wikipedia
+   - [List of most-visited websites](https://en.wikipedia.org/wiki/List_of_most-visited_websites)
 - Naked-Science.ru / [Инфографика: самые посещаемые сайты в мире](https://naked-science.ru/community/1077319)  *2025-05-11*
 
 # Books
