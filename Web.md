@@ -25,6 +25,7 @@
 - CMSMagazine.ru / [Матрица компетенций веб-разработчика. LAMP, Bitrix, Frontend](https://cmsmagazine.ru/journal/items-web-developer-competency-matrix/)
 - [Engineering a Trace Details Page That Handles a Million Spans](https://newsletter.signoz.io/p/enabling-a-million-spans-in-trace-details-page)
    - Хабр / [Проектируем веб-страницу, отображающую миллион элементов](https://habr.com/ru/articles/898860/)
+- Хабр / [Как ускорить загрузку сайта: гайд для разработчиков](https://habr.com/ru/companies/simbirsoft/articles/883090/)
 
 # Extremums
 
