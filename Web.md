@@ -72,6 +72,10 @@
 - Хабр
    - [Отзывчивый дизайн для веб-приложений: как обеспечить доступность на всех устройствах? Принципы отзывчивого дизайна](https://habr.com/ru/companies/beget/articles/899732/)
 
+# Hosting
+
+- HowToGeek.com / [How to Host Your Own Website with Docker and Nginx Proxy Manager](https://www.howtogeek.com/how-to-host-your-own-website-with-docker-and-nginx-proxy-manager/)
+
 # Roadmaps
 
 - Pastebin.com
