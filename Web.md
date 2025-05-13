@@ -63,3 +63,12 @@
       - **Development and Testing Process**  *involves checking your application on different devices and screen sizes*
       - **User Interface Design**  *requires you to design intuitive navigation and interaction elements that work well on touchscreens and desktop interfaces.*
       - **Deployment and Updates**  *deploy and update a single version of your application for all devices.*
+
+# Roadmaps
+
+- Pastebin.com
+   - ВЁРСТКА
+      - [JUN 27TH, 2014](https://pastebin.com/8WPEzaXD)
+      - [JUL 24TH, 2014](https://pastebin.com/3VAYADCd)
+      - [NOV 8TH, 2015](https://pastebin.com/ytWW0UfU)
+   - [JUN 4TH, 2018](https://pastebin.com/PbhEtPAB)
