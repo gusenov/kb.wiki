@@ -76,6 +76,10 @@
 
 - HowToGeek.com / [How to Host Your Own Website with Docker and Nginx Proxy Manager](https://www.howtogeek.com/how-to-host-your-own-website-with-docker-and-nginx-proxy-manager/)
 
+# Monetization
+
+- [В 18 лет зарабатывает $3 тысячи. Реальная история веб-дизайнера](https://digitalbusiness.kz/2024-11-21/v-18-let-zarabativaet-na-veb-dizayne-3000-v-mesyats-kak-emu-eto-udalos/)  *21.11.2024*
+
 # Roadmaps
 
 - Pastebin.com
