@@ -21,3 +21,4 @@
 - QuantaMagazine.com / [Cryptography That Is Provably Secure](https://www.quantamagazine.org/how-the-evercrypt-library-creates-hacker-proof-cryptography-20190402/)
    - [Hacker News](https://news.ycombinator.com/item?id=19563073)
 - Medium / [EverCrypt: Snake oil or a major break-through in Computer Security … Provable safe code?](https://medium.com/asecuritysite-when-bob-met-alice/evercrypt-snake-oil-or-a-major-break-through-in-computer-security-provable-safe-code-bf31d25a383a) by *Prof Bill Buchanan OBE FRSE* |
+- YouTube / [EverCrypt: a no-excuses, industrial-grade cryptographic library](https://www.youtube.com/watch?v=9L_ERP5CcHE)
