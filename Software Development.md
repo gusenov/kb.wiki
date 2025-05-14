@@ -180,3 +180,5 @@
    - [Scrum (software development)](https://en.wikipedia.org/wiki/Scrum_(software_development))  *is an agile team collaboration framework commonly used in software development and other industries.*
 - [Scrum](https://www.cs.sjsu.edu/faculty/pearce/modules/lectures/se/Scrum.htm) by *[Jon Pearce](https://www.cs.sjsu.edu/~pearce/pearce.html)*
 - [Hatjitsu :: Online Scrum Planning Poker for Agile Projects](https://hatjitsu.toolforge.org/)
+- [Why “Agile” and especially Scrum are terrible](https://michaelochurch.wordpress.com/2015/06/06/why-agile-and-especially-scrum-are-terrible/) by *Michael O. Church*
+   - Хабр / [Почему «Agile» и особенно Scrum ужасны](https://habr.com/ru/articles/908786/)
