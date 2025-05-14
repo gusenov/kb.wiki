@@ -28,7 +28,9 @@
 
 # Microsoft
 
-- [YouTube / Keynote: Formal Methods at Microsoft - Nikolaj Bjørner](https://www.youtube.com/watch?v=GEsvGGp0jyQ)
+- YouTube / [TLA+ - The Temporal Logic of Actions](https://www.youtube.com/@TLAplusFoundation) / [Keynote: Formal Methods at Microsoft](https://www.youtube.com/watch?v=GEsvGGp0jyQ) by [Nikolaj Bjørner](https://theory.stanford.edu/~nikolaj/)
+   - [PDF](https://conf.tlapl.us/2022/FormalMethodsAtMicrosoftNikolajBjornerTLAConference2022.pdf)
+   - [AI Summary](https://www.youtube.com/watch?v=GEsvGGp0jyQ&lc=Ugxb8rmWOq2NkME6HBR4AaABAg)
 
 # Amazon
 
