@@ -89,8 +89,15 @@
 
 # Microsoft
 
+- [Microsoft Learn](https://learn.microsoft.com/en-us/)
+   - [Azure](https://learn.microsoft.com/en-us/azure/)
+      - [Azure Virtual Network Manager](https://learn.microsoft.com/en-us/azure/virtual-network-manager/)
+         - [What is network verifier in Azure Virtual Network Manager?](https://learn.microsoft.com/en-us/azure/virtual-network-manager/concept-virtual-network-verifier)
+         - [Verify resource reachability with Virtual Network Verifier](https://learn.microsoft.com/en-us/azure/virtual-network-manager/how-to-verify-reachability-with-virtual-network-verifier)
 - Books
    - **[Beginning Azure Functions. Building Scalable and Serverless Apps](https://link.springer.com/book/10.1007/978-1-4842-9203-7)** by *Rahul Sawhney , Kalyan Chanumolu* - 179 pages
+- economize.cloud / [6 Simple Steps to Build an Efficient Azure Virtual Network](https://www.economize.cloud/blog/azure-virtual-network/)
+- [Looking at Azure Network Watcher](https://www.georgeollis.com/network-watcher-become-a-great-troubleshooter/) by GeorgeOllis.com
 
 # Oracle
 
