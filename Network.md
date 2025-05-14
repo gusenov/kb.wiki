@@ -156,3 +156,10 @@
 
 - iXBT.com / [Прорыв в квантовых технологиях: создано первое соединение для квантового интернета](https://www.ixbt.com/live/science/proryv-v-kvantovyh-tehnologiyah-sozdano-pervoe-soedinenie-dlya-kvantovogo-interneta.html)  *17 апреля 2024*
 - [Toward Applying Quantum Computing to Network Verification](https://conferences.sigcomm.org/hotnets/2024/papers/hotnets24-269.pdf)
+
+# Courses
+
+- [ETH Zurich](https://ethz.ch/en.html)
+   - [Advanced Topics in Communication Networks](https://adv-net.ethz.ch/)
+      - [Lecture Transcript](https://adv-net.ethz.ch/transcripts/)
+         - [8 Network Verification](https://adv-net.ethz.ch/transcripts/verification/)
