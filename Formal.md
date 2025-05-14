@@ -13,6 +13,7 @@
 - [Formal proof](https://en.wikipedia.org/wiki/Formal_proof)  *or derivation is a finite sequence of sentences (called well-formed formulas in the case of a formal language), each of which is an axiom, an assumption, or follows from the preceding sentences in the sequence by a rule of inference.*
 - [Proof assistant](https://en.wikipedia.org/wiki/Proof_assistant)  *is a software tool to assist with the development of formal proofs by human-machine collaboration.*
    - [System comparison](https://en.wikipedia.org/wiki/Proof_assistant#System_comparison)
+- [λ-calculus](https://en.wikipedia.org/wiki/Lambda_calculus)  *is a formal system for expressing computation based on function abstraction and application using variable binding and substitution.*
 
 # Stack Exchange
 
