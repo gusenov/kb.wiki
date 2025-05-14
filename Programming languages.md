@@ -1,30 +1,30 @@
 - **[[Go|Golang]]**
 - **[[C|C]]**
    - **[[C++|C++]]**
-      - *является своего рода преемником оригинального языка программирования C[🔗](https://www.cnews.ru/news/top/2022-07-21_google_sozdaet_ubijtsu_s)*
-      - *C++ появился в 1985 году на компиляторе Cfront. Бьёрн взял за основу С и добавил к нему механизмы абстракции, конструкторы, деструкторы и тому подобное.[🔗](https://skillbox.ru/media/code/test-ugaday-izvestnogo-programmista-po-ego-rabochemu-stolu/)*
+      - *является своего рода преемником оригинального языка программирования C [🔗](https://www.cnews.ru/news/top/2022-07-21_google_sozdaet_ubijtsu_s)*
+      - *C++ появился в 1985 году на компиляторе Cfront. Бьёрн взял за основу С и добавил к нему механизмы абстракции, конструкторы, деструкторы и тому подобное. [🔗](https://skillbox.ru/media/code/test-ugaday-izvestnogo-programmista-po-ego-rabochemu-stolu/)*
       - **[[Rust|Rust]]**
-         - *promising replacement for C and C++, particularly for systems-level programming, infrastructure projects, embedded software development[🔗](https://www.zdnet.com/article/programming-languages-its-time-to-stop-using-c-and-c-for-new-projects-says-microsoft-azure-cto/)*
+         - *promising replacement for C and C++, particularly for systems-level programming, infrastructure projects, embedded software development [🔗](https://www.zdnet.com/article/programming-languages-its-time-to-stop-using-c-and-c-for-new-projects-says-microsoft-azure-cto/)*
       - **[[Carbon|Carbon]]**
-         - *позиционируют его одновременно и как замену, и как преемника C++[🔗](https://www.cnews.ru/news/top/2022-07-21_google_sozdaet_ubijtsu_s)*
+         - *позиционируют его одновременно и как замену, и как преемника C++ [🔗](https://www.cnews.ru/news/top/2022-07-21_google_sozdaet_ubijtsu_s)*
 - **[[Java|Java]]**
    - **Groovy**
    - **[[Scala|Scala]]**
    - **[[Kotlin|Kotlin]]**
-      - *считается преемником Java[🔗](https://www.cnews.ru/news/top/2022-07-21_google_sozdaet_ubijtsu_s)*
+      - *считается преемником Java [🔗](https://www.cnews.ru/news/top/2022-07-21_google_sozdaet_ubijtsu_s)*
 - **[[C#|C Sharp]]**
 - **[[Python|Python]]**
 - **[[JavaScript|JavaScript]]**
    - **[[Dart|Dart]]**
-      - *полноценная альтернатива JavaScript[🔗](https://www.cnews.ru/news/top/2022-07-21_google_sozdaet_ubijtsu_s)*
+      - *полноценная альтернатива JavaScript [🔗](https://www.cnews.ru/news/top/2022-07-21_google_sozdaet_ubijtsu_s)*
    - **[[TypeScript|TypeScript]]**
-      - *способен полностью заменить JavaScript[🔗](https://www.cnews.ru/news/top/2022-07-21_google_sozdaet_ubijtsu_s)*
+      - *способен полностью заменить JavaScript [🔗](https://www.cnews.ru/news/top/2022-07-21_google_sozdaet_ubijtsu_s)*
 - **[[R|R]]**
 - **MATLAB**
    - **[[Octave|Octave]]**
 - **[[Objective-C|Objective-C]]**
    - **[[Swift|Swift]]**
-      - преемник Objective-C[🔗](https://www.cnews.ru/news/top/2022-07-21_google_sozdaet_ubijtsu_s)
+      - преемник Objective-C [🔗](https://www.cnews.ru/news/top/2022-07-21_google_sozdaet_ubijtsu_s)
 - **[[Ruby|Ruby]]**
 - **[[PHP|PHP]]**
 - **[[SQL|SQL]]**
@@ -65,11 +65,6 @@
 - wiki.c2.com
    - [Everything Isa](https://wiki.c2.com/?EverythingIsa)
    - [Large And Small Languages](https://wiki.c2.com/?LargeAndSmallLanguages)
-- [**Introducing Software Verification with Dafny Language. Proving Program Correctness**](https://link.springer.com/book/10.1007/978-1-4842-7978-6#about) by *Boro Sitnikovski* - 131 pages
-- **[Introduction to Dependent Types with Idris. Encoding Program Proofs in Types](https://link.springer.com/book/10.1007/978-1-4842-9259-4)** by *Boro Sitnikovski* - 157 pages
-   - *Writing correct code in software engineering is a complex and expensive task, and too often our written code produces inaccurate or unexpected results. There are several ways to deal with this problem.* 
-      - *In practice, the most common approach is to write tests, which means that you are writing more code to test your original code. However, these tests can only detect problems in specific cases. As Edsger Dijkstra noted, “testing shows the presence, not the absence of bugs.”*
-      - *A less common approach is to find a proof of correctness for your code. A software proof of correctness is a logical proof that the software is functioning according to given specifications. With valid proofs, you can cover all possible cases and be more confident that the code does exactly what it was intended to do.*
 - [Val](https://www.val-lang.dev/) is a research programming language to explore the concepts of mutable value semantics and generic programming for high-level systems programming.
 - [To Learn a New Language, Read Its Standard Library](https://patshaughnessy.net/2021/10/23/to-learn-a-new-language-read-its-standard-library) by *Pat Shaughnessy*
    - [Hacker News](https://news.ycombinator.com/item?id=28975453)
