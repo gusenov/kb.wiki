@@ -2,6 +2,11 @@
 - [QuickCheck: Automatic testing of Haskell programs](https://hackage.haskell.org/package/QuickCheck)
 - r/haskell / [Solving the expression problem with Object Algebras and Tagless Interpreters](https://www.reddit.com/r/haskell/comments/2stmt6/solving_the_expression_problem_with_object/)
 
+# What's next
+
+- [Why Dependent Haskell is the Future of Software Development](https://serokell.io/blog/why-dependent-haskell)
+   - Хабр / [Зависимые типы в Haskell: почему это будущее разработки программного обеспечения](https://habr.com/ru/articles/485174/)
+
 # Books
 
 - [What I Wish I Knew When Learning Haskell](https://github.com/sdiehl/wiwinwlh)
