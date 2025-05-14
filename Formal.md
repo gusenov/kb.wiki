@@ -56,3 +56,8 @@
    - [TOWARD A FORMALIZATION OF USE CASE DIAGRAM USING Z SPECIFICATIONS](https://jesaun.journals.ekb.eg/article_110104_d4c350032a8df8462fcba01bf1db2f26.pdf) by *Ahmed M. Mostafa ; Manal A. Ismail ; El Sayed M. Saad and Hatem EL-Bolok*
    - [Formalizing the use case model: A model-based approach](https://pubmed.ncbi.nlm.nih.gov/32310952/) by *Qamar Uz Zaman, Aamer Nadeem, Muddassar Azam Sindhu*
    - [Formalization, Testing and Execution of a Use Case Diagram](https://link.springer.com/chapter/10.1007/978-3-540-39893-6_6) by *Wuwei Shen & Shaoying Liu*
+
+# Courses
+
+- YouTube / [Formal Methods for Software Engineering Winter 2023/24](https://www.youtube.com/playlist?list=PLGyeoukah9Nbd1yRDj3ridE7PtcL91-5u) by *Jan Oliver Ringert*
+
