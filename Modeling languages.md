@@ -148,6 +148,7 @@
 - Leslie Lamport
    - [Microsoft Learn / Specifying Systems with TLA+](https://learn.microsoft.com/en-us/shows/specifying-systems-with-tla/)
    - YouTube
+      - [Quanta Magazine](https://www.youtube.com/@QuantaScienceChannel) / [The Man Who Revolutionized Computer Science With Math](https://www.youtube.com/watch?v=rkZzg7Vowao)
       - [Stanford Online](https://www.youtube.com/@stanfordonline) / [Programing Should Be More Than Coding](https://www.youtube.com/watch?v=6QsTfL-uXd8) by *Leslie Lamport*
          - [Хабр / Программирование — больше, чем кодинг](https://habr.com/ru/company/jugru/blog/454898/)
       - [A mirror of Leslie Lamport's TLA+ Videos on Youtube.](https://www.youtube.com/@tlavideocourse8540/)
