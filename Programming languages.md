@@ -57,6 +57,11 @@
 - **[[Scheme|Scheme]]**
 - **[[Julia|Julia]]**
 
+# What's next
+
+- Medium / [The Future of Programming is Dependent Types — Programming Word of the Day](https://medium.com/background-thread/the-future-of-programming-is-dependent-types-programming-word-of-the-day-fcd5f2634878) by *Marin Benčević*
+   - Хабр / [Зависимые типы — будущее языков программирования](https://habr.com/ru/companies/piter/articles/432416/)
+
 # misc.
 
 - [Hyperpolyglot](https://hyperpolyglot.org/)
