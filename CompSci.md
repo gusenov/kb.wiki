@@ -14,7 +14,8 @@
 - Фокcфорд.Учебник / [Информатика](https://foxford.ru/wiki/informatika)
 - [ossu/computer-science](https://github.com/ossu/computer-science)  *Path to a free self-taught education in Computer Science!*
 - Medium / [On the Nature of Computation](https://medium.com/@dyordan2/on-the-nature-of-computation-71f58b3780f7) by *Dobri Yordanov*
-- Physics Stack Exchange / [computational physics - How can the universe be a computation?](https://physics.stackexchange.com/questions/595235/how-can-the-universe-be-a-computation)
+- Nautilus / [In the Beginning, There Was Computation](https://nautil.us/in-the-beginning-there-was-computation-787023/)
+   - [Hacker News](https://news.ycombinator.com/item?id=41426714)
 
 # Everything Is Computation
 

@@ -1,5 +1,6 @@
 # misc.
 
+- Physics Stack Exchange / [computational physics - How can the universe be a computation?](https://physics.stackexchange.com/questions/595235/how-can-the-universe-be-a-computation)
 - iXBT / [Мы живем в тени другой реальности? Новая теория утверждает, что наш космос – это мембрана на краю другой Вселенной](https://www.ixbt.com/live/science/my-zhivem-v-teni-drugoy-realnosti-novaya-teoriya-utverzhdaet-chto-nash-kosmos-eto-membrana-na-krayu-drugoy-vselennoy.html)  *22 марта 2025*
 
 # Origin
