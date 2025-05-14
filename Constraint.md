@@ -89,3 +89,4 @@
 - [GECODE](https://www.gecode.org/) *is an open source C++ toolkit for developing constraint-based systems and applications.*
 - [Picat](http://picat-lang.org/) *Constraint Modeling system*
    - [My Constraint Programming Blog / The Picat book: Constraint Solving and Planning with Picat](http://www.hakank.org/constraint_programming_blog/2018/04/the_picat_book_constraint_solving_and_planning_with_picat.html)
+- [microsoft/Zen](https://github.com/microsoft/Zen)  *Zen is a constraint solving library for .NET*

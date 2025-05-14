@@ -36,6 +36,16 @@
          - [Часть 1. Что такое коммутатор, маршрутизатор и примеры работы простых сетей](https://habr.com/ru/companies/timeweb/articles/871308/)
          - [Часть 2. Что такое сеть, маска подсети, сегментация сети с помощью VLAN и маски](https://habr.com/ru/companies/timeweb/articles/874768/)
 - [Телекоммуникационные и информационные технологии](http://book.itep.ru/) (Семенов Ю.А.)
+- Microsoft Research / [Network Verification](https://www.microsoft.com/en-us/research/project/network-verification/)
+   - network verification tools
+      - [SecGuru](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/secguru.pdf) – checks network access restrictions of Network Security Groups
+      - [CrystalNet](https://www.microsoft.com/en-us/research/blog/eliminating-network-downtime) – emulates router BGP negotiation using virtual machines.
+      - [Network Logic Solver, NLS](https://www.microsoft.com/en-us/research/publication/fast-bgp-simulation-of-large-datacenters/), – simulates, at scale, BGP negotiations.
+      - [RCDC](https://www.microsoft.com/en-us/research/publication/validating-datacenters-at-scale/) – Reachability Checker in Data Centers, verifies, at scale, dataplanes in all of Microsoft’s datacenters with > 5B z3 queries per day.
+      - [VNetVerifier](https://learn.microsoft.com/en-us/azure/virtual-network-manager/concept-virtual-network-verifier) – reachability analysis tools for virtual network https://www.microsoft.com/en-us/research/publication/validating-datacenters-at-scale/configurations.
+      - Zen – [microsoft/Zen: Zen is a constraint solving library for .NET.](https://github.com/microsoft/Zen)
+      - NCVS – a system integrating most of the above tools to validate network repave operations.
+- APNIC Blog / [Zen: A general framework for compositional network modelling](https://blog.apnic.net/2021/03/25/zen-a-general-framework-for-compositional-network-modelling/) by *Ryan Beckett*
 
 # Overview, birdseye view
 
