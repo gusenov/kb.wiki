@@ -18,3 +18,9 @@
 
 - Stack Overflow
    - [parsing - Grammar Writing Tools](https://stackoverflow.com/questions/264262/grammar-writing-tools)
+
+# EverParse
+
+- [project-everest/everparse](https://github.com/project-everest/everparse)  *Automated generation of provably secure, zero-copy parsers from format specifications*
+- Microsoft Research / [EverParse: Hardening critical attack surfaces with formally proven message parsers](https://www.microsoft.com/en-us/research/blog/everparse-hardening-critical-attack-surfaces-with-formally-proven-message-parsers/)
+- [EverParse](https://www.normalesup.org/~ramanana/research/everparse/) by [Tahina RAMANANANDRO](https://www.normalesup.org/~ramanana/)
