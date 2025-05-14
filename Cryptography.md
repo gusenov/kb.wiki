@@ -14,3 +14,10 @@
 # AI
 
 - science.mail.ru / [ИИ против «Энигмы»: алгоритмы решают историческую криптозадачу за минуты](https://science.mail.ru/news/1816-ii-vzlomal-ehnigmu-za-minuty/)
+
+# EverCrypt
+
+- Microsoft Research / [EverCrypt: A Fast, Veriﬁed, Cross-Platform Cryptographic Provider](https://www.microsoft.com/en-us/research/publication/evercrypt-a-fast-veri%EF%AC%81ed-cross-platform-cryptographic-provider/)
+- QuantaMagazine.com / [Cryptography That Is Provably Secure](https://www.quantamagazine.org/how-the-evercrypt-library-creates-hacker-proof-cryptography-20190402/)
+   - [Hacker News](https://news.ycombinator.com/item?id=19563073)
+- Medium / [EverCrypt: Snake oil or a major break-through in Computer Security … Provable safe code?](https://medium.com/asecuritysite-when-bob-met-alice/evercrypt-snake-oil-or-a-major-break-through-in-computer-security-provable-safe-code-bf31d25a383a) by *Prof Bill Buchanan OBE FRSE* |
