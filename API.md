@@ -43,3 +43,13 @@
 # REST
 
 - [Леонард Ричардсон предложил использовать модель уровней зрелости для проверки соответствия API архитектурному стилю REST](https://martinfowler.com/articles/richardsonMaturityModel.html)
+
+# RESTler
+
+- [microsoft/restler-fuzzer](https://github.com/microsoft/restler-fuzzer)  *RESTler is the first stateful REST API fuzzing tool for automatically testing cloud services through their REST APIs and finding security and reliability bugs in these services.*
+- Microsoft Research / [RESTler: Stateful REST API Fuzzing](https://www.microsoft.com/en-us/research/publication/restler-stateful-rest-api-fuzzing/)
+- Medium / [Fuzz Testing With Microsoft’s RESTler](https://medium.com/swlh/fuzz-testing-with-microsofts-restler-6a3420fffe31) by *Leonardo Galdino*
+- Хабр / Как провести фаззинг REST API с помощью RESTler
+   - [Часть 1](https://habr.com/ru/companies/swordfish_security/articles/793514/)
+   - [Часть 2](https://habr.com/ru/companies/swordfish_security/articles/801313/)
+   - [Часть 3](https://habr.com/ru/companies/swordfish_security/articles/806443/)
