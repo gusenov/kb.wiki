@@ -229,6 +229,10 @@
 - MIT Technology Review / [Is this number prime? There’s a game for that.](https://www.technologyreview.com/2021/07/18/1029440/prime-number-game/)
 - iXBT / [Квантовая механика: предел сложности? Достаточно ли комплексных чисел для описания Вселенной?](https://www.ixbt.com/live/science/kvantovaya-mehanika-predel-slozhnosti-dostatochno-li-kompleksnyh-chisel-dlya-opisaniya-vselennoy.html)
 
+# Mathematical theory of everything
+
+- QuantaMagazine.com / [How Gödel’s Proof Works](https://www.quantamagazine.org/how-godels-proof-works-20200714/)  *His incompleteness theorems destroyed the search for a mathematical theory of everything.*
+
 # Arithmetic
 
 - PsyPost.org / [The biological blueprint of arithmetic: Unveiling the connection between evolutionary perception and mathematics](https://www.psypost.org/the-biological-blueprint-of-arithmetic-unveiling-the-connection-between-evolutionary-perception-and-mathematics/)

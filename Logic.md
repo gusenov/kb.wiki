@@ -52,6 +52,29 @@
    - [8 задач на составление последовательностей — проверьте свою способность рассуждать логически](https://mel.fm/ucheba/fakultativ/7806153-1-3-6-10-15-a-dalshe-chto-8-zadachek-na-posledovatelnosti-s-podvokhami)
    - [83 логические задачи, которые дети решат быстрее взрослых](https://mel.fm/ucheba/fakultativ/3892105-83-logicheskiye-zadachi-kotoryye-deti-reshat-bystreye-vzroslykh)
 
+# Gödel
+
+- Wikipedia
+   - [Gödel's incompleteness theorems](https://en.wikipedia.org/wiki/G%C3%B6del%27s_incompleteness_theorems)
+      - [Теоремы Гёделя о неполноте](https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BE%D1%80%D0%B5%D0%BC%D1%8B_%D0%93%D1%91%D0%B4%D0%B5%D0%BB%D1%8F_%D0%BE_%D0%BD%D0%B5%D0%BF%D0%BE%D0%BB%D0%BD%D0%BE%D1%82%D0%B5)
+- TED Talk / [The paradox at the heart of mathematics: Gödel's Incompleteness Theorem](https://www.ted.com/talks/marcus_du_sautoy_the_paradox_at_the_heart_of_mathematics_godel_s_incompleteness_theorem) by *Marcus du Sautoy*
+   - [YouTube / @TEDEd](https://www.youtube.com/watch?v=I4pQbo5MQOs)
+- Quanta Magazine / [How Gödel’s Proof Works](https://www.quantamagazine.org/how-godels-proof-works-20200714/)
+- r/explainlikeimfive
+   - [Can anyone ELI5 (or 12) the implications of Gödel's incompleteness theorems?](https://www.reddit.com/r/explainlikeimfive/comments/j8yq3/comment/c2a5pp4/)
+      - [Hacker News](https://news.ycombinator.com/item?id=3494636)
+   - [ELI5 What does Godël's Incompleteness Theorem actually mean and imply? I just saw Ted-Ed's video on this topic and didn't fully understand what it means or what the implications of this are.](https://www.reddit.com/r/explainlikeimfive/comments/uiwesy/eli5_what_does_god%C3%ABls_incompleteness_theorem/)
+- Mathematics Stack Exchange
+   - [logic - Can someone explain Gödel's incompleteness theorems in layman terms?](https://math.stackexchange.com/questions/453503/can-someone-explain-g%c3%b6dels-incompleteness-theorems-in-layman-terms)
+- AlgorithmSoup.wordpress.com / [What Made Gödel’s Incompleteness Theorem Hard to Prove: It’s about How You Say it, Not Just What You Say](https://algorithmsoup.wordpress.com/2018/10/01/what-made-godels-incompleteness-theorem-hard-to-prove-its-about-how-you-say-it-not-just-what-you-say/)
+- [200 ЗАКОНОВ МИРОЗДАНИЯ](https://elementy.ru/trefil) / [Теорема Гёделя о неполноте](https://elementy.ru/trefil/21142/Teorema_Gyodelya_o_nepolnote)
+- neerc.ifmo.ru/wiki / [1я и 2я теоремы Геделя о неполноте арифметики](https://neerc.ifmo.ru/wiki/index.php?title=1%D1%8F_%D0%B8_2%D1%8F_%D1%82%D0%B5%D0%BE%D1%80%D0%B5%D0%BC%D1%8B_%D0%93%D0%B5%D0%B4%D0%B5%D0%BB%D1%8F_%D0%BE_%D0%BD%D0%B5%D0%BF%D0%BE%D0%BB%D0%BD%D0%BE%D1%82%D0%B5_%D0%B0%D1%80%D0%B8%D1%84%D0%BC%D0%B5%D1%82%D0%B8%D0%BA%D0%B8)
+- [теорема геделя на коленке](https://avva.livejournal.com/3325012.html) (Анатолий Воробей,  программист в Google)
+- YouTube / [Теорема Гёделя о (не)полноте](https://www.youtube.com/watch?v=yDcexY6rEz8) ([Маткульт-привет! :: Алексей Савватеев и Ко](https://www.youtube.com/@%D0%9C%D0%B0%D1%82%D0%BA%D1%83%D0%BB%D1%8C%D1%82-%D0%BF%D1%80%D0%B8%D0%B2%D0%B5%D1%82%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B9%D0%A1%D0%B0%D0%B2%D0%B2%D0%B0%D1%82%D0%B5%D0%B5))
+- Хабр
+   - [Теорема Гёделя о неполноте за 20 минут](https://habr.com/ru/articles/400513/)
+   - [Неполнота науки: как жил и что доказал Курт Гёдель?](https://habr.com/ru/companies/macloud/articles/560132/)
+
 # AI
 
 - iXBT.com / [Grok-3 Mini вошёл в историю, опередив все остальные модели. Илон Маск заявил, что «скоро ИИ намного превзойдет лучших людей в рассуждениях»](https://www.ixbt.com/news/2025/04/15/grok-3-mini.html)  *15 апреля 2025*

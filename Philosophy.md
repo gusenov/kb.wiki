@@ -5,6 +5,11 @@
 - BURO. / [Как родной и иностранный языки влияют на восприятие реальности? Отвечает философ](https://www.buro247.ru/community/society/17-nov-2020-language-and-mind.html)
 - Skillbox Media / [Что происходит с мышлением при чтении сложных философских текстов](https://skillbox.ru/media/education/chto-proiskhodit-s-myshleniem-pri-chtenii-slozhnykh-filosofskikh-tekstov/)
 
+# Books
+
+- [Интеллектуальные уловки. Критика современной философии постмодерна](https://scepsis.net/library/id_1052.html) (Жан Брикмон, Ален Сокал)
+   - [11. Некоторые злоупотребления теоремой Геделя и теорией множеств](https://scepsis.net/library/id_1167.html)
+
 # Courses
 
 - Открытое образование
