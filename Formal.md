@@ -61,3 +61,6 @@
 
 - YouTube / [Formal Methods for Software Engineering Winter 2023/24](https://www.youtube.com/playlist?list=PLGyeoukah9Nbd1yRDj3ridE7PtcL91-5u) by *Jan Oliver Ringert*
 
+# Talks
+
+- [Employing Formal Methods at Scale for a Reliable Cloud](https://www.cs.ucla.edu/upcoming-events/cs-201-employing-formal-methods-at-scale-for-a-reliable-cloud-ryan-beckett-microsoft-research/) by *RYAN BECKETT, Microsoft Research*
