@@ -4,9 +4,6 @@
 - Хабр / [СМИ: российские девелоперы потеряли доступ к части проектной документации из-за блокировки облачных аккаунтов Autodesk](https://habr.com/ru/news/828830/)
 - [Theia 2D to 3D](https://spare-parts-3d.com/theia-beta/)
    - [Французский стартап Spare Parts 3D разработал программу для конвертации «бумажных» чертежей в 3D-модели](https://3dtoday.ru/blogs/news3dtoday/francuzskii-startap-spare-parts-3d-razrabotal-programmu-dlya-konvertacii-bumaznyx-certezei-v-3d-modeli)
-- [picoCAD](https://johanpeitz.itch.io/picocad) by *Johan Peitz*
-   - [r/picocad](https://www.reddit.com/r/picocad/)
-   - [Hacker News](https://news.ycombinator.com/item?id=34101251)
 - [a geometric modeling system (GMS). Such systems might form the kernel of a CAD/CAM system.](https://www.cs.sjsu.edu/faculty/pearce/modules/lectures/tdd/testing.htm)
 
 # Tools
@@ -28,3 +25,10 @@
 # [Tinkercad](https://www.tinkercad.com/)  *Create 3D digital designs with online CAD*
 
 - Хабр / [3D-моделирование в TinkerCAD для детей: все о программе и полезные ресурсы](https://habr.com/ru/companies/pixel_study/articles/841756/)
+
+# picoCAD
+
+- [picoCAD](https://johanpeitz.itch.io/picocad) by *Johan Peitz*
+   - [Hacker News](https://news.ycombinator.com/item?id=34101251)
+- [r/picocad](https://www.reddit.com/r/picocad/)
+- YouTube / [@gamefromscratch](https://www.youtube.com/@gamefromscratch) / [picoCAD -- A Tiny Modeller For Tiny Models](https://www.youtube.com/watch?v=KNzL5QCHZj0)
