@@ -133,6 +133,9 @@
    - [system design](https://www.freecodecamp.org/news/tag/system-design/)
       - [Software System Design for Beginners](https://www.freecodecamp.org/news/software-system-design-for-beginners/)  *basic engineering design patterns that are used to build large-scale distributed systems*
           - YouTube / [freeCodeCamp.org](https://www.youtube.com/@freecodecamp) / [System Design for Beginners Course](https://www.youtube.com/watch?v=m8Icp_Cid5o)
+- YouTube
+   - [MIT OpenCourseWare](https://www.youtube.com/@mitocw)
+      - [MIT 16.842 Fundamentals of Systems Engineering, Fall 2015](https://www.youtube.com/playlist?list=PLUl4u3cNGP60jIMmB53zl6awCKMnABhYx)
 
 # Books
 
