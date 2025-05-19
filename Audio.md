@@ -48,3 +48,8 @@
 
 - [Nemisindo](https://nemisindo.com/)  *offers sound design services based on our innovative procedural audio technology.*
 - Procedural Foley Sound Design: [1](http://tsugi-studio.com/blog/2022/05/24/procedural-foley-sound-design-1/), [2](http://tsugi-studio.com/blog/2022/05/31/procedural-foley-sound-design-2/)
+
+# AI
+
+- [VALL-E](https://valle-demo.github.io/)  *Neural Codec Language Models are Zero-Shot Text to Speech Synthesizers*
+   - [IXBT.COM / Искусственный интеллект Microsoft VALL-E может имитировать любой человеческий голос, послушав оригинал всего три секунды](https://www.ixbt.com/news/2023/01/10/microsoft-vall-e.html)
