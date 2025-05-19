@@ -3,12 +3,19 @@
 - 24.KG / [Павел Дуров решил переформатировать Telegram в полноценную видеоплатформу](https://24.kg/tehnoblog/313437_pavel_durov_reshil_pereformatirovat_Telegram_vpolnotsennuyu_videoplatformu/)  *07 декабря 2024*
 - [Can You Believe Telegram Runs on Just 30 Engineers?](https://www.linkedin.com/posts/ilyindev_can-you-believe-telegram-runs-on-just-30-activity-7186679605062246400-aGkE/)
 
+# API
+
+- [@mtproto/core](https://mtproto-core.js.org/)  *Telegram API JS (MTProto) client library for Node.js and browser*
+   - [alik0211/mtproto-core](https://github.com/alik0211/mtproto-core)  *Telegram API JS (MTProto) client library for Node.js and browser*
+
 # Bots
 
 - Хабр / [Telegram бот для управления торрент клиентом и интеграция с трекером](https://habr.com/ru/articles/826774/)  *5 июл 2024*
 - Хабр / [Telegram вместо студии звукозаписи: как я создал бота для мобильных музыкантов](https://habr.com/ru/companies/selectel/articles/831348/)  *25 июл 2024*
 - Хабр / [Обучение разработке чат-ботов Telegram: топ-15 курсов](https://habr.com/ru/articles/833696/)  *4 авг 2024*
 - Хабр / [Создание бота для телеграмма на c++, используя библиотеку Boost](https://habr.com/ru/articles/878510/)  *1 фев 2025*
+- [Nutgram.dev](https://nutgram.dev/)  *The Telegram bot framework*
+   - [nutgram/nutgram](https://github.com/nutgram/nutgram)
 
 # Apps
 

@@ -6,6 +6,7 @@
       - [Map features](https://wiki.openstreetmap.org/wiki/Map_features)
 - Apple Developer Documentation / [MapKit JS](https://developer.apple.com/documentation/mapkitjs/)
 - Пикабу / [Правильная карта](https://pikabu.ru/story/pravilnaya_karta_12195166)
+- [The Organic Maps Open-Source Project](https://github.com/organicmaps)  *Detailed Offline Maps for Travellers, Tourists, Hikers and Cyclists*
 
 # Wikipedia
 

@@ -1,3 +1,5 @@
+# misc.
+
 - RealPython.com / [Python Web Scraping Tutorials](https://realpython.com/tutorials/web-scraping/)
    - *Web scraping is about downloading structured data from the web, selecting some of that data, and passing along what you selected to another process*
 
@@ -18,3 +20,8 @@
 # AI
 
 - [This Agent is scraping the web like a human!](https://www.linkedin.com/posts/avi-chawla_this-agent-is-scraping-the-web-like-a-human-ugcPost-7318579937576108032-MOo8/)
+
+# Google Play
+
+- [facundoolano/google-play-scraper](https://github.com/facundoolano/google-play-scraper)  *Node.js scraper to get data from Google Play*
+- [facundoolano/google-play-api](https://github.com/facundoolano/google-play-api)  *Turns google-play-scraper into a RESTful API*

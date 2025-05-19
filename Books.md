@@ -59,6 +59,7 @@
    - YouTube
       - [МДС Архив](https://www.youtube.com/user/walter101111/videos)
       - [Радио "Модель для сборки"](https://www.youtube.com/watch?v=ZFYMP93xQvs)
+- [seanap/Plex-Audiobook-Guide](https://github.com/seanap/Plex-Audiobook-Guide)  *A walkthrough for optimal Audiobook experience using Plex*
 
 # Википедия
 

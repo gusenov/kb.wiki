@@ -26,6 +26,12 @@
    - [Learn the Basics of Go by Building a Full Stack Web App with React and Go](https://www.freecodecamp.org/news/learn-the-basics-of-go-by-building-a-full-stack-web-app-with-react-and-go/)  *how to set up the project, build APIs, handle server-side logic*
    - [How to Write Benchmark Tests for Your Golang Functions](https://www.freecodecamp.org/news/how-to-write-benchmark-tests-for-your-golang-functions/)  *If you want to test the performance of your Go code, you can write some benchmark tests. These analyze the speed and memory usage of various functions and code blocks.*
    - [How to Fuzz Test Golang HTTP Services](https://www.freecodecamp.org/news/how-to-fuzz-test-golang-http-services/)  *As a dev, you won't be able to imagine all possible inputs a program might get. You can test for edge cases but there'll always be things you didn't expect. This is where fuzz testing can help – and here, Alex shows you how to fuzz Go HTTP services.*
+- [google/wire](https://github.com/google/wire)  *Compile-time Dependency Injection for Go*
+
+# JSON
+
+- [elastic/go-fastjson](https://github.com/elastic/go-fastjson)  *fast JSON encoder for Go*
+- [valyala/fastjson](https://github.com/valyala/fastjson)  *Fast JSON parser and validator for Go. No custom structs, no code generation, no reflection*
 
 # Typing
 
@@ -42,6 +48,7 @@
 # Command-Line
 
 - **[Powerful Command-Line Applications in Go. Build Fast and Maintainable Tools](https://pragprog.com/titles/rggo/powerful-command-line-applications-in-go/)** by *Ricardo Gerardi* - 508 pages
+- [peterbourgon/ff](https://github.com/peterbourgon/ff)  *Flags-first package for configuration*
 
 # GitHub
 
@@ -58,6 +65,7 @@
 - **[Test-Driven Development in Go](https://www.packtpub.com/product/test-driven-development-in-go/9781803247878)** by *Adelina Simion* - 338 pages
 - Medium / [Testing in Go — Some tools you can use](https://medium.com/@andrewdavisescalona/testing-in-go-some-tools-you-can-use-f3e79b398d8d) by *Andrew Davis Escalona*
 - r/golang / [Testing frameworks, which to use?](https://www.reddit.com/r/golang/comments/t3cbsv/testing_frameworks_which_to_use/)
+- [uber-go/mock](https://github.com/uber-go/mock)  *GoMock is a mocking framework for the Go programming language.*
 
 ## Testify
 
@@ -177,3 +185,7 @@
 
 - ITC.ua / [Изучаем язык программирования Golang/Go: курсы для новичков и не только](https://itc.ua/articles/yzuchaem-yazyk-programmyrovanyya-golang-go-kursy-dlya-novychkov-y-ne-tolko/)
 - Яндекс Практикум / [Онлайн-курс «Go-разработчик с нуля»: обучение бэкенд-разработке на Go](https://practicum.yandex.ru/go-developer-basic/)
+
+# Equality
+
+- [go-test/deep](https://github.com/go-test/deep)  *Golang deep variable equality test that returns human-readable differences*

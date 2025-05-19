@@ -4,6 +4,10 @@
    - [The Design Patterns for Distributed Systems Handbook – Key Concepts Every Developer Should Know](https://www.freecodecamp.org/news/design-patterns-for-distributed-systems/)
 - [80% of system design problems can be tackled with these 20% of distributed systems patterns](https://www.linkedin.com/posts/prafful-agarwal_80-of-system-design-problems-can-be-tackled-activity-7312344353903910912-V8HH/) by *Prafful Agarwal*
 - Хабр / [ACID, BASE, CAP: Фундамент архитектуры распределенных систем](https://habr.com/ru/articles/906220/)
+- [Dapr.io](https://dapr.io/)  *Distributed Application Runtime*
+   - [dapr/dapr](https://github.com/dapr/dapr)  *Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.*
+   - [dapr/quickstarts](https://github.com/dapr/quickstarts)  *Dapr quickstart code samples and tutorials showcasing core Dapr capabilities*
+
 
 # Wikipedia
 

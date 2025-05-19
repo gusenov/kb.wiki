@@ -99,7 +99,16 @@
 # Zed
 
 - [Zed](https://zed.dev/)  *is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.*
+- [zed-industries/zed](https://github.com/zed-industries/zed)  *Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.*
 
 # [micro](https://micro-editor.github.io/)  *a modern and intuitive terminal-based text editor*
 
 # [Light Table](http://lighttable.com/)  *The next generation code editor*
+
+# [Cursor](https://www.cursor.com/)  *The AI Code Editor*
+
+- [PatrickJS/awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules)  *📄 A curated list of awesome .cursorrules files*
+
+# [Void](https://voideditor.com/)  *is an open source Cursor alternative. Write code with the best AI tools, use any model, and retain full control over your data.*
+
+- [voideditor/void](https://github.com/voideditor/void)

@@ -1,4 +1,5 @@
 - М.ВИДЕО / [Топ-11 программ для просмотра «Андроид ТВ»](https://www.mvideo.ru/blog/podborki/priyatnogo-prosmotra-luchshie-prilozheniya-dlya-android-tv)
+- [Free-TV/IPTV](https://github.com/Free-TV/IPTV)  *M3U Playlist for free TV channels*
 
 # Wikipedia
 

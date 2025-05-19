@@ -97,6 +97,8 @@
 # Hardware description language
 
 - [**Clash** is a functional hardware description language that borrows both its syntax and semantics from the functional programming language Haskell.](https://clash-lang.org/)
+- [CELLO](https://www.cellocad.org/)
+   - [CIDARLAB/cello](https://github.com/CIDARLAB/cello)  *Genetic circuit design automation*
 
 # SBC
 

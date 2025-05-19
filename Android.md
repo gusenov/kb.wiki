@@ -57,3 +57,13 @@
 # AI
 
 - [Have you wondered how artificial intelligence can transform your Android apps?](https://www.linkedin.com/posts/androiddev_androidai-ugcPost-7246565153377263616-Gucf/)
+
+# ORM
+
+- [AlexeyZatsepin/Android-ORM-benchmark](https://github.com/AlexeyZatsepin/Android-ORM-benchmark)  *Performance comparison of Android ORM Frameworks*
+
+# Min
+
+- [Absolutely minimal Android project](https://czak.pl/posts/minimal-android-project) by *Łukasz Adamczak*
+   - [czak/minimal-android-project](https://github.com/czak/minimal-android-project)
+- [csells/min-kotlin-android](https://github.com/csells/min-kotlin-android)  *Minimal Kotlin app for Android.*

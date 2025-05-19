@@ -1,3 +1,5 @@
+# misc.
+
 - [LilyPond – Music notation for everyone](http://lilypond.org/)
    - [LilyPond Learning Manual: 4.6.3 Real music example](http://lilypond.org/doc/Documentation/learning/real-music-example)
 - [Csound](https://github.com/csound/)  *A sound and music computing system.*
@@ -11,6 +13,10 @@
 - [Winamp](https://winamp.com/)
    - [WinampDesktop/winamp](https://github.com/WinampDesktop/winamp)  *Iconic media player*
    - Хабр / [Llama Group открыла исходный код Winamp в рамках перевода проекта на модель для совместного развития](https://habr.com/ru/news/845760/)
+
+# Courses
+
+- HuggingFace.com / [Learn](https://huggingface.co/learn) / [Audio Course](https://huggingface.co/learn/audio-course/)
 
 # Wiki
 

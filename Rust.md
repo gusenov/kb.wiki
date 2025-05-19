@@ -7,6 +7,7 @@
 - [Docs.rs](https://docs.rs/)
 - [freeCodeCamp.org](https://www.youtube.com/@freecodecamp) / [Learn Rust Programming - Complete Course](https://www.youtube.com/watch?v=BpPEoZW5IiY)
 - Medium / [We have polymorphism at home 🦀!](https://medium.com/@alighahremani1377/we-have-polymorphism-at-home-d9f21f5565bf) by *Ali ghahremani*
+- [tokio-rs/tokio](https://github.com/tokio-rs/tokio)  *A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ...*
 
 # [Key|core|essential] concepts, terminology, nomenclature
 

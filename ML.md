@@ -30,6 +30,10 @@
 - MIT / [“Periodic table of machine learning” could fuel AI discovery](https://news.mit.edu/2025/machine-learning-periodic-table-could-fuel-ai-discovery-0423)  *shows how more than 20 classical algorithms are connected. The new framework sheds light on how scientists could fuse strategies from different methods to improve existing AI models or create new*
    - [LinkedIn](https://www.linkedin.com/posts/mit-csail_mit-researchers-created-a-periodic-table-activity-7320794684878950401-q-ew/)
 - SecurityLab.ru / [Таблица Менделеева для нейросетей: MIT разложил ИИ по полочкам](https://www.securitylab.ru/news/558691.php)
+- [ONNX.ai](https://onnx.ai/)  *is an open format built to represent machine learning models. ONNX defines a common set of operators - the building blocks of machine learning and deep learning models - and a common file format to enable AI developers to use models with a variety of frameworks, tools, runtimes, and compilers.*
+   - [onnx/onnx](https://github.com/onnx/onnx)  *Open standard for machine learning interoperability*
+- [cookiengineer/machine-learning-for-dummies](https://github.com/cookiengineer/machine-learning-for-dummies)  *Machine Learning for Dummies (aka Artificial Intelligence aka Deep Learning)*
+- HuggingFace.com / [Learn](https://huggingface.co/learn) / [Diffusion Models Course](https://huggingface.co/learn/diffusion-course/unit0/1)
 
 # GitHub
 
@@ -104,6 +108,7 @@
 - [Python Deep Learning Tutorial](https://www.tutorialspoint.com/python_deep_learning/)
 - Stepik / [Школа глубокого обучения МФТИ](https://stepik.org/org/dlschool)
 - [O’Reilly / Build a super fast deep learning machine for under $1,000](https://www.oreilly.com/content/build-a-super-fast-deep-learning-machine-for-under-1000/)
+- HuggingFace.com / [Learn](https://huggingface.co/learn) / [Deep Reinforcement Learning Course](https://huggingface.co/learn/deep-rl-course/)
 
 # Transformers
 

@@ -10,6 +10,8 @@
    - [Хабр / Восхитительная теория [якорных] баз данных от Ларса Рённбека](https://habr.com/ru/articles/808191/)
 - [The IntelliJ IDEA Blog / Application vs. Database: Who Actually Owns Your Data Model?](https://blog.jetbrains.com/idea/2024/06/new-livestream-java-22-and-intellij-ideanew-livestream-4/)
 - [JetBrains](https://www.jetbrains.com/) / [Guide](https://www.jetbrains.com/guide/) / [Databases](https://www.jetbrains.com/guide/databases/)
+- [typedb/typedb](https://github.com/typedb/typedb)  *TypeDB: the power of programming, in your database*
+- [apple/foundationdb](https://github.com/apple/foundationdb)  *FoundationDB - the open source, distributed, transactional key-value store*
 
 # History, evolution
 
@@ -109,6 +111,7 @@
 - EDB / [Why more and more enterprises are choosing PostgreSQL as their go-to database!](https://www.enterprisedb.com/postgres-tutorials/why-more-and-more-enterprises-are-choosing-postgresql-their-go-database)
 - [PGlite](https://pglite.dev/)  *is a WASM Postgres build packaged into a TypeScript/JavaScript client library, that enables you to run Postgres in the browser, Node.js and Bun, with no need to install any other dependencies.*
 - Хабр / [Транзакции в базах данных на примере PostgreSQL](https://habr.com/ru/articles/860982/)
+- [Snaplet](https://github.com/snaplet)  *Seed your Postgres database with production-like data so you can code, debug, and test with ease*
 
 # SQLite
 
@@ -137,6 +140,7 @@
    - [How Redis achieve concurrent operation with single thread](https://codescoddler.medium.com/how-redis-achieve-concurrent-operation-with-single-thread-e0c8d5e33bc3) by *Namrata*
 - Stack Overflow
    - [multithreading - Redis is single-threaded, then how does it do concurrent I/O?](https://stackoverflow.com/questions/10489298/redis-is-single-threaded-then-how-does-it-do-concurrent-i-o)
+- [smallyunet/advanced-java](https://github.com/smallyunet/advanced-java) / [docs/high-concurrency/redis-single-thread-model.md](https://github.com/smallyunet/advanced-java/blob/master/docs/high-concurrency/redis-single-thread-model.md)
 
 # ODBMS
 

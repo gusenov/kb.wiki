@@ -1,3 +1,9 @@
+# misc.
+
+- [zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/zephyr)  *Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures.*
+
+# Books
+
 - **The Complete Edition – Software Engineering for Real-Time Systems. A software engineering perspective toward designing real-time systems** by *Jim Cooling*
 
 # Linux

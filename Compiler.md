@@ -20,6 +20,7 @@
    - Хабр / [Вам следует написать новый (ужасный) язык программирования](https://habr.com/ru/companies/ruvds/articles/835974/)
 - LinkedIn / [Graphs are fundamental in compilers](https://www.linkedin.com/posts/compilers-lab_graph-compiler-theory-activity-7319048830363037696-4_MP/)
    - *Almost every major stage of a modern compiler leverages graph algorithms: control flow graphs, data flow analyses, register allocation, dependence graphs...*
+- [rui314/chibicc](https://github.com/rui314/chibicc)  *A small C compiler*
 
 # Books
 
@@ -53,6 +54,8 @@
 - **[Learn LLVM 12](https://www.packtpub.com/product/learn-llvm-12/9781839213502)** by *Kai Nacke* - 392 pages
    - Chapter 11: Debugging Using LLVM Tools
       - [Performance profiling with XRay](https://subscription.packtpub.com/book/cloud-and-networking/9781839213502/14/ch14lvl1sec77/performance-profiling-with-xray)
+- [learn-llvm/awesome-llvm](https://github.com/learn-llvm/awesome-llvm)  *A curated list of awesome LLVM (including Clang, etc) related resources.*
+- axic / [FRONTENDS.md](https://gist.github.com/axic/62d66fb9d8bccca6cc48fa9841db9241)  *LLVM Frontends*
 
 # Courses
 

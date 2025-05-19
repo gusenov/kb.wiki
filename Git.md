@@ -16,6 +16,8 @@
 - [JetBrains](https://www.jetbrains.com/) / [Guide](https://www.jetbrains.com/guide/) / [Git](https://www.jetbrains.com/guide/tags/git/)
 - [𝗠𝗼𝘀𝘁 𝗨𝘀𝗲𝗱 𝗚𝗶𝘁 𝗰𝗼𝗺𝗺𝗮𝗻𝗱𝘀](https://www.linkedin.com/feed/update/urn:li:activity:7245629827775373312/)
 - Хабр / [15 команд Git, которые покрывают 90% повседневной работы разработчика](https://habr.com/ru/articles/905658/)
+- [gitui-org/gitui](https://github.com/gitui-org/gitui)  *Blazing 💥 fast terminal-ui for git written in rust 🦀*
+- [altsem/gitu](https://github.com/altsem/gitu)  *A TUI Git client inspired by Magit*
 
 # History, evolution
 

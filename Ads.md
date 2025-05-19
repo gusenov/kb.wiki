@@ -5,6 +5,14 @@
 # Wiki
 
 - [Advertising](https://en.wikipedia.org/wiki/Advertising)  *is the practice and techniques employed to bring attention to a product or service.*
+- [Category:Ad blocking software](https://en.wikipedia.org/wiki/Category:Ad_blocking_software)
+- [uBlock Origin](https://en.wikipedia.org/wiki/UBlock_Origin)  *is a free and open-source browser extension for content filtering, including ad blocking.*
+
+# Versus
+
+- TheRunTime.com / [uBlock Origin vs. Adblock Plus: Which One is A Better Adblocker?](https://theruntime.com/ublock-origin-vs-adblock-plus-which-one-is-a-better-adblocker/)
+   - r/Adblock / [uBlock Origin vs. Adblock Plus: Which One is A Better Adblocker?](https://www.reddit.com/r/Adblock/comments/b14fdh/ublock_origin_vs_adblock_plus_which_one_is_a/)
+- r/Adblock / [what's the difference between adblock and adblock plus?](https://www.reddit.com/r/Adblock/comments/buhkqg/whats_the_difference_between_adblock_and_adblock/)
 
 # AI
 

@@ -1,3 +1,5 @@
+# misc.
+
 - [Python documentation](https://docs.python.org)
    - [The Python Standard Library](https://docs.python.org/library/)
       - [traceback — Print or retrieve a stack traceback](https://docs.python.org/library/traceback.html)
@@ -19,6 +21,17 @@
 - [JetBrains](https://www.jetbrains.com/) / [Guide](https://www.jetbrains.com/guide/)
    - [Python](https://www.jetbrains.com/guide/python/)
    - [Django](https://www.jetbrains.com/guide/django/)
+- [pydantic/FastUI](https://github.com/pydantic/FastUI)  *Build better UIs faster.*
+   - [FastUI Demo](https://fastui-demo.onrender.com/)
+- [pydantic/pydantic](https://github.com/pydantic/pydantic)  *Data validation using Python type hints*
+   - [docs.pydantic.dev](https://docs.pydantic.dev/)
+- [jpmorganchase/python-training](https://github.com/jpmorganchase/python-training)  *Python training for business analysts and traders*
+- [Scientific-Python.org](https://scientific-python.org/)
+   - [GitHub](https://github.com/scientific-python)
+
+# JSON
+
+- [ijl/orjson](https://github.com/ijl/orjson)  *Fast, correct Python JSON library supporting dataclasses, datetimes, and numpy*
 
 # Ecosystem
 
@@ -30,6 +43,7 @@
 - RealPython.com / [Duck Typing in Python: Writing Flexible and Decoupled Code](https://realpython.com/duck-typing-python/)
 - [mypy-lang.org](https://www.mypy-lang.org/)  *is an optional static type checker for Python that aims to combine the benefits of dynamic (or "duck") typing and static typing.*
    - [python/mypy](https://github.com/python/mypy)  *Optional static typing for Python*
+- [microsoft/pyright](https://github.com/microsoft/pyright)  *Static Type Checker for Python*
 
 # Wikipedia
 
@@ -59,6 +73,7 @@
 - [**Building Versatile Mobile Apps with Python and REST. RESTful Web Services with Django and React**](https://link.springer.com/book/10.1007/978-1-4842-6333-4#about) by *Art Yudin* - 348 pages
 - **[Building SPAs with Django and HTML Over the Wire. Learn to build real-time single page applications with Python](https://www.packtpub.com/product/building-spas-with-django-and-html-over-the-wire/9781803240190)** by *Andros Fenollosa* - 264 pages
 - [JetBrains](https://www.youtube.com/@JetBrainsTV) / [Working with Django in PyCharm Professional Edition](https://www.youtube.com/playlist?list=PLQ176FUIyIUaa3jJ2LJFg05-xlO5bdEsK)
+- [encode/django-rest-framework](https://github.com/encode/django-rest-framework)  *Web APIs for Django. 🎸*
 
 # Test
 
@@ -104,6 +119,7 @@
 
 - RealPython.com / [Logging in Python: Introduction (Video)](https://realpython.com/videos/logging-python-introduction/)
 - Хабр / [Тонкости работы с логгированием в Python: краткий гайд для разработчиков](https://habr.com/ru/articles/899244/)
+- [DogukanUrker/Tamga](https://github.com/dogukanurker/tamga)  *Modern, logging utility for Python with multiple output formats and colorful console output.*
 
 # Persistence
 
@@ -112,3 +128,20 @@
 # Memory Management
 
 - Хабр / [Управление памятью в Python: как язык заботится о ресурсах за вас и когда стоит вмешаться](https://habr.com/ru/companies/ibs/articles/905376/)
+
+# ORM
+
+- GitHub / [Tortoise](https://github.com/tortoise)  *Familiar asyncio ORM for python, built with relations in mind*
+   - [tortoise/orm-benchmarks](https://github.com/tortoise/orm-benchmarks)  *Simple benchmark suite so we can make tortoise go faster*
+
+# Critique
+
+- [Python Is Not A Great Programming Language](https://gist.github.com/RobertAKARobin/a1cba47d62c009a378121398cc5477ea)
+
+# Command-Line
+
+- [tomerfiliba/plumbum](https://github.com/tomerfiliba/plumbum)  *is a small yet feature-rich library for shell script-like programs*
+
+# Debugging
+
+- [gruns/icecream](https://github.com/gruns/icecream)  *🍦 Never use print() to debug again.*

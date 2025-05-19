@@ -57,6 +57,8 @@
 # Подсчёт калорий
 
 - [FatSecret](https://www.fatsecret.ru/)  *приложения для подсчёта калорий*
+- [OpenNutriTracker](https://simonoppowa.github.io/OpenNutriTracker-Website/)
+   - [simonoppowa/OpenNutriTracker](https://github.com/simonoppowa/OpenNutriTracker)  *🍴 OpenNutriTracker is a free and open source calorie tracker with a focus on simplicity and privacy.*
 - [Таблица калорийности](https://www.tablicakalorijnosti.ru/)
 - [Calorie table, Food Diary, Food Database](https://fddb.info/db/en/index.html)
 

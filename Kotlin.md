@@ -13,6 +13,7 @@
       - [Kotlin 1.4 Online Event](https://www.youtube.com/playlist?list=PLQ176FUIyIUankIQrXKNfXaOxOPx04D8V)
       - [Server-side with Kotlin Webinar Series](https://www.youtube.com/playlist?list=PLQ176FUIyIUbxAHiN_LpP3JUqgZeDGR1C)
       - [TeamCity Kotlin DSL tutorials](https://www.youtube.com/playlist?list=PLQ176FUIyIUaW-RqAJLbSZe59l6r7t8wp)
+- [amzn/app-platform](https://github.com/amzn/app-platform)  *A lightweight application framework for state and memory management suitable for Kotlin Multiplatform projects.*
 
 # Books
 

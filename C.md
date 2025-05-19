@@ -50,6 +50,7 @@
 # GitHub
 
 - [rui314/chibicc: A small C compiler](https://github.com/rui314/chibicc) *is the most readable compiler in the small C compiler category. One of the key points to achieve that is to avoid writing code that is too clever.*
+- [orangeduck/Cello](https://github.com/orangeduck/Cello)  *Higher level programming in C*
 
 # Debugging
 

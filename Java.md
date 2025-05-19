@@ -15,6 +15,9 @@
 - The IntelliJ IDEA Blog / [Top Tools for Java Developers in 2024](https://blog.jetbrains.com/idea/2024/07/top-tools-for-java-developers-in-2024/)
 - [JetBrains](https://www.jetbrains.com/) / [Guide](https://www.jetbrains.com/guide/) / [Java](https://www.jetbrains.com/guide/java/)
 - Хабр / [«Голая Java» или разработка без всего](https://habr.com/ru/articles/841574/)
+- [gunnarmorling/1brc](https://github.com/gunnarmorling/1brc?tab=readme-ov-file)  *1️⃣🐝🏎️ The One Billion Row Challenge -- A fun exploration of how quickly 1B rows from a text file can be aggregated with Java*
+- [kaikramer/keystore-explorer](https://github.com/kaikramer/keystore-explorer)  *KeyStore Explorer is a free GUI replacement for the Java command-line utilities keytool and jarsigner.*
+- [smallyunet/advanced-java](https://github.com/smallyunet/advanced-java)  *Internet Java Engineer Advanced Knowledge Completely Literacy*
 
 # History
 

@@ -12,6 +12,7 @@
 
 # Courses
 
+- HuggingFace.com / [Learn](https://huggingface.co/learn) / [Agents Course](https://huggingface.co/learn/agents-course/)
 - [Agent Based Modeling of Complex Adaptive Systems (Basic)](https://ocw.tudelft.nl/courses/agent-based-modeling-of-complex-adaptive-systems-basic/)
    - [Course materials](https://ocw.tudelft.nl/courses/agent-based-modeling-of-complex-adaptive-systems-basic/?view=course-materials)
       - [Lectures](https://ocw.tudelft.nl/courses/agent-based-modeling-of-complex-adaptive-systems-basic/?view=lectures)

@@ -109,6 +109,7 @@
 - [1997 IEEE 1074 Framework](https://web.archive.org/web/20180920153409/http://arantxa.ii.uam.es/~sacuna/is1/normas/IEEE_Std_1074_1997.pdf)
    - ЖЖ / [IEEE 1074-1997. Как много в этом слове.](https://lafy.livejournal.com/28910.html)
 - TheNewStack.io / [How AI Is Reshaping the Software Development Life Cycle](https://thenewstack.io/how-ai-is-reshaping-the-software-development-life-cycle/)
+- [mattermost/mattermost](https://github.com/mattermost/mattermost)  *Mattermost is an open source platform for secure collaboration across the entire software development lifecycle..*
 
 ## Waterfall
 
@@ -182,3 +183,7 @@
 - [Hatjitsu :: Online Scrum Planning Poker for Agile Projects](https://hatjitsu.toolforge.org/)
 - [Why “Agile” and especially Scrum are terrible](https://michaelochurch.wordpress.com/2015/06/06/why-agile-and-especially-scrum-are-terrible/) by *Michael O. Church*
    - Хабр / [Почему «Agile» и особенно Scrum ужасны](https://habr.com/ru/articles/908786/)
+
+# AI
+
+- [jamesmurdza/awesome-ai-devtools](https://github.com/jamesmurdza/awesome-ai-devtools)  *Curated list of AI-powered developer tools.*

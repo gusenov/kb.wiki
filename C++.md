@@ -52,6 +52,10 @@
 - Red Hat Developer / [Compare tools for C and C++ error checking](https://developers.redhat.com/blog/2021/05/05/memory-error-checking-in-c-and-c-comparing-sanitizers-and-valgrind)
 - timur.audio / [Contracts for C++ explained in 5 minutes](https://timur.audio/contracts_explained_in_5_mins)
 
+# Syntax
+
+- [satya-das/cppparser](https://github.com/satya-das/cppparser)  *A library to parse C/C++ source as AST*
+
 # History
 
 - [The Evolution of C++: From the 1980s to Modern-Day Powerhouses.](https://www.linkedin.com/posts/aymanalheraki_the-evolution-of-c-from-the-1980s-to-modern-day-activity-7262914173628514304-SLCS/)
@@ -480,6 +484,7 @@
 # Debugging
 
 - KDAB / [C/C++ Debugging Tools](https://www.kdab.com/c-cpp-debugging-tools/)
+- [renatoGarcia/icecream-cpp](https://github.com/renatoGarcia/icecream-cpp)  *🍦 Never use cout/printf to debug again*
 
 # Logging
 

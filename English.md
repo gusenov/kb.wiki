@@ -45,6 +45,15 @@
 - [Longman Dictionary of Contemporary English (LDOCE)](https://www.ldoceonline.com/)
 - [Cambridge Dictionary](https://dictionary.cambridge.org/)
 
+## Word list
+
+- Wikipedia
+   - [Word list](https://en.wikipedia.org/wiki/Word_list)  *is a list of words in a lexicon, generally sorted by frequency of occurrence (either by graded levels, or as a ranked list).*
+      - [Частотный словарь](https://ru.wikipedia.org/wiki/%D0%A7%D0%B0%D1%81%D1%82%D0%BE%D1%82%D0%BD%D1%8B%D0%B9_%D1%81%D0%BB%D0%BE%D0%B2%D0%B0%D1%80%D1%8C)
+- [jnoodle/English-Vocabulary-Word-List](https://github.com/jnoodle/English-Vocabulary-Word-List)  *Common English Vocabulary Word List*
+- [dwyl/english-words](https://github.com/dwyl/english-words)  *:memo: A text file containing 479k English words for all your dictionary/word-based projects e.g: auto-completion / autosuggestion*
+- [wordnik/wordlist](https://github.com/wordnik/wordlist)  *an open-source wordlist for game developers and others*
+
 # YouTube
 
 - [BBC Learning English](https://www.youtube.com/user/bbclearningenglish)

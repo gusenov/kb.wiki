@@ -1,6 +1,9 @@
+# misc.
+
 - [Behind the scenes of minimal APIs](https://andrewlock.net/series/behind-the-scenes-of-minimal-apis/) (.NET)
 - ByteByteGo / [What does API gateway do?](https://www.linkedin.com/posts/bytebytego_systemdesign-coding-interviewtips-activity-7234418153793998848-6Vvw/)
 - TheNewStack.io / [Introduction to API Management](https://thenewstack.io/introduction-to-api-management/)
+- [whizkydee/Awesome-APIs](https://github.com/whizkydee/Awesome-APIs)  *📚 A curated list of APIs from round the web.*
 
 # Naming conventions
 
@@ -53,3 +56,11 @@
    - [Часть 1](https://habr.com/ru/companies/swordfish_security/articles/793514/)
    - [Часть 2](https://habr.com/ru/companies/swordfish_security/articles/801313/)
    - [Часть 3](https://habr.com/ru/companies/swordfish_security/articles/806443/)
+
+# API client
+
+- [Postman](https://www.postman.com/)  *API Platform*
+   - [GitHub](https://github.com/postmanlabs)
+- [Kong/insomnia](https://github.com/Kong/insomnia)  *The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE and gRPC. With Cloud, Local and Git storage.*
+- [Bruno](https://www.usebruno.com/)  *Re-Inventing the API Client*
+   - [usebruno/bruno](https://github.com/usebruno/bruno)  *Opensource IDE For Exploring and Testing Api's (lightweight alternative to postman/insomnia)*

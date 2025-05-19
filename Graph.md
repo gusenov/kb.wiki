@@ -6,6 +6,8 @@
    - *A nice fact I like: Every matrix corresponds to a graph, and so familiar things (e.g. matrix multiplication) have nice pictures! Another nice fact: joint probability distributions *also* correspond to graphs. They have telling pictures, too.*
 - [Инструмент для работы с графами онлайн](https://graphonline.ru/)
 - **[Graph Data Processing with Cypher](https://www.packtpub.com/product/graph-data-processing-with-cypher/9781804611074)** by *Ravindranatha Anthapu* - 332 pages
+- GitHub / [edgedb/edgedb](https://web.archive.org/web/20250207130417/https://github.com/edgedb/edgedb)  *A graph-relational database with declarative schema, built-in migration system, and a next-generation query language*
+- [kuzudb/kuzu](https://github.com/kuzudb/kuzu)  *Embedded property graph database built for speed. Vector search and full-text search built in. Implements Cypher.*
 
 # Wikipedia
 

@@ -131,6 +131,8 @@
       - [Are AI-generated video games really on the horizon?](https://www.theguardian.com/games/2025/mar/10/are-ai-generated-video-games-microsoft-muse-google-gamengen)  *2025/mar/10*
 - Google
    - [“Living games”: Generative AI in the video game industry](https://blog.google/products/google-cloud/generative-ai-video-games/)  *Mar 17, 2025*
+- Hugging Face.com / [Machine Learning for Games Course](https://huggingface.co/learn/ml-games-course/)
+   - [huggingface/making-games-with-ai-course](https://github.com/huggingface/making-games-with-ai-course)
 
 ## Midjourney
 
@@ -346,6 +348,8 @@
 # Pixel Art
 
 - Udemy / [Make Amazing Pixel Art for Games (Techniques + Principles)](https://www.udemy.com/course/learn-to-create-pixel-art-for-your-game/?couponCode=LETSLEARNNOW)
+- [Aseprite.org](https://www.aseprite.org/)  *Animated sprite editor & pixel art tool*
+- [aseprite/aseprite](https://github.com/aseprite/aseprite)  *Animated sprite editor & pixel art tool (Windows, macOS, Linux)*
 
 # Character controller
 
@@ -794,6 +798,7 @@
 - [How to Create a Simple Player Controller Using Unity](https://henryegloff.com/how-to-create-a-simple-player-controller-using-unity/) by *Henry Egloff*
 - Toptal.com / [Unity MVC Tutorial: Level Up Your Game Development with MVC](https://www.toptal.com/unity-unity3d/unity-with-mvc-how-to-level-up-your-game-development)
 - GameDeveloper.com / [Quickly Learn to Create Isometric Games Like Clash of Clans or AOE](https://www.gamedeveloper.com/business/quickly-learn-to-create-isometric-games-like-clash-of-clans-or-aoe)
+- [proyecto26/RestClient](https://github.com/proyecto26/RestClient)  *🦄 A Promise based REST and HTTP client for Unity 🎮*
 
 ## Godot
 
@@ -822,6 +827,8 @@
 - Хабр / [Сделать 10 игр на Godot. От Pong до Portal. И вот итог](https://habr.com/ru/articles/880904/)
 - [r/godot](https://www.reddit.com/r/godot/)
    - [Godot only uses one core of the cpu.](https://www.reddit.com/r/godot/comments/1en59cw/godot_only_uses_one_core_of_the_cpu/)
+- [godotengine/godot-roadmap](https://web.archive.org/web/20240127095829/https://github.com/godotengine/godot-roadmap)  *Documentation of the features that will be implemented*
+- [MysteriousMilk/Godot.Composition](https://github.com/MysteriousMilk/Godot.Composition)  *This library provides an approach for doing composition in Godot.*
 
 ## [The Mirror](https://www.themirror.space/)
 
@@ -1016,6 +1023,10 @@
 ## [Panda3D](https://www.panda3d.org/)  *(open-source, completely free-to-use engine for realtime 3D games, visualizations, simulations, experiments)*
 
 - [Wikipedia](https://en.wikipedia.org/wiki/Panda3D)
+
+## [ursina engine](https://www.ursinaengine.org/)  *A Python powered, open source game engine*
+
+- [pokepetter/ursina](https://github.com/pokepetter/ursina)  *A game engine powered by python and panda3d.*
 
 ## Delta3D  *(open source software gaming/simulation engine API)*
 
@@ -1560,6 +1571,7 @@
 # From scratch, reinventing a wheel
 
 - Tproger.ru / [Энтузиаст создал игру на чистом ассемблере без использования библиотек](https://tproger.ru/news/--entuziast-sozdal-igru-na-chistom-assemblere-bez-ispolzovaniya-bibliotek)
+- [What are the cons of coding a game engine in Assembly?](https://github.com/orgs/community/discussions/73498)
 
 # LOLZ
 

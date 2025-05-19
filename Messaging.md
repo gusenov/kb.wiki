@@ -26,6 +26,11 @@
 - [Как Apache Kafka быстро пишет и читает данные и при чем здесь ОЗУ](https://bigdataschool.ru/blog/kafka-page-cashe-and-zero-copy-transfer-technology.html)
 - [Top 5 Kafka use cases](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7314313331614371841-e1pa/) by *Alex Xu*
 
+# NATS
+
+- [NATS - The Cloud Native Messaging System](https://github.com/nats-io)
+- [nats-rpc/nrpc](https://github.com/nats-rpc/nrpc)  *nRPC is like gRPC, but over NATS*
+
 # Wiki
 
 - [Message passing](https://en.wikipedia.org/wiki/Message_passing)
@@ -44,7 +49,6 @@
 - [nanomsg library](https://github.com/nanomsg/nanomsg) is a simple high-performance implementation of several "scalability protocols".
    - [nanomsg.org](https://nanomsg.org/)
 - [nsqio/nsq: A realtime distributed messaging platform](https://github.com/nsqio/nsq)
-- [NATS - The Cloud Native Messaging System](https://github.com/nats-io)
 - [LMAX-Exchange/disruptor: High Performance Inter-Thread Messaging Library](https://github.com/LMAX-Exchange/disruptor)
    - [lmax-exchange.github.io/disruptor](https://lmax-exchange.github.io/disruptor/)
 - [poundifdef/smoothmq](https://github.com/poundifdef/smoothmq)  *An improved drop-in replacement for SQS*

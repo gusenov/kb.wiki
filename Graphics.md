@@ -1,3 +1,7 @@
+- [[3D|3D]]
+
+# misc.
+
 - [videoinfographica — блог о видео, дизайне, графике и маркетинге](https://videoinfographica.com/)
 - [Modeling and recognition of 2D/3D images](https://api-2d3d-cad.com/)
 - [Learn Computer Graphics From Scratch!](https://www.scratchapixel.com/)
@@ -13,21 +17,6 @@
 - [A Primer on Bézier Curves](https://pomax.github.io/bezierinfo/)
 - [Shadertoy](https://www.shadertoy.com/)
 - [Computer Graphics and Computer Animation: A Retrospective Overview](https://ohiostate.pressbooks.pub/graphicshistory/) by *Wayne E. Carlson*
-
-# 3D
-
-- pikuma / [Learn 3D Computer Graphics Programming from Scratch](https://pikuma.com/courses/learn-3d-computer-graphics-programming)  *learn how a 3D software renderer works by coding a complete 3D rasterizer from scratch in C.*
-- [Making a 3D Modeler, in C, in a Week](https://danielchasehooper.com/posts/shapeup/) by *Daniel Hooper*
-   - Хабр / [Пишем за неделю 3D-редактор на C](https://habr.com/ru/companies/ruvds/articles/832168/)
-- РБК / [Лучшие программы для 3D-моделирования](https://www.rbc.ua/ukr/styler/6-naykrashchih-program-3d-modelyuvannya-2024-1722448089.html)
-   - Blender
-   - SketchUp
-   - Autodesk 3ds Max
-   - Autodesk Maya
-   - ZBrush
-   - Rhino
-- Хабр / [«В поисках железа»: что нужно для 3D и рендеринга в 2025](https://habr.com/ru/companies/selectel/articles/900974/)
-   - *«Лучший мотоцикл — тот, который у тебя есть».*
 
 # Pixar
 
@@ -175,6 +164,8 @@
 - [Real-Time Rendering Resources](https://www.realtimerendering.com/)
 - GitHub
    - [ssloy/tinyrenderer: A brief computer graphics / rendering course](https://github.com/ssloy/tinyrenderer)
+- [TheForge.dev](https://theforge.dev/)  *is also an open source cross-platform rendering framework*
+   - [ConfettiFX/The-Forge](https://github.com/ConfettiFX/The-Forge)  *The Forge Cross-Platform Framework PC Windows, Steamdeck (native), Ray Tracing, macOS / iOS, Android, XBOX, PS4, PS5, Switch, Quest 2*
 
 ## Engines
 

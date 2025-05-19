@@ -1,4 +1,9 @@
+# misc.
+
 - HowToGeek.com / [11 Tips for Getting Started With Modern CSS](https://www.howtogeek.com/tips-for-getting-started-with-modern-css/)
+- [dbohdan/classless-css](https://github.com/dbohdan/classless-css)  *A list of classless CSS themes/frameworks with screenshots*
+- [pure-css.github.io](https://pure-css.github.io/)
+   - [pure-css/pure](https://github.com/pure-css/pure)  *A set of small, responsive CSS modules that you can use in every web project.*
 
 # Books
 

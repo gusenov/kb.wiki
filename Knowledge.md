@@ -11,6 +11,8 @@
 - freeCodeCamp.org
    - [Full Stack Project Tutorial – Create A Notes App Using React and Node.js](https://www.freecodecamp.org/news/full-stack-project-tutorial-create-a-notes-app-using-react-and-node-js/)
    - [Build a Sticky Notes App with React and Appwrite](https://www.freecodecamp.org/news/build-a-sticky-notes-app-with-react-and-appwrite/)
+- [AFFiNE](https://affine.pro/)  *All In One KnowledgeOS*
+   - [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE)  *There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.*
 
 # Wikipedia
 

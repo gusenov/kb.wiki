@@ -23,3 +23,8 @@
 # from scratch
 
 - [@dotnet](https://www.youtube.com/@dotnet) / [Writing async/await from scratch in C# with Stephen Toub](https://www.youtube.com/watch?v=R-z2Hv-7nxk)
+
+# Command-Line
+
+- [commandlineparser/commandline](https://github.com/commandlineparser/commandline)  *The best C# command line parser that brings standardized *nix getopt style, for .NET. Includes F# support*
+   - [CommandLine Grammar](https://github.com/commandlineparser/commandline/wiki/CommandLine-Grammar)

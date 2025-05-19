@@ -46,6 +46,8 @@
       - Zen – [microsoft/Zen: Zen is a constraint solving library for .NET.](https://github.com/microsoft/Zen)
       - NCVS – a system integrating most of the above tools to validate network repave operations.
 - APNIC Blog / [Zen: A general framework for compositional network modelling](https://blog.apnic.net/2021/03/25/zen-a-general-framework-for-compositional-network-modelling/) by *Ryan Beckett*
+- [netbox-community/netbox](https://github.com/netbox-community/netbox)  *The premier source of truth powering network automation. Open source under Apache 2. Try NetBox Cloud free: https://netboxlabs.com/free-netbox-cloud/*
+- [iDebugAll/nextbox-ui-plugin](https://github.com/iDebugAll/nextbox-ui-plugin)  *Next-Gen Topology Visualization Plugin for NetBox Powered by topoSphere SDK*
 
 # Overview, birdseye view
 
@@ -163,3 +165,14 @@
    - [Advanced Topics in Communication Networks](https://adv-net.ethz.ch/)
       - [Lecture Transcript](https://adv-net.ethz.ch/transcripts/)
          - [8 Network Verification](https://adv-net.ethz.ch/transcripts/verification/)
+
+# Proxy
+
+- [Traefik Labs](https://traefik.io/)  *Run APIs Easily. Anywhere.*
+   - [traefik/traefik](https://github.com/traefik/traefik)  *is a modern HTTP reverse proxy and load balancer that makes deploying microservices easy.*
+
+# HTTP
+
+- [Hurl](https://hurl.dev/)  *Run and Test HTTP Requests*
+   - [Orange-OpenSource/hurl:](https://github.com/Orange-OpenSource/hurl)  *Hurl, run and test HTTP requests with plain text.*
+- [wg/wrk](https://github.com/wg/wrk)  *Modern HTTP benchmarking tool*

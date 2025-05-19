@@ -10,6 +10,8 @@
 - [V8](https://v8.dev/)  *is Google’s open source high-performance JavaScript and WebAssembly engine, written in C++.*
 - The New Stack / [Developers Rail Against JavaScript ‘Merchants of Complexity’](https://thenewstack.io/developers-rail-against-javascript-merchants-of-complexity/)
 - [JetBrains](https://www.jetbrains.com/) / [Guide](https://www.jetbrains.com/guide/) / [JavaScript and TypeScript](https://www.jetbrains.com/guide/javascript/)
+- DestroAllSoftware.com / [Wat](https://www.destroyallsoftware.com/talks/wat)
+   - [Understanding the JavaScript in the Wat talk](https://gist.github.com/Zarel/a425272a5f7ef6484658)
 
 # Test
 

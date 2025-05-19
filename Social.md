@@ -26,6 +26,10 @@
    - [Twitter CEO Musk says user signups at all-time high, touts features of "everything app"](https://www.reuters.com/technology/twitter-ceo-musk-says-user-signups-all-time-high-touts-features-everything-app-2022-11-27/)
       - *Musk's "Twitter 2.0 The Everything App" will have features like encrypted direct messages (DMs), longform tweets and payments, according to the tweet.*
 
+# TikTok
+
+- [davidteather/TikTok-Api](https://github.com/davidteather/TikTok-Api)  *The Unofficial TikTok API Wrapper In Python*
+
 # Courses
 
 - [Jon Pearce](https://www.cs.sjsu.edu/~pearce/pearce.html)

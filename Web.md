@@ -12,6 +12,11 @@
 
 - SecurityLab.ru / [35 лет ошибке 404: как баг стал иконой интернета](https://www.securitylab.ru/news/558042.php)
 
+# Server
+
+- [Caddy](https://caddyserver.com/)  *The Ultimate Server with Automatic HTTPS*
+   - [caddyserver/caddy](https://github.com/caddyserver/caddy)  *Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS*
+
 # misc.
 
 - [MetaLamp / Обучение front-end и back-end разработке](https://www.metalamp.io/education)
@@ -28,6 +33,11 @@
 - Хабр / [Как ускорить загрузку сайта: гайд для разработчиков](https://habr.com/ru/companies/simbirsoft/articles/883090/)
 - Хабр / [Почему я почти никогда не начинаю проектирование (или дизайн) сайта с главной страницы](https://habr.com/ru/articles/767890/)
 - [𝐇𝐨𝐰 𝐭𝐨 𝐒𝐜𝐚𝐥𝐞 𝐚 𝐒𝐢𝐭𝐞 𝐭𝐨 1 𝐌𝐢𝐥𝐥𝐢𝐨𝐧 𝐔𝐬𝐞𝐫𝐬 — 𝐒𝐭𝐞𝐩 𝐛𝐲 𝐒𝐭𝐞𝐩](https://www.linkedin.com/posts/adnan-maqbool-khan-0b4531a1_%F0%9D%90%87%F0%9D%90%A8%F0%9D%90%B0-%F0%9D%90%AD%F0%9D%90%A8-%F0%9D%90%92%F0%9D%90%9C%F0%9D%90%9A%F0%9D%90%A5%F0%9D%90%9E-%F0%9D%90%9A-%F0%9D%90%92%F0%9D%90%A2%F0%9D%90%AD%F0%9D%90%9E-%F0%9D%90%AD%F0%9D%90%A8-activity-7327225984577896448-5AhA/)
+
+# Static site generators (SSGs)
+
+- [HUGO](https://gohugo.io/)  *The world's fastest framework for building websites*
+   - [gohugoio/hugo](https://github.com/gohugoio/hugo)
 
 # Extremums
 
@@ -80,6 +90,10 @@
 # Hosting
 
 - HowToGeek.com / [How to Host Your Own Website with Docker and Nginx Proxy Manager](https://www.howtogeek.com/how-to-host-your-own-website-with-docker-and-nginx-proxy-manager/)
+
+# Testing
+
+- [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)  *Open source, AI-native testing framework for web apps*
 
 # Monetization
 

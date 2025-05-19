@@ -76,6 +76,7 @@
 # Open source
 
 - ZDNET / [Switzerland federal government requires releasing its software as open source](https://www.zdnet.com/article/switzerland-now-requires-all-government-software-to-be-open-source/)
+- [open-source-ideas/ideas](https://github.com/open-source-ideas/ideas)  *💡 Looking for inspiration for your next open source project? Or perhaps you've got a brilliant idea you can't wait to share with others? Open Source Ideas is a community built specifically for this! 👋*
 
 # Problems, open problems
 

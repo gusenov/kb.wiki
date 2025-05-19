@@ -17,6 +17,7 @@
    - [Docker Compose](https://ru.hexlet.io/courses/docker-basics/lessons/docker-compose/theory_unit)  *позволяет управлять набором контейнеров, каждый из которых представляет собой один сервис проекта.*
 - [Основы Docker. Большой практический выпуск](https://www.youtube.com/watch?v=QF4ZF857m44) by *[Артем Матяшов](https://www.youtube.com/@matyashov)*
 - XDA / [25 essential commands every Docker beginner should know](https://www.xda-developers.com/essential-docker-commands/)
+- [NilsIrl/dockerc](https://github.com/NilsIrl/dockerc)  *container image to single executable compiler*
 
 # Kubernetes
 

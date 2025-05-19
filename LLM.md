@@ -6,9 +6,13 @@
    - Хабр / [Клон ChatGPT в 3000 байтах на C, основанный на GPT-2](https://habr.com/ru/articles/879662/)
 - Хабр / [Google представили Titan: архитектуру нейросетей, которая может стать новой серебряной пулей LLM](https://habr.com/ru/news/874170/)
    - *Все современные LLM построены на архитектуре трансформера. GPT-4o от OpenAI, Gemini от Google, Claude Sonet от Anthropic, Grok от xAI...*
+- [Ollama](https://ollama.com/)
+   - [ollama/ollama](https://github.com/ollama/ollama)  *Get up and running with Llama 3.3, DeepSeek-R1, Phi-4, Gemma 3, Mistral Small 3.1 and other large language models.*
+- [darrenburns/elia](https://github.com/darrenburns/elia?tab=readme-ov-file)  *A snappy, keyboard-centric terminal user interface for interacting with large language models. Chat with ChatGPT, Claude, Llama 3, Phi 3, Mistral, Gemma and more.*
 
 # MCP (Model Context Protocol)
 
+- HuggingFace.com / [Learn](https://huggingface.co/learn) / [MCP Course](https://huggingface.co/learn/mcp-course/)
 - The GitHub Blog / [What the heck is MCP and why is everyone talking about it?](https://github.blog/ai-and-ml/llms/what-the-heck-is-mcp-and-why-is-everyone-talking-about-it/)  *TL;DR: It’s an open standard for connecting LLMs to data and tools.*
 - GitHub / [tadata-org/fastapi_mcp](https://github.com/tadata-org/fastapi_mcp)  *A zero-configuration tool for automatically exposing FastAPI endpoints as Model Context Protocol (MCP) tools.*
    - [Turn any FastAPI app into an MCP server!](https://www.linkedin.com/posts/akshay-pachaar_turn-any-fastapi-app-into-an-mcp-server-activity-7317169010377216000-XmlQ/)
@@ -40,6 +44,7 @@
 
 # Courses
 
+- HuggingFace.com / [Learn](https://huggingface.co/learn) / [LLM Course](https://huggingface.co/learn/llm-course/)
 - TowardsDataScience.com / [The Large Language Model Course](https://towardsdatascience.com/the-large-language-model-course-b6663cd57ceb/)
 - DeepLearning.AI / [Getting Structured LLM Output](https://www.deeplearning.ai/short-courses/getting-structured-llm-output/)
    - [Andrew Ng](https://www.linkedin.com/posts/andrewyng_new-short-course-getting-structured-llm-activity-7313238215203725312-0mlo/)

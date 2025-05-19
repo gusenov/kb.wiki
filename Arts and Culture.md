@@ -118,3 +118,7 @@
 # AI
 
 - MIT Technology Review / [How AI can help supercharge creativity](https://www.technologyreview.com/2025/04/10/1114256/ai-creativity-art-collaboration-music/)  *Forget one-click creativity. These artists and musicians are finding new ways to make art using AI, by injecting friction, challenge, and serendipity into the process.*
+
+# Draw
+
+- [Learning to draw](https://gist.github.com/jaimeiniesta/f4d4f6ab14952d14dcf6)

@@ -1,5 +1,4 @@
-- [[Linux|Linux]]
-- [[BSD|BSD]]
+- [[UNIX|UNIX]]
 - [[Windows|Windows]]
 - [[Mobile|Mobile]]
    - [[Android|Android]]
@@ -12,6 +11,8 @@
 - [3ДНьюс / 20 старых ОС, которые можно запустить в браузере](https://3dnews.ru/1067826/20-starih-os-online)
 - [A Journey in Creating an Operating System Kernel: The 539kernel Book](https://539kernel.com/) by *Mohammed Q. Hussain*
 - [OS Development Wiki](https://wiki.osdev.org/Main_Page)
+- [Puter](https://puter.com/)
+   - [HeyPuter/puter](https://github.com/heyPuter/puter/)  *🌐 The Internet OS! Free, Open-Source, and Self-Hostable.*
 
 # Books
 

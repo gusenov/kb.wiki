@@ -45,3 +45,5 @@
 # Memory Management
 
 # Persistence
+
+# Equality

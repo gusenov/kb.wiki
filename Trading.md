@@ -9,6 +9,10 @@
 - smart-lab.ru
    - [Хобби для пенсионера: Как 77-летний трейдер заработал миллионы на фондовом рынке](https://smart-lab.ru/blog/1070613.php)  *13 октября 2024*
 - [Трейдинговые системы для чайников](https://demin.ws/blog/russian/2010/03/04/trading-systems-for-dummies/) (Александр Дëмин)
+- [Old School Algo](https://o-s-a.net/)
+   - [AlexWan/OsEngine](https://github.com/AlexWan/OsEngine)  *Open Source algo trading platform*
+- [JerBouma/FinanceDatabase](https://github.com/JerBouma/FinanceDatabase)  *This is a database of 300.000+ symbols containing Equities, ETFs, Funds, Indices, Currencies, Cryptocurrencies and Money Markets.*
+- [goldmansachs/gs-quant](https://github.com/goldmansachs/gs-quant/)  *Python toolkit for quantitative finance*
 
 # History
 

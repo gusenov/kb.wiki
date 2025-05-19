@@ -18,3 +18,8 @@
 - **[TypeScript Basics. Learn TypeScript from Scratch and Solidify Your Skills with Projects](https://link.springer.com/book/10.1007/978-1-4842-9523-6)** by *Nabendu Biswas* - 165 pages
 - [**Developing Web Components with TypeScript. Native Web Development Using Thin Libraries**](https://link.springer.com/book/10.1007/978-1-4842-6840-7#about) by *Jörg Krause* - 266 pages
 - **TypeScript: Modern JavaScript Development. Leverage the features of TypeScript to boost your development skills and create captivating web applications. A course in three modules** by *Remo H. Jansen, Vilic Vane, Ivo Gabe de Wolff*
+
+# ORM
+
+- [Prisma](https://www.prisma.io/)  *Simplify working and interacting with databases*
+   - [prisma/prisma](https://github.com/prisma/prisma)  *Next-generation ORM for Node.js & TypeScript | PostgreSQL, MySQL, MariaDB, SQL Server, SQLite, MongoDB and CockroachDB*

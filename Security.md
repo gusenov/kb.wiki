@@ -5,6 +5,7 @@
 - [Uses This / Andrew Huang](https://usesthis.com/interviews/andrew.huang/)
 - KnowBe4.com / [How a North Korean Fake IT Worker Tried to Infiltrate Us](https://blog.knowbe4.com/how-a-north-korean-fake-it-worker-tried-to-infiltrate-us)
 - Skillbox Media / [Топ-9 лучших менеджеров паролей для хранения и защиты ваших данных](https://skillbox.ru/media/code/top-9-menedzherov-paroley-na-kazhdyy-den/)
+- [zaproxy/zaproxy: The ZAP by Checkmarx Core project](https://github.com/zaproxy/zaproxy)  *is the world’s most widely used web app scanner.*
 
 # What's next
 
@@ -71,10 +72,14 @@
 - **Bug Bounty Hunting Essentials. Quick-paced guide to help white-hat hackers get through bug bounty programs** by *Carlos A. Lozano, Shahmeer Amir*
 - **Bug Bounty Hunting for Web Security. Find and Exploit Vulnerabilities in Web sites and Applications** by *Sanjib Sinha*
 - Overclockers.ru / [Охота за багами: Apple заплатит $1 млн за взлом своего облака](https://overclockers.ru/blog/TheTechBlog/show/187649/Ohota-za-bagami-Apple-zaplatit-1-mln-za-vzlom-svoego-oblaka)  *26 окт 2024*
+- [vavkamil/awesome-bugbounty-tools](https://github.com/vavkamil/awesome-bugbounty-tools)  *A curated list of various bug bounty tools*
+- [djadmin/awesome-bug-bounty](https://github.com/djadmin/awesome-bug-bounty)  *A comprehensive curated list of available Bug Bounty & Disclosure Programs and Write-ups.*
 
 # Reverse Engineering
 
+- [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra)  *Ghidra is a software reverse engineering (SRE) framework*
 - ["Reverse Engineering for Beginners" free book](https://beginners.re/)
+- [albertan017/LLM4Decompile](https://github.com/albertan017/LLM4Decompile)  *Reverse Engineering: Decompiling Binary Code with Large Language Models*
 
 # Community
 

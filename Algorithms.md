@@ -1,5 +1,4 @@
 - [Programiz / Learn DS & Algorithms](https://www.programiz.com/dsa)
-- [Big-O Cheat Sheet](https://www.bigocheatsheet.com/)
 - [Хендбуки Академии Яндекса / Основы алгоритмов](https://academy.yandex.ru/handbook/algorithms)
 - [A **certifying algorithm** is an algorithm that produces, with each output, a certiﬁcate or witness (easy-to-verify proof) that the particular output has not been compromised by a bug.](https://www.cs.colostate.edu/~rmm/cert11.pdf) by *McConnell, R.M. and Mehlhorn, K. and Naher, S. and Schweitzer, P.*
 - [Dictionary of Algorithms and Data Structures](https://xlinux.nist.gov/dads/)
@@ -10,7 +9,13 @@
 - [algorithm-visualizer.org](https://algorithm-visualizer.org/)
 - [toptal.com / Sorting Algorithms Animations](https://www.toptal.com/developers/sorting-algorithms)
 - [AlphaDev discovers faster sorting algorithms](https://www.deepmind.com/blog/alphadev-discovers-faster-sorting-algorithms)  *родственная AlphaZero модель AlphaDev помогла улучшить алгоритмы сортировки по сравнению со стандартными в используемой Google библиотеке*
+- [mauriciovieira/awesome-challenges](https://github.com/mauriciovieira/awesome-challenges)  *A curated list of algorithmic challenges websites.*
+
+# Big O
+
 - [Big O notation](https://web.mit.edu/16.070/www/lecture/big_o.pdf)  *definition*
+- [Big-O Cheat Sheet](https://www.bigocheatsheet.com/)
+- [ro31337/bigoposter](https://github.com/ro31337/bigoposter)  *Big-O Complexities / Poster of common algorithms used in Computer Science*
 
 # History
 

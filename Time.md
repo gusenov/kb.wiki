@@ -8,6 +8,7 @@
 - The Brighter Side of News / [Time may be an illusion, new study finds](https://www.thebrighterside.news/discoveries/time-may-be-an-illusion-new-study-finds/)  *Nov 18, 2024*
 - iXBT / [В какой точке пространства время течет быстрее всего?](https://www.ixbt.com/live/science/v-kakoy-tochke-prostranstva-vremya-techet-bystree-vsego.html)  *11 февраля 2025*
 - [Negative time discovered for the first time ever: Flowing from the future to the past](https://www.ecoticias.com/en/negative-time-discovered-flowing-future-past/10035/)  *March 5, 2025*
+- [pimalaya/comodoro](https://github.com/pimalaya/comodoro)  *CLI to manage timers*
 
 # Wikipedia
 

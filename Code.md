@@ -1,3 +1,5 @@
+# misc.
+
 - [Coding is a superpower, if you can code - you can do almost everything](https://www.linkedin.com/posts/anulagarwal_coding-is-a-superpower-if-you-can-code-activity-7235635989702967296-jypD/)
 - [Bloomberg / Paul Ford: What Is Code?](https://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/)
 - [Do I need a State Machine?](https://boost-ext.github.io/sml/)
@@ -22,10 +24,21 @@
 - ServerNews.ru / [ИИ Google Gemini поможет переписать приложения для мейнфреймов и перенести их в облако](https://servernews.ru/1120943)  *09.04.2025*
 - Google Developers Blog / [Gemini 2.5 Pro Preview: even better coding performance](https://developers.googleblog.com/en/gemini-2-5-pro-io-improved-coding-performance/)  *MAY 6, 2025*
 - dev.by / [Google прокачала Gemini в кодинге и веб-разработке](https://devby.io/news/obnovlennaya-gemini-stala-esche-luchshe-v-kodinge-i-veb-razrabotke)  *7 мая 2025*
+- [Magicoder: Empowering Code Generation with OSS-Instruct](https://proceedings.mlr.press/v235/wei24h.html)  *a series of fully open-source (code, weights, and data) Large Language Models (LLMs) for code*
+   - [ise-uiuc/magicoder](https://github.com/ise-uiuc/magicoder)  *[ICML'24] Magicoder: Empowering Code Generation with OSS-Instruct*
+
+# Fonts
+
+- [Monaspace](https://monaspace.githubnext.com/)  *An innovative superfamily of fonts for code*
+   - [githubnext/monaspace](https://github.com/githubnext/monaspace)
+- [googlefonts/Inconsolata](https://github.com/googlefonts/Inconsolata)  *Open-source monospace font for code listings*
+- [JetBrains/JetBrainsMono](https://github.com/JetBrains/JetBrainsMono)  *the free and open-source typeface for developers*
+- [be5invis/Iosevka](https://github.com/be5invis/Iosevka)  *is an open-source, sans-serif + slab-serif, monospace + quasi‑proportional typeface family, designed for writing code, using in terminals, and preparing technical documents.*
 
 # Extremums
 
 - freeCodeCamp.org / [The biggest codebases in history](https://www.freecodecamp.org/news/the-biggest-codebases-in-history-a128bb3eea73/)
+- [alan2207/awesome-codebases](https://github.com/alan2207/awesome-codebases)  *A collection of awesome open-source codebases worth exploring.*
 
 # Search
 

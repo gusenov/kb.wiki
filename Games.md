@@ -557,6 +557,8 @@
 - [Jordan Mechner](https://www.jordanmechner.com/en/)
 - [jmechner/Prince-of-Persia-Apple-II](https://github.com/jmechner/Prince-of-Persia-Apple-II)  *A running-jumping-swordfighting game I made on the Apple II from 1985-89*
 - Видео на DTF / [Как создавалась анимация персонажей в Prince of Persia (1989)](https://dtf.ru/avi/71124-kak-sozdavalas-animaciya-personazhei-v-prince-of-persia-1989)
+- [PrinceJS.com](https://princejs.com/)
+   - [oklemenz/PrinceJS](https://github.com/oklemenz/PrinceJS)  *Prince of Persia reimplementation written in HTML5 / JavaScript*
 
 # Burnout
 
@@ -599,3 +601,22 @@
 # KZ
 
 - [ТОП казахских национальных игр, которые популярны по сей день](https://kazpravda.kz/n/top-kazahskih-natsionalnyh-igr-kotorye-populyarny-po-sey-den/)
+
+# Chess
+
+- [lichess.org](https://lichess.org/)  *Free Online Chess*
+   - [GitHub](https://github.com/lichess-org)
+
+# Twisted Metal
+
+- [aybe/Twisted](https://github.com/aybe/Twisted)  *Twisted Metal reverse-engineering*
+
+# Interstate '76
+
+- Wikipedia
+   - [Interstate '76](https://en.wikipedia.org/wiki/Interstate_%2776)
+- [r1sc/Open76](https://github.com/r1sc/Open76)  *Interstate '76 engine reimplementation*
+
+# Казаки
+
+- [ereb-thanatos/cossacks-revamp-2017](https://github.com/ereb-thanatos/cossacks-revamp-2017)
