@@ -36,3 +36,8 @@
 # Interview Prep
 
 - Хабр / [Одна React-задача, демонстрирующая ключевые навыки на собеседовании](https://habr.com/ru/articles/871792/)
+
+# AI
+
+- The GitHub Blog / [GitHub for Beginners: Building a React App with GitHub Copilot](https://github.blog/ai-and-ml/github-copilot/github-for-beginners-building-a-react-app-with-github-copilot/)
+   - [LinkedIn](https://www.linkedin.com/posts/github_looking-for-your-next-project-how-about-activity-7331769992478179328-Cn1Z/)

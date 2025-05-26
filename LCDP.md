@@ -1,6 +1,8 @@
 - [No-code-разработка: как сделать мобильное приложение без навыков программирования](https://journal.tinkoff.ru/list/nocode/)
 - Хабр
    - [No-code решения для разработчиков, о которых мало кто говорит](https://habr.com/ru/companies/mws/articles/852064/)
+- TowardsDataScience.com / [The Shadow Side of AutoML: When No-Code Tools Hurt More Than Help](https://towardsdatascience.com/the-shadow-side-of-automl-when-no-code-tools-hurt-more-than-help/)
+   - Хабр / [Теневая сторона AutoML: когда no-code инструменты вредят больше, чем помогают](https://habr.com/ru/companies/otus/articles/911456/)
 
 # Wikipedia
 

@@ -22,6 +22,8 @@
 # Firefox
 
 - Хабр / [Firefox наконец-то возвращает поддержку веб-приложений](https://habr.com/ru/companies/cloud4y/news/904260/)  *28 апр 2025*
+- Хабр / [Mozilla объявила о закрытии своего сервиса закладок Pocket и дополнения Fakespot, чтобы сосредоточиться на Firefox](https://habr.com/ru/news/912054/)  *23 мая 2025*
+- Хабр / [Mozilla представила более умную и простую адресную строку в Firefox](https://habr.com/ru/news/912566/)  *2025-05-25*
 
 # Books
 

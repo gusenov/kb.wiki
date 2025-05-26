@@ -46,6 +46,8 @@
 
 # JetBrains
 
+- [GitHub Copilot Edits for JetBrains IDEs](https://www.linkedin.com/posts/github_github-copilot-edits-for-jetbrains-ides-is-activity-7328172272249110528-yfv4/)
+
 ## IntelliJ IDEA
 
 - The IntelliJ IDEA Blog / [JetBrains Terminal: A New Architecture](https://blog.jetbrains.com/idea/2025/04/jetbrains-terminal-a-new-architecture/)  *April 8, 2025*

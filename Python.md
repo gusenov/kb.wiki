@@ -44,6 +44,8 @@
 - [mypy-lang.org](https://www.mypy-lang.org/)  *is an optional static type checker for Python that aims to combine the benefits of dynamic (or "duck") typing and static typing.*
    - [python/mypy](https://github.com/python/mypy)  *Optional static typing for Python*
 - [microsoft/pyright](https://github.com/microsoft/pyright)  *Static Type Checker for Python*
+- [Pyrefly](https://pyrefly.org/)  *A Static Type Checker for Python*
+   - [facebook/pyrefly](https://github.com/facebook/pyrefly)
 
 # Wikipedia
 
@@ -141,7 +143,12 @@
 # Command-Line
 
 - [tomerfiliba/plumbum](https://github.com/tomerfiliba/plumbum)  *is a small yet feature-rich library for shell script-like programs*
+- RealPython.com / [Click and Python: Build Extensible and Composable CLI Apps](https://realpython.com/python-click/)  *how to use the Click library to build robust, extensible, and user-friendly command-line interfaces (CLI) for your Python automation and tooling scripts.*
 
 # Debugging
 
 - [gruns/icecream](https://github.com/gruns/icecream)  *🍦 Never use print() to debug again.*
+
+# Versus
+
+- Хабр / [Python vs Java: кто быстрее и дешевле](https://habr.com/ru/companies/ru_mts/articles/912730/)

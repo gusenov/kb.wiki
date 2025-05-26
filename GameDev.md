@@ -1,7 +1,10 @@
+# misc.
+
 - LinkedIn / MY.GAMES / [what creating a game actually consists of](https://www.linkedin.com/posts/mygames_gamedev-activity-7252559154924429312--WuR/)
 - [FronkonGames/Awesome-Gamedev](https://github.com/FronkonGames/Awesome-Gamedev)  *A curated collection of resources to game development.*
 - GameDeveloper.com / [Dependency Graphs In Games](https://www.gamedeveloper.com/programming/dependency-graphs-in-games)
 - Skillbox Media / [Разработчик, талантливый бизнесмен и создатель Steam. Gabe Newell в цитатах](https://skillbox.ru/media/gamedev/geyb-nyuell-v-tsitatakh/)
+- Hvitis.dev / [Solo Game Development Adventure 1 - Beginning of The C# Adventure](https://www.hvitis.dev/blog/how-to-start-developing-a-game-like-stardew-valley-using-monogames-xna)
 
 # Books
 
@@ -167,6 +170,7 @@
       - [часть 3](https://habr.com/ru/articles/813139/)
       - [часть 4](https://habr.com/ru/articles/813597/)
 - Хабр / [Создаём арканоид в VGA-текстовом режиме на Rust без std и alloc (своя мини ОС)](https://habr.com/ru/articles/907162/)
+- Хабр / [Как построить игру на Rust аналог Super Mario](https://habr.com/ru/articles/912296/)
 
 ## C++
 

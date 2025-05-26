@@ -16,6 +16,8 @@
    - *To make any meaningful change in a codebase, developers first need to build a mental model of the code, which can be particularly challenging for large, complex systems. As codebases grow, so does the cognitive load required to understand them, leading to an increased focus on code comprehension as a critical part of the development process. Respondents to the poll note that understanding code is not an isolated activity. Good code understanding makes other tasks, like debugging and refactoring, easier.*
 - [Clean Coders : Level up your code.](https://www.cleancoders.com/)
    - [YouTube](https://www.youtube.com/c/Cleancoders)
+- [Coding needs peace. Not pressure.](https://www.linkedin.com/posts/geeksforgeeks_agree-activity-7332626405945483267-DD0a/)
+- bartek kryza blog / [Visualizing entire Chromium include graph](https://blog.bkryza.com/posts/visualizing-chromium-include-graph/)
 
 # AI
 

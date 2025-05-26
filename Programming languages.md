@@ -39,6 +39,7 @@
 - **[[OCaml|OCaml]]**
    - **[[F#|F Sharp]]**
 - **[[Erlang|Erlang]]**
+   - **[[Elixir|Elixir]]**
 - **[[Prolog|Prolog]]**
 - **D**
 - **[[Perl|Perl]]**

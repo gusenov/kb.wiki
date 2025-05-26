@@ -27,6 +27,7 @@
 - [uops.info](https://uops.info/index.html)  *provides more than 700,000 pages with detailed latency, throughput, and port usage data for most instructions on many recent x86 microarchitectures.*
 - [The NOR Machine. Build a CPU with Only One Instruction](https://web.archive.org/web/20200219054934/https://pragprog.com/magazines/2012-03/the-nor-machine)  by *Alexander Demin*
 - Пикабу / [Сердце ПК: Кремниевый двигатель](https://pikabu.ru/story/serdtse_pk_kremnievyiy_dvigatel_12188003)
+- IEEE Spectrum / [Bell Labs’ Bellmac-32 Changed Microprocessor Design](https://spectrum.ieee.org/bellmac-32-ieee-milestone)
 
 ## RISC-V
 

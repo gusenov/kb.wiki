@@ -25,6 +25,7 @@
 - YouTube / Fireship / [Kafka in 100 Seconds](https://www.youtube.com/watch?v=uvb00oaa3k8)
 - [Как Apache Kafka быстро пишет и читает данные и при чем здесь ОЗУ](https://bigdataschool.ru/blog/kafka-page-cashe-and-zero-copy-transfer-technology.html)
 - [Top 5 Kafka use cases](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7314313331614371841-e1pa/) by *Alex Xu*
+- Хабр / [JSON vs бинарные форматы: почему Kafka выбирает скорость?](https://habr.com/ru/companies/otus/articles/911012/)
 
 # NATS
 

@@ -1,3 +1,5 @@
+- iXBT / [Откуда вообще берутся чипы для процессоров и кто за этим стоит?](https://www.ixbt.com/live/mobile/otkuda-voobsche-berutsya-chipy-dlya-processorov-i-kto-za-etim-stoit.html)
+
 # Quantum
 
 ## Willow

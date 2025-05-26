@@ -1,3 +1,9 @@
+# misc.
+
+- [SwiftUI.Blog](SwiftUI.Blog) by *Nicola De Filippo*
+   - [index](https://www.linkedin.com/feed/update/urn:li:activity:7332638728563093504/)
+   - [Swift in five minutes](https://swiftui.blog/swift-in-five-minutes/)
+
 # Books
 
 - **[Mastering Swift Package Manager. Build and Test Modular Apps Using Xcode](https://link.springer.com/book/10.1007/978-1-4842-7049-3#about)** by *Avi Tsadok* - 211 pages

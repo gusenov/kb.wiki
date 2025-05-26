@@ -245,6 +245,19 @@
 - iXBT / [EA вспомнила о классической серии Spore, потерянной 16 лет назад](https://ixbt.games/news/2024/10/03/ea-vspomnila-o-klassiceskoi-serii-spore-poteryannoi-16-let-nazad.html)  *2024/10/03*
    - *Spore - симулятор, в котором игрок создаёт и развивает собственное существо, от одноклеточного до галактического бога.*
 
+### Farm sim
+
+- Wikipedia
+   - [Farm life sim](https://en.wikipedia.org/wiki/Farm_life_sim)  *are a subgenre of life simulation games which fuse social simulation, dating sim and farm simulation elements.*
+
+### [Stardew Valley](https://www.stardewvalley.net/)
+
+- Wikipedia
+   - [Stardew Valley](https://en.wikipedia.org/wiki/Stardew_Valley)  *is a 2016 farm life simulation game developed by Eric "ConcernedApe" Barone.*
+- [r/StardewValley](https://www.reddit.com/r/StardewValley/)
+   - [How do you begin creating something like Stardew Valley?](https://www.reddit.com/r/StardewValley/comments/4acds9/how_do_you_begin_creating_something_like_stardew/)
+- Fungies.io / [How to make a Stardew Valley clone in GoDot](https://fungies.io/how-to-make-a-stardew-valley-clone-in-godot/)
+
 ## RPG (role-playing game)
 
 - Wikipedia

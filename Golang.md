@@ -37,6 +37,10 @@
 
 - [Структурная типизация и «утиная» типизация в Go](https://phpqa.ru/post/strukturnaya-tipizaciya-i-utinaya-tipizaciya-v-go)
 
+## Strings
+
+- Хабр / [Строки(strings) в Go](https://habr.com/ru/articles/911614/)
+
 # Coding Conventions
 
 - [format package - go/format - Go Packages](https://pkg.go.dev/go/format)  *implements standard formatting of Go source.*

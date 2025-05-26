@@ -8,6 +8,11 @@
 - [freeCodeCamp.org](https://www.youtube.com/@freecodecamp) / [Learn Rust Programming - Complete Course](https://www.youtube.com/watch?v=BpPEoZW5IiY)
 - Medium / [We have polymorphism at home 🦀!](https://medium.com/@alighahremani1377/we-have-polymorphism-at-home-d9f21f5565bf) by *Ali ghahremani*
 - [tokio-rs/tokio](https://github.com/tokio-rs/tokio)  *A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ...*
+- DEV Community / [Understanding Lifetimes with Real-World Analogy](https://dev.to/sgchris/understanding-lifetimes-with-real-world-analogy-3n3k)
+
+# History
+
+- ZDNET.com / [Rust turns 10: How a broken elevator changed software forever](https://www.zdnet.com/article/rust-turns-10-how-a-broken-elevator-changed-software-forever/)
 
 # [Key|core|essential] concepts, terminology, nomenclature
 

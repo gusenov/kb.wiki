@@ -6,6 +6,7 @@
 - spacelift.io / [16 DevOps Metrics You Should Be Tracking [DORA & Other]](https://spacelift.io/blog/devops-metrics)
    - Хабр / [16 главных DevOps-метрик (DORA и не только!) — на чем сосредоточиться и как использовать](https://habr.com/ru/companies/otus/articles/903352/)
 - Forbes / [Platform Engineering Is The New DevOps](https://www.forbes.com/sites/justinwarren/2024/11/21/platform-engineering-is-the-new-devops/)  *Nov 21, 2024*
+- [A critical Linux process just died out of nowhere!](https://www.linkedin.com/posts/akhilesh-mishra-0ab886124_a-critical-linux-process-just-died-out-of-activity-7331869059916976128-RqX8/)
 
 # Books
 

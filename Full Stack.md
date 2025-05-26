@@ -5,3 +5,4 @@
 - **[Full-Stack Web Development with GraphQL and React. Taking React from frontend to full-stack with GraphQL and Apollo](https://www.packtpub.com/product/full-stack-web-development-with-graphql-and-react-second-edition/9781801077880)** by *Sebastian Grebe* - 472 pages
 - **[Modern Full-Stack Development Using TypeScript, React, Node.js, Webpack, and Docker](https://www.oreilly.com/library/view/modern-full-stack-development/9781484257388/)** by *Frank Zammetti* - 395 pages
 - [**Beginning Node.js, Express & MongoDB Development**](https://github.com/greglim81) by *Greg Lim* - 154 pages
+- freeCodeCamp.org / [Build a Full Stack App with Next.js and Strapi](https://www.freecodecamp.org/news/build-a-full-stack-app-with-nextjs-and-strapi/)  *dynamic content loading, search functionality, and form submissions*

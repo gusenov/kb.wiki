@@ -2,6 +2,7 @@
    - “Structure and Interpretation of Computer Programs.” (SICP)  *At MIT, rule base programing is implemented in a version of LISP call SCHEME.*
       - [Spring 2005](https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/)
 - [Reader Macros in Common Lisp](https://gist.github.com/chaitanyagupta/9324402)
+- Skillbox Media / [Язык богов: за что хакеры любят Lisp и как с его помощью достичь просветления](https://skillbox.ru/media/code/yazyk-bogov-za-chto-khakery-lyubyat-lisp-i-kak-s-ego-pomoshchyu-dostich-prosvetleniya/)
 
 # Wikipedia
 
