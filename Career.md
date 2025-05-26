@@ -137,10 +137,6 @@
 
 # Salaries
 
-- [Зарплата в $1 млн: как IT-компании борются за специалистов в области ИИ](https://kz.kursiv.media/2024-04-14/lksl-speczialisti-v-oblasti-iskusstvennogo-intellekta/)
-- Overclockers
-   - [Инженеры OpenAI получают $67 000 в месяц и $800 000 в год](https://overclockers.ru/blog/RoadToKnowledge/show/127768/Inzhenery-OpenAI-poluchajut-67-000-v-mesyac-i-800-000-v-god)
-   - [Разрыв в зарплатах в Microsoft: ИТ-отдел искусственного интеллекта обошел другие отделы](https://overclockers.ru/blog/Global_Chronicles/show/176295/Razryv-v-zarplatah-v-Microsoft-IT-otdel-iskusstvennogo-intellekta-oboshel-drugie-otdely)
 - NVIDIA
    - Overclockers.ru / [Сотрудник NVIDIA, проработавший в компании 18 лет, ушёл на пенсию с состоянием в $62 миллиона](https://overclockers.ru/blog/cool-gadgets/show/151949/Sotrudnik-NVIDIA-prorabotavshij-v-kompanii-18-let-ushel-na-pensiju-s-sostoyaniem-v-62-milliona)
    - 3DNews.ru / [Многие сотрудники Nvidia стали миллионерами, но им всё равно приходится вкалывать до ночи](https://3dnews.ru/1110033/mnogie-sotrudniki-nvidia-stali-millionerami-no-intensivnost-raboti-v-kompanii-popregnemu-ochen-visoka)

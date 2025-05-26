@@ -10,6 +10,7 @@
       - [Part 2 - Environment setup](https://www.kdab.com/full-stack-tracing-part-2/)
       - [Part 3 - Interpreting traces](https://www.kdab.com/full-stack-tracing-part-3/)
    - [Exporting 3D content for Qt 3D with Blender](https://www.kdab.com/exporting-3d-content-qt-3d-blender/)
+- DEVCLASS.com • [Interview: Chief maintainer of Qt project on language independence, KDE, and the pain of Qt 5 to Qt 6](https://devclass.com/2025/05/16/interview-chief-maintainer-of-qt-project-on-language-independence-kde-and-the-pain-of-qt-5-to-qt-6/)
 
 # Codebase
 

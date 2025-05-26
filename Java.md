@@ -23,6 +23,7 @@
 
 - Baeldung.com / [A Brief History of the Java Programming Language](https://www.baeldung.com/java-history)
    - Хабр / [Краткая история Java](https://habr.com/ru/companies/spring_aio/articles/840336/)
+- Хабр / [Сегодня — Java 30 лет: ретроспектива выдающейся экосистемы разработки](https://habr.com/ru/articles/912042/)  *23 мая 2025*
 
 # Object-oriented (OO)
 
@@ -95,6 +96,10 @@
    - playlist
       - [Tutorial: Reactive Spring Boot](https://www.youtube.com/playlist?list=PLQ176FUIyIUbyly9kfmbxFk1U6dV-Y_kY)
       - [JetBrains Spring Seminar in Seoul 2017](https://www.youtube.com/playlist?list=PLQ176FUIyIUbm3X1Sq0OCVwAenohgN0vd)
+- Хабр
+   - Спасаемся от Spring: есть ли альтернативы репозиторным фреймворкам?
+      - [Часть первая. Решения Spring](https://habr.com/ru/companies/sberbank/articles/890338/)
+      - [Часть вторая. Альтернативы](https://habr.com/ru/companies/sberbank/articles/906590/)
 
 # Coding Interview
 

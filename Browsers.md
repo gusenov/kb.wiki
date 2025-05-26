@@ -17,6 +17,7 @@
       - [GitHub](https://github.com/ChromeDevTools)
          - [devtools-protocol](https://github.com/ChromeDevTools/devtools-protocol)
             - [Use the protocol viewer for navigating the protocol.](https://chromedevtools.github.io/devtools-protocol/)
+- 4PDA.to / [В Google Chrome появился чат-бот Gemini](https://4pda.to/2025/05/22/442345/v_google_chrome_poyavilsya_chat_bot_gemini/)  *22.05.25*
 
 # Firefox
 

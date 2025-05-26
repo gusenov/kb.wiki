@@ -363,6 +363,11 @@
    - [Template:Statistical software](https://en.wikipedia.org/wiki/Template:Statistical_software)
    - [OpenBUGS](https://en.wikipedia.org/wiki/OpenBUGS)  *is a software application for the Bayesian analysis of complex statistical models using Markov chain Monte Carlo (MCMC) methods.*
    - [Power law](https://en.wikipedia.org/wiki/Power_law)  *is a functional relationship between two quantities, where a relative change in one quantity results in a relative change in the other quantity proportional to a power of the change, independent of the initial size of those quantities: one quantity varies as a power of another.*
+   - [Sampling (statistics)](https://en.wikipedia.org/wiki/Sampling_(statistics))
+      - [Семплирование (математическая статистика)](https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%BC%D0%BF%D0%BB%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_(%D0%BC%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D1%82%D0%B0%D1%82%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B0))
+      - [Выборка](https://ru.wikipedia.org/wiki/%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D0%BA%D0%B0)
+         - [Репрезентативность](https://ru.wikipedia.org/wiki/%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D0%BA%D0%B0#%D0%A0%D0%B5%D0%BF%D1%80%D0%B5%D0%B7%D0%B5%D0%BD%D1%82%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D1%8C)
+
 - YouTube
    - [Статистика Для Начинающих](https://www.youtube.com/playlist?list=PL9tOmloyeblZcLwMvik_kqwV5PEYVi4_k)
 - Журнал «Код» / [Что такое нормальное распределение и как оно предсказывает будущее](https://thecode.media/gauss/)

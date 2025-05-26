@@ -54,3 +54,7 @@
 
 - NewScientist.com / [Are quantum computers now advanced enough to need operating systems?](https://www.newscientist.com/article/2461015-are-quantum-computers-now-advanced-enough-to-need-operating-systems/)  *18 December 2024*
 - ITC.ua / [Забудьте о Windows: ученые создали первую в мире квантовую ОС](https://itc.ua/news/zabudte-o-windows-uchenye-sozdaly-pervuyu-v-myre-kvantovuyu-os/)  *24.04.2025*
+
+# LOLZ
+
+- [Choosing an OS in 2025: A Scientific Flowchart](https://www.linkedin.com/feed/update/urn:li:activity:7332641682745622529/)

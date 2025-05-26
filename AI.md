@@ -201,11 +201,16 @@
 - iXBT / [Новый алгоритм целочисленного сложения способен снизить энергопотребление ИИ на 95%](https://www.ixbt.com/news/2024/10/13/novyj-algoritm-celochislennogo-slozhenija-sposoben-jenergopotreblenie-ii-na-95.html)  *13 октября 2024*
 - [Как искусственный интеллект привел к ренессансу атомной энергетики](https://kz.kursiv.media/2024-10-26/mhvr-nuclear-green-ai/)  *26 октября 2024*
 - 3ДНьюс / [Через пять лет ИИ-суперкомпьютер потребует для работы 9 атомных реакторов и будет стоить как три годовых бюджета Москвы](https://3dnews.ru/1121870/cherez-pyat-let-iisuperkompyuter-potrebuet-dlya-raboti-9-atomnih-rektorov-ibudet-stoit-kak-tri-godovih-byudgeta-moskvi)  *25.04.2025*
+- 3ДНьюс / [Илон Маск заявил, что следующей проблемой для отрасли ИИ станет нехватка электроэнергии](https://3dnews.ru/1123188/ilon-mask-zayavil-chto-sleduyushchey-problemoy-dlya-otrasli-ii-stanet-nehvatka-elektroenergii)  *21.05.2025*
 
 # Monetization
 
+- Overclockers.ru / [Инженеры OpenAI получают $67 000 в месяц и $800 000 в год](https://overclockers.ru/blog/RoadToKnowledge/show/127768/Inzhenery-OpenAI-poluchajut-67-000-v-mesyac-i-800-000-v-god)  *23 дек 2023*
 - Курсив / [Как инвестировать в акции компаний искусственного интеллекта](https://kz.kursiv.media/2024-03-01/print1025-lbrv-ai/)  *1 марта 2024*
+- [Зарплата в $1 млн: как IT-компании борются за специалистов в области ИИ](https://kz.kursiv.media/2024-04-14/lksl-speczialisti-v-oblasti-iskusstvennogo-intellekta/)  *14.04.2024*
+- Overclockers.ru / [Разрыв в зарплатах в Microsoft: ИТ-отдел искусственного интеллекта обошел другие отделы](https://overclockers.ru/blog/Global_Chronicles/show/176295/Razryv-v-zarplatah-v-Microsoft-IT-otdel-iskusstvennogo-intellekta-oboshel-drugie-otdely)  *25 авг 2024*
 - [30-летняя соосновательница Scale AI Люси Го из США стала самой молодой в мире женщиной-миллиардером](https://www.zakon.kz/mir/6475343-samoy-molodoy-zhenshchinoymilliarderom-stala-osnovatelnitsa-iistartapa.html)  *26 апреля 2025*
+- CNews.ru / [Зарплаты ведущих инженеров и ученых в области ИИ-технологий уже сравнимы с гонорарами спортивных звезд](https://www.cnews.ru/news/top/2025-05-22_sredi_openaigoogle_i_xai_razgorelas)  *22 мая 2025*
 
 # Use cases, case studies
 
@@ -287,9 +292,9 @@
    - Хабр / [Почему традиционные тесты не отражают реальный потенциал ИИ](https://habr.com/ru/companies/bothub/news/900956/)
 - [В математическом бенчмарке FrontierMath модель o3 от OpenAI показала результаты ниже заявленных](https://overclockers.ru/blog/technoboom/show/220407/Model-o3-ot-OpenAI-pokazala-v-benchmarkah-rezul-taty-huzhe-zayavlennyh)  *21 апр 2025*
 
-# Demo
+# Roadmaps
 
-- РБК Тренды / [10 видео, сгенерированных с помощью ИИ: от видеоарта до трейлеров](https://trends.rbc.ru/trends/industry/66e1544a9a794740a7fa7e48)  *07.01.2025*
+- freeCodeCamp.org / [AI Engineering Roadmap](https://www.freecodecamp.org/news/ai-engineering-roadmap/)
 
 # LOLZ
 

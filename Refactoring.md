@@ -1,4 +1,5 @@
 - [JetBrains](https://www.jetbrains.com/) / [Guide](https://www.jetbrains.com/guide/) / [Refactoring](https://www.jetbrains.com/guide/tags/refactoring/)
+- freeCodeCamp.org / [How to Refactor Complex Codebases – A Practical Guide for Devs](https://www.freecodecamp.org/news/how-to-refactor-complex-codebases/)  *about isolating issues, breaking down monolithic code, testing*
 
 # Wiki
 

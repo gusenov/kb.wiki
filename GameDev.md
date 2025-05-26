@@ -301,6 +301,7 @@
       - [Статьи](https://gamedev.ru/code/articles/)
          - [Физика](https://gamedev.ru/code/articles/?physics)
             - [Физика «на пальцах»: Position-Based подход](https://gamedev.ru/code/articles/PositionBasedPhysics)
+- [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics)  *A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West.*
 
 # Audio
 

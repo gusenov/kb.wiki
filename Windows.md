@@ -20,3 +20,19 @@
 # Logging
 
 - Хабр / [Три слона, на которых держится логирование в Windows](https://habr.com/ru/companies/securityvison/articles/862352/)
+
+# PE
+
+- [0xRick's Blog](https://0xrick.github.io/)
+   - [Introduction](https://0xrick.github.io/win-internals/pe1/)
+   - [PE file structure - Part 1: Overview](https://0xrick.github.io/win-internals/pe2/)
+   - [PE file structure - Part 2: DOS Header, DOS Stub and Rich Header](https://0xrick.github.io/win-internals/pe3/)
+   - [PE file structure - Part 3: NT Headers](https://0xrick.github.io/win-internals/pe4/)
+   - [PE file structure - Part 4: Data Directories, Section Headers and Sections](https://0xrick.github.io/win-internals/pe5/)
+   - [PE file structure - Part 5: PE Imports (Import Directory Table, ILT, IAT)](https://0xrick.github.io/win-internals/pe6/)
+   - [PE file structure - Part 6: PE Base Relocations](https://0xrick.github.io/win-internals/pe7/)
+   - [LAB 1: Writing a PE Parser](https://0xrick.github.io/win-internals/pe8/)
+
+# AI
+
+- 3ДНьюс / [«Блокнот» в Windows 11 научился генерировать текст, а Paint — создавать стикеры](https://3dnews.ru/1123327/bloknot-v-windows-11-nauchilsya-generirovat-tekst-a-paint-sozdavat-stikeri)  *23.05.2025*
