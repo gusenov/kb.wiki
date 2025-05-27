@@ -122,3 +122,7 @@
 
 - [wiki.manjaro.org](https://wiki.manjaro.org/)
 - [Firejail](https://wiki.manjaro.org/index.php/Firejail)  *is a very easy to use piece of software, initially developed to make Firefox more secure by isolating it (putting it in a sandbox) from the rest of your system.*
+
+# [Fedora](https://fedoraproject.org/)
+
+- [Packages](https://packages.fedoraproject.org/)
