@@ -2,6 +2,7 @@
 - [Effective Shell](https://dwmkerr.github.io/effective-shell/)
 - [Amber](https://amber-lang.com/)  *The Programming Language compiled to Bash.*
    - SecurityLab.ru / [Amber: ваша новая суперсила в мире непонятных bash-скриптов](https://www.securitylab.ru/news/549212.php)
+- freeCodeCamp.org / [Bash Array – How to Declare an Array of Strings in a Bash Script](https://www.freecodecamp.org/news/bash-array-how-to-declare-an-array-of-strings-in-a-bash-script/)
 
 # Wikipedia
 
