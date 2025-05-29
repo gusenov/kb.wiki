@@ -114,3 +114,5 @@
 # [Void](https://voideditor.com/)  *is an open source Cursor alternative. Write code with the best AI tools, use any model, and retain full control over your data.*
 
 - [voideditor/void](https://github.com/voideditor/void)
+
+# [Notepad++](https://notepad-plus-plus.org/)
