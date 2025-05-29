@@ -2,6 +2,12 @@
 - The PyCharm Blog / [Django Project Ideas](https://blog.jetbrains.com/pycharm/2024/09/django-project-ideas/)
 - https://vk.com/practice_programming
 
+# Name Generator
+
+- Flutter.dev / [Write your first app](https://docs.flutter.dev/get-started/codelab)
+   - Google Codelabs / [The application generates cool-sounding names, such as "newstay", "lightstream", "mainbrake", or "graypine".](https://codelabs.developers.google.com/codelabs/flutter-codelab-first)
+   - YouTube / [Building your first Flutter App - with a Codelab!](https://www.youtube.com/watch?v=8sAyPDLorek)
+
 # Countdown Timer
 
 - freeCodeCamp.org / [How to Build a Countdown Timer with React – A Step-by-Step Guide](https://www.freecodecamp.org/news/build-a-countdown-timer-with-react-step-by-step/)  *You'll create the components and forms, handle start, stop, & reset functionality, format the time, & more.*
