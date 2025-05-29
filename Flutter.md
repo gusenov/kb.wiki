@@ -15,3 +15,8 @@
 # AI
 
 - Хабр / [Как я научился использовать LLM для написания Flutter приложений](https://habr.com/ru/articles/908104/)  *9 мая 2025*
+
+# Device
+
+- Quora / [What are the specifications of the laptop required to create and program applications via Flutter?](https://www.quora.com/What-are-the-specifications-of-the-laptop-required-to-create-and-program-applications-via-Flutter)
+- r/FlutterDev / [Is my laptop specifications enough for flutter development](https://www.reddit.com/r/FlutterDev/comments/1abgsbc/is_my_laptop_specifications_enough_for_flutter/)
