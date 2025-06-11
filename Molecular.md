@@ -15,6 +15,7 @@
    - *In the future, they also want to extend their current molecular grammar to include the 3D geometry of molecules and polymers, which is key to understanding the interactions between polymer chains. They are also developing an interface that would show a user the learned grammar production rules and solicit feedback to correct rules that may be wrong, boosting the accuracy of the system.*
 - хайтек+ / [Первый искусственный молекулярный мотор крутится на химической энергии](https://hightech.plus/2024/09/22/pervii-iskusstvennii-molekulyarnii-motor-krutitsya-na-himicheskoi-energii)
 - iXBT / [Физики научились «видеть» движение электронов в молекулах](https://www.ixbt.com/news/2025/02/20/fiziki-nauchilis-videt-dvizhenie-jelektronov-v-molekulah.html)  *20 февраля 2025*
+- iXBT / [Почему молекулы есть не в каждом веществе?](https://www.ixbt.com/live/science/pochemu-molekuly-est-ne-v-kazhdom-veschestve.html)
 
 # Wikipedia
 

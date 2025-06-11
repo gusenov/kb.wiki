@@ -31,3 +31,7 @@
 - SciTechDaily.com / [Quantum Computing Breakthrough Brings Us Closer to Universal Simulation](https://scitechdaily.com/quantum-computing-breakthrough-brings-us-closer-to-universal-simulation/)  *FEBRUARY 10, 2025*
 - New-Science.ru / [Квантовые компьютеры моделируют рождение частиц в расширяющейся Вселенной](https://new-science.ru/kvantovye-kompjutery-modelirujut-rozhdenie-chastic-v-rasshiryajushhejsya-vselennoj/)  *10.02.2025*
 - SecurityLab.ru / [Смоделировать невозможное: квантовый алгоритм раскрывает тайны звёздных взрывов](https://www.securitylab.ru/news/556371.php)  *12 февраля, 2025*
+
+# LOLZ
+
+- Если маленький ребенок когда-нибудь спросит вас почему небо голубое, лучше, если вы посмотрите ему прямо в глаза и скажете: "Оно голубое из-за квантовых эффектов в рэлеевском рассеянии вместе с недостатком приемников фиолетового цвета в нашей сетчатке. [🔗](https://pikabu.ru/story/esli_malenkiy_rebenok_kogdanibud_sprosit_vas_pochemu_nebo_goluboe_555168)

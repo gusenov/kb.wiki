@@ -130,6 +130,7 @@
 - SecurityLab.ru / [LLM4SD: ИИ доказал, что умеет мыслить как настоящий ученый](https://www.securitylab.ru/news/557066.php)  *6 марта, 2025*
 - N+1 / [Глубина, я не твой. На что способен Deep Research и как он повлияет на науку](https://nplus1.ru/blog/2025/04/11/deep-research)  *2025/04/11*
 - iXBT / [Microsoft представила ИИ-платформу Discovery, способную ускорить научные открытия в разы](https://www.ixbt.com/news/2025/05/19/microsoft-predstavila-iiplatformu-discovery-sposobnuju-uskorit-nauchnye-otkrytija-v-razy.html)  *19 мая 2025*
+- Forbes.com / [How Foundation Models Will Impact Engineering And Scientific Discovery](https://www.forbes.com/councils/forbestechcouncil/2025/06/02/how-foundation-models-will-impact-engineering-and-scientific-discovery/)  *Jun 02, 2025*
 
 # LOLZ
 

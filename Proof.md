@@ -19,3 +19,8 @@
    - *Writing correct code in software engineering is a complex and expensive task, and too often our written code produces inaccurate or unexpected results. There are several ways to deal with this problem.* 
       - *In practice, the most common approach is to write tests, which means that you are writing more code to test your original code. However, these tests can only detect problems in specific cases. As Edsger Dijkstra noted, “testing shows the presence, not the absence of bugs.”*
       - *A less common approach is to find a proof of correctness for your code. A software proof of correctness is a logical proof that the software is functioning according to given specifications. With valid proofs, you can cover all possible cases and be more confident that the code does exactly what it was intended to do.*
+
+# AI
+
+- QuantaMagazine.org / [Mathematical Beauty, Truth and Proof in the Age of AI](https://www.quantamagazine.org/mathematical-beauty-truth-and-proof-in-the-age-of-ai-20250430/)
+   - [LinkedIn](https://www.linkedin.com/posts/association-for-computing-machinery_mathematical-beauty-truth-and-proof-in-the-activity-7327698332452069377-9qts/)

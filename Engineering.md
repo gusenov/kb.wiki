@@ -1,4 +1,5 @@
 - **HARDCORE PROGRAMMING FOR MECHANICAL ENGINEERS. Build Engineering Applications from Scratch** by *Ángel Sola Orbaiceta*
+- Хабр / [Совершенный* электродвигатель: протонный наноблок. Разработан: 3,5 млрд. лет назад](https://habr.com/ru/companies/beget/articles/914556/)
 
 # Requirements engineering (RE)
 

@@ -1,0 +1,1 @@
+- Хабр / [Может ли звук охлаждать?](https://habr.com/ru/companies/beget/articles/910378/)

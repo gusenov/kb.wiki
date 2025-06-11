@@ -17,6 +17,7 @@
 - New-Science.ru / [Физические уравнения, похоже, следуют загадочной математической модели, основанной на лингвистике](https://new-science.ru/fizicheskie-uravneniya-pohozhe-sledujut-zagadochnoj-matematicheskoj-modeli-osnovannoj-na-lingvistike/)
 - Naked-Science.ru / [Физики считают, что для измерения всего достаточно одной константы — секунды](https://naked-science.ru/article/physics/we-only-need-time)  *19.12.2024*
 - Пикабу / [Общая теория относительности для самых маленьких](https://pikabu.ru/story/teoriya_otnositelnosti_12197682)
+- Хабр / [Я бы в физики пошёл. Где меня научат?](https://habr.com/ru/companies/unn/articles/915064/)
 
 # Roadmap
 

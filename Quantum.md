@@ -81,6 +81,27 @@
 - SecurityLab.ru / [5 минут на 1000 авто: квантовый компьютер прошел боевое крещение на заводе Ford](https://www.securitylab.ru/news/557949.php)  *2 апреля, 2025*
 - 3ДНьюс / [В Китае квантовый компьютер впервые применили для точной настройки ИИ](https://3dnews.kz/1120995/v-kitae-kvantoviy-kompyuter-vpervie-primenili-dlya-tochnoy-nastroyki-ii)  *09.04.2025*
 - Overclockers.ru / [В Китае впервые применили квантовый компьютер для тонкой настройки крупной модели ИИ](https://overclockers.ru/blog/Global_Chronicles/show/218187/Kitajskij-kvantovyj-komp-juter-sovershil-proryv-v-rabote-s-iskusstvennym-intellektom)  *9 апр 2025*
+- Forbes.com / [20 Real-World Applications Of Quantum Computing To Watch](https://www.forbes.com/councils/forbestechcouncil/2025/06/09/20-real-world-applications-of-quantum-computing-to-watch/)  *Jun 09, 2025*
+   - Communication Security
+   - Simulations For Autonomous Vehicle Testing
+   - Rapid Data Analysis
+   - Drug Discovery And Materials Design
+   - Logistics Optimization
+   - Telecom Network Optimization
+   - Food Waste Reduction
+   - Synthetic Biology Innovation
+   - Smarter Energy Grids
+   - Breaking Of Current Identity And Encryption Systems
+   - AI Training
+   - Smarter Water Systems
+   - Generation Of Specialized AI Training Data
+   - Cybersecurity Threat Detection
+   - Quantum-Enhanced Retirement Plans
+   - Financial Risk Modeling
+   - Agricultural Supply Chain Modeling
+   - Renewable Energy Innovation
+   - Optimized Patient Care Strategies
+   - Greener Cloud Solutions
 
 # LOLZ
 

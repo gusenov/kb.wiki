@@ -4,6 +4,7 @@
 - iXBT / [Физики нашли ответ на вековой парадокс света: Куда "прячется" свет при интерференции?](https://www.ixbt.com/live/science/fiziki-nashli-otvet-na-vekovoy-paradoks-sveta-kuda-pryachetsya-svet-pri-interferencii.html)
 - iXBT / [Свет ускоряется в спираль: Почему он так похож на галактики и ракушки?](https://www.ixbt.com/live/science/svet-uskoryaetsya-v-spiral-pochemu-on-tak-pohozh-na-galaktiki-i-rakushki.html)
 - SecurityLab.ru / [Свет — это не то, что движется в пространстве, а само пространство в движении](https://www.securitylab.ru/news/558237.php)
+- iXBT / [Как привычный солнечный свет проясняет подробности устройства Земли: Взгляд через призму коротких волн](https://www.ixbt.com/live/science/kak-privychnyy-solnechnyy-svet-proyasnyaet-podrobnosti-ustroystva-zemli-vzglyad-cherez-prizmu-korotkih-voln.html)  *8 мая 2025*
 
 # Wikipedia
 

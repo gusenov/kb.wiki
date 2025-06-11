@@ -34,3 +34,7 @@
 # Бессмертные организмы
 
 - iXBT / [Жизнь без смерти: существуют ли потенциально бессмертные организмы?](https://www.ixbt.com/live/flora_and_fauna/zhizn-bez-smerti-suschestvuyut-li-potencialno-bessmertnye-organizmy.html)  *17 февраля 2025*
+
+# Quantum
+
+- NEWSru.co.il / [Жизнь – не только сложнейшая химия, но и квантовая физика](https://www.newsru.co.il/science_hitech/7may2025/quantum_proteins.html)  *07 мая 2025 г.*

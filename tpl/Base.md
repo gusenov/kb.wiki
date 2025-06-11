@@ -52,7 +52,7 @@
 
 # Versus
 
-# Use cases, case studies
+# Use cases, case studies, applications
 
 # Representative
 

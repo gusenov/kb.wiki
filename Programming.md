@@ -22,6 +22,7 @@
 - [Теоретический минимум для программиста](https://sharpc.livejournal.com/67583.html)
 - Хекслет / [Матрица компетентности программиста](https://kz.hexlet.io/blog/posts/infographics-programmer-competency-matrix)
    - [PDF-версия](https://ia800401.us.archive.org/7/items/CompetencyMatrix_201706/Competency%20matrix.pdf)
+- Хабр / [Программирование без условных операторов](https://habr.com/ru/companies/beget/articles/903758/)
 
 # Wikipedia
 

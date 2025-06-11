@@ -31,6 +31,8 @@
 
 - **[Math for Programmers. 3D graphics, machine learning, and simulations with Python](https://www.manning.com/books/math-for-programmers)** by *Paul Orland* - 688 pages
 - DEV Community / [Why we need MATH for Programming (10 math concepts)](https://dev.to/codewithshahan/10-math-concepts-for-every-programmer-31n9)
+- [The Architecture of Mathematics – And How Developers Can Use it in Code](https://www.freecodecamp.org/news/the-architecture-of-mathematics-and-how-developers-can-use-it-in-code/)
+   - *Math isn't just about numbers - it's about finding complex patterns in our world.*
 
 # for Data Science
 
@@ -656,3 +658,4 @@
 
 - YouTube / @Google / [Math & physics with AI | Gemini](https://www.youtube.com/watch?v=K4pX1VAxaAI)  *Dec 6, 2023*
 - xenaproject.wordpress.com / [Can AI do maths yet? Thoughts from a mathematician.](https://xenaproject.wordpress.com/2024/12/22/can-ai-do-maths-yet-thoughts-from-a-mathematician/)  *December 22, 2024*
+- SecurityLab.ru / [Математика больше не эксклюзивна человеку. И это — начало новой эры](https://www.securitylab.ru/news/560166.php)  *7 июня, 2025*

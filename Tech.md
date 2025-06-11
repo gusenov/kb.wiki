@@ -15,6 +15,11 @@
 - Dice.com / [7 Industries That are Poised to Thrive in 2025 (and Beyond)](https://www.dice.com/career-advice/7-industries-that-are-poised-to-thrive-in-2025-and-beyond)
    - dev.by / [7 технологических направлений, которые будут процветать в 2025 году (и в дальнейшем)](https://devby.io/news/7-tehnologicheskih-napravlenii-kotorye-budut-protsvetat-v-2025-godu-i-v-dalneishem#google_vignette)
 - MIT Technology Review / [Tackling our biggest problems](https://www.technologyreview.com/2023/11/01/1081585/tackling-our-biggest-problems/)
+- Forbes.ru / [Великий бизнес-разрушитель: как создаются технологии, меняющие правила игры](https://www.forbes.ru/tekhnologii/532589-velikij-biznes-razrusitel-kak-sozdautsa-tehnologii-menausie-pravila-igry)  *18 марта 2025*
+
+# Extremums
+
+- AOL.com / [10 Most Technologically Advanced Countries in the World](https://www.aol.com/10-most-technologically-advanced-countries-150707073.html)  *June 6, 2025*
 
 # History
 
@@ -27,6 +32,10 @@
    - *1980: Генная инженерия и рекомбинантная ДНК*
       - *Например, в 1999 году пациент Джесси Гелсингер умер во время клинических испытаний новых методов генной терапии, что привело к усилению мер предосторожности и замедлению прогресса в данной области.*
    - *2020: Редактирование генома и технология CRISPR-Cas9*
+
+# Tech race
+
+- The Economist / [Who is ahead in the global tech race?](https://www.economist.com/graphic-detail/2025/06/06/who-is-ahead-in-the-global-tech-race)  *Jun 6th 2025*
 
 # What's next
 
@@ -406,6 +415,7 @@
 
 # Critique
 
+- Forbes.ru / [Движение в сторону апокалипсиса: что не так с современными технологиями](https://www.forbes.ru/tekhnologii/529960-dvizenie-v-storonu-apokalipsisa-cto-ne-tak-s-sovremennymi-tehnologiami)  *03 февраля 2025*
 - [Технологии «Черного зеркала» в жизни](https://tech.onliner.by/2025/04/27/pyat-pugayushhix-texnologij-iz-chernogo-zerkala-kotorye-sushhestvuyut-v-realnoj-zhizni)  *2025/04/27*
 
 # LOLZ
