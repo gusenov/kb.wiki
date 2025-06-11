@@ -132,6 +132,8 @@
 - SecurityLab.ru / [Облака больше не в моде? Почему 37Signals возвращается к собственным серверам](https://www.securitylab.ru/news/553230.php)  *22 октября, 2024*
 - [In cloud environments, it's easy to mess a little thing and cause pricey messes. The most usual is serverless recursivity.](https://www.linkedin.com/posts/vladcalinro_cloud-can-be-a-friend-or-a-foe-the-lesson-activity-7286374470166941697-36ZO/)
 - Хабр / [Что не так с OpenStack и почти всеми российскими публичными облаками](https://habr.com/ru/companies/h3llo_cloud/articles/875644/)  *23 янв 2025*
+- TowardsDataScience.com / [Forget About Cloud Computing. On-Premises Is All the Rage Again](https://towardsdatascience.com/forget-about-cloud-computing-on-premises-is-all-the-rage-again/)  *Mar 14, 2025*
+   - Хабр / [Забудьте об облачных вычислениях. On-premises снова в игре](https://habr.com/ru/companies/otus/articles/916204/)
 - ServerNews.ru / [Linux — это дорого и сложно: AWS и Google Cloud заявили, что вырваться из экосистемы Microsoft невероятно трудно](https://servernews.ru/1121514)  *19.04.2025*
 - CNews / [Облака бесполезны в борьбе с хакерами. Они неспособны защитить даже тех клиентов, которые платят за безопасность](https://safe.cnews.ru/news/top/2025-04-29_oblaka_bespolezny_v_borbe)  *29 апреля 2025*
 

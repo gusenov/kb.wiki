@@ -24,6 +24,8 @@
 - Baeldung.com / [A Brief History of the Java Programming Language](https://www.baeldung.com/java-history)
    - Хабр / [Краткая история Java](https://habr.com/ru/companies/spring_aio/articles/840336/)
 - Хабр / [Сегодня — Java 30 лет: ретроспектива выдающейся экосистемы разработки](https://habr.com/ru/articles/912042/)  *23 мая 2025*
+- ZDNET.com / [Java at 30: How a language designed for a failed gadget became a global powerhouse](https://www.zdnet.com/article/java-at-30-how-a-language-designed-for-a-failed-gadget-became-a-global-powerhouse/)
+   - Хабр / [30 лет Java: от провалившегося гаджета до фундамента разработки ПО](https://habr.com/ru/articles/914970/)
 
 # Object-oriented (OO)
 
@@ -158,3 +160,4 @@
 
 - YouTube / O'Reilly / ["Public Static Void"](https://www.youtube.com/watch?v=5kj5ApnhPAE) by *Rob Pike (OSCON 2010)*
    - [Роб Пайк критикует С++ и Java](https://demin.ws/blog/russian/2010/08/19/rob-pike-criticise-cpp-and-java/) (Александр Дëмин)
+- Хабр / [Одноклассовый энтерпрайз](https://habr.com/ru/articles/916450/)

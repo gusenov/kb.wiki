@@ -1,4 +1,6 @@
 - [NVDA](https://github.com/readme/featured/nvda-coding-accessibility-software-blind)  *the open source project that’s empowered blind and low-vision developers.*
-- Хабр / [Как программировать без мыши, без монитора, без зрения…](https://habr.com/ru/companies/beeline_cloud/articles/821617/)
+- Хабр
+   - [Как программировать без мыши, без монитора, без зрения…](https://habr.com/ru/companies/beeline_cloud/articles/821617/)
+   - [«Я слышу свой код»: как работает Java-программист, потерявший зрение](https://habr.com/ru/companies/axiomjdk/articles/913748/)
 - [Accessibility in Computing: Trends, Challenges, and Opportunities](https://www.linkedin.com/posts/association-for-computing-machinery_acm-accessibility-inclusivedesign-activity-7212166905166499840-jgLi/)
 - DTF / [Инвалид Шрёдингера: журналисты разоблачили фальшивого консультанта, помогавшего разработчикам игр](https://dtf.ru/gameindustry/3038691-invalid-shredingera-zhurnalisty-razoblachili-falshivogo-konsultanta-pomogavshego-razrabotchikam-igr)

@@ -13,6 +13,7 @@
 - [OS Development Wiki](https://wiki.osdev.org/Main_Page)
 - [Puter](https://puter.com/)
    - [HeyPuter/puter](https://github.com/heyPuter/puter/)  *🌐 The Internet OS! Free, Open-Source, and Self-Hostable.*
+- HowToGeek.com / [9 Open Source Operating Systems That Aren't Linux](https://www.howtogeek.com/open-source-operating-systems-that-arent-linux/)
 
 # Books
 

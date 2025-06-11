@@ -3,6 +3,7 @@
 - [Etsy / Spreadsheets](https://www.etsy.com/market/spreadsheets)
 - [Sergek-Research/PTTJS](https://github.com/Sergek-Research/PTTJS)  *Plain Text Table JavaScript (PTTJS) format tooling*
    - Хабр / [PTTJS — формат текстового хранения комплексных таблиц](https://habr.com/ru/articles/908394/)
+- Хабр / [Как я допилил аналог Google Sheets, чтобы хранить данные за пазухой](https://habr.com/ru/companies/hflabs/articles/915006/)
 
 # Microsoft Excel
 

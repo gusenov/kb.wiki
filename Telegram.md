@@ -50,3 +50,8 @@
    - [КОТ ДУРОВА или ИСТОРИЯ О ТОМ, КАК ПАВЕЛ ДУРОВ ТРЕБУЕТ ОТ МЕНЯ 100 000 000 В СУДЕ](https://medium.com/@anton.rozenberg/friendship-betrayal-claims-3f395bcc95fa)  *Sep 18, 2017*
    - [История создания Telegram. Всё новое — это хорошо забытое старое](https://medium.com/@anton.rozenberg/telegram-telegraph-durov-short-history-750a26f9cb42)  *Oct 5, 2017*
 - BBC / [«Настоящий гений»: что известно о Николае Дурове, со-основателе Telegram](https://www.bbc.com/russian/articles/cdjwm9eew0xo)  *30 августа 2024*
+
+# From scratch, reinventing a wheel
+
+- [Building a Telegram Clone with Next.js and TailwindCSS - Part One](https://tropicolx.hashnode.dev/building-a-telegram-clone-with-nextjs-and-tailwindcss-part-one) by *Oluwabusayo Jacobs*
+   - Хабр / [Создаём свой Telegram-клон с помощью Next.js и TailwindCSS — Часть 1](https://habr.com/ru/companies/otus/articles/915946/)

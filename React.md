@@ -2,6 +2,7 @@
 - Хабр
    - [Отрицание, торг, депрессия и принятие: путь фронтендера к Feature-Sliced Design на React](https://habr.com/ru/articles/904426/)
    - [Как ускорить написание повторяющегося кода в 10 раз](https://habr.com/ru/articles/908050/)
+   - [Подводные камни серверного рендеринга на React](https://habr.com/ru/articles/915568/)
 - freeCodeCamp.org / [JavaScript Refresher for React Beginners – Key JS Concepts to Know](https://www.freecodecamp.org/news/javascript-refresher-for-react-beginners/)  *template literals, arrow functions, destructuring, map, filter, reduce*
 
 # Test-Driven Development (TDD)

@@ -159,6 +159,7 @@
 # Error Handling
 
 - Хабр / [Ошибки в Go: Обработка, Обертки и Лучшие Практики](https://habr.com/ru/articles/904712/)
+- Tproger / [Разработчики Go окончательно отказались от изменений синтаксиса обработки ошибок](https://tproger.ru/news/--razrabotchiki-go-okonchatelno-otkazalis-ot-izmenenij-sintaksisa-obrabotki-owibok)
 
 # Microservices
 

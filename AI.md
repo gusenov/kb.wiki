@@ -9,6 +9,10 @@
 - [[ChatGPT|ChatGPT]]
 - [[Generative AI|Generative AI]]
 
+# [Key|core|essential] concepts, terminology, nomenclature
+
+- SecurityLab.ru / [Полный словарь терминов искусственного интеллекта: от AGI до LLM](https://www.securitylab.ru/analytics/559721.php)
+
 # misc.
 
 - [Jina AI: MLOps for Multimodal AI, Neural Search, Generative AI, Creative AI](https://jina.ai/)
@@ -181,6 +185,8 @@
 - ProFinance.Ru / [Рэй Далио предупреждает, что «пузырь» ИИ на Уолл-стрит напоминает эксцессы доткомов](https://www.profinance.ru/news2/2025/01/28/cev0-rej-dalio-preduprezhdaet-chto-puzyr-ii-na-uoll-strit-napominaet-ekstsessy-dotkom.html)  *28.01.2025*
 - [Нейросети не заменят людей, потому что искусственного интеллекта не существует, - глава Take-Two](https://www.unian.net/games/vladelec-rockstar-utverzhdaet-chto-neyroseti-ne-zamenyat-lyudey-v-razrabotke-igr-12909294.html)  *07.02.25*
    - *"Машины не учатся. Это просто убедительный способ объяснить людям то, что похоже на магию", - Штраус Зельник.*
+- 3ДНьюс / [Специалисты по ИИ решили, что современный ИИ — «зазубренный», потому что туповатый](https://3dnews.ru/1124128/spetsialisti-po-ii-reshili-chto-sovremenniy-ii-zazubrenniy-potomu-chto-tupovatiy)  *08.06.2025*
+- [“Обманывает“ в половине случаев: разработчики усомнились в ИИ](https://tengrinews.kz/curious/obmanyivaet-v-polovine-sluchaev-razrabotchiki-usomnilis-v-ii-572417/)  *2025-06-10*
 
 # Risks
 
@@ -211,6 +217,7 @@
 - Overclockers.ru / [Разрыв в зарплатах в Microsoft: ИТ-отдел искусственного интеллекта обошел другие отделы](https://overclockers.ru/blog/Global_Chronicles/show/176295/Razryv-v-zarplatah-v-Microsoft-IT-otdel-iskusstvennogo-intellekta-oboshel-drugie-otdely)  *25 авг 2024*
 - [30-летняя соосновательница Scale AI Люси Го из США стала самой молодой в мире женщиной-миллиардером](https://www.zakon.kz/mir/6475343-samoy-molodoy-zhenshchinoymilliarderom-stala-osnovatelnitsa-iistartapa.html)  *26 апреля 2025*
 - CNews.ru / [Зарплаты ведущих инженеров и ученых в области ИИ-технологий уже сравнимы с гонорарами спортивных звезд](https://www.cnews.ru/news/top/2025-05-22_sredi_openaigoogle_i_xai_razgorelas)  *22 мая 2025*
+- dev.by / [Зарплаты ведущих ИИ-инженеров в OpenAI, Google сравнимы с гонорарами спортивных звёзд](https://devby.io/news/zarplaty-veduschih-ii-inzhenerov-v-openai-google-sravnimy-s-gonorarami-sportivnyh-zvyozd)  *6 июня 2025*
 
 # Use cases, case studies
 

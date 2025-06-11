@@ -1,3 +1,7 @@
+- [[Auth|Auth]]
+
+# misc.
+
 - [Joern](https://joern.io/)  *The Bug Hunter's Workbench (complete code analysis platform)*
    - [clickable specification](https://cpg.joern.io/)
    - [joernio/joern](https://github.com/joernio/joern)  *Open-source code analysis platform for C/C++/Java/Binary/Javascript/Python/Kotlin based on code property graphs.*
@@ -38,29 +42,6 @@
 - **[Theoretical Cybersecurity. Principles and Advanced Concepts](https://link.springer.com/book/10.1007/978-1-4842-8300-4)** by *Dr. Jacob G. Oakley, Michael Butler, Wayne York, Dr. Matthew Puckett, Dr. J. Louis Sewell* - 213 pages
 - **[Windows and Linux Penetration Testing from Scratch](https://www.packtpub.com/product/windows-and-linux-penetration-testing-from-scratch/9781801815123)** by *Phil Bramwell* - 510 pages
 - **[The Vulnerability Researcher’s Handbook](https://www.packtpub.com/product/the-vulnerability-researchers-handbook/9781803238876)** by *Benjamin Strout* - 260 pages
-
-# Authentication
-
-- Wikipedia
-   - [Multi-factor authentication](https://en.wikipedia.org/wiki/Multi-factor_authentication)
-   - [Universal 2nd Factor](https://en.wikipedia.org/wiki/Universal_2nd_Factor)
-   - [Authenticator](https://en.wikipedia.org/wiki/Authenticator)
-   - [Google Authenticator](https://en.wikipedia.org/wiki/Google_Authenticator)
-   - [Single sign-on](https://en.wikipedia.org/wiki/Single_sign-on)
-- [How to use the Microsoft Authenticator app](https://support.microsoft.com/en-us/account-billing/how-to-use-the-microsoft-authenticator-app-9783c865-0308-42fb-a519-8cf666fe0acc)
-   - *With this free app, you can sign in to your personal or work/school Microsoft account without using a password. You’ll use a fingerprint, face recognition, or a PIN for security.*
-- [Authy | Two-factor Authentication (2FA) App & Guides](https://authy.com/)
-   - [Authy vs. Google Authenticator](https://authy.com/blog/authy-vs-google-authenticator/)
-
-## Identity and access management (IAM)
-
-- Wikipedia
-   - [Amazon Cognito, a user identity service by Amazon Web Services (AWS)](https://en.wikipedia.org/wiki/Cognito)
-   - [Okta, Inc.](https://en.wikipedia.org/wiki/Okta,_Inc.)
-   - [Keycloak](https://en.wikipedia.org/wiki/Keycloak)
-- GitHub
-   - [Auth0](https://github.com/auth0)
-   - [ory/kratos: cloud native Identity and User Management System](https://github.com/ory/kratos)
 
 # macOS
 

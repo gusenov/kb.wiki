@@ -11,6 +11,7 @@
 - Google Cloud Blog
    - [How Google is preparing for a post-quantum world](https://cloud.google.com/blog/products/identity-security/how-google-is-preparing-for-a-post-quantum-world)
    - [Why Google now uses post-quantum cryptography for internal comms](https://cloud.google.com/blog/products/identity-security/why-google-now-uses-post-quantum-cryptography-for-internal-comms)
+- SecurityLab.ru / [В день, когда квантовый компьютер оживёт, все шифры мира окажутся декорацией. Почти все](https://www.securitylab.ru/news/560105.php)
 
 # AI
 

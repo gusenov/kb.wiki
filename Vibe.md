@@ -5,6 +5,8 @@
 - Хабр
    - [Вайб-кодинг: практика, о которой почему-то не говорят](https://habr.com/ru/companies/h3llo_cloud/articles/900612/)
    - [Меня заставили повайбкодить](https://habr.com/ru/articles/905710/)
+- dev.by / [У технокомпаний новое требование к соискателям. Оно начинается на «вайб»](https://devby.io/news/u-tehnokompanii-novoe-trebovanie-k-soiskatelyam-ono-nachinaetsya-na-vaib)  *10 июня 2025*
+- SecurityLab.ru / [Вайб-кодинг: когда код пишется «на глаз» и это (почти) работает](https://www.securitylab.ru/news/560107.php)
 
 # Courses
 

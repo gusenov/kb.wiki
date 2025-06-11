@@ -1,4 +1,5 @@
 - [**AR and VR Using the WebXR API. Learn to Create Immersive Content with WebGL, Three.js, and A-Frame**](https://link.springer.com/book/10.1007/978-1-4842-6318-1#about) by *Rakesh Baruah* - 328 pages
+- Forbes.ru / [Нарисованный мир: оправдались ли надежды на виртуальную реальность](https://www.forbes.ru/tekhnologii/538547-narisovannyj-mir-opravdalis-li-nadezdy-na-virtual-nuu-real-nost)  *01 июня 2025*
 
 # Wikipedia
 

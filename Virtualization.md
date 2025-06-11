@@ -17,3 +17,7 @@
 # Proxmox
 
 - [10 useful home projects you should build with Proxmox](https://www.xda-developers.com/useful-home-projects-for-proxmox/)
+
+# VirtualBox
+
+- SecurityLab.ru / [VirtualBox теперь на GitHub. И да, Windows 11 под Arm — официально](https://www.securitylab.ru/news/559865.php)  *29 мая, 2025*

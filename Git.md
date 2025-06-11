@@ -22,6 +22,7 @@
 # History, evolution
 
 - Хабр / [Git исполнилось 20 лет](https://habr.com/ru/news/898606/)  *8 апр 2025*
+- GitHub / [Was Git built in 10 days? Linus Torvalds tells us the real story. 👀](https://www.linkedin.com/posts/github_was-git-built-in-10-days-linus-torvalds-activity-7335511907170193408-LtEK/)
 
 # Branching model
 

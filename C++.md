@@ -502,6 +502,7 @@
 - YouTube / [Google for Developers](https://www.youtube.com/@GoogleDevelopers) / [Performance profiling solutions on Stadia](https://www.youtube.com/watch?v=8V-EPBPGZPs)
 - [morganstanley/Xpedite](https://github.com/morganstanley/Xpedite)  *A non-sampling profiler purpose built to measure and optimize performance of C++ low latency/real time systems*
 - KDAB / [C/C++ Profiling Tools](https://www.kdab.com/c-cpp-profiling-tools/)
+- [ComposerShield/qiti](https://github.com/ComposerShield/qiti)  *is a lightweight C++20 library that brings profiling and instrumentation directly into your unit tests.*
 
 # Tracing
 
@@ -697,6 +698,10 @@
 - Хабр / [Ода хейта C++](https://habr.com/ru/articles/811369/)
 - [the-good-and-bad-of-cpp-as-a-rust-dev](https://chadnauseam.com/coding/pltd/the-good-and-bad-of-cpp-as-a-rust-dev) by *Chad Nauseam*
    - Хабр / [C++ с точки зрения Rust-разработчика: достоинства и недостатки](https://habr.com/ru/articles/844988/)
+
+# Roadmaps
+
+- [roadmap.sh/cpp](https://roadmap.sh/cpp)
 
 # Career
 

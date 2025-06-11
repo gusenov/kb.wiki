@@ -25,3 +25,7 @@
 - [Jon Pearce](https://www.cs.sjsu.edu/~pearce/pearce.html)
    - [Lectures](https://www.cs.sjsu.edu/~pearce/modules/lectures/index.htm)
       - [Software Engineering](https://www.cs.sjsu.edu/~pearce/modules/lectures/se/index.htm)
+
+# AI
+
+- Mechanize Inc. / [How to fully automate software engineering](https://www.mechanize.work/blog/how-to-fully-automate-software-engineering/)

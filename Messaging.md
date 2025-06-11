@@ -1,6 +1,12 @@
 # misc.
 
 - [Top 10 Message Broker](https://www.linkedin.com/posts/sina-riyahi_top-10-message-broker-google-cloud-pub-activity-7326152072326787073-zp8S/)
+- [Top Message Brokers](https://www.linkedin.com/posts/sina-riyahi_top-message-brokers-1-nats-lightweight-activity-7338191864027648000-35wb/)
+   - NATS
+   - IBM MQ
+   - Kafka
+   - ActiveMQ
+   - RabbitMQ
 
 # FastStream
 

@@ -78,6 +78,7 @@
       - [Vim As Your Editor](https://www.youtube.com/playlist?list=PLm323Lc7iSW_wuxqmKx_xxNtJC_hJbQ7R)
 - [LazyVim/LazyVim](https://github.com/LazyVim/LazyVim)  *Neovim config for the lazy*
 - Catalins.Tech / [Say Goodbye to Your IDE: Meet LazyVim](https://catalins.tech/lazyvim/)
+- HowToGeek.com / [5 Reasons I Use Neovim for Text Editing on Linux](https://www.howtogeek.com/reasons-i-use-neovim-for-text-editing-on-linux/)
 
 # Emacs
 
