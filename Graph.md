@@ -8,6 +8,8 @@
 - **[Graph Data Processing with Cypher](https://www.packtpub.com/product/graph-data-processing-with-cypher/9781804611074)** by *Ravindranatha Anthapu* - 332 pages
 - GitHub / [edgedb/edgedb](https://web.archive.org/web/20250207130417/https://github.com/edgedb/edgedb)  *A graph-relational database with declarative schema, built-in migration system, and a next-generation query language*
 - [kuzudb/kuzu](https://github.com/kuzudb/kuzu)  *Embedded property graph database built for speed. Vector search and full-text search built in. Implements Cypher.*
+- [Аэропорт стал полем боя графов, теории информации и неожиданного математического прорыва](https://www.securitylab.ru/news/559288.php)
+- [Один говорил «очень редко» , другой — «очень часто». 35-летний спор ученых о графах завершился неожиданностью](https://www.securitylab.ru/news/558546.php)
 
 # Wikipedia
 

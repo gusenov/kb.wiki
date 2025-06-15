@@ -4,6 +4,7 @@
 - [Sergek-Research/PTTJS](https://github.com/Sergek-Research/PTTJS)  *Plain Text Table JavaScript (PTTJS) format tooling*
    - Хабр / [PTTJS — формат текстового хранения комплексных таблиц](https://habr.com/ru/articles/908394/)
 - Хабр / [Как я допилил аналог Google Sheets, чтобы хранить данные за пазухой](https://habr.com/ru/companies/hflabs/articles/915006/)
+- [Data Organization in Spreadsheets](https://www.tandfonline.com/doi/full/10.1080/00031305.2017.1375989)
 
 # Microsoft Excel
 

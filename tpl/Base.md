@@ -28,7 +28,7 @@
 
 # Mistakes
 
-# Problems, open problems
+# Problems, open problems, challenges
 
 # Risks
 
@@ -66,6 +66,6 @@
 
 # LOLZ
 
-# Roadmaps
+# Curriculum, roadmaps
 
 # Device

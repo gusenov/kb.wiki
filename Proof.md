@@ -1,3 +1,7 @@
+# Books
+
+- The New York Times / [Book Review: ‘Proof,' by Adam Kucharski](https://www.nytimes.com/2025/04/30/books/review/proof-adam-kucharski.html)
+
 # Z3
 
 - Wikipedia

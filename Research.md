@@ -1,5 +1,7 @@
 - [IBM Research - Inventing What’s Next.](https://research.ibm.com/)
    - [Publications](https://research.ibm.com/publications)
+- [The Carpentries](https://carpentries.org/)  *teaches foundational coding and data science skills to researchers worldwide.*
+- [Research Communities by Springer Nature](https://communities.springernature.com/)  *A community for those interested in all areas of research*
 
 # AI
 

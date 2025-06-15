@@ -21,6 +21,10 @@
 - iXBT / [Суперкомпьютер учится восстанавливать поврежденную ДНК: как машинное обучение приближает нас к идеальной репарации генома?](https://www.ixbt.com/live/science/superkompyuter-uchitsya-vosstanavlivat-povrezhdennuyu-dnk-kak-mashinnoe-obuchenie-priblizhaet-nas-k-idealnoy-reparacii-genoma.html)  *13 марта 2025*
 - Хабр / [Транскриптомный анализ: как посчитать гены?](https://habr.com/ru/articles/874558/)
 - N+1 / [Каталог функций человеческих генов выложили в открытый доступ. Он охватывает почти 82 процента генов, кодирующих белки](https://nplus1.ru/news/2025/02/27/functionome-adds-to-omics)  *27.02.25*
+- [DataCarpentry.org](https://datacarpentry.org/) / Lessons / [Genomics](https://datacarpentry.org/lessons/#genomics)
+- Хабр / [Обзор модели Evo для анализа геномных данных](https://habr.com/ru/articles/865024/)  *9 дек 2024*
+- [Mehdi-Kn/RNAseq-Pipeline](https://github.com/Mehdi-Kn/RNAseq-Pipeline)  *This repository offers a streamlined RNA-Seq analysis workflow implemented in R, designed to transform raw sequencing data into meaningful biological insights. Covering all essential steps from quality control to functional analysis, this pipeline ensures reproducibility, efficiency, and ease of use for your RNA-Seq projects.*
+   - [LinkedIn](https://www.linkedin.com/posts/said-el-hasnaoui-821083156_bioinformatics-rnaseq-datascience-activity-7279594120187150336-_vYT/)
 
 # History
 

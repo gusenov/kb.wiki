@@ -16,6 +16,7 @@
 # misc.
 
 - [VentureBeat / What is data orchestration? Definition, key stages, automation and best practices](https://venturebeat.com/data-infrastructure/data-orchestration-and-best-practices-everything-you-need-to-know/)
+- [DataCarpentry.org](https://datacarpentry.org/)
 
 # Wikipedia
 

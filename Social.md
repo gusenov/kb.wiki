@@ -3,6 +3,7 @@
 # misc.
 
 - [Cat-v.ORG](https://cat-v.org/) / [harmful.cat-v.org/society](https://harmful.cat-v.org/society/)  *harmful stuff*
+- [DataCarpentry.org](https://datacarpentry.org/) / Lessons / [Social Science](https://datacarpentry.org/lessons/#social-science)
 
 # Wikipedia
 

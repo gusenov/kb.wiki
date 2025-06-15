@@ -10,6 +10,9 @@
 - Пикабу / [Биология на пальцах, Или почему человек — не венец творения](https://pikabu.ru/story/biologiya_na_paltsakh_ili_pochemu_chelovek__ne_venets_tvoreniya_11942816)
    - YouTube / [Биология для чайников](https://www.youtube.com/watch?v=R3pm6xVh4_Y)
 - iXBT Live / [Почему жизнь на Земле "правосторонняя"? Ученые пытаются создать жизнь в "зазеркалье"](https://www.ixbt.com/live/science/pochemu-zhizn-na-zemle-pravostoronnyaya-zagadka-zazerkalya-i-kross-hiralnye-molekuly.html)
+- [evanpeikon/Python_Fundamentals_Biology](https://github.com/evanpeikon/Python_Fundamentals_Biology/tree/main)  *Python Fundamentals for Biologists*
+- [evanpeikon/R_Fundamentals_Biologists](https://github.com/evanpeikon/R_Fundamentals_Biologists)  *R Fundamentals for Biologists*
+   - [LinkedIn](https://www.linkedin.com/posts/evan-peikon-418b6280_github-evanpeikonrfundamentalsbiologists-activity-7289013703155331072-tI9p/)
 
 # Books
 
@@ -34,3 +37,7 @@
 # AI
 
 - [Gemini can remember an entire biology textbook (491,002 tokens) and pull every detail perfectly](https://www.linkedin.com/posts/eric-vyacheslav-156273169_this-changes-everything-gemini-can-remember-activity-7168664332766052352-dX-m/)
+
+# Curriculum, roadmaps
+
+- PLOS Computational Biology / [A New Online Computational Biology Curriculum](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003662)  *June 12, 2014*

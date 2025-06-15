@@ -34,6 +34,11 @@
 - [The Architecture of Mathematics – And How Developers Can Use it in Code](https://www.freecodecamp.org/news/the-architecture-of-mathematics-and-how-developers-can-use-it-in-code/)
    - *Math isn't just about numbers - it's about finding complex patterns in our world.*
 
+# for Computer Science
+
+- [Mathematics for Computer Science](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf) by *Eric Lehman, F Thomson Leighton, Albert R Meyer*
+   - [MIT's "Mathematics for Computer Science".](https://www.linkedin.com/posts/eric-vyacheslav-156273169_mits-mathematics-for-computer-science-activity-7309544565412175872-bB2k/)
+
 # for Data Science
 
 - **[Essential Math for Data Science. Take Control of Your Data with Fundamental Linear Algebra, Probability, and Statistics](https://www.oreilly.com/library/view/essential-math-for/9781098102920/)** by *Thomas Nield* - 347 pages
@@ -68,6 +73,9 @@
    - Проблема P vs NP
    - Гипотеза Римана
    - Проблема существования массовой щели Янга-Миллса
+- [Для расширенных числовых систем не существует алгоритма, определяющего решения диофантовых уравнений.](https://www.securitylab.ru/news/556207.php)
+- studmed.ru / [Коуровская тетрадь (нерешённые задачи теории групп)](https://www.studmed.ru/kourovskaya-tetrad-nereshennye-zadachi-teorii-grupp-_0fcb5e16c59.html)
+- ЖЖ / [ru-math](https://ru-math.livejournal.com/) / [о судьбе "днестровской тетради": ru_math — ](https://ru-math.livejournal.com/22741.html)  *2002-12-26*
 
 # Wikipedia
 
@@ -199,6 +207,10 @@
 
 # Книги
 
+- [Everything You Always Wanted To Know About Mathematics. A Guided Journey Into the World of Abstract Mathematics and the Writing of Proofs](https://www.math.cmu.edu/~jmackey/151_128/bws_book.pdf) (*Brendan W. Sullivan with Professor John Mackey*)
+   - This 700-page book teaches you how to think mathematically. It's more approachable than other math books and provides clear explanations. The book covers proof techniques, set theory, and logic, with practical exercises. [🔗](https://www.linkedin.com/posts/eric-vyacheslav-156273169_this-maths-book-is-trending-on-hacker-news-activity-7237822306553602050-GQLF/)
+- [An Infinite Descent into Pure Mathematics](https://infinitedescent.xyz/dl/infdesc.pdf) by *CLIVE NEWSTEAD*
+   - A really nice 628 page textbook for Mathematics from Carnegie Mellon University. [🔗](https://www.linkedin.com/posts/eric-vyacheslav-156273169_a-really-nice-628-page-textbook-for-mathematics-activity-7271886424805666818-SqdK/)
 - O’Reilly
    - [Math](https://www.oreilly.com/search/?topics=Math)
    - [Math, Science, Engineering](https://www.oreilly.com/search/?topics=Math%2C%20Science%2C%20Engineering)
@@ -317,6 +329,10 @@
 - YouTube / [The Math Sorcerer](https://www.youtube.com/@TheMathSorcerer) / [The Easiest Calculus Book In The World](https://www.youtube.com/watch?v=m7dAhwe0ZTY)
 - freeCodeCamp.org / [Learn College Calculus and Implement with Python](https://www.freecodecamp.org/news/learn-college-calculus-and-implement-with-python/)  *Calculus is a powerful tool for understanding change, motion, and growth - and it's good to know as a dev. In this new College Calculus course, Ed teaches you the key concepts through the lens of Python. You'll learn about limits, derivative rules, slope interpretation, various theorems, and how to apply symbolic math libraries like SymPy for graphing & computation.*
 - Хабр / [Производная: математический инструмент для описания реальности](https://habr.com/ru/articles/897710/)
+- Quanta Magazine / [The Jagged, Monstrous Function That Broke Calculus](https://www.quantamagazine.org/the-jagged-monstrous-function-that-broke-calculus-20250123/)
+   - Рваная, чудовищная функция, которая сломала математический анализ
+      - [Хабр](https://habr.com/ru/articles/883880/)
+      - [Пикабу](https://pikabu.ru/story/rvanaya_chudovishchnaya_funktsiya_kotoraya_slomala_matematicheskiy_analiz_12386813)
 
 ## Integration
 
@@ -324,6 +340,8 @@
    - Открытое образование
       - [Многомерный анализ, интегралы и ряды для поступающих в магистратуру](https://openedu.ru/course/mipt/MA2/)
       - [Кратные интегралы и гармонический анализ для поступающих в магистратуру](https://openedu.ru/course/mipt/MA3/)
+- [100 years to solve an integral](https://liorsinai.github.io/mathematics/2020/08/27/secant-mercator.html) by *Lior Sinai*
+   - Хабр / [Интеграл, который не могли решить сто лет](https://habr.com/ru/articles/903154/)
 
 ## Differential equations
 
@@ -349,6 +367,7 @@
       - [Случайные процессы](https://openedu.ru/course/mipt/STOCH/)
 - SecurityLab.ru / [Простая формула, меняющая мир: как теорема Байеса помогает нам заглянуть в будущее](https://www.securitylab.ru/news/552938.php)
 - Skillbox Media / [Парадокс Монти Холла: объяснение загадки о трёх дверях простыми словами](https://skillbox.ru/media/code/paradoks-monti-holla/)
+- Scientific American / [Why Probability Probably Doesn’t Exist (but It’s Useful to Act like It Does)](https://www.scientificamerican.com/article/why-probability-probably-doesnt-exist-but-its-useful-to-act-like-it-does/)
 
 ## Statistics
 
@@ -587,6 +606,7 @@
       - [GeoGebra Geometry](https://play.google.com/store/apps/details?id=org.geogebra.android.geometry)
       - [GeoGebra Graphing Calculator](https://play.google.com/store/apps/details?id=org.geogebra.android)
       - [GeoGebra Scientific Calculator](https://play.google.com/store/apps/details?id=org.geogebra.android.scicalc)
+- Лайфхакер / [5 отличных приложений для развития математических способностей](https://lifehacker.ru/prilozheniya-matematika/)
 
 # Animations
 
@@ -645,6 +665,8 @@
 
 - Skillbox Media / [Наиболее востребованными среди российских учителей оказались математики](https://skillbox.ru/media/education/naibolee-vostrebovannymi-sredi-rossiyskikh-uchiteley-okazalis-matematiki/)  *6 окт 2023*
 - Т—Ж / [Как живет студент и репетитор по математике в Москве с доходом 160 000 ₽](https://journal.tinkoff.ru/diary-student-repetitor-msk-160k/)  *06.05.24*
+- NASA / [Career Spotlight: Mathematician (Ages 14-18)](https://www.nasa.gov/learning-resources/career-spotlight-mathematician-ages-14-18/)
+- ЖЖ / ru_math / [Российская наука и математика](https://ru-math.livejournal.com/852627.html)  *18 февраля 2025*
 
 # Teaching
 
@@ -659,3 +681,4 @@
 - YouTube / @Google / [Math & physics with AI | Gemini](https://www.youtube.com/watch?v=K4pX1VAxaAI)  *Dec 6, 2023*
 - xenaproject.wordpress.com / [Can AI do maths yet? Thoughts from a mathematician.](https://xenaproject.wordpress.com/2024/12/22/can-ai-do-maths-yet-thoughts-from-a-mathematician/)  *December 22, 2024*
 - SecurityLab.ru / [Математика больше не эксклюзивна человеку. И это — начало новой эры](https://www.securitylab.ru/news/560166.php)  *7 июня, 2025*
+- Хабр / [Как DeepSeek создает новые (мета)математические теории](https://habr.com/ru/articles/900426/)  *13 апр 2025*

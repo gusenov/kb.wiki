@@ -1,6 +1,8 @@
 - Software Engineering Stack Exchange
    - [history - What is the Mars Curiosity Rover's software built in?](https://softwareengineering.stackexchange.com/questions/159637/what-is-the-mars-curiosity-rovers-software-built-in)
 - [SpaceX Илона Маска научилась ловить ракеты «палочками»](https://kz.kursiv.media/2024-10-19/roku-starship-chopsticks/)
+- [DataCarpentry.org](https://datacarpentry.org/) / Lessons / [Astronomy](https://datacarpentry.org/lessons/#astronomy)
+- [Space Math @ NASA](https://spacemath.gsfc.nasa.gov/)
 
 # Wikipedia
 

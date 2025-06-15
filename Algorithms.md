@@ -10,6 +10,7 @@
 - [toptal.com / Sorting Algorithms Animations](https://www.toptal.com/developers/sorting-algorithms)
 - [AlphaDev discovers faster sorting algorithms](https://www.deepmind.com/blog/alphadev-discovers-faster-sorting-algorithms)  *родственная AlphaZero модель AlphaDev помогла улучшить алгоритмы сортировки по сравнению со стандартными в используемой Google библиотеке*
 - [mauriciovieira/awesome-challenges](https://github.com/mauriciovieira/awesome-challenges)  *A curated list of algorithmic challenges websites.*
+- Математическая составляющая / [Теория сложности](https://book.etudes.ru/articles/complexity/)
 
 # Big O
 

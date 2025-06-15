@@ -17,6 +17,7 @@
 - [A Primer on Bézier Curves](https://pomax.github.io/bezierinfo/)
 - [Shadertoy](https://www.shadertoy.com/)
 - [Computer Graphics and Computer Animation: A Retrospective Overview](https://ohiostate.pressbooks.pub/graphicshistory/) by *Wayne E. Carlson*
+- [DataCarpentry.org](https://datacarpentry.org/) / Lessons / [Image processing](https://datacarpentry.org/lessons/#image-processing)
 
 # Pixar
 

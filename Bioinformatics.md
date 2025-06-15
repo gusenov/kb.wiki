@@ -28,6 +28,15 @@
 - [Top 20 Bioinformatics Institutes in India To Launch Your Career](https://www.biotecnika.org/2024/03/top-20-bioinformatics-institutes/)
 - Aeon Essays / [Is life a complex computational process?](https://aeon.co/essays/is-life-a-complex-computational-process)
    - Идеономика / [Не материя, а логика: новый взгляд на происхождение всего живого](https://ideanomics.ru/articles/33560)
+- [BRICS](https://brics.cit.nih.gov/)  *Biomedical Research Informatics Computing System*
+- [sandbox.bio](https://sandbox.bio/)  *Interactive bioinformatics tutorials*
+- [Collection of bioinformatics resources provided by the Berkeley Library](https://guides.lib.berkeley.edu/bioinformatics)
+   - [LinkedIn](https://www.linkedin.com/posts/said-el-hasnaoui-821083156_i-wanted-to-share-a-fantastic-collection-activity-7278729756622172161-ZQKR/)
+
+# Problems, open problems, challenges
+
+- [My odyssey of obtaining scRNAseq metadata](https://divingintogeneticsandgenomics.com/post/my-odyssey-of-obtaining-scrnaseq-metadata/)
+   - [A challenge for AI bioinformatics companies: create an agent to tidy this spreadsheet.](https://www.linkedin.com/posts/%F0%9F%8E%AF-ming-tommy-tang-40650014_a-challenge-for-ai-bioinformatics-companies-activity-7338383764772839425-KqlZ/)
 
 # Courses
 
@@ -69,6 +78,11 @@
 - [HongxinXiang/awesome-ai-bioinformatics](https://github.com/HongxinXiang/awesome-ai-bioinformatics)  *A curated list of awesome AI and Bioinformatics.*
 - [ZhihaoXie/awesome-bioinformatics-tools](https://github.com/ZhihaoXie/awesome-bioinformatics-tools)  *A curated list of awesome Bioinformatics software, tools and resources*
 - [RipollJ/awesome-bioinfo-tools](https://github.com/RipollJ/awesome-bioinfo-tools)  *A curated list of awesome Bioinformatics tools.*
+- [evanpeikon/bash_fundamentals](https://github.com/evanpeikon/bash_fundamentals)  *Introduction to Bash for bioinformatics*
+- [evanpeikon/Bioinformatics_Toolkit](https://github.com/evanpeikon/Bioinformatics_Toolkit)  *A growing collection of bioinformatics tutorials, project guides, tools, and articles I’ve developed to make bioinformatics more accessible.*
+   - [LinkedIn](https://www.linkedin.com/posts/evan-peikon-418b6280_github-evanpeikonbioinformaticstoolkit-activity-7286013283449372672-eG01/)
+- [May oxylipins make bacteria be out of their tree? A controversial preprint that will not be published](https://communities.springernature.com/posts/may-oxylipins-make-bacteria-be-out-of-their-tree-a-controversial-preprint-that-will-not-be-published) by *Georgy Kurakin*
+   - Хабр / [Патоген с дуба рухнул? Спорный препринт биоинформатического исследования, который не будет официально опубликован](https://habr.com/ru/articles/876184/)
 
 # People
 
@@ -80,3 +94,9 @@
 # Q&A
 
 - [Bioinformatics Stack Exchange](https://bioinformatics.stackexchange.com/)
+
+# Curriculum, roadmaps
+
+- [How I Would Learn Bioinformatics From Scratch 12 Years Later: A Roadmap](https://divingintogeneticsandgenomics.com/post/bioinfo-roadmap/)
+- [My opinionated selection of books/urls for bioinformatics/data science curriculum](https://divingintogeneticsandgenomics.com/post/my-opinionated-selection-of-books-for-bioinformatics-data-science-curriculum/)
+   - [LinkedIn](https://www.linkedin.com/posts/%F0%9F%8E%AF-ming-tommy-tang-40650014_my-opinionated-selection-of-booksurls-for-activity-7271177502419570688-i8oe/)

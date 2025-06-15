@@ -74,6 +74,7 @@
 - Хабр
    - [Теорема Гёделя о неполноте за 20 минут](https://habr.com/ru/articles/400513/)
    - [Неполнота науки: как жил и что доказал Курт Гёдель?](https://habr.com/ru/companies/macloud/articles/560132/)
+- Stanford Encyclopedia of Philosophy / [Gödel’s Incompleteness Theorems](https://plato.stanford.edu/entries/goedel-incompleteness/)
 
 # AI
 

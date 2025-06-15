@@ -34,6 +34,7 @@
    - [onnx/onnx](https://github.com/onnx/onnx)  *Open standard for machine learning interoperability*
 - [cookiengineer/machine-learning-for-dummies](https://github.com/cookiengineer/machine-learning-for-dummies)  *Machine Learning for Dummies (aka Artificial Intelligence aka Deep Learning)*
 - HuggingFace.com / [Learn](https://huggingface.co/learn) / [Diffusion Models Course](https://huggingface.co/learn/diffusion-course/unit0/1)
+- [The core of machine learning is optimization. The core of optimization is gradient descent.](https://www.linkedin.com/posts/raj-abhijit-dandekar-67a33118a_the-core-of-machine-learning-is-optimization-activity-7338180811893940224-IyWR/)
 
 # GitHub
 
@@ -149,6 +150,7 @@
 - [implement Neural Networks entirely from scratch](https://www.linkedin.com/posts/raj-abhijit-dandekar-67a33118a_if-you-want-to-master-neural-networks-don-activity-7213497662262714368-imLv/)
 - Пикабу / [Лучшие курсы по работе с нейросетями](https://pikabu.ru/story/luchshie_kursyi_po_rabote_s_neyrosetyami_11771890)
 - Naked-Science.ru / [Ученые обнаружили предел полезности данных для обучения нейросетей](https://naked-science.ru/article/column/dannyh-dlya-obucheniya-ne)
+- [Where exactly is calculus used in neural networks?](https://www.linkedin.com/posts/sreedath-panat_where-exactly-is-calculus-used-in-neural-activity-7322568030234824704-iYZX/)
 
 # Use cases, case studies
 
