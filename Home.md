@@ -1,4 +1,3 @@
-- [[Языки|Language]]
 - [[Наука|Science]]
 - [[Данные|Data]]
 - [[Системы|Systems]]
@@ -227,7 +226,6 @@
 - [[Military|Military]]
 - [[Mini|Mini]]
 - [[mit-courses.pdf|mit-courses.pdf]]
-- [[Modeling languages|Modeling languages]]
 - [[Molecular|Molecular]]
 - [[Nano|Nano]]
 - [[Neuroscience|Neuroscience]]
