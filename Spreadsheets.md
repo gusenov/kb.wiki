@@ -18,3 +18,7 @@
 - Хабр / [Gemini научили создавать диаграммы и визуализировать данные в Google Таблицах](https://habr.com/ru/news/877918/)  *30 янв 2025*
 - Overclockers.ru / [Gemini теперь умеет создавать диаграммы в «Google Таблицах» и заниматься визуализацией данных](https://overclockers.ru/softnews/show/139248/gemini-teper-umeet-sozdavat-diagrammy-v-google-tablicah-i-zanimatsya-vizualizaciej-dannyh)  *30 янв 2025*
 - РБК / [Google добавил ИИ в Таблицы](https://www.rbc.ua/ukr/styler/google-tablitsi-vprovadili-shi-k-iz-nim-pratsyuvati-1744205988.html)  *09 АПРЕЛЯ 2025*
+
+# LOLZ
+
+- [I SHOULD MAKE A SPREADSHEET TO MANAGE THIS.](https://www.linkedin.com/posts/richtaur_my-response-to-every-situation-activity-7349598559681269760-G0LJ/)

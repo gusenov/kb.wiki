@@ -145,3 +145,8 @@
 # Use cases, case studies
 
 - DEV Community / [14 Case Studies: Master System Design in a Month](https://dev.to/alexr/14-case-studies-master-system-design-in-a-month-2jk2)
+
+# Evaluation, metrics, benchmarks
+
+- Хабр / [System Design: Чек-лист для расчета нагрузки и стоимости системы на все случаи жизни](https://habr.com/ru/articles/925748/)
+- Хабр / [Магия чисел в System Design: эти формулы спасут вас от банкротства и помогут оптимизировать вашу систему](https://habr.com/ru/articles/925324/)

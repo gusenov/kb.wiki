@@ -6,6 +6,13 @@
 - [Материалы по дисциплинам, преподаваемым на кафедре ПОВТиАС БГТУ им. В.Г.Шухова](https://web.archive.org/web/20190829194619/http://pv.bstu.ru/?topic=flp)
 - Хабр
    - [Слово Божие — функциональное программирование как основа Вселенной](https://habr.com/ru/articles/767864/) *(Сергей Шпадырев)*
+- Хабр / [От Аристотеля до Тьюринга: что такое функциональное программирование и как оно облегчает жизнь](https://habr.com/ru/companies/avito/articles/926544/)
+
+# Monads
+
+- [Monads For The Rest Of Us](https://arialdomartini.github.io/monads-for-the-rest-of-us)
+   - [r/programming](https://www.reddit.com/r/programming/comments/17obifa/monads_for_the_rest_of_us/)
+- r/scala / [Seriously: What is the best explanation of Monads for people who can't grasp it?](https://www.reddit.com/r/scala/comments/18njy4v/seriously_what_is_the_best_explanation_of_monads/)
 
 # Books
 

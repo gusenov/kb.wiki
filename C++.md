@@ -471,6 +471,7 @@
    - [NDC Conferences - YouTube](https://www.youtube.com/c/NDCConferences)
       - [Sean Parent / Better Code: Runtime Polymorphism](https://www.youtube.com/watch?v=QGcVXgEVMJg)
          - *The requirements of a polymorphic type, by definition, comes from its use, and there are no polymorphic types, only polymorphic use of similar types. Inheritance is the base class of evil.*
+- Хабр / [Fail Case: Реализация полиморфизма без virtual на C++: концепты, трейты и Ref (и почему я отказался от этого подхода)](https://habr.com/ru/articles/926282/)  *9 июл 2025*
 
 # Test
 

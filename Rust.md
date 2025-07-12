@@ -50,3 +50,10 @@
 # Interview
 
 - Хабр / [Готовимся к собеседованию по Rust: 4 самых частых вопросов. Часть 1](https://habr.com/ru/companies/otus/articles/809865/)
+
+# Polymorphism
+
+- Хабр / Гайд на полиморфизм
+   - [Основные идеи](https://habr.com/ru/articles/910194/)
+   - [Что там под капотом?](https://habr.com/ru/articles/923178/)
+   - [Rust](https://habr.com/ru/articles/925576/)

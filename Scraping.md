@@ -2,6 +2,7 @@
 
 - RealPython.com / [Python Web Scraping Tutorials](https://realpython.com/tutorials/web-scraping/)
    - *Web scraping is about downloading structured data from the web, selecting some of that data, and passing along what you selected to another process*
+- 3ДНьюс / [Браузеры почти 1 млн пользователей превратились в скрытых ботов для скрапинга](https://3dnews.ru/1125723/brauzeri-pochti-1-mln-polzovateley-prevratilis-v-skritih-botov-dlya-skrapinga)  *10.07.2025*
 
 # Books
 

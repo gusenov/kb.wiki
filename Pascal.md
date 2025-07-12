@@ -6,6 +6,7 @@
 - The Register / [40 years of Turbo Pascal](https://www.theregister.com/2023/12/04/40_years_of_turbo_pascal/)
 - WSJ / [Niklaus Wirth, Who Inspired a Generation of Computer Programmers, Dies at 89](https://www.wsj.com/tech/personal-tech/niklaus-wirth-computer-programmers-dies-at-89-6817b134)
 - BBC News Русская служба / [Умер создатель языка программирования Pascal Никлаус Вирт](https://www.bbc.com/russian/articles/c13y5pvp035o)
+- Overclockers.ru / [Язык программирования Паскаль живее всех живых](https://overclockers.ru/blog/Beltar/show/232144/Paskal-zhivee-vseh-zhivyh)  *8 июля 2025*
 
 # Wikipedia
 

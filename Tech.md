@@ -413,6 +413,10 @@
 - Slack
    - InfoQ / [Slack's Migration to a Cellular Architecture](https://www.infoq.com/presentations/slack-cellular-architecture/)
 
+# Evaluation, metrics, benchmarks
+
+- Хабр / [Гарантирует ли техническая грамотность аудитории верную оценку инноваций или как Хабр USB-С хоронил](https://habr.com/ru/companies/timeweb/articles/920490/)  *8 июл 2025*
+
 # Critique
 
 - Forbes.ru / [Движение в сторону апокалипсиса: что не так с современными технологиями](https://www.forbes.ru/tekhnologii/529960-dvizenie-v-storonu-apokalipsisa-cto-ne-tak-s-sovremennymi-tehnologiami)  *03 февраля 2025*

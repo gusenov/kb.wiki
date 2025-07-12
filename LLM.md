@@ -48,3 +48,7 @@
 - TowardsDataScience.com / [The Large Language Model Course](https://towardsdatascience.com/the-large-language-model-course-b6663cd57ceb/)
 - DeepLearning.AI / [Getting Structured LLM Output](https://www.deeplearning.ai/short-courses/getting-structured-llm-output/)
    - [Andrew Ng](https://www.linkedin.com/posts/andrewyng_new-short-course-getting-structured-llm-activity-7313238215203725312-0mlo/)
+
+# Interview Prep
+
+- [Top 50 LLM Interview Questions](https://www.linkedin.com/posts/daily-dose-of-ds_top-50-llm-interview-questions-great-resource-activity-7349293884620840960-6gFJ/)

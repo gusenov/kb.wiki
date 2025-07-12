@@ -81,3 +81,7 @@
 # AI
 
 - TheNewStack.io / [6 Ways AI Is Upending the DevOps Lifecycle](https://thenewstack.io/six-ways-ai-is-upending-the-devops-lifecycle/)
+
+# Curriculum, roadmaps
+
+- dev.by / [Мы изучили DevOps за вас. Карта по миру Kubernetes и CI/CD для разработчика, которому страшно](https://devby.io/news/devops-glubinka-adviser-2025-07-04)  *4 июля 2025*

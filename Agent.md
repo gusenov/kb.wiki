@@ -84,3 +84,7 @@
 
 - SuperAnnotate.com / [AI agent evaluation: Complete overview](https://www.superannotate.com/blog/ai-agent-evaluation)  *March 7, 2025*
    - Хабр / [Хочешь умного агента? Научись оценивать его правильно](https://habr.com/ru/articles/902608/)
+
+# LOLZ
+
+- [This is what they call "an agent."](https://www.linkedin.com/posts/andriyburkov_this-is-what-they-call-an-agent-activity-7349231838546010113-KLuJ/)

@@ -40,4 +40,5 @@
 
 # Curriculum, roadmaps
 
+- [Where should they start to learn biology?](https://www.linkedin.com/posts/%F0%9F%8E%AF-ming-tommy-tang-40650014_i-had-a-roadmap-for-biology-computation-activity-7348708779003142145-8mM3/) by *Ming "Tommy" Tang*
 - PLOS Computational Biology / [A New Online Computational Biology Curriculum](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003662)  *June 12, 2014*

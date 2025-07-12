@@ -47,6 +47,7 @@
 - Нож / [Конец человеческого существования. О чем говорит живопись Казимира Малевича](https://knife.media/girenok-malevich/)
 - DW / [Между снами и реальностью: сюрреализм отмечает столетие](https://www.dw.com/ru/mezdu-snovideniami-i-realnostu-surrealizm-otmecaet-stoletie/a-70505414)  *17.10.2024*
 - [Sotheby's выставит на продажу первую в истории аукциона картину, созданную человекоподобным роботом](https://gordonua.com/bulvar/news/sothebys-vystavit-na-prodazhu-pervuju-v-istorii-auktsiona-kartinu-sozdannuju-chelovekopodobnym-robotom-1722802.html)  *25 октября 2024*
+- Skillbox Media / [Художник Сет Стайнман объединил интернет с древними технологиями](https://skillbox.ru/media/design/hudozhnik-set-staynman-obedinil-internet-s-drevnimi-tehnologiyami/)
 
 # Character
 

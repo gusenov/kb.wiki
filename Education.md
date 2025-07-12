@@ -22,3 +22,5 @@
 # Critique
 
 - Forbes.ru / [Бывшие ученики Skillbox подали групповой иск к компании на общую сумму 3,4 млн рублей](https://www.forbes.ru/svoi-biznes/523752-byvsie-uceniki-skillbox-podali-gruppovoj-isk-k-kompanii-na-obsuu-summu-3-4-mln-rublej)
+- [Мышление нельзя купить на маркетплейсе: почему нельзя упростить образование до сервиса](https://kubnews.ru/obshchestvo/2025/07/07/myshlenie-nelzya-kupit-na-marketpleyse-pochemu-nelzya-uprostit-obrazovanie-do-servisa/)  *7 июля 2025 г.*
+   - *По-настоящему полезен не курс, а путь. Образование не создаёт тебе фасилитатор, куратор или алгоритм. Его создаёшь ты сам — усилием и настойчивостью. А если нет — значит, это просто имитация.*

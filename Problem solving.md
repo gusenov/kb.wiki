@@ -32,3 +32,7 @@
 - [Панацея](https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BD%D0%B0%D1%86%D0%B5%D1%8F)  *мифическое универсальное средство от всех болезней*
 - [Corner case](https://en.wikipedia.org/wiki/Corner_case)  *an issue that occurs only when multiple environmental conditions are simultaneously at extreme (maximum or minimum) levels*
 - [Edge case](https://en.wikipedia.org/wiki/Edge_case)  *an issue that occurs only at a single extreme (maximum or minimum) parameter*
+
+# Quotes
+
+- Математика способна научить человека полагаться на собственный ум, рассуждать логически, делить проблемы на составные части и решать их поэтапно. (Павел Дуров) [🔗](https://www.zakon.kz/sovety/6483934-pavel-durov-obratilsya-k-studentam.html)

@@ -38,6 +38,22 @@
 
 - [penberg/awesome-os: A curated list of resources on operating system design and implementation.](https://github.com/penberg/awesome-os/)
 
+# Russia
+
+- CNews / [Российские операционные системы](https://www.cnews.ru/reviews/rossijskie_operatsionnye_sistemy_1)  *09.07.2025*
+   - 4PDA.to / [Составлен рейтинг российских операционных систем](https://4pda.to/2025/07/10/444345/sostavlen_rejting_rossijskikh_operatsionnykh_sistem/)  *10.07.25*
+   - [Группа Астра](https://astra.ru/) / [Astra Linux](https://astralinux.ru/)
+   - [Базальт СПО](https://www.basealt.ru/) / [Альт](https://www.altlinux.org/)
+   - [Ред Софт](https://www.red-soft.ru/ru/) / [РЕД ОС](https://redos.red-soft.ru/)
+   - [НППКТ](https://xn--j1afgaq.xn--p1ai/) / [ОСнова](https://osnova.xn--j1afgaq.xn--p1ai/)
+   - [НТЦ ИТ Роса](https://rosa.ru/) / РОСА
+   - [ALMI Partner](https://almi-partner.ru/) / [AlterOS](https://almi-partner.ru/alter-os/)
+   - Юбитех / [UBLinux](https://ublinux.ru/ru/products/ub-linux)
+   - [СберТех](https://sbertech.ru/) / [Platform V SberLinux OS Server](https://platformv.sbertech.ru/products/oblachnaya-infrastruktura/linux-os-server)
+   - [НЦПР](https://ncpr.su/) / [МСВСфера](https://msvsphere-os.ru/)
+   - [Applite](https://applite.ru/) / [Атлант](https://applite.ru/atlant)
+   - РДП Инновации / EcoRouterOS
+
 # Wikipedia
 
 - [Template:Operating systems](https://en.wikipedia.org/wiki/Template:Operating_systems)

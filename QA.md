@@ -114,3 +114,7 @@
 
 - [QA evolution](https://qaevolution.ru/)
    - [Виды тестирования ПО](https://qaevolution.ru/testirovanie-po/vidy-testirovaniya-po/)
+
+# Interview Prep
+
+- devby.io / [Как успешно пройти собеседование в IT: советы от тестировщика с 14-летним опытом](https://devby.io/blogs/posts/successful-interview)  *11 июля 2025*

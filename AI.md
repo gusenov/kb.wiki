@@ -49,6 +49,8 @@
    - [LAION-5B](https://laion.ai/blog/laion-5b/)  *A dataset consisting of 5.85 billion multilingual CLIP-filtered image-text pairs.*
 - [JetBrains](https://www.jetbrains.com/) / [Guide](https://www.jetbrains.com/guide/) / [Artificial Intelligence](https://www.jetbrains.com/guide/ai/)
 - [How to Think Computationally about AI, the Universe and Everything](https://writings.stephenwolfram.com/2023/10/how-to-think-computationally-about-ai-the-universe-and-everything/) by *Stephen Wolfram*
+- Quanta Magazine / [The Strange Physics That Gave Birth to AI](https://www.quantamagazine.org/the-strange-physics-that-gave-birth-to-ai-20250430/) by *Elise Cutts*
+   - Хабр / [Странная физика, которая дала жизнь искусственному интеллекту](https://habr.com/ru/companies/first/articles/923422/)
 
 # History
 
@@ -187,6 +189,7 @@
    - *"Машины не учатся. Это просто убедительный способ объяснить людям то, что похоже на магию", - Штраус Зельник.*
 - 3ДНьюс / [Специалисты по ИИ решили, что современный ИИ — «зазубренный», потому что туповатый](https://3dnews.ru/1124128/spetsialisti-po-ii-reshili-chto-sovremenniy-ii-zazubrenniy-potomu-chto-tupovatiy)  *08.06.2025*
 - [“Обманывает“ в половине случаев: разработчики усомнились в ИИ](https://tengrinews.kz/curious/obmanyivaet-v-polovine-sluchaev-razrabotchiki-usomnilis-v-ii-572417/)  *2025-06-10*
+- [“Craftsman is knowing how to work, Art is knowing when to stop”](https://www.linkedin.com/posts/linasbeliunas_ben-affleck-probably-dropped-the-best-talk-activity-7347587903767638017-Zd-h/) by *Ben Affleck*
 
 # Risks
 

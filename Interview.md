@@ -4,6 +4,7 @@
 - LinkedIn / [Recommended materials to crack your next tech interview](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7229875799460298753-6kaq/) by *Alex Xu*
 - Хабр
    - [Собеседование Яндекса, как обряд инициации: для чего нужны такие собеседования](https://habr.com/ru/articles/882724/)
+- Существует один вопрос, который помогает отбросить всю "воду" и раскрывает реальные ценности компании: "Какой человек не должен работать в вашей компании?". [🔗](https://focus.ua/lifestyle/712863-kakie-voprosy-zadavat-na-sobesedovanii-professor-nazvala-osnovnoy)
 
 # Books
 

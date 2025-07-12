@@ -4,6 +4,11 @@
    - FAULT TOLERANCE TECHNIQUES ON FCS
 - [Software Engineering for Self-Directed Learners](https://se-edu.github.io/se-book/)
 
+# Today
+
+- Blog Le Wagon / [Emerging software engineering trends for 2025](https://blog.lewagon.com/skills/emerging-software-engineering-trends-for-2025/)
+   - Хабр / [Тренды в разработке программного обеспечения на 2025 год](https://habr.com/ru/articles/925584/)
+
 # SWEBOK
 
 - Wikipedia

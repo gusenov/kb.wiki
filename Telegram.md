@@ -43,6 +43,7 @@
 - Хабр / [Telegram ввел платные сообщения для незнакомцев](https://habr.com/ru/companies/click/news/889880/)  *11 мар 2025*
 - Investing.com / [Telegram Wallet добавит возможность торговли криптовалютами](https://ru.investing.com/news/cryptocurrency-news/article-2691491)  *14.03.2025*
 - Хабр / [Оплата звездочками в Telegram-боте на Go](https://habr.com/ru/articles/907158/)  *5 мая 2025*
+- CNews / [«Яндекс» открыл биржу Telegram-каналов](https://www.cnews.ru/news/top/2025-07-07_yandeks_predostavil_it-instrument)  *07 июля 2025*
 
 # History
 

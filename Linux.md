@@ -126,3 +126,7 @@
 # [Fedora](https://fedoraproject.org/)
 
 - [Packages](https://packages.fedoraproject.org/)
+
+# LOLZ
+
+- [Why NASA uses Linux 😜 movie source : space force s2](https://www.youtube.com/watch?v=yf0QPb-L79g)

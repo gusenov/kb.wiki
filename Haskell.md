@@ -2,6 +2,14 @@
 - [QuickCheck: Automatic testing of Haskell programs](https://hackage.haskell.org/package/QuickCheck)
 - r/haskell / [Solving the expression problem with Object Algebras and Tagless Interpreters](https://www.reddit.com/r/haskell/comments/2stmt6/solving_the_expression_problem_with_object/)
 
+# Monads
+
+- [The “What Are Monads?” Fallacy](https://entropicthoughts.com/the-what-are-monads-fallacy)
+   - [Что такое монады: заблуждение из мира Haskell](https://ruhaskell.org/posts/theory/2015/01/20/the-what-are-monads-fallacy.html)
+- [Монады для барабанщиков](https://ruhaskell.org/posts/talks/2016/03/26/monads-for-drummers.html) (Антон Холомьёв)
+   - YouTube / [ruHaskell](https://www.youtube.com/@ruhaskell1069) / [Монады для барабанщиков](https://www.youtube.com/watch?v=molRenqeYQY)
+   - [Слайды](https://www.slideshare.net/slideshow/ss-60053562/60053562)
+
 # What's next
 
 - [Why Dependent Haskell is the Future of Software Development](https://serokell.io/blog/why-dependent-haskell)
