@@ -17,6 +17,8 @@
 - Хабр / [Большая подборка тестовых площадок («песочниц») и ресурсов для начинающих и опытных QA](https://habr.com/ru/articles/906152/)
 - ArtOfTesting.com / [Types of Testing | Top 100 Software Testing Types](https://artoftesting.com/types-of-testing)
    - Хабр / [100 видов тестирования ПО](https://habr.com/ru/articles/908136/)
+- [Different Types of Testing in Software Testing: A Full Guide](https://agamitechnologies.com/blog/software-testing-guide)
+   - Хабр / [Полное руководство по всем видам тестирования](https://habr.com/ru/companies/otus/articles/923480/)
 
 # Books
 

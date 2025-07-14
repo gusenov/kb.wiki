@@ -82,3 +82,7 @@
    - [Prologue: Audiobooks for Plex](https://prologue.audio/)
    - [r/PrologueApp](https://www.reddit.com/r/PrologueApp/)
       - [Using Plex and Prologue together](https://www.reddit.com/r/PrologueApp/comments/vzu1ou/using_plex_and_prologue_together/)
+
+# AI
+
+- [Anthropic уничтожила миллионы книг ради обучения ИИ](https://wtftime.ru/articles/154225/anthropic-unichtozhila-milliony-knig-radi-obuchenija-ii/)  *26.06.2025*

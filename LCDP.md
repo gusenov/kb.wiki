@@ -4,6 +4,10 @@
 - TowardsDataScience.com / [The Shadow Side of AutoML: When No-Code Tools Hurt More Than Help](https://towardsdatascience.com/the-shadow-side-of-automl-when-no-code-tools-hurt-more-than-help/)
    - Хабр / [Теневая сторона AutoML: когда no-code инструменты вредят больше, чем помогают](https://habr.com/ru/companies/otus/articles/911456/)
 
+# Today
+
+- Хабр / [Лучшие российские low-code платформы 2025. Исследование Фонда Сколково и аналитического центра TAdviser](https://habr.com/ru/companies/bpmsoft/articles/924946/)  *4 июл 2025*
+
 # Wikipedia
 
 - [Low-code development platform](https://en.wikipedia.org/wiki/Low-code_development_platform)
@@ -38,3 +42,4 @@
 # Critique
 
 - [No code is dead. Long live vibe coding.](https://kenneth.io/post/no-code-is-dead-long-live-vibe-coding) by *Kenneth Auchenberg*
+- The New Stack / [No Code Is Dead](https://thenewstack.io/no-code-is-dead/)  *Jul 12th, 2025*

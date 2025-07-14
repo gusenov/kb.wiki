@@ -15,6 +15,11 @@
 - Хабр
    - [Простой советский геймдев: многокадровый, цветной](https://habr.com/ru/companies/ruvds/articles/835628/)
    - [Изометрия в играх. С чего все начиналось?](https://habr.com/ru/articles/568194/)
+   - История Flash-игр
+      - [Часть 1: Энтузиасты](https://habr.com/ru/articles/911058/)
+      - [Часть 2: Монетизация](https://habr.com/ru/articles/911238/)
+      - [Часть 3: Аукцион](https://habr.com/ru/articles/913876/)
+   - [Как «по-быстрому» сделанная игра затянула меня в геймдев на 20 лет и какие выводы я из этого сделал](https://habr.com/ru/articles/927338/)
 
 # Today
 
@@ -796,6 +801,7 @@
 - [Using finite state machines to build scalable player controllers](https://michaelbitzos.com/devblog/fsm-player-controllers) by *Michael Bitzos*
 - Хабр / [Unity](https://habr.com/ru/hubs/unity/articles/)
    - [Кликер на Unity с использованием нейросети для генерации графики](https://habr.com/ru/articles/823684/)
+   - [О графике в Unity: Графический конвейер](https://habr.com/ru/articles/927304/)
 - 80.lv
    - [Unity Launches Megacity Metro, A New Multiplayer Game Sample](https://80.lv/articles/unity-launches-megacity-metro-a-new-multiplayer-game-sample/)  *Learn how to build multiplayer experiences with ECS and Unity Gaming Services by downloading the company's new game sample.*
 - [trained an AI to manipulate a ragdoll and walk. It then confronts the player through a sword fight](https://paulbellon-serre.fr/project/aitournament)
@@ -834,6 +840,7 @@
    - [Godot only uses one core of the cpu.](https://www.reddit.com/r/godot/comments/1en59cw/godot_only_uses_one_core_of_the_cpu/)
 - [godotengine/godot-roadmap](https://web.archive.org/web/20240127095829/https://github.com/godotengine/godot-roadmap)  *Documentation of the features that will be implemented*
 - [MysteriousMilk/Godot.Composition](https://github.com/MysteriousMilk/Godot.Composition)  *This library provides an approach for doing composition in Godot.*
+- Blender Studio / Blog / [Our Workflow with Blender and Godot](https://studio.blender.org/blog/our-workflow-with-blender-and-godot/)
 
 ## [The Mirror](https://www.themirror.space/)
 

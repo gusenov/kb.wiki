@@ -166,7 +166,10 @@
 - Outsource Accelerator / [Millennial tech worker earns $368,000 juggling three jobs](https://news.outsourceaccelerator.com/millennial-juggling-three-jobs/)  *April 9, 2025*
    - onliner.by / [Айтишник трудится на трех «удаленках»: вот сколько ему удалось заработать на аутсорсе](https://tech.onliner.by/2025/04/09/ajtishnik-truditsya-na-trex-%E2%80%8Eudalenkax%E2%80%8E-vot-skolko-emu-udalos-zarabotat-na-autsorse)  *09 апреля 2025*
 - CNews / [По американским госконтрактам вместо опытных ИТ-шников удаленно работал неквалифицированный китаец](https://www.cnews.ru/news/top/2025-04-16_vmesto_nanyatogo_udalenno)  *16 апреля 2025*
-- Пикабу / [80 работ за 4 года, ничего не делая — интернет гудит от Сохама Пареха, разработчика с «идеальным навыком прохождения собеседований»](https://pikabu.ru/story/80_rabot_za_4_goda_nichego_ne_delaya__internet_gudit_ot_sokhama_parekha_razrabotchika_s_idealnyim_navyikom_prokhozhdeniya_sobesedovaniy_12917916)  *4 июля 2025*
+- Soham Parekh
+   - Хабр / [Стартаперы с удивлением обнаружили, что нанимали одного и того же индуса](https://habr.com/ru/news/924574/)  *3 июл 2025*
+   - CNews / [Хитрый айтишник устроился в 80 компаний и не работал ни дня. Зарплату ему все платили исправно](https://www.cnews.ru/news/top/2025-07-03_hitryj_ajtishnik_ustroilsya)  *03 июля 2025*
+   - Пикабу / [80 работ за 4 года, ничего не делая — интернет гудит от Сохама Пареха, разработчика с «идеальным навыком прохождения собеседований»](https://pikabu.ru/story/80_rabot_za_4_goda_nichego_ne_delaya__internet_gudit_ot_sokhama_parekha_razrabotchika_s_idealnyim_navyikom_prokhozhdeniya_sobesedovaniy_12917916)  *4 июля 2025*
 
 # Burnout
 

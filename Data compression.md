@@ -1,3 +1,8 @@
+# misc.
+
+- [CompressionX](https://www.compressionx.co.uk/)
+   - 3ДНьюс / [Британский стартап объявил о разработке революционного алгоритма сжатия данных](https://3dnews.ru/1125445/britanskiy-startap-obyavil-o-razrabotke-revolyutsionnogo-algoritma-sgatiya-dannih)
+
 # History
 
 - [WinRAR: что это, как появился сервис и почему он бесплатный](https://t-j.ru/winrar-forever/)

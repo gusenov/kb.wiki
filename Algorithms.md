@@ -11,6 +11,7 @@
 - [AlphaDev discovers faster sorting algorithms](https://www.deepmind.com/blog/alphadev-discovers-faster-sorting-algorithms)  *родственная AlphaZero модель AlphaDev помогла улучшить алгоритмы сортировки по сравнению со стандартными в используемой Google библиотеке*
 - [mauriciovieira/awesome-challenges](https://github.com/mauriciovieira/awesome-challenges)  *A curated list of algorithmic challenges websites.*
 - Математическая составляющая / [Теория сложности](https://book.etudes.ru/articles/complexity/)
+- WIRED / [For Algorithms, Memory Is a Far More Powerful Resource Than Time](https://www.wired.com/story/for-algorithms-a-little-memory-outweighs-a-lot-of-time/)
 
 # Big O
 

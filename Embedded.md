@@ -7,6 +7,7 @@
 - **[Embedded Software Design. A Practical Approach to Architecture, Processes, and Coding Techniques](https://link.springer.com/book/10.1007/978-1-4842-8279-3)** by *Jacob Beningo* - 463 pages
 - [JetBrains](https://www.youtube.com/@JetBrainsTV) / [Embedded development](https://www.youtube.com/playlist?list=PLQ176FUIyIUbQThR5m4RqXkRGB5Ebu03n)
 - [AndersKaloer/Ring-Buffer](https://github.com/AndersKaloer/Ring-Buffer)  *A simple ring buffer (circular buffer) designed for embedded systems.*
+- Хабр / [Как в 19 лет я начал путь разработчика встраиваемого ПО](https://habr.com/ru/articles/922322/)
 
 # Wikipedia
 

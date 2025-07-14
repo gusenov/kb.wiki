@@ -34,3 +34,7 @@
    - *Any system that processes more than one ‘order’ at a time will end up with system logs that interleave log messages for multiple orders.*
    - *A correlation ID uniquely identifies each ‘customer order’, or the equivalent in your system.*
    - *Once you have a correlation ID, you include it in every log message and network request, such as HTTP requests to microservices.*
+
+# UUID
+
+- [What if your UUIDs could be both globally unique, yet sortable? Say hello to UUID v7.](https://www.linkedin.com/posts/michael-drogalis_what-if-your-uuids-could-be-both-globally-activity-7345821008420904960-g3ST/)

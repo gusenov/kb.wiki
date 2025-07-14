@@ -12,6 +12,7 @@
 - [JetBrains](https://www.jetbrains.com/) / [Guide](https://www.jetbrains.com/guide/) / [JavaScript and TypeScript](https://www.jetbrains.com/guide/javascript/)
 - DestroAllSoftware.com / [Wat](https://www.destroyallsoftware.com/talks/wat)
    - [Understanding the JavaScript in the Wat talk](https://gist.github.com/Zarel/a425272a5f7ef6484658)
+- Хабр / [Тайная жизнь домашних V8: как движок JavaScript оптимизирует твой код](https://habr.com/ru/companies/sberbank/articles/922180/)
 
 # Test
 
@@ -46,3 +47,7 @@
 # Versus
 
 - TowardsDataScience.com / [PyScript vs. JavaScript: A Battle of Web Titans](https://towardsdatascience.com/pyscript-vs-javascript-a-battle-of-web-titans/)  *Can Python really replace JavaScript for web development?*
+
+# Error Handling
+
+- freeCodeCamp.org / [The JavaScript Error Handling Handbook](https://www.freecodecamp.org/news/the-javascript-error-handling-handbook/)

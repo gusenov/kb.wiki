@@ -28,11 +28,19 @@
 - [The NOR Machine. Build a CPU with Only One Instruction](https://web.archive.org/web/20200219054934/https://pragprog.com/magazines/2012-03/the-nor-machine)  by *Alexander Demin*
 - Пикабу / [Сердце ПК: Кремниевый двигатель](https://pikabu.ru/story/serdtse_pk_kremnievyiy_dvigatel_12188003)
 - IEEE Spectrum / [Bell Labs’ Bellmac-32 Changed Microprocessor Design](https://spectrum.ieee.org/bellmac-32-ieee-milestone)
+- Хабр
+   - Процессор на коленке
+      - [ч.1](https://habr.com/ru/articles/909700/)
+      - [ч.2](https://habr.com/ru/articles/910440/)
+      - [ч.3. Алгоритм быстрого деления](https://habr.com/ru/articles/922858/)
+      - [ч.4. Конвейер](https://habr.com/ru/articles/925402/)
 
 ## RISC-V
 
 - [RISC-V: стандарт, изменивший мир микропроцессоров](https://www.osp.ru/os/2020/02/13055471)
 - CNews / [Создатель Linux обещает плохое: RISC-V повторит все ошибки х86 по вине инженеров и программистов](https://www.cnews.ru/news/top/2024-07-16_sozdatel_linux_risc-v_obrechena)
+- [Top Ten Fallacies About RISC-V](https://riscv.org/blog/2023/03/top-ten-fallacies-about-risc-v/)
+   - Хабр / [Десять распространенных заблуждений, связанных с RISC-V](https://habr.com/ru/companies/riscvalliance/articles/923530/)
 
 # Memory
 

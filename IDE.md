@@ -79,6 +79,7 @@
 - [LazyVim/LazyVim](https://github.com/LazyVim/LazyVim)  *Neovim config for the lazy*
 - Catalins.Tech / [Say Goodbye to Your IDE: Meet LazyVim](https://catalins.tech/lazyvim/)
 - HowToGeek.com / [5 Reasons I Use Neovim for Text Editing on Linux](https://www.howtogeek.com/reasons-i-use-neovim-for-text-editing-on-linux/)
+- [why I got rid of all my neovim plugins](https://yobibyte.github.io/vim.html)
 
 # Emacs
 

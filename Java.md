@@ -102,6 +102,8 @@
    - Спасаемся от Spring: есть ли альтернативы репозиторным фреймворкам?
       - [Часть первая. Решения Spring](https://habr.com/ru/companies/sberbank/articles/890338/)
       - [Часть вторая. Альтернативы](https://habr.com/ru/companies/sberbank/articles/906590/)
+- The IntelliJ IDEA Blog / [Demystifying Spring Boot With Spring Debugger](https://blog.jetbrains.com/idea/2025/06/demystifying-spring-boot-with-spring-debugger/)
+   - Хабр / [Разбираемся со Spring Boot с помощью Spring Debugger](https://habr.com/ru/companies/spring_aio/articles/924550/)
 
 # Coding Interview
 

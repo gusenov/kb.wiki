@@ -53,6 +53,15 @@
    - [НЦПР](https://ncpr.su/) / [МСВСфера](https://msvsphere-os.ru/)
    - [Applite](https://applite.ru/) / [Атлант](https://applite.ru/atlant)
    - РДП Инновации / EcoRouterOS
+- 3ДНьюс / [В малом весе: обзор российских мобильных операционных систем](https://3dnews.ru/1125127/russian-mobile-os-review)  *11 июля 2025*
+   - Базальт СПО / [ALT Mobile](https://www.basealt.ru/alt-mobile)
+   - Группа Астра / [Astra Linux Mobile](https://astralinux.ru/os/mobile-astra/)
+   - Атол / [Atol OS](https://www.atol.ru/catalog/atol-os/)
+   - Лаборатория Касперского / [KasperskyOS for Mobile](https://os.kaspersky.ru/)
+   - Yadro («КНС Групп») / [KvadraOS](https://yadro.com/kvadraos)
+   - Открытая мобильная платформа / [Аврора](https://auroraos.ru/)
+   - Ред Софт / [Ред ОС М](https://redosm.red-soft.ru/)
+   - НТЦ ИТ «Роса» / [Роса Мобайл](https://mobile.rosa.ru/)
 
 # Wikipedia
 

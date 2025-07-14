@@ -29,9 +29,17 @@
 - [Scientific-Python.org](https://scientific-python.org/)
    - [GitHub](https://github.com/scientific-python)
 
+# Data Structures and Algorithms (DSA)
+
+- Real Python / [Build a Hash Table in Python With TDD](https://realpython.com/python-hash-table/)
+
 # JSON
 
 - [ijl/orjson](https://github.com/ijl/orjson)  *Fast, correct Python JSON library supporting dataclasses, datetimes, and numpy*
+
+# YAML
+
+- Real Python / [YAML: The Missing Battery in Python](https://realpython.com/python-yaml/)
 
 # Ecosystem
 
@@ -145,6 +153,7 @@
 
 - [tomerfiliba/plumbum](https://github.com/tomerfiliba/plumbum)  *is a small yet feature-rich library for shell script-like programs*
 - RealPython.com / [Click and Python: Build Extensible and Composable CLI Apps](https://realpython.com/python-click/)  *how to use the Click library to build robust, extensible, and user-friendly command-line interfaces (CLI) for your Python automation and tooling scripts.*
+- [pexpect/pexpect](https://github.com/pexpect/pexpect)  *A Python module for controlling interactive programs in a pseudo-terminal*
 
 # Debugging
 

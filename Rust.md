@@ -9,6 +9,7 @@
 - Medium / [We have polymorphism at home 🦀!](https://medium.com/@alighahremani1377/we-have-polymorphism-at-home-d9f21f5565bf) by *Ali ghahremani*
 - [tokio-rs/tokio](https://github.com/tokio-rs/tokio)  *A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ...*
 - DEV Community / [Understanding Lifetimes with Real-World Analogy](https://dev.to/sgchris/understanding-lifetimes-with-real-world-analogy-3n3k)
+- [Context-Generic Programming](https://contextgeneric.dev/)
 
 # History
 

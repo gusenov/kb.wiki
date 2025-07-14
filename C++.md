@@ -491,6 +491,7 @@
 # Logging
 
 - YouTube / [Minimal Logging Framework in C++20](https://www.youtube.com/watch?v=762owEyCI4o) by *Koen Poppe*
+- KDAB / [Indented Printing of Nested Structs in C++ with fmt and spdlog](https://www.kdab.com/indented-printing-with-fmt/)
 
 # Profiling
 
@@ -699,6 +700,7 @@
 - Хабр / [Ода хейта C++](https://habr.com/ru/articles/811369/)
 - [the-good-and-bad-of-cpp-as-a-rust-dev](https://chadnauseam.com/coding/pltd/the-good-and-bad-of-cpp-as-a-rust-dev) by *Chad Nauseam*
    - Хабр / [C++ с точки зрения Rust-разработчика: достоинства и недостатки](https://habr.com/ru/articles/844988/)
+- Hackaday / [Dearest C++, Let Me Count The Ways I Love/Hate Thee](https://hackaday.com/2025/07/11/dearest-c-let-me-count-the-ways-i-love-hate-thee/)
 
 # Roadmaps
 

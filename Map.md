@@ -8,6 +8,7 @@
 - Пикабу / [Правильная карта](https://pikabu.ru/story/pravilnaya_karta_12195166)
 - [The Organic Maps Open-Source Project](https://github.com/organicmaps)  *Detailed Offline Maps for Travellers, Tourists, Hikers and Cyclists*
 - [DataCarpentry.org](https://datacarpentry.org/) / Lessons / [Geospatial](https://datacarpentry.org/lessons/#geospatial)
+- 4PDA / [Энтузиаст показал, как выглядит Google Maps на Nokia 3210](https://4pda.to/2025/07/09/444278/entuziast_pokazal_kak_vyglyadit_google_maps_na_nokia_3210/)
 
 # Wikipedia
 

@@ -1,3 +1,7 @@
+# misc.
+
+- XDA / [I built a video editing workflow with nothing but free and open-source tools](https://www.xda-developers.com/built-video-editing-workflow-with-free-open-source-tools/)
+
 # Wikipedia
 
 - [360-degree video](https://en.wikipedia.org/wiki/360-degree_video)

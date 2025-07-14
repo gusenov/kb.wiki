@@ -14,6 +14,7 @@
 # DFD
 
 - [Диаграмма потоков данных DFD: что это, элементы и уровни - как построить DFD диаграмму, правила и примеры](https://practicum.yandex.ru/blog/diagramma-potokov-dannyh-dfd/)
+- Хабр / [Диаграмма потоков данных (DFD) для чайников: что это такое, как сделать и какой бывает](https://habr.com/ru/companies/kaiten/articles/925044/)
 
 # Wikipedia
 

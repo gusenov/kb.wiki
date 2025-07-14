@@ -33,6 +33,7 @@
       - [Часть 5](https://habr.com/ru/articles/900396/)
 - [System design addresses how different parts of a system communicate, manage data, & handle requests.](https://www.linkedin.com/posts/free-code-camp_system-design-addresses-how-different-parts-activity-7314980615685120000-GoZa/)
 - [Which latency numbers you should know?](https://www.linkedin.com/posts/bytebytego_systemdesign-coding-interviewtips-activity-7312693031994884097-ky84/) by *ByteByteGo*
+- Хабр / [System Design: Чек-лист по сбору и фиксации требований на все случае жизни](https://habr.com/ru/articles/924570/)  *3 июл 2025*
 
 # [ByteByteGo.com](https://bytebytego.com/)  *Ace Your Next System Design Interview*
 
@@ -114,7 +115,7 @@
 - [Homeostasis](https://en.wikipedia.org/wiki/Homeostasis)  *is the state of steady internal physical and chemical conditions maintained by living systems.*
    - [Гомеостаз](https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D0%BC%D0%B5%D0%BE%D1%81%D1%82%D0%B0%D0%B7)  *саморегуляция, способность открытой системы сохранять постоянство своего внутреннего состояния посредством скоординированных реакций, направленных на поддержание динамического равновесия.*
 
-# Interview
+# Interview Prep
 
 - Alex Xu
    - **[System Design Interview: An Insider’s Guide](https://bytebytego.com/)** by *Alex Xu*
@@ -122,6 +123,7 @@
 - **[A collection of System Design Interview Questions](https://www.amazon.com/gp/product/B01IL2W45W/)** by *[Antonio Gulli](https://www.amazon.com/Antonio-Gulli/e/B00IVUHQX0/)* (Eng Director for the Office of the CTO)
 - [Udemy / Mastering the System Design Interview](https://www.udemy.com/course/system-design-interview-prep/)
 - [System design interviews aren't about memorizing complex case studies. It's more about mastering the core concepts.](https://www.linkedin.com/posts/progressivethinker_systemdesign-activity-7301827878185299968-N78F/) by *Pallavi A.Pallavi A.*
+- Хабр / [Как провалить собеседование по System Design: ошибки, которые допускают даже опытные разработчики](https://habr.com/ru/articles/925106/)
 
 # Courses
 

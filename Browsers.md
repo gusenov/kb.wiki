@@ -54,6 +54,7 @@
 # AI
 
 - 3ДНьюс / [Perplexity разрабатывает браузер с тотальной слежкой за пользователями для дорогой «гиперперсонализированной» рекламы](https://3dnews.ru/1121882/perplexity-razrabativaet-brauzer-s-totalnoy-slegkoy-za-polzovatelyami-dlya-dorogoy-giperpersonalizirovannoy-reklami)  *25.04.2025*
+- The New York Times / [Is A.I. the Future of Web Browsing?](https://www.nytimes.com/2025/07/11/technology/personaltech/ai-internet-browser-dia.html)  *July 11, 2025*
 
 # Monetization
 

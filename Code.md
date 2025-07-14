@@ -21,6 +21,8 @@
 
 # AI
 
+- The Register / [AI coding tools make developers slower, study finds](https://www.theregister.com/2025/07/11/ai_code_tools_slow_down/)  *Fri 11 Jul 2025*
+
 ## Gemini
 
 - ServerNews.ru / [ИИ Google Gemini поможет переписать приложения для мейнфреймов и перенести их в облако](https://servernews.ru/1120943)  *09.04.2025*

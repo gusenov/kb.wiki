@@ -42,3 +42,8 @@
 
 - The GitHub Blog / [GitHub for Beginners: Building a React App with GitHub Copilot](https://github.blog/ai-and-ml/github-copilot/github-for-beginners-building-a-react-app-with-github-copilot/)
    - [LinkedIn](https://www.linkedin.com/posts/github_looking-for-your-next-project-how-about-activity-7331769992478179328-Cn1Z/)
+
+# Critique
+
+- [React Still Feels Insane And No One Is Talking About It](https://mbrizic.com/blog/react-is-insane/)
+   - Хабр / [От React всё также веет безумием, но все об этом молчат](https://habr.com/ru/companies/ruvds/articles/926286/)

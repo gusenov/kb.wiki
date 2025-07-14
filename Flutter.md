@@ -1,4 +1,5 @@
 - freeCodeCamp.org / [How to Use Streams and Services for Flutter State](https://www.freecodecamp.org/news/flutter-streams-and-services/)  *about app-wide state, working with streams, services*
+- Хабр / [2D-скролл во Flutter](https://habr.com/ru/companies/habr_rutube/articles/922618/)
 
 # Books
 
