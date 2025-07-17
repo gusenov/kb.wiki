@@ -51,3 +51,7 @@
 # Error Handling
 
 - freeCodeCamp.org / [The JavaScript Error Handling Handbook](https://www.freecodecamp.org/news/the-javascript-error-handling-handbook/)
+
+# WTF
+
+- [JavaScript Says WAT!](https://yassinemoumen.com/?p=56)

@@ -4,6 +4,10 @@
 - [Reader Macros in Common Lisp](https://gist.github.com/chaitanyagupta/9324402)
 - Skillbox Media / [Язык богов: за что хакеры любят Lisp и как с его помощью достичь просветления](https://skillbox.ru/media/code/yazyk-bogov-za-chto-khakery-lyubyat-lisp-i-kak-s-ego-pomoshchyu-dostich-prosvetleniya/)
 
+# Typing
+
+- ЖЖ / [В этой стране даже типы и те зависимые](https://swizard.livejournal.com/145253.html)
+
 # Wikipedia
 
 - [Model Development Language (MDL)](https://en.wikipedia.org/wiki/MDL_(programming_language)) *is a programming language, a descendant of the language Lisp.*

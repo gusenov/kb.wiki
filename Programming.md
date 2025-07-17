@@ -1,6 +1,10 @@
 - [[Парадигмы программирования|Programming paradigms]]
 - [[Языки программирования|Programming languages]]
 
+# History
+
+- YouTube / [Московский клуб программистов](https://www.youtube.com/@progmsk) / [История программирования](https://www.youtube.com/playlist?list=PLfkikHwnACaVvHBmeqq2vzZg-OK2MiIN0)
+
 # misc.
 
 - Programming as Theory Building (1985)
@@ -9,6 +13,8 @@
       - [scan here](https://pages.cs.wisc.edu/~remzi/Naur.pdf)
    - [Medium / Jimmy Zhang / Peter Naur On Why Programs Are More Than Just Text](https://medium.com/@JimmyZhang/peter-naur-on-why-programs-are-more-than-just-text-67e3febb84f3)
    - [Hacker News](https://news.ycombinator.com/item?id=10833278)
+- [Programming as Theory Building: Why Senior Developers Are More Valuable Than Ever](https://cekrem.github.io/posts/programming-as-theory-building-naur/) by *Christian Ekrem*
+   - Хабр / [Программирование как разработка теорий: почему senior-разработчики стали ценны как никогда?](https://habr.com/ru/companies/ruvds/articles/924616/)
 - [Programming Fundamentals. A Modular Structured Approach](https://press.rebus.community/programmingfundamentals/) by *Kenneth Leroy Busbee and Dave Braunschweig*
 - reddit
    - [r/learnprogramming](https://www.reddit.com/r/learnprogramming/)
@@ -70,6 +76,13 @@
    - 5 Computing with Register Machines
 - [**Anyone Can Code. The Art and Science of Logical Creativity **](https://www.routledge.com/Anyone-Can-Code-The-Art-and-Science-of-Logical-Creativity/Arya/p/book/9780367199692) by *Ali Arya* - 600 pages
 - **[Street Coder. THE RULES TO BREAK AND HOW TO BREAK THEM](https://www.manning.com/books/street-coder)** by *SEDAT KAPANOĞLU* - 272 pages
+- [ten-challenges](https://sites.google.com/site/steveyegge2/ten-challenges) by *steve yegge*
+   - r/programming / [Ten Challenging books for programmers](https://www.reddit.com/r/programming/comments/b4sz4/ten_challenging_books_for_programmers/)
+- Software Engineering Stack Exchange
+   - [What are some really tough programming books?](https://softwareengineering.stackexchange.com/questions/73175/what-are-some-really-tough-programming-books)
+- The JetBrains Academy Blog / [5 Books Every Beginner Programmer Should Read](https://blog.jetbrains.com/education/2024/07/19/5-books-every-beginner-programmer-should-read/)
+- Skillbox Media / [16 лучших книг по программированию](https://skillbox.ru/media/code/16-klassicheskikh-knig-dlya-programmista/)
+- Хабр / [Книги, по которым мы в детстве учили программирование и будем учить детей](https://habr.com/ru/articles/265787/)
 
 # Courses
 
@@ -108,9 +121,15 @@
 
 - Хабр
    - [35 образовательных игр и приложений по программированию для детей](https://habr.com/ru/companies/pixel_study/articles/849538/)
+   - [Все игры для программистов со Steam Next Fest 2025](https://habr.com/ru/articles/917300/)
 - Tproger.ru / [В Steam началась распродажа игр для программистов в честь Ады Лавлейс](https://tproger.ru/news/v-steam-nachalas-rasprodazha-igr-dlya-programmistov-v-chest-ady-lavlejs---pervogo-v-mire-razrabotchika)
 - iXBT / [Погружение в мир кода: 10 игр, которые учат программированию](https://www.ixbt.com/live/games/pogruzhenie-v-mir-koda-10-igr-kotorye-uchat-programmirovaniyu.html)
 
 # Roadmaps
 
 - Pastebin.com / [Высшее образование в it своими руками.](https://pastebin.com/cD0guudE)  *JAN 4TH, 2016*
+
+# People
+
+- Хабр / [Алонзо Чёрч: забытый архитектор современного программирования](https://habr.com/ru/companies/first/articles/864508/)
+- Хабр / [Величайшие программисты XXI века. Марк Руссинович и его 65 системных утилит](https://habr.com/ru/companies/ruvds/articles/710268/)

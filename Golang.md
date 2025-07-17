@@ -28,6 +28,10 @@
    - [How to Fuzz Test Golang HTTP Services](https://www.freecodecamp.org/news/how-to-fuzz-test-golang-http-services/)  *As a dev, you won't be able to imagine all possible inputs a program might get. You can test for edge cases but there'll always be things you didn't expect. This is where fuzz testing can help – and here, Alex shows you how to fuzz Go HTTP services.*
 - [google/wire](https://github.com/google/wire)  *Compile-time Dependency Injection for Go*
 
+# [Key|core|essential] concepts, terminology, nomenclature
+
+- freeCodeCamp.org / [Key Golang Concepts You Should Learn as a Beginner Go Developer](https://www.freecodecamp.org/news/key-golang-concepts-for-beginner-go-devs/)  *variables & data types, control structures, pointers, concurrency*
+
 # JSON
 
 - [elastic/go-fastjson](https://github.com/elastic/go-fastjson)  *fast JSON encoder for Go*

@@ -1,4 +1,11 @@
+# misc.
+
 - [The Julia Programming Language](https://julialang.org/)
+- discourse.julialang.org
+   - [How to use the macro @label and @goto](https://discourse.julialang.org/t/how-to-use-the-macro-label-and-goto/82247)
+- Хабр
+   - [Julia и Engee: созданы для параллельных вычислений](https://habr.com/ru/companies/etmc_exponenta/articles/868768/)
+   - [Шпаргалка по типам Julia для инженеров и не только](https://habr.com/ru/companies/etmc_exponenta/articles/882178/)
 
 # Wikipedia
 

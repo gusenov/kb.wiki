@@ -2,6 +2,13 @@
 - [QuickCheck: Automatic testing of Haskell programs](https://hackage.haskell.org/package/QuickCheck)
 - r/haskell / [Solving the expression problem with Object Algebras and Tagless Interpreters](https://www.reddit.com/r/haskell/comments/2stmt6/solving_the_expression_problem_with_object/)
 
+# Typing
+
+- [understanding higher-kinded types](https://danso.ca/blog/higher-kinded-types/) by *danso*
+   - [Hacker News](https://news.ycombinator.com/item?id=30515286)
+- [Kinds and Higher-Kinded Types in Haskell](https://serokell.io/blog/kinds-and-hkts-in-haskell) by *Gints Dreimanis*
+- Things that amuse me / [Simpler, Easier!](https://augustss.blogspot.com/2007/10/simpler-easier-in-recent-paper-simply.html)
+
 # Monads
 
 - [The “What Are Monads?” Fallacy](https://entropicthoughts.com/the-what-are-monads-fallacy)

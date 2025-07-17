@@ -1,4 +1,7 @@
+# misc.
+
 - [Lecture series on functional programming in F#, given at the Department of Computer Science at University of Tromsø, Norway](https://www.youtube.com/playlist?list=PLiLMQyqbPyEMTGBoJ0Y1lG2SRv525dqq8)
+- [F# for fun and profit](https://fsharpforfunandprofit.com/site-contents/)
 
 # History, evolution
 

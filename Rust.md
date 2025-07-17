@@ -10,6 +10,8 @@
 - [tokio-rs/tokio](https://github.com/tokio-rs/tokio)  *A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ...*
 - DEV Community / [Understanding Lifetimes with Real-World Analogy](https://dev.to/sgchris/understanding-lifetimes-with-real-world-analogy-3n3k)
 - [Context-Generic Programming](https://contextgeneric.dev/)
+- Rust Blog / [Announcing Rust 1.87.0 and ten years of Rust!](https://blog.rust-lang.org/2025/05/15/Rust-1.87.0/)
+   - Хабр / [Rust 1.87.0: 10 лет Rust, анонимные каналы, безопасный вызов встроенных интринсиков](https://habr.com/ru/articles/910204/)
 
 # History
 
@@ -18,6 +20,10 @@
 # [Key|core|essential] concepts, terminology, nomenclature
 
 - InfoWorld.com / [4 key concepts for Rust beginners](https://www.infoworld.com/article/3612162/4-key-concepts-for-rust-beginners.html)
+
+# Typing
+
+- [Higher Kinded Types in Rust](https://hugopeters.me/posts/14/) by *Hugo Peters*
 
 # Community
 
@@ -43,6 +49,7 @@
 - SecurityLab.ru / [Rust против C: Unix-утилиты выбирают безопасность](https://www.securitylab.ru/news/557144.php)
 - [Matt Godbolt sold me on Rust (by showing me C++)](https://www.collabora.com/news-and-blog/blog/2025/05/06/matt-godbolt-sold-me-on-rust-by-showing-me-c-plus-plus/) by *Gustavo Noronha*
    - Хабр / [Как Мэтт Годболт «продал» мне Rust (рассказав о C++)](https://habr.com/ru/articles/908032/)
+- The New Stack / [Code Wars: Rust vs. C in the Battle for Billion-Device Safety](https://thenewstack.io/code-wars-rust-vs-c-in-the-battle-for-billion-device-safety/)
 
 # Critique
 

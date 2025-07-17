@@ -69,3 +69,7 @@
 # Curriculum, roadmaps
 
 # Device
+
+# People
+
+# WTF

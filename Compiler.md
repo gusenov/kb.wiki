@@ -21,6 +21,10 @@
 - LinkedIn / [Graphs are fundamental in compilers](https://www.linkedin.com/posts/compilers-lab_graph-compiler-theory-activity-7319048830363037696-4_MP/)
    - *Almost every major stage of a modern compiler leverages graph algorithms: control flow graphs, data flow analyses, register allocation, dependence graphs...*
 - [rui314/chibicc](https://github.com/rui314/chibicc)  *A small C compiler*
+- The Chip Letter / [Compiler Explorer](https://thechipletter.substack.com/p/compiler-explorer) by *Babbage*
+   - Хабр / [Compiler Explorer — уникальный проект для исследования компилируемого кода](https://habr.com/ru/companies/ruvds/articles/815675/)
+- [Programming Language Design and Implementation Stack Exchange](https://langdev.stackexchange.com/)
+   - [parsing - Why do compilers typically convert code into abstract syntax/parse trees before the final product?](https://langdev.stackexchange.com/questions/3662/why-do-compilers-typically-convert-code-into-abstract-syntax-parse-trees-before)
 
 # Books
 
@@ -56,6 +60,8 @@
       - [Performance profiling with XRay](https://subscription.packtpub.com/book/cloud-and-networking/9781839213502/14/ch14lvl1sec77/performance-profiling-with-xray)
 - [learn-llvm/awesome-llvm](https://github.com/learn-llvm/awesome-llvm)  *A curated list of awesome LLVM (including Clang, etc) related resources.*
 - axic / [FRONTENDS.md](https://gist.github.com/axic/62d66fb9d8bccca6cc48fa9841db9241)  *LLVM Frontends*
+- [A Complete Guide to LLVM for Programming Language Creators](https://mukulrathi.com/create-your-own-programming-language/llvm-ir-cpp-api-tutorial/)
+   - [Hacker News](https://news.ycombinator.com/item?id=25539797)
 
 # Courses
 

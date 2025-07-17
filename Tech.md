@@ -16,10 +16,13 @@
    - dev.by / [7 технологических направлений, которые будут процветать в 2025 году (и в дальнейшем)](https://devby.io/news/7-tehnologicheskih-napravlenii-kotorye-budut-protsvetat-v-2025-godu-i-v-dalneishem#google_vignette)
 - MIT Technology Review / [Tackling our biggest problems](https://www.technologyreview.com/2023/11/01/1081585/tackling-our-biggest-problems/)
 - Forbes.ru / [Великий бизнес-разрушитель: как создаются технологии, меняющие правила игры](https://www.forbes.ru/tekhnologii/532589-velikij-biznes-razrusitel-kak-sozdautsa-tehnologii-menausie-pravila-igry)  *18 марта 2025*
+- onliner.by / [Какие фантастические технологии возможны на самом деле](https://tech.onliner.by/2025/07/16/materiya-nevozmozhnogo)  *16 июля 2025*
+- [Choose Boring Technology](https://boringtechnology.club/)
 
 # Extremums
 
 - AOL.com / [10 Most Technologically Advanced Countries in the World](https://www.aol.com/10-most-technologically-advanced-countries-150707073.html)  *June 6, 2025*
+- VisualCapitalist.com / [Mapped: The Biggest Tech Talent Hubs in the World](https://www.visualcapitalist.com/mapped-the-biggest-tech-talent-hubs-in-the-world/)
 
 # History
 
@@ -32,10 +35,13 @@
    - *1980: Генная инженерия и рекомбинантная ДНК*
       - *Например, в 1999 году пациент Джесси Гелсингер умер во время клинических испытаний новых методов генной терапии, что привело к усилению мер предосторожности и замедлению прогресса в данной области.*
    - *2020: Редактирование генома и технология CRISPR-Cas9*
+- onliner.by / [Устаревшие технологии, которые используются до сих пор](https://tech.onliner.by/2025/06/29/ustarevshie-texnologii-kotorye-ispolzuyutsya)  *29 июня 2025*
+- Хабр / [Технологии, которые перевернули жизнь. Их изобретатели и патенты](https://habr.com/ru/companies/onlinepatent/articles/837826/)  *22 авг 2024*
 
 # Tech race
 
 - The Economist / [Who is ahead in the global tech race?](https://www.economist.com/graphic-detail/2025/06/06/who-is-ahead-in-the-global-tech-race)  *Jun 6th 2025*
+- Forbes / [Как восстановить технологическое лидерство Европы](https://forbes.kz/articles/kak-vosstanovit-tehnologicheskoe-liderstvo-evropy-c99957)  *22 июня 2025*
 
 # What's next
 
@@ -51,6 +57,7 @@
 - [Category:Emerging technologies](https://en.wikipedia.org/wiki/Category:Emerging_technologies)
 - [Technological singularity](https://en.wikipedia.org/wiki/Technological_singularity)
    - [Технологическая сингулярность](https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D0%B8%D0%BD%D0%B3%D1%83%D0%BB%D1%8F%D1%80%D0%BD%D0%BE%D1%81%D1%82%D1%8C)
+- [Технооптимизм](https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D1%85%D0%BD%D0%BE%D0%BE%D0%BF%D1%82%D0%B8%D0%BC%D0%B8%D0%B7%D0%BC)  *мировоззренческая и жизненная позиция, согласно которой техническим успехам и научно-техническому прогрессу придаётся первостепенное значение в деле преодоления проблем и противоречий, возникающих в ходе поступательного общественного развития.*
 
 # [MIT Technology Review](https://www.technologyreview.com/)
 
@@ -91,6 +98,8 @@
       - [Ancient DNA analysis](https://www.technologyreview.com/2023/01/09/1064883/ancient-dna-analysis-10-breakthrough-technologies-2023/)
       - [Battery recycling](https://www.technologyreview.com/2023/01/09/1064886/battery-recycling-10-breakthrough-technologies-2023/)
       - [Коммерсантъ / Hi-Tech / Массовые беспилотники и открытая архитектура чипов](https://www.kommersant.ru/doc/5759819)
+   - [2024](https://www.technologyreview.com/2024/01/08/1085094/10-breakthrough-technologies-2024/)  *AI, biotech, computing, and climate*
+      - Хабр / [10 прорывных разработок 2025 года по версии MIT Technology Review](https://habr.com/ru/companies/ibs/articles/887704/)
 
 # Conferences
 
@@ -333,6 +342,20 @@
       - [April 2020](https://www.infoq.com/articles/architecture-trends-2020/)
       - [January 2019](https://www.infoq.com/articles/architecture-trends-2019/)
 
+# TIME
+
+- Best Inventions
+   - [2018](https://time.com/collection/best-inventions-2018/)
+   - [2019](https://time.com/collection/best-inventions-2019/)
+   - [2020](https://time.com/collection/best-inventions-2020/)
+   - [2021](https://time.com/collection/best-inventions-2021/)
+   - 2022
+   - [2023](https://time.com/collection/best-inventions-2023/)
+   - [2024](https://time.com/collection/best-inventions-2024/)
+      - Финам.Ру / Лучшие изобретения 2024 года
+         - [Версия журнала Time](https://www.finam.ru/publications/item/luchshie-izobreteniya-2024-goda-versiya-zhurnala-time-20241210-1702/)
+         - [Продолжение](https://www.finam.ru/publications/item/luchshie-izobreteniya-2024-goda-prodolzhenie-20241214-1800/)
+
 # Tech Stacks
 
 - Wikipedia
@@ -415,11 +438,14 @@
 
 # Evaluation, metrics, benchmarks
 
+- science.mail.ru / [Ошибки научных прогнозов: как гении недооценили будущие технологии](https://science.mail.ru/articles/3777-net-proroka-v-nauke-top-10-provalnyh-nauchnyh-predskazanij/)  *20 июня 2025*
 - Хабр / [Гарантирует ли техническая грамотность аудитории верную оценку инноваций или как Хабр USB-С хоронил](https://habr.com/ru/companies/timeweb/articles/920490/)  *8 июл 2025*
+- iXBT / [Стоит ли доверять обзорам? Или блогеры давно работают на производителей](https://www.ixbt.com/live/gadgets/mozhem-li-my-doveryat-obzoram-ili-blogery-davno-rabotayut-na-proizvoditeley.html)  *8 июля 2025*
 
 # Critique
 
 - Forbes.ru / [Движение в сторону апокалипсиса: что не так с современными технологиями](https://www.forbes.ru/tekhnologii/529960-dvizenie-v-storonu-apokalipsisa-cto-ne-tak-s-sovremennymi-tehnologiami)  *03 февраля 2025*
+- Новая газета / [Знаете, что такое киберпанк? Так вот он — начинается. Почему IT-бизнес забыл, что такое общечеловеческие ценности](https://novayagazeta.ru/articles/2025/04/10/znaete-chto-takoe-kiberpank-tak-vot-on-nachinaetsia)  *10 апреля 2025*
 - [Технологии «Черного зеркала» в жизни](https://tech.onliner.by/2025/04/27/pyat-pugayushhix-texnologij-iz-chernogo-zerkala-kotorye-sushhestvuyut-v-realnoj-zhizni)  *2025/04/27*
 
 # LOLZ

@@ -28,3 +28,7 @@
 
 - [commandlineparser/commandline](https://github.com/commandlineparser/commandline)  *The best C# command line parser that brings standardized *nix getopt style, for .NET. Includes F# support*
    - [CommandLine Grammar](https://github.com/commandlineparser/commandline/wiki/CommandLine-Grammar)
+
+# Versus
+
+- YouTube / [C# is Java done right](https://www.youtube.com/watch?v=Kj22GriXU9s)

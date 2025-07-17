@@ -28,6 +28,8 @@
 - [jpmorganchase/python-training](https://github.com/jpmorganchase/python-training)  *Python training for business analysts and traders*
 - [Scientific-Python.org](https://scientific-python.org/)
    - [GitHub](https://github.com/scientific-python)
+- [Homoiconic Python](https://aljamal.substack.com/p/homoiconic-python) by *MOHAMMED AL JAMAL*
+   - Хабр / [Код как данные: пишем Python на Python](https://habr.com/ru/companies/sportmaster_lab/articles/841390/)
 
 # Data Structures and Algorithms (DSA)
 

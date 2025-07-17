@@ -24,6 +24,18 @@
       - *In practice, the most common approach is to write tests, which means that you are writing more code to test your original code. However, these tests can only detect problems in specific cases. As Edsger Dijkstra noted, “testing shows the presence, not the absence of bugs.”*
       - *A less common approach is to find a proof of correctness for your code. A software proof of correctness is a logical proof that the software is functioning according to given specifications. With valid proofs, you can cover all possible cases and be more confident that the code does exactly what it was intended to do.*
 
+# Rocq (Coq)
+
+- Wikipedia
+   - [Rocq](https://en.wikipedia.org/wiki/Rocq)  *is an interactive theorem prover*
+- YouTube / [Московский клуб программистов](https://www.youtube.com/@progmsk) / [Введение в Coq](https://www.youtube.com/playlist?list=PLfkikHwnACaU3SFlJZ-fB2hZKppA6GfrM)
+- [Learn Coq in Y Minutes](https://learnxinyminutes.com/coq/)
+
+# Lean
+
+- Wikipedia
+   - [Lean](https://en.m.wikipedia.org/wiki/Lean_(proof_assistant))  *is a proof assistant and a functional programming language.*
+
 # AI
 
 - QuantaMagazine.org / [Mathematical Beauty, Truth and Proof in the Age of AI](https://www.quantamagazine.org/mathematical-beauty-truth-and-proof-in-the-age-of-ai-20250430/)

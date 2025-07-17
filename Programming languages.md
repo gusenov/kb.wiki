@@ -40,6 +40,7 @@
    - **[[F#|F Sharp]]**
 - **[[Erlang|Erlang]]**
    - **[[Elixir|Elixir]]**
+   - **[[Gleam|Gleam]]**
 - **[[Prolog|Prolog]]**
 - **D**
 - **[[Perl|Perl]]**
@@ -53,15 +54,32 @@
 - **[[Ada|Ada]]**
 - **[[COBOL|COBOL]]**
 - **[[Zig|Zig]]**
-- **[[Gleam|Gleam]]**
 - **[[Smalltalk|Smalltalk]]**
 - **[[Scheme|Scheme]]**
 - **[[Julia|Julia]]**
+- **[[ALGOL|ALGOL]]**
+
+# Typing
+
+- Хабр
+   - [Ликбез по типизации в языках программирования](https://habr.com/ru/articles/161205/)
+   - [Объясните мне, как вы для себя разобрались в моделях типизаций — они же все размыты](https://habr.com/ru/articles/506088/)
+- Skillbox Media / [Что такое типизация](https://skillbox.ru/media/code/chto_takoe_tipizatsiya_v_programmirovanii/)
+- Skillfactory / [Типизация- что это такое в языках программирования: основы](https://blog.skillfactory.ru/glossary/tipizatsiya/)
+- GeekBrains / [Типизация в языках программирования](https://gb.ru/blog/tipizacziya/)
+
+# Ecosystem
+
+- r/AskProgramming / [What language in your opinion has the best ecosystem nowadays (including frameworks, IDE’s etc.)?](https://www.reddit.com/r/AskProgramming/comments/puhcr8/what_language_in_your_opinion_has_the_best/)
+- Quora / [When comparing programming languages, what do people mean by ecosystems?](https://www.quora.com/When-comparing-programming-languages-what-do-people-mean-by-ecosystems)
+- [Evolving Language Ecosystems (ELE)](https://ele-prl-prg.github.io/)
+- ANU School of Computing / [Building a Programming Language Ecosystem](https://comp.anu.edu.au/study/projects/building-a-programming-language-ecosystem/)
 
 # What's next
 
 - Medium / [The Future of Programming is Dependent Types — Programming Word of the Day](https://medium.com/background-thread/the-future-of-programming-is-dependent-types-programming-word-of-the-day-fcd5f2634878) by *Marin Benčević*
    - Хабр / [Зависимые типы — будущее языков программирования](https://habr.com/ru/companies/piter/articles/432416/)
+- dev.by / [CEO Nvidia: ИИ сделал обычное человеческое общение языком программирования](https://devby.io/news/ceo-nvidia-ii-sdelal-obychnoe-chelovecheskoe-obschenie-yazykom-programmirovaniya)
 
 # misc.
 
@@ -91,6 +109,8 @@
       - [TCP/IP proxy на Erlang'e](https://demin.ws/blog/russian/2011/11/22/tcpip-proxy-in-erlang/)
       - [Улучшенный TCP/IP proxy на Erlang'e](https://demin.ws/blog/russian/2011/11/26/improved-tcpip-proxy-in-erlang/)
    - [TCP/IP proxy на Go](https://demin.ws/blog/russian/2012/04/21/tcpip-proxy-in-go/)
+- YouTube / [Whitespace Programming Language Tutorial](https://www.youtube.com/watch?v=ea7HZ96dwqs)
+   - Хабр / [Основы Whitespace: невидимого языка программирования](https://habr.com/ru/articles/844450/)
 
 # Wikipedia
 
@@ -121,6 +141,8 @@
 - [Visual programming language](https://en.wikipedia.org/wiki/Visual_programming_language)  *lets users create programs by manipulating program elements graphically rather than by specifying them textually.*
    - [List of visual languages](https://en.wikipedia.org/wiki/Visual_programming_language#List_of_visual_languages)
 - [Raptor (programming language)](https://en.wikipedia.org/wiki/Raptor_(programming_language))  *a product of the United States Air Force, for drawing executable flowcharts.*
+- [Passive data structure](https://en.wikipedia.org/wiki/Passive_data_structure)
+   - [Простая структура данных](https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%81%D1%82%D0%B0%D1%8F_%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0_%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85)
 
 # Books
 
@@ -163,6 +185,29 @@
 
 - [ChessMax/awesome-programming-languages](https://github.com/ChessMax/awesome-programming-languages)  *The list of awesome programming languages that you might be interested in.*
 
+# People
+
+- Tproger / [Python, Go, Ruby — сайты создателей популярнейших языков собрали в одном месте](https://tproger.ru/news/python--go--ruby---sajty-sozdatelej-populyarnejwih-yazykov-sobrali-v-odnom-meste)
+
 # Expert commentary
 
 - [Larry Wall: 5 Programming Languages Everyone Should Know](https://www.youtube.com/watch?v=LR8fQiskYII)
+
+# Monetization
+
+- VentureBeat / [These are the best-paid programming languages for 2025](https://venturebeat.com/programming-development/these-are-the-best-paid-programming-languages-for-2025/)  *January 21, 2025*
+- SecurityLab.ru / [Платят не за код, а за язык: рейтинг самых прибыльных технологий в IT](https://www.securitylab.ru/analytics/558011.php)  *4 апреля, 2025*
+
+# WTF
+
+- [Wat](https://www.destroyallsoftware.com/talks/wat)
+   - Hacker News
+      - [Wat (2012) [video]](https://news.ycombinator.com/item?id=26850630)
+      - [Wat [video] (2012)](https://news.ycombinator.com/item?id=35363044)
+   - [r/programming](https://www.reddit.com/r/programming/comments/otfbq/wat_rubyjs_insanity/)
+- [Weird Lexical Syntax](https://justine.lol/lex/)
+   - Хабр / [Самый странный лексический синтаксис, который я обнаружила, исследовав 42 языка программирования](https://habr.com/ru/companies/ncloudtech/articles/871692/)
+
+# LOLZ
+
+- Хабр / [Главный секрет успеха языков программирования](https://habr.com/ru/articles/896766/)
