@@ -10,6 +10,10 @@
 - TheNewStack.io / [DevOps Isn't Dead, but It's Not in Great Health Either](https://thenewstack.io/devops-isnt-dead-but-its-not-in-great-health-either/)
    - Хабр / [DevOps не умер, нет. Но ему плоховато](https://habr.com/ru/companies/selectel/articles/914498/)
 
+# Problems, open problems, challenges
+
+- Хабр / [Обзор выпусков подкаста о проблемах DevOps](https://habr.com/ru/companies/T1Holding/articles/928692/)  *2025-07-18*
+
 # Books
 
 - **[Model-Driven DevOps. Increasing agility and security in your physical network through DevOps](https://www.oreilly.com/library/view/model-driven-devops-increasing/9780137644711/)** by *Steven Carter and Jason King with Josh Lothian and Mike Younkers* - 192 pages

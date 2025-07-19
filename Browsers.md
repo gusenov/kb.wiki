@@ -8,6 +8,7 @@
 - [Comparison of browser engines](https://en.wikipedia.org/wiki/Comparison_of_browser_engines)
 - [Chromium Embedded Framework](https://en.wikipedia.org/wiki/Chromium_Embedded_Framework)  *is an open-source software framework for embedding a Chromium web browser within another application.*
 - [Sciter](https://ru.wikipedia.org/wiki/Sciter)  *встраиваемый браузерный движок*
+- [WebView](https://en.wikipedia.org/wiki/WebView)  *is a web browser that is embedded within an app.*
 
 # [Chrome](https://www.google.com/chrome/)
 

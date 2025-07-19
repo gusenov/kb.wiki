@@ -13,6 +13,7 @@
 - DestroAllSoftware.com / [Wat](https://www.destroyallsoftware.com/talks/wat)
    - [Understanding the JavaScript in the Wat talk](https://gist.github.com/Zarel/a425272a5f7ef6484658)
 - Хабр / [Тайная жизнь домашних V8: как движок JavaScript оптимизирует твой код](https://habr.com/ru/companies/sberbank/articles/922180/)
+- [r/javascript](https://www.reddit.com/r/javascript/)
 
 # Test
 

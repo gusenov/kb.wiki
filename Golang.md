@@ -43,7 +43,9 @@
 
 ## Strings
 
-- Хабр / [Строки(strings) в Go](https://habr.com/ru/articles/911614/)
+- Хабр
+   - [Строки(strings) в Go](https://habr.com/ru/articles/911614/)
+   - [Подробно о строках в Go](https://habr.com/ru/articles/929076/)
 
 # Coding Conventions
 

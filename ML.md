@@ -111,6 +111,10 @@
 - [O’Reilly / Build a super fast deep learning machine for under $1,000](https://www.oreilly.com/content/build-a-super-fast-deep-learning-machine-for-under-1000/)
 - HuggingFace.com / [Learn](https://huggingface.co/learn) / [Deep Reinforcement Learning Course](https://huggingface.co/learn/deep-rl-course/)
 
+# Reinforcement Learning
+
+- Forbes / [The Rise And Rise Of Reinforcement Learning: AI’s Quiet Revolution](https://www.forbes.com/sites/paulxmccarthy/2025/04/19/the-rise-and-rise-of-reinforcement-learning-ais-quiet-revolution/)  *Apr 19, 2025*
+
 # Transformers
 
 - Wikipedia

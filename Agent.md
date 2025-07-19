@@ -86,6 +86,11 @@
 - SuperAnnotate.com / [AI agent evaluation: Complete overview](https://www.superannotate.com/blog/ai-agent-evaluation)  *March 7, 2025*
    - Хабр / [Хочешь умного агента? Научись оценивать его правильно](https://habr.com/ru/articles/902608/)
 
+# Critique
+
+- [Gartner Predicts Over 40% of Agentic AI Projects Will Be Canceled by End of 2027](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027)  *June 25, 2025*
+   - 4PDA / [Бизнес начнёт избавляться от ИИ-агентов. Вот причины](https://4pda.to/2025/07/18/444702/biznes_nachnyot_izbavlyatsya_ot_ii_agentov_vot_prichiny/)  *18.07.25*
+
 # LOLZ
 
 - [This is what they call "an agent."](https://www.linkedin.com/posts/andriyburkov_this-is-what-they-call-an-agent-activity-7349231838546010113-KLuJ/)

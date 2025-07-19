@@ -8,6 +8,8 @@
 
 # Typing
 
+## Strings
+
 # Coding Conventions
 
 # Data Structures and Algorithms (DSA)
