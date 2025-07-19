@@ -15,6 +15,7 @@
    - [Kotlin Multiplatform](https://en.wikipedia.org/wiki/Kotlin_(programming_language)#Kotlin_Multiplatform)
 - [.NET](https://en.wikipedia.org/wiki/.NET)
    - [.NET MAUI](https://en.wikipedia.org/wiki/.NET#.NET_MAUI)
+- [List of platform-independent GUI libraries](https://en.wikipedia.org/wiki/List_of_platform-independent_GUI_libraries)
 
 # NW.js
 
