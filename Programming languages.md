@@ -1,32 +1,68 @@
-- **[[Go|Golang]]**
-- **[[C|C]]**
-   - **[[C++|C++]]**
-      - *является своего рода преемником оригинального языка программирования C [🔗](https://www.cnews.ru/news/top/2022-07-21_google_sozdaet_ubijtsu_s)*
-      - *C++ появился в 1985 году на компиляторе Cfront. Бьёрн взял за основу С и добавил к нему механизмы абстракции, конструкторы, деструкторы и тому подобное. [🔗](https://skillbox.ru/media/code/test-ugaday-izvestnogo-programmista-po-ego-rabochemu-stolu/)*
-      - **[[Rust|Rust]]**
-         - *promising replacement for C and C++, particularly for systems-level programming, infrastructure projects, embedded software development [🔗](https://www.zdnet.com/article/programming-languages-its-time-to-stop-using-c-and-c-for-new-projects-says-microsoft-azure-cto/)*
-      - **[[Carbon|Carbon]]**
-         - *позиционируют его одновременно и как замену, и как преемника C++ [🔗](https://www.cnews.ru/news/top/2022-07-21_google_sozdaet_ubijtsu_s)*
-- **[[Java|Java]]**
-   - **Groovy**
-   - **[[Scala|Scala]]**
-   - **[[Kotlin|Kotlin]]**
-      - *считается преемником Java [🔗](https://www.cnews.ru/news/top/2022-07-21_google_sozdaet_ubijtsu_s)*
-- **[[C#|C Sharp]]**
-- **[[Python|Python]]**
+- **[[Assembly language|Assembly]]**
+   - **[[C|C]]**
+      - *Replace assembly in Unix (Bell Labs) [🔗](https://www.grilly.com/posts/programming-languages-reason-to-exist/)*
+      - *Kernels. [🔗](https://huijzer.xyz/posts/67)*
+      - **[[C++|C++]]**
+         - *является своего рода преемником оригинального языка программирования C [🔗](https://www.cnews.ru/news/top/2022-07-21_google_sozdaet_ubijtsu_s)*
+         - *C++ появился в 1985 году на компиляторе Cfront. Бьёрн взял за основу С и добавил к нему механизмы абстракции, конструкторы, деструкторы и тому подобное. [🔗](https://skillbox.ru/media/code/test-ugaday-izvestnogo-programmista-po-ego-rabochemu-stolu/)*
+         - *C with OOP (Bell Labs) [🔗](https://www.grilly.com/posts/programming-languages-reason-to-exist/)*
+         - *Low-level systems programming. [🔗](https://huijzer.xyz/posts/67)*
+         - **[[Java|Java]]**
+            - *Portable, garbage collected alternative to C++ (Sun) [🔗](https://www.grilly.com/posts/programming-languages-reason-to-exist/)*
+            - *Business applications and Android. [🔗](https://huijzer.xyz/posts/67)*
+            - **[[C#|C Sharp]]**
+               - *Microsoft’s own Java (Microsoft) [🔗](https://www.grilly.com/posts/programming-languages-reason-to-exist/)*
+               - *Business applications that run on Microsoft systems. [🔗](https://huijzer.xyz/posts/67)*
+            - **[[Groovy|Groovy]]**
+            - **[[Scala|Scala]]**
+            - **[[Kotlin|Kotlin]]**
+               - *считается преемником Java [🔗](https://www.cnews.ru/news/top/2022-07-21_google_sozdaet_ubijtsu_s)*
+               - *Modern Java for Android (JetBrains) [🔗](https://www.grilly.com/posts/programming-languages-reason-to-exist/)*
+         - **[[Rust|Rust]]**
+            - *promising replacement for C and C++, particularly for systems-level programming, infrastructure projects, embedded software development [🔗](https://www.zdnet.com/article/programming-languages-its-time-to-stop-using-c-and-c-for-new-projects-says-microsoft-azure-cto/)*
+            - *Memory safety with zero overhead (Mozilla) [🔗](https://www.grilly.com/posts/programming-languages-reason-to-exist/)*
+            - *Low-level systems programming. [🔗](https://huijzer.xyz/posts/67)*
+         - **[[Carbon|Carbon]]**
+            - *позиционируют его одновременно и как замену, и как преемника C++ [🔗](https://www.cnews.ru/news/top/2022-07-21_google_sozdaet_ubijtsu_s)*
+      - **[[Zig|Zig]]**
+         - *Replace C with a modern and safer language [🔗](https://www.grilly.com/posts/programming-languages-reason-to-exist/)*
 - **[[JavaScript|JavaScript]]**
+   - *Scripting language for the web browser (Netscape) [🔗](https://www.grilly.com/posts/programming-languages-reason-to-exist/)*
+   - *Web frontend. [🔗](https://huijzer.xyz/posts/67)*
    - **[[Dart|Dart]]**
       - *полноценная альтернатива JavaScript [🔗](https://www.cnews.ru/news/top/2022-07-21_google_sozdaet_ubijtsu_s)*
+      - *Multi-platform apps with Flutter (Google) [🔗](https://www.grilly.com/posts/programming-languages-reason-to-exist/)*
    - **[[TypeScript|TypeScript]]**
       - *способен полностью заменить JavaScript [🔗](https://www.cnews.ru/news/top/2022-07-21_google_sozdaet_ubijtsu_s)*
-- **[[R|R]]**
+      - *JavaScript with type safety (Microsoft) [🔗](https://www.grilly.com/posts/programming-languages-reason-to-exist/)*
+      - *Web frontend. [🔗](https://huijzer.xyz/posts/67)*
+- **[[Go|Golang]]**
+   - *Write servers and tools at Google scale (Google) [🔗](https://www.grilly.com/posts/programming-languages-reason-to-exist/)*
+   - *High performance servers. [🔗](https://huijzer.xyz/posts/67)*
+- **[[Ruby|Ruby]]**
+   - *“True object-oriented” scripting language, popularized by Rails [🔗](https://www.grilly.com/posts/programming-languages-reason-to-exist/)*
+   - *Web backend. [🔗](https://huijzer.xyz/posts/67)*
+- **[[PHP|PHP]]**
+   - *Web pages [🔗](https://www.grilly.com/posts/programming-languages-reason-to-exist/)*
+   - *Web backend. [🔗](https://huijzer.xyz/posts/67)*
+- **[[Python|Python]]**
+   - *Scripting language for web apps, tools, scientific computing and ML (CWI, CNRI) [🔗](https://www.grilly.com/posts/programming-languages-reason-to-exist/)*
+   - *Scientific computing and machine learning. [🔗](https://huijzer.xyz/posts/67)*
 - **MATLAB**
+   - *Numeric/Scientific computing. [🔗](https://huijzer.xyz/posts/67)*
    - **[[Octave|Octave]]**
+- **[[R|R]]**
+   - *Statistics (University of Auckland) [🔗](https://www.grilly.com/posts/programming-languages-reason-to-exist/)*
+   - *Statistics. [🔗](https://huijzer.xyz/posts/67)*
+- **[[Julia|Julia]]**
+   - *Numeric/Scientific computing. [🔗](https://huijzer.xyz/posts/67)*
+- **[[FORTRAN|FORTRAN]]**
+   - *Numeric/Scientific computing. [🔗](https://huijzer.xyz/posts/67)*
 - **[[Objective-C|Objective-C]]**
    - **[[Swift|Swift]]**
-      - преемник Objective-C [🔗](https://www.cnews.ru/news/top/2022-07-21_google_sozdaet_ubijtsu_s)
-- **[[Ruby|Ruby]]**
-- **[[PHP|PHP]]**
+      - *преемник Objective-C [🔗](https://www.cnews.ru/news/top/2022-07-21_google_sozdaet_ubijtsu_s)*
+      - *Modern Objective-C for iOS and macOS (Apple) [🔗](https://www.grilly.com/posts/programming-languages-reason-to-exist/)*
+      - *Apps that run on Apple systems. [🔗](https://huijzer.xyz/posts/67)*
 - **[[SQL|SQL]]**
    - **PL/SQL**
    - **Transact-SQL**
@@ -42,7 +78,7 @@
    - **[[Elixir|Elixir]]**
    - **[[Gleam|Gleam]]**
 - **[[Prolog|Prolog]]**
-- **D**
+- **[[D|D]]**
 - **[[Perl|Perl]]**
 - **[[Pascal|Pascal]]**
    - **Object Pascal**
@@ -50,13 +86,15 @@
 - **[[BASIC|BASIC]]**
    - **[[Visual Basic|VB]]**
       - **Visual Basic .NET**
-- **[[Assembly language|Assembly]]**
-- **[[Ada|Ada]]**
-- **[[COBOL|COBOL]]**
-- **[[Zig|Zig]]**
 - **[[Smalltalk|Smalltalk]]**
 - **[[Scheme|Scheme]]**
-- **[[Julia|Julia]]**
+- **[[Lua|Lua]]**
+   - *Embeddable scripting language (PUC-Rio) [🔗](https://www.grilly.com/posts/programming-languages-reason-to-exist/)*
+   - *Embedded into other languages. [🔗](https://huijzer.xyz/posts/67)*
+- **[[Nim|Nim]]**
+- **[[Ada|Ada]]**
+- **[[COBOL|COBOL]]**
+   - *Business applications. [🔗](https://huijzer.xyz/posts/67)*
 - **[[ALGOL|ALGOL]]**
 
 # Typing
@@ -111,6 +149,9 @@
    - [TCP/IP proxy на Go](https://demin.ws/blog/russian/2012/04/21/tcpip-proxy-in-go/)
 - YouTube / [Whitespace Programming Language Tutorial](https://www.youtube.com/watch?v=ea7HZ96dwqs)
    - Хабр / [Основы Whitespace: невидимого языка программирования](https://habr.com/ru/articles/844450/)
+- [Every programming language needs its killer app to succeed](https://www.grilly.com/posts/programming-languages-reason-to-exist/) by *Nicolas Grilly*
+   - [Every programming language has its 'killer' domain](https://huijzer.xyz/posts/67) by *Rik Huijzer*
+   - Хабр / [Как выжить новому языку программирования?](https://habr.com/ru/articles/929834/)
 
 # Wikipedia
 
