@@ -30,6 +30,13 @@
    - [GitHub](https://github.com/scientific-python)
 - [Homoiconic Python](https://aljamal.substack.com/p/homoiconic-python) by *MOHAMMED AL JAMAL*
    - Хабр / [Код как данные: пишем Python на Python](https://habr.com/ru/companies/sportmaster_lab/articles/841390/)
+- Хабр / Python в Enterprise-разработке: почему популярность ЯП распространилась и на корпоративный сектор.
+   - [Часть 1](https://habr.com/ru/companies/ru_mts/articles/926932/)
+   - [Часть 2](https://habr.com/ru/companies/ru_mts/articles/927802/)
+
+# Project Structure
+
+- Хабр / [Анатомия проекта по автоматизации на Python: как не запутаться в тестах](https://habr.com/ru/articles/929178/)
 
 # Data Structures and Algorithms (DSA)
 

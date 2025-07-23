@@ -8,6 +8,10 @@
 - [Category:Microsoft development tools](https://en.wikipedia.org/wiki/Category:Microsoft_development_tools)
 - [Comparison of integrated development environments](https://en.wikipedia.org/wiki/Comparison_of_integrated_development_environments)
 
+# AI
+
+- The New Stack / [Agentic AI Is Quickly Revolutionizing IDEs and Developer Productivity](https://thenewstack.io/agentic-ai-is-quickly-revolutionizing-ides-and-developer-productivity/)  *Jul 17th, 2025*
+
 #  Visual Studio
 
 - [Compare Visual Studio Product Offerings](https://visualstudio.microsoft.com/vs/compare/)

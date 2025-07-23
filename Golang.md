@@ -1,3 +1,5 @@
+# misc.
+
 - [golang/example](https://github.com/golang/example)  *Go example projects*
 - **Hands-On Software Architecture with Golang. Design and architect highly scalable and robust applications using Go** by *Jyotiswarup Raiturkar*
 - **NETWORK PROGRAMMING WITH GO. Code Secure and Reliable Network Services from Scratch** by *Adam Woodbeck*
@@ -27,6 +29,18 @@
    - [How to Write Benchmark Tests for Your Golang Functions](https://www.freecodecamp.org/news/how-to-write-benchmark-tests-for-your-golang-functions/)  *If you want to test the performance of your Go code, you can write some benchmark tests. These analyze the speed and memory usage of various functions and code blocks.*
    - [How to Fuzz Test Golang HTTP Services](https://www.freecodecamp.org/news/how-to-fuzz-test-golang-http-services/)  *As a dev, you won't be able to imagine all possible inputs a program might get. You can test for edge cases but there'll always be things you didn't expect. This is where fuzz testing can help – and here, Alex shows you how to fuzz Go HTTP services.*
 - [google/wire](https://github.com/google/wire)  *Compile-time Dependency Injection for Go*
+- Хабр / [Валидация данных в Go с go-playground/validator: полное руководство](https://habr.com/ru/companies/first/articles/927460/)
+- Хабр / [Каналы(channels) в Go](https://habr.com/ru/articles/926292/)
+- Хабр / Приложение на Go шаг за шагом.
+   - [Часть первая: скелет, НТТР-сервер и конфигурация](https://habr.com/ru/companies/yandex_praktikum/articles/854482/)
+   - [Часть 2: отправка ответов в формате JSON](https://habr.com/ru/companies/yandex_praktikum/articles/885946/)
+   - [Часть 3: форматирование и обёртывание ответов JSON](https://habr.com/ru/companies/yandex_praktikum/articles/927524/)
+
+# Collections
+
+- Хабр
+   - [Переходим на Go: 16 материалов для самостоятельного изучения языка](https://habr.com/ru/companies/yandex_praktikum/articles/722540/)
+   - [Погружение в Go: подборка ресурсов для новичков и продолжающих](https://habr.com/ru/companies/selectel/articles/929858/)
 
 # [Key|core|essential] concepts, terminology, nomenclature
 

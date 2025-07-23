@@ -1,3 +1,5 @@
+# misc.
+
 - [React Studio](https://reactstudio.com/)
 - Хабр
    - [Отрицание, торг, депрессия и принятие: путь фронтендера к Feature-Sliced Design на React](https://habr.com/ru/articles/904426/)
@@ -6,6 +8,8 @@
 - freeCodeCamp.org
    - [JavaScript Refresher for React Beginners – Key JS Concepts to Know](https://www.freecodecamp.org/news/javascript-refresher-for-react-beginners/)  *template literals, arrow functions, destructuring, map, filter, reduce*
    - [Mobile App Development with React Native](https://www.freecodecamp.org/news/mobile-app-development-with-react-native/)  *navigation, data storage, dynamic routing*
+- [React UI Component Libraries in 2025](https://www.builder.io/blog/react-component-library)
+   - Хабр / [Библиотеки UI-компонентов для React в 2025 году](https://habr.com/ru/companies/otus/articles/927846/)
 
 # Test-Driven Development (TDD)
 

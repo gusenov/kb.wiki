@@ -71,6 +71,7 @@
 - **[[Haskell|Haskell]]**
 - **[[Lisp|Lisp]]**
    - **[[Clojure|Clojure]]**
+      - **[[jank|jank]]**
    - **[[Racket|Racket]]**
 - **[[OCaml|OCaml]]**
    - **[[F#|F Sharp]]**
@@ -96,6 +97,7 @@
 - **[[COBOL|COBOL]]**
    - *Business applications. [🔗](https://huijzer.xyz/posts/67)*
 - **[[ALGOL|ALGOL]]**
+- **[[Haxe|Haxe]]**
 
 # Typing
 
@@ -109,6 +111,7 @@
 # Ecosystem
 
 - r/AskProgramming / [What language in your opinion has the best ecosystem nowadays (including frameworks, IDE’s etc.)?](https://www.reddit.com/r/AskProgramming/comments/puhcr8/what_language_in_your_opinion_has_the_best/)
+- Stack Overflow / [package - Which programming languages have the most publicly available libraries?](https://stackoverflow.com/questions/68602983/which-programming-languages-have-the-most-publicly-available-libraries)
 - Quora / [When comparing programming languages, what do people mean by ecosystems?](https://www.quora.com/When-comparing-programming-languages-what-do-people-mean-by-ecosystems)
 - [Evolving Language Ecosystems (ELE)](https://ele-prl-prg.github.io/)
 - ANU School of Computing / [Building a Programming Language Ecosystem](https://comp.anu.edu.au/study/projects/building-a-programming-language-ecosystem/)

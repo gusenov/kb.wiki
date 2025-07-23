@@ -60,6 +60,7 @@
 - **[40 Algorithms Every Programmer Should Know. Hone your problem-solving skills by learning different algorithms and their implementation in Python](https://www.packtpub.com/product/40-algorithms-every-programmer-should-know/9781789801217)** by *Imran Ahmad* - 382 pages
 - #7daysOfAlgo
    - **[7 days with Dynamic Programming](https://iq.opengenus.org/)** by *Aditya Chatterjee x Ue Kiao, PhD* - 40 pages
+- ПИТЕР / [Алгоритмы и структуры данных для тех, кто ненавидит читать лонгриды](https://www.piter.com/collection/soon/product/algoritmy-i-struktury-dannyh-dlya-teh-kto-nenavidit-chitat-longridy) *(Исида М., Миядзаки С.)* - 256 страниц
 
 ## Donald E. Knuth
 

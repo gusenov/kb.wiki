@@ -1,3 +1,5 @@
+# misc.
+
 - [Pure Data](http://puredata.info/)  *is an open source visual programming language for multimedia.*
 
 # Wikipedia
@@ -15,3 +17,7 @@
 - **[Quick Start Guide to FFmpeg. Learn to Use the Open Source Multimedia-Processing Tool like a Pro](https://link.springer.com/book/10.1007/978-1-4842-8701-9)** by *V. Subhash* - 280 pages
 - [FFmpeg Explorer!](https://ffmpeg.lav.io/)
    - [Hackaday / Explore FFmpeg From The Comfort Of Your Browser](https://hackaday.com/2023/08/27/explore-ffmpeg-from-the-comfort-of-your-browser/)
+
+# GitHub
+
+- [Kode/Kha](https://github.com/Kode/Kha)  *Ultra-portable, high performance, open source multimedia framework.*

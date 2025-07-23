@@ -1,3 +1,6 @@
+# misc.
+
+- An "abstraction" in software design is any element whose outside is smaller than its inside. We introduce abstractions to partition the complexity of the system. Working *inside* the abstract we can ignore the outside. Working *outside* the abstraction we can ignore the inside. When we can't ignore in this way, then the design can be improved, often by first making things worse. [Kent Beck](https://www.linkedin.com/posts/kentbeck_an-abstraction-in-software-design-is-any-activity-7346651345434591232-3xu-/)
 - [(the software crisis)](https://wryl.tech/log/2024/the-software-crisis.html)
    - [Радио-Т Подкаст 917](https://radio-t.com/p/2024/07/06/podcast-917/) / Программистский кризис наших дней
 - [On over-engineering; finding the right balance](https://www.16elt.com/2024/09/07/future-proof-code/index.html) by *Eliran Turgeman*
@@ -25,3 +28,8 @@
 # Games
 
 - Хабр / [Игры, которые помогают понять абстракции](https://habr.com/ru/articles/814871/)
+
+# AI
+
+- [LLMs bring new nature of abstraction](https://martinfowler.com/articles/2025-nature-abstraction.html) by *Martin Fowler*
+   - *Gen AI for software development is the biggest jump up in abstraction since assembler to HLLs, but also a jump sideways. [🔗](https://www.linkedin.com/posts/martin-fowler-com_llms-bring-new-nature-of-abstraction-activity-7343279564342587392-jnTQ/)*

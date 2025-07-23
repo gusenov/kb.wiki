@@ -11,6 +11,8 @@
 
 # [Key|core|essential] concepts, terminology, nomenclature
 
+- TheAngmarCore / [Introduction: AI Terminology](https://docs.theangmarcore.ru/extended/introduction-themes/introduction-ai-terminology#prompting-and-query-engineering)
+   - Хабр / [Введение: Терминология искусственного интеллекта](https://habr.com/ru/articles/929130/)
 - SecurityLab.ru / [Полный словарь терминов искусственного интеллекта: от AGI до LLM](https://www.securitylab.ru/analytics/559721.php)
 
 # misc.
@@ -295,6 +297,7 @@
 - SecurityLab.ru / [OpenAI предлагает план: как США могут выиграть гонку ИИ](https://www.securitylab.ru/news/557329.php)  *14 марта, 2025*
 - [Когда ИИ - главное оружие. Казахстан включается в мировую гонку](https://tengrinews.kz/progress/ii-glavnoe-orujie-kazahstan-vklyuchaetsya-mirovuyu-gonku-568258/)  *21 апреля 2025*
 - Forbes / [Ценовые войны в индустрии искусственного интеллекта и кто в них побеждает](https://www.forbes.ru/mneniya/535612-cenovye-vojny-v-industrii-iskusstvennogo-intellekta-i-kto-v-nih-pobezdaet)  *25 апреля 2025*
+- [Германия планирует прорыв в области развития ИИ](https://www.inform.kz/ru/germaniya-planiruetproriv-voblasti-razvitiya-ii-58d602)  *16 Июль 2025*
 
 # Benchmarks
 

@@ -267,6 +267,10 @@
       - [Model](https://www.treefrogframework.org/en/user-guide/model/)
          - [O/R Mapping](https://www.treefrogframework.org/en/user-guide/model/or-mapping.html)
 
+# GUI
+
+- [wxWidgets/wxWidgets](https://github.com/wxWidgets/wxWidgets)  *Cross-Platform C++ GUI Library*
+
 # Courses
 
 - [Introduction to the fundamentals of computer systems programming](https://cs61.seas.harvard.edu)

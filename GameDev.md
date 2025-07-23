@@ -382,6 +382,7 @@
 - Wikipedia
    - [CEGUI](https://en.wikipedia.org/wiki/CEGUI)  *designed for the needs of video games*
 - MY.GAMES / [In-game UI is a huge part of gaming experience. Players interact with interface elements like mini-map or inventory all the time while playing. Which inventory do you prefer: grid, list, or radial?](https://www.linkedin.com/posts/mygames_ui-gamedev-activity-7239539416996691968-2_lJ/)
+- Хабр / [UX и ограничения памяти: как принципы геймдева помогают проектировать интерфейсы](https://habr.com/ru/companies/bitrix/articles/928270/)
 
 # Job System
 
@@ -1127,6 +1128,10 @@
 
 - iXBT.games / [Создатель Skyrim объяснил, почему Bethesda не отказывается от игрового движка Creation Engine](https://ixbt.games/news/2024/10/12/sozdatel-skyrim-obyasnil-pocemu-bethesda-ne-otkazyvaetsya-ot-igrovogo-dvizka-creation-engine.html)
    - *Но спорить о том, стоит ли использовать этот или тот движок, не стоит — движок служит игре....*
+
+# [HaxeFlixel](https://haxeflixel.com/)  *Free, cross-platform 2D game engine powered by Haxe and OpenFL*
+
+- [GitHub](https://github.com/HaxeFlixel)
 
 # Roadmap
 

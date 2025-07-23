@@ -81,6 +81,11 @@
 - NewScientist.com / [Are quantum computers now advanced enough to need operating systems?](https://www.newscientist.com/article/2461015-are-quantum-computers-now-advanced-enough-to-need-operating-systems/)  *18 December 2024*
 - ITC.ua / [Забудьте о Windows: ученые создали первую в мире квантовую ОС](https://itc.ua/news/zabudte-o-windows-uchenye-sozdaly-pervuyu-v-myre-kvantovuyu-os/)  *24.04.2025*
 
+# AI
+
+- [How I Finally Turned AI Into My Personal Operating System for Work](https://aimaker.substack.com/p/how-i-finally-turned-ai-into-managing-actual-personal-operating-system-workflow-mcp-model-context-protocol-guide-claude) by *WYNDO*
+   - Хабр / [Claude как операционная система для работы](https://habr.com/ru/articles/928622/)
+
 # LOLZ
 
 - [Choosing an OS in 2025: A Scientific Flowchart](https://www.linkedin.com/feed/update/urn:li:activity:7332641682745622529/)

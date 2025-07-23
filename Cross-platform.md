@@ -17,6 +17,11 @@
    - [.NET MAUI](https://en.wikipedia.org/wiki/.NET#.NET_MAUI)
 - [List of platform-independent GUI libraries](https://en.wikipedia.org/wiki/List_of_platform-independent_GUI_libraries)
 
+# GitHub
+
+- [openfl/openfl](https://github.com/openfl/openfl)  *An open source library for creative expression on the web, desktop, mobile and consoles. Inspired by the classic Flash and AIR APIs.*
+- [wxWidgets/wxWidgets](https://github.com/wxWidgets/wxWidgets)  *Cross-Platform C++ GUI Library*
+
 # NW.js
 
 - [Википедия](https://ru.wikipedia.org/wiki/NW.js)

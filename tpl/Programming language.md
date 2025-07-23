@@ -1,4 +1,6 @@
-# Hello, World!
+# Examples
+
+## Hello, World!
 
 # Syntax
 
@@ -26,6 +28,8 @@
 
 # Command-Line
 
+# GUI
+
 # Domain-Driven
 
 # Functional
@@ -49,3 +53,5 @@
 # Persistence
 
 # Equality
+
+# Project Structure

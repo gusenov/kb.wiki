@@ -32,3 +32,9 @@
    - [Hacker News](https://news.ycombinator.com/item?id=34101251)
 - [r/picocad](https://www.reddit.com/r/picocad/)
 - YouTube / [@gamefromscratch](https://www.youtube.com/@gamefromscratch) / [picoCAD -- A Tiny Modeller For Tiny Models](https://www.youtube.com/watch?v=KNzL5QCHZj0)
+
+# AI
+
+- [ferdous-alam/GenCAD](https://github.com/ferdous-alam/GenCAD)
+   - CNews / [Про AutoCAD можно забыть. Создана нейросеть на замену всем САПР – она строит модели по фотографии. Видео](https://www.cnews.ru/news/top/2025-07-22_pro_autocad_mozhno_zabytsozdana)
+   - 4PDA / [Нейросеть GenCAD превращает картинки в CAD-модели](https://4pda.to/2025/07/22/444809/nejroset_gencad_prevraschaet_kartinki_v_cad_modeli/)

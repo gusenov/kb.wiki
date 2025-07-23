@@ -4,6 +4,12 @@
 - Хабр / [Как создается операционная система](https://habr.com/ru/articles/46757/)  *11 дек 2008*
 - [microsoft/Windows-driver-samples](https://github.com/microsoft/Windows-driver-samples)  *This repo contains driver samples prepared for use with Microsoft Visual Studio and the Windows Driver Kit (WDK). It contains both Universal Windows Driver and desktop-only driver samples.*
 
+# History
+
+- [win32.runl](https://win32.run/)  *Microsoft Windows XP Professiona*
+   - [ducbao414/win32.run](https://github.com/ducbao414/win32.run)  *Windows XP in the browser, with a File System, programs, XP-style File Picker and Saver dialogs, 3rd-party program, etc. 🦄 🚀 💽*
+   - 4PDA / [Энтузиаст создал сайт с полной имитацией Windows XP](https://4pda.to/2025/07/18/444674/entuziast_sozdal_sajt_s_polnoj_imitatsiej_windows_xp/)
+
 # Books
 
 - **[C++ Windows Programming](https://web.archive.org/web/20230311001228/https://www.packtpub.com/product/c-windows-programming/9781786464224)** by *Stefan Björnander* - 588 pages

@@ -1,3 +1,11 @@
+# misc.
+
+- [Microservice Roadmap](https://www.linkedin.com/posts/sina-riyahi_backend-fullstack-developer-activity-7238833758898970626-f1Q8/)
+- VentureBeat.com / [Why microservices might be finished as monoliths return with a vengeance](https://venturebeat.com/data-infrastructure/why-microservices-might-be-finished-as-monoliths-return-with-a-vengeance/)
+- Uber Blog / [Introducing Domain-Oriented Microservice Architecture](https://www.uber.com/blog/microservice-architecture/)
+
+# Books
+
 - **[Introducing Micronaut. Build, Test, and Deploy Java Microservices on Oracle Cloud](https://www.oreilly.com/library/view/introducing-micronaut-build/9781484282908/)** by *Todd Raymond Sharp* - 145 pages
 - [**Cloud-Native Microservices with Apache Pulsar. Build Distributed Messaging Microservices**](https://link.springer.com/book/10.1007/978-1-4842-7839-0#about) by *Rahul Sharma, Mohammad Atyab* - 205 pages
 - **[Bootstrapping Microservices with Docker, Kubernetes, and Terraform. A PROJECT-BASED GUIDE](https://www.manning.com/books/bootstrapping-microservices-with-docker-kubernetes-and-terraform)** by *ASHLEY DAVIS* - 440 pages
@@ -6,8 +14,6 @@
 - **[Microservices Design Patterns in .NET](https://www.packtpub.com/product/microservices-design-patterns-in-net/9781804610305)** by *Trevoir Williams* - 300 pages
 - **[Implementing Event-Driven Microservices Architecture in .NET 7](https://www.packtpub.com/product/implementing-event-driven-microservices-architecture-in-net-7/9781803232782)** by *Joshua Garverick , Omar Dean McIver* - 326 pages
 - **[Machine Learning in Microservices](https://www.packtpub.com/product/machine-learning-in-microservices/9781804617748)** by *Mohamed Abouahmed , Omar Ahmed* - 270 pages
-- [Microservice Roadmap](https://www.linkedin.com/posts/sina-riyahi_backend-fullstack-developer-activity-7238833758898970626-f1Q8/)
-- VentureBeat.com / [Why microservices might be finished as monoliths return with a vengeance](https://venturebeat.com/data-infrastructure/why-microservices-might-be-finished-as-monoliths-return-with-a-vengeance/)
 
 # GitHub
 

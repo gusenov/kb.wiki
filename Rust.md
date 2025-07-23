@@ -12,6 +12,8 @@
 - [Context-Generic Programming](https://contextgeneric.dev/)
 - Rust Blog / [Announcing Rust 1.87.0 and ten years of Rust!](https://blog.rust-lang.org/2025/05/15/Rust-1.87.0/)
    - Хабр / [Rust 1.87.0: 10 лет Rust, анонимные каналы, безопасный вызов встроенных интринсиков](https://habr.com/ru/articles/910204/)
+- ["Why is the Rust compiler so slow?"](https://sharnoff.io/blog/why-rust-compiler-slow)
+   - Хабр / [«Почему компилятор Rust такой медленный?»](https://habr.com/ru/articles/922534/)
 
 # History
 
@@ -28,7 +30,10 @@
 # Community
 
 - Хабр / [Rust](https://habr.com/ru/hub/rust/)
-- [r/learnrust](https://www.reddit.com/r/learnrust/)
+- reddit
+   - [r/learnrust](https://www.reddit.com/r/learnrust/)
+   - [r/rust](https://www.reddit.com/r/rust/)
+      - [What languages (other than Rust) have "zero cost abstraction"?](https://www.reddit.com/r/rust/comments/zkr3xm/what_languages_other_than_rust_have_zero_cost/)
 
 # Books
 

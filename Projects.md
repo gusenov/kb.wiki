@@ -1,6 +1,8 @@
 - RealPython.com / [13 Project Ideas for Intermediate Python Developers](https://realpython.com/intermediate-python-project-ideas/)
 - The PyCharm Blog / [Django Project Ideas](https://blog.jetbrains.com/pycharm/2024/09/django-project-ideas/)
 - https://vk.com/practice_programming
+- [Writing Toy Software Is A Joy](https://blog.jsbarretto.com/post/software-is-joy)
+   - Хабр / [Радость создания хобби-программ](https://habr.com/ru/companies/ruvds/articles/922252/)
 
 # Name Generator
 

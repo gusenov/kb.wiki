@@ -1,5 +1,8 @@
+# misc.
+
 - [Kaitai Struct: declarative binary format parsing language](http://kaitai.io/)
    - [GitHub](https://github.com/kaitai-io/kaitai_struct)
+- Хабр / [Прокси для парсинга: от теории к практике — архитектуры, алгоритмы, подводные камни](https://habr.com/ru/articles/930002/)
 
 # Collections
 

@@ -11,6 +11,9 @@
 - [musl libc](https://musl.libc.org/)  *is an implementation of the C standard library built on top of the Linux system call API, including interfaces defined in the base language standard, POSIX, and widely agreed-upon extensions.*
 - [Lesser known tricks, quirks and features of C](https://jorenar.com/blog/less-known-c)
    - Хабр / [Некоторые малоизвестные фичи, фокусы и причуды языка C](https://habr.com/ru/articles/847996/)
+- [Hacking Coroutines into C](https://wiomoc.de/misc/posts/hacking_coroutines_into_c.html) by *Christoph Walcher*
+   - [Hackaday](https://hackaday.com/2025/07/14/coroutines-in-c/)
+   - Хабр / [Хакаем корутины в C](https://habr.com/ru/companies/ruvds/articles/928860/)
 
 # Books
 
