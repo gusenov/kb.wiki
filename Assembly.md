@@ -1,6 +1,5 @@
 - [FFmpeg/asm-lessons](https://github.com/FFmpeg/asm-lessons)  *FFMPEG Assembly Language Lessons*
 - YouTube
-   - [4. Assembly Language & Computer Architecture](https://www.youtube.com/watch?v=L1ung0wil9Y) by *[MIT OpenCourseWare](https://www.youtube.com/@mitocw)*
    - [Write Your Own Assembler for Your Own CPU](https://www.youtube.com/watch?v=5ImTvOyvH2w) by *[Gary Explains](https://www.youtube.com/@GaryExplains)*
    - [The BEST Board to Learn RISC-V Assembly](https://www.youtube.com/watch?v=n8g_XKSSqRo) by *[Low Level Learning](https://www.youtube.com/@LowLevelLearning)*
 - DEV Community / [How to Say "Hello World" in x86 Assembly](https://dev.to/sfundomhlungu/how-to-say-hello-world-in-x86-assembly-2bpm)
@@ -14,3 +13,10 @@
 # Games
 
 - Хабр / [Подборка игр с низкоуровневым программированием](https://habr.com/ru/articles/833652/)
+
+# Courses
+
+- [MIT OpenCourseWare](https://ocw.mit.edu/)
+   - Performance Engineering of Software Systems
+      - [Fall 2018](https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/)
+         - [4. Assembly Language & Computer Architecture](https://www.youtube.com/watch?v=L1ung0wil9Y) by *[MIT OpenCourseWare](https://www.youtube.com/@mitocw)*
