@@ -1,7 +1,3 @@
-- [MIT OpenCourseWare | Free Online Course Materials](https://ocw.mit.edu/)
-   - [Explore](https://ocw.mit.edu/search)
-   - [Лайфхакер / Учебные курсы MIT теперь доступны для всех совершенно бесплатно](https://lifehacker.ru/mit-courses/)
-      - [PDF](mit-courses.pdf)
 - [Stepik](https://stepik.org/)
    - [Курсы ЦРИТО МФТИ](https://stepik.org/users/176512818/teach)
 - [Национальный Открытый Университет "ИНТУИТ"](https://intuit.ru/)
@@ -21,8 +17,6 @@
    - [YouTube](https://www.youtube.com/channel/UCTUyoZMfksbNIHfWJjwr5aQ)
    - [Хендбуки Академии Яндекса](https://academy.yandex.ru/handbook)
 - [LoftBlog](https://loftblog.ru/)
-- [Открытое образование](https://openedu.ru/)
-   - [МФТИ, Физтех](https://openedu.ru/university/mipt/)
 - [Нетология](https://netology.ru/)
 - [JetBrains Academy](https://www.jetbrains.com/academy/)
 - [Grow with Google](https://grow.google)
@@ -37,7 +31,6 @@
 - [Simplilearn](https://www.simplilearn.com/)
    - [Resources](https://www.simplilearn.com/resources)
 - [Codecademy](https://www.codecademy.com/)
-- [Материалы для курсов в Институте Программных Систем и в Волгатехе](https://ps-group.github.io/)
 - [Pikabu Study](https://study.pikabu.ru/)
 - [Cisco Networking Academy](https://www.netacad.com/)
    - [Programming courses](https://www.netacad.com/courses/programming)
@@ -51,9 +44,6 @@
 - [VK Образование](https://education.vk.company/)
    - [Бесплатное образование в сфере IT и digital для специалистов](https://education.vk.company/professionals)
 - YouTube / [Fireship](https://www.youtube.com/@Fireship) / [100 Seconds of Code](https://www.youtube.com/playlist?list=PL0vfts4VzfNiI1BsIK5u7LpPaIDKMJIDN)
-- [Университет ИТМО](https://itmo.ru/)
-   - [Электронная информационно-образовательная среда](https://de.ifmo.ru/)
-      - [Электронные учебники](https://de.ifmo.ru/bk_netra/select.php)
 - [Studocu](https://www.studocu.com/en-us)  *Free Study Notes for University & High School*
 - [АКАДЕМИЯ вАЙТИ](https://cloud.beeline.ru/academy-vaiti/)
    - Хабр / [beeline cloud запустил бесплатную академию «вАЙТИ»](https://habr.com/ru/companies/beeline_tech/news/840854/)
@@ -61,9 +51,21 @@
 
 # University
 
+- [MIT OpenCourseWare | Free Online Course Materials](https://ocw.mit.edu/)
+   - [Explore](https://ocw.mit.edu/search)
+   - [Лайфхакер / Учебные курсы MIT теперь доступны для всех совершенно бесплатно](https://lifehacker.ru/mit-courses/)
+      - [PDF](mit-courses.pdf)
 - Harvard University
    - [Catalog of Courses](https://pll.harvard.edu/catalog)
    - [YouTube](https://www.youtube.com/c/harvard)
+- [Открытое образование](https://openedu.ru/)
+   - [МФТИ, Физтех](https://openedu.ru/university/mipt/)
+- МГУ имени М. В. Ломоносова
+   - [teach-in.ru](https://teach-in.ru/)  *Открытые видеолекции учебных курсов МГУ*
+- [Университет ИТМО](https://itmo.ru/)
+   - [Электронная информационно-образовательная среда](https://de.ifmo.ru/)
+      - [Электронные учебники](https://de.ifmo.ru/bk_netra/select.php)
+- [Материалы для курсов в Институте Программных Систем и в Волгатехе](https://ps-group.github.io/)
 
 # Roadmaps
 

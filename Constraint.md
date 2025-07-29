@@ -90,3 +90,8 @@
 - [Picat](http://picat-lang.org/) *Constraint Modeling system*
    - [My Constraint Programming Blog / The Picat book: Constraint Solving and Planning with Picat](http://www.hakank.org/constraint_programming_blog/2018/04/the_picat_book_constraint_solving_and_planning_with_picat.html)
 - [microsoft/Zen](https://github.com/microsoft/Zen)  *Zen is a constraint solving library for .NET*
+
+# SMT
+
+- Buttondown.com / [Solving LinkedIn Queens with SMT](https://buttondown.com/hillelwayne/archive/solving-linkedin-queens-with-smt/) by *Hillel Wayne*
+   - Хабр / [Решаем задачу про ферзей при помощи SMT-солвера](https://habr.com/ru/articles/919106/)

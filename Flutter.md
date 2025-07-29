@@ -1,6 +1,10 @@
+# misc.
+
 - freeCodeCamp.org / [How to Use Streams and Services for Flutter State](https://www.freecodecamp.org/news/flutter-streams-and-services/)  *about app-wide state, working with streams, services*
 - Хабр / [2D-скролл во Flutter](https://habr.com/ru/companies/habr_rutube/articles/922618/)
 - YouTube / [Flutter](https://www.youtube.com/@flutterdev) / [What is Impeller?](https://www.youtube.com/watch?v=gKrYWC_SDxQ)
+- Medium / [Flutter Reload: What’s Under the Hood](https://medium.com/flutter-community/flutter-reload-whats-under-the-hood-978bce8af874) by *Ajay Prabhakar*
+   - Хабр / [Flutter Hot Reload: Что под капотом?](https://habr.com/ru/articles/843486/)
 
 # Books
 

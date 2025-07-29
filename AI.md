@@ -192,6 +192,8 @@
 - 3ДНьюс / [Специалисты по ИИ решили, что современный ИИ — «зазубренный», потому что туповатый](https://3dnews.ru/1124128/spetsialisti-po-ii-reshili-chto-sovremenniy-ii-zazubrenniy-potomu-chto-tupovatiy)  *08.06.2025*
 - [“Обманывает“ в половине случаев: разработчики усомнились в ИИ](https://tengrinews.kz/curious/obmanyivaet-v-polovine-sluchaev-razrabotchiki-usomnilis-v-ii-572417/)  *2025-06-10*
 - [“Craftsman is knowing how to work, Art is knowing when to stop”](https://www.linkedin.com/posts/linasbeliunas_ben-affleck-probably-dropped-the-best-talk-activity-7347587903767638017-Zd-h/) by *Ben Affleck*
+- Хабр / [AGI математически невозможен, но хайп уже не остановить](https://habr.com/ru/companies/ruvds/articles/928170/)  *2025-07-28*
+- Хабр / [Крах ИИ: Почему нейросети не пережили свою первую зиму](https://habr.com/ru/articles/931486/)  *2025-07-28*
 
 # Risks
 
@@ -298,6 +300,8 @@
 - [Когда ИИ - главное оружие. Казахстан включается в мировую гонку](https://tengrinews.kz/progress/ii-glavnoe-orujie-kazahstan-vklyuchaetsya-mirovuyu-gonku-568258/)  *21 апреля 2025*
 - Forbes / [Ценовые войны в индустрии искусственного интеллекта и кто в них побеждает](https://www.forbes.ru/mneniya/535612-cenovye-vojny-v-industrii-iskusstvennogo-intellekta-i-kto-v-nih-pobezdaet)  *25 апреля 2025*
 - [Германия планирует прорыв в области развития ИИ](https://www.inform.kz/ru/germaniya-planiruetproriv-voblasti-razvitiya-ii-58d602)  *16 Июль 2025*
+- [Meta забрала лучших из OpenAI](https://www.linkedin.com/posts/nfactorial-school_meta-%D0%B7%D0%B0%D0%B1%D1%80%D0%B0%D0%BB%D0%B0-%D0%BB%D1%83%D1%87%D1%88%D0%B8%D1%85-%D0%B8%D0%B7-openai-%D0%BF%D0%BE%D0%BB%D0%BE%D0%B2%D0%B8%D0%BD%D0%B0-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B9-ugcPost-7355565722577633281-DJAr/)  *2025-07-28*
+- ВФокусе Mail / [Эксперт назвал главную гонку будущего в сфере ИИ](https://vfokuse.mail.ru/article/ekspert-nazval-glavnuyu-gonku-buduschego-v-sfere-ii-67162445/)  *25 июля 2025*
 
 # Benchmarks
 

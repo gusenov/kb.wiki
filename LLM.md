@@ -2,6 +2,12 @@
 
 - Хабр / [Ключевые понятия LLM](https://habr.com/ru/companies/bothub/articles/928752/)
 
+# History, evolution
+
+- [For all the fuss about LLMs, Language Models were invented over 110+ years ago by Andrey Markov of the Markov probability and Markov chains fame.](https://www.linkedin.com/posts/activity-7340001229697085440-pvID/)
+- [The Big LLM Architecture Comparison](https://magazine.sebastianraschka.com/p/the-big-llm-architecture-comparison) by *SEBASTIAN RASCHKA, PHD*
+   - Хабр / [Эволюция архитектур больших языковых моделей: от GPT-2 к современным решениям](https://habr.com/ru/articles/931382/)
+
 # misc.
 
 - [Cake](https://github.com/evilsocket/cake)  *is a Rust framework for distributed inference of large models like LLama3 based on Candle.*
@@ -47,6 +53,7 @@
 - Confident-AI.com / [Evaluating LLM Systems: Essential Metrics, Benchmarks, and Best Practices](https://www.confident-ai.com/blog/evaluating-llm-systems-metrics-benchmarks-and-best-practices)  *April 22, 2025*
    - LLMARENA / [Оценка систем LLM: основные метрики, бенчмарки и лучшие практики](https://llmarena.team/blog/ocenka-sistem-llm-osnovnye-metriki-benchmarki-i-luchshie-praktiki)
 - Хабр / [Языковые модели ИИ тестируют на способность рассуждать в игре «Phoenix Wright: Ace Attorney»](https://habr.com/ru/companies/bothub/news/904828/)  *27 апр 2025*
+- Хабр / [Mistral AI публикует первую комплексную оценку жизненного цикла большой языковой модели](https://habr.com/ru/companies/bothub/news/931600/)  *2025-07-28*
 
 # Courses
 

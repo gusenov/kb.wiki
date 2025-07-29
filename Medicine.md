@@ -181,6 +181,7 @@
 - [Drugs.com](https://www.drugs.com/)  *Prescription Drug Information*
    - [Drug Interaction Checker](https://www.drugs.com/drug_interactions.html)
 - DW.com / [Таблетки, изменившие мир](https://www.dw.com/ru/tabletki-izmenivsie-mir/g-43132376)
+- VisualCapitalist.com / [The World's 50 Largest Pharmaceutical Companies](https://www.visualcapitalist.com/cp/worlds-50-largest-pharmaceutical-companies/)
 
 ## KZ
 

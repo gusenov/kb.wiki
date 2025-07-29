@@ -30,6 +30,7 @@
 - [Graph rewriting](https://en.wikipedia.org/wiki/Graph_rewriting)  *concerns the technique of creating a new graph out of an original graph algorithmically.*
 - [Category:Application-specific graphs](https://en.wikipedia.org/wiki/Category:Application-specific_graphs)
 - [Graph isomorphism](https://en.wikipedia.org/wiki/Graph_isomorphism)
+- [Spring system](https://en.wikipedia.org/wiki/Spring_system)  *is a model of physics described as a graph with a position at each vertex and a spring of given stiffness and length along each edge.*
 
 # Викисловарь
 

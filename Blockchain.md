@@ -1,3 +1,5 @@
+- MIT Technology Review / [The computer scientist who hunts for costly bugs in crypto code](https://www.technologyreview.com/2023/01/02/1064795/certik-ronghui-gu-crypto-computer-science/)  *Programming errors on the blockchain can mean $100 million lost in the blink of an eye. Ronghui Gu and his company CertiK are trying to help.*
+
 # Quantum
 
 - SecurityLab.ru / [Алгоритм Гровера — угроза блокчейну, о которой не принято говорить](https://www.securitylab.ru/news/554424.php)

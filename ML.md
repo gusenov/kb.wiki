@@ -35,6 +35,7 @@
 - [cookiengineer/machine-learning-for-dummies](https://github.com/cookiengineer/machine-learning-for-dummies)  *Machine Learning for Dummies (aka Artificial Intelligence aka Deep Learning)*
 - HuggingFace.com / [Learn](https://huggingface.co/learn) / [Diffusion Models Course](https://huggingface.co/learn/diffusion-course/unit0/1)
 - [The core of machine learning is optimization. The core of optimization is gradient descent.](https://www.linkedin.com/posts/raj-abhijit-dandekar-67a33118a_the-core-of-machine-learning-is-optimization-activity-7338180811893940224-IyWR/)
+- Ведомости.Технологии и инновации / [Как обучить модели машинного обучения быстро и просто](https://www.vedomosti.ru/technologies/outlook/columns/2024/12/10/1077862-obuchit-modeli-obucheniya)  *10 декабря 2024*
 
 # GitHub
 

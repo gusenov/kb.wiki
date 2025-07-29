@@ -5,10 +5,13 @@
 - GameDeveloper.com / [Dependency Graphs In Games](https://www.gamedeveloper.com/programming/dependency-graphs-in-games)
 - Skillbox Media / [Разработчик, талантливый бизнесмен и создатель Steam. Gabe Newell в цитатах](https://skillbox.ru/media/gamedev/geyb-nyuell-v-tsitatakh/)
 - Hvitis.dev / [Solo Game Development Adventure 1 - Beginning of The C# Adventure](https://www.hvitis.dev/blog/how-to-start-developing-a-game-like-stardew-valley-using-monogames-xna)
+- [I wish game development was mostly making swords and dragons but it turns out it's mostly buttons and dialogs.](https://www.linkedin.com/posts/richtaur_i-wish-game-development-was-mostly-making-activity-7330754243810811904-sZYi/)
 
 # Books
 
 - [**Software Engineering and Computer Games**](https://www.rudyrucker.com/computergames/) by *Rudy Rucker* - 648 pages
+- [Основы игровой разработки для начинающих](https://bombora.ru/book/176207/)
+   - Хабр / [Системный подход к хаосу](https://habr.com/ru/companies/miip/articles/930862/)
 
 # History
 
@@ -311,6 +314,11 @@
          - [Физика](https://gamedev.ru/code/articles/?physics)
             - [Физика «на пальцах»: Position-Based подход](https://gamedev.ru/code/articles/PositionBasedPhysics)
 - [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics)  *A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West.*
+
+## KawaiiPhysics
+
+- [pafuhana1213/KawaiiPhysics](https://github.com/pafuhana1213/KawaiiPhysics)  *Simple Pseudo Physics for UnrealEngine4 & 5*
+- Shazoo / [Разработчик плагина Kawaii Physics для Unreal Engine обрадовался его использованию в Clair Obscur: Expedition 33](https://shazoo.ru/2025/07/26/170780/razrabotcik-plagina-kawaii-physics-dlia-unreal-engine-obradovalsia-ego-ispolzovaniiu-v-clair-obscur-expedition-33)
 
 # Audio
 
@@ -689,6 +697,7 @@
 - YouTube / [Which Engine is the Best Game Engine?](https://www.youtube.com/watch?v=-uoaasddkjg) by *Tony Albrecht* (2014)
 - YouTube / [GCAP 2016: Engines: The Past and Future](https://www.youtube.com/watch?v=IqCPjDGwviY) by *Tony Albrecht*
 - YouTube / [Solving the Right Problems for Engine Programmers](https://www.youtube.com/watch?v=4B00hV3wmMY) by *Mike Acton‌ (TGC 2017)*
+- Хабр / [Разбираемся, на чём делают игры: обзор 13 лучших движков для геймдева](https://habr.com/ru/companies/netologyru/articles/930990/)
 
 ## [Unreal Engine](https://www.unrealengine.com/)
 
@@ -842,6 +851,7 @@
 - [godotengine/godot-roadmap](https://web.archive.org/web/20240127095829/https://github.com/godotengine/godot-roadmap)  *Documentation of the features that will be implemented*
 - [MysteriousMilk/Godot.Composition](https://github.com/MysteriousMilk/Godot.Composition)  *This library provides an approach for doing composition in Godot.*
 - Blender Studio / Blog / [Our Workflow with Blender and Godot](https://studio.blender.org/blog/our-workflow-with-blender-and-godot/)
+- Skillbox Media / [Godot Engine: что это за игровой движок и как он работает](https://skillbox.ru/media/gamedev/chto-takoe-godot-engine-i-kak-rabotaet-etot-dvizhok/)
 
 ## [The Mirror](https://www.themirror.space/)
 

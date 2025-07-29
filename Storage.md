@@ -1,3 +1,7 @@
+# misc.
+
+- The New Stack / [How Software-Defined Storage Empowers Developers](https://thenewstack.io/how-software-defined-storage-empowers-developers/)
+
 # Wikipedia
 
 - [Device file](https://en.wikipedia.org/wiki/Device_file)  *is an interface to a device driver that appears in a file system as if it were an ordinary file.*

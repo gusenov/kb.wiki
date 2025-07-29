@@ -12,3 +12,7 @@
 # Beinao-1
 
 - iXBT / [Китайский аналог Neuralink без китайского Илона Маска. Интерфейс мозг-компьютер Beinao-1 позволил пациенту играть в Black Myth: Wukong](https://www.ixbt.com/news/2025/04/19/neuralink-beinao-1-black-myth-wukong.html)  *19 апреля 2025*
+
+# Courses
+
+- teach-in.ru / [Химия мозга](https://teach-in.ru/course/brain-chemistry) *(Дубынин Вячеслав Альбертович)*

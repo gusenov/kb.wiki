@@ -1,6 +1,7 @@
 - [WebKit](https://webkit.org/)  *is the web browser engine used by Safari, Mail, App Store, and many other apps on macOS, iOS, and Linux.*
 - [What happens when you type a URL into a browser?](https://www.linkedin.com/posts/bytebytego_systemdesign-coding-interviewtips-activity-7243109214888284160-2PIO/)
 - [The URL Journey: Navigating the Web](https://www.linkedin.com/posts/rocky-bhatia-a4801010_the-url-journey-navigating-the-web-when-activity-7268949462050332673-_YLm/)
+- [What Happens When You Type a URL Into the Browser](https://www.linkedin.com/posts/sahnlam_systemdesign-coding-interviewtips-activity-7355814094681108480-xHn4/)
 
 # Wikipedia
 

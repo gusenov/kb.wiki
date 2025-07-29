@@ -18,6 +18,7 @@
 - Forbes.ru / [Великий бизнес-разрушитель: как создаются технологии, меняющие правила игры](https://www.forbes.ru/tekhnologii/532589-velikij-biznes-razrusitel-kak-sozdautsa-tehnologii-menausie-pravila-igry)  *18 марта 2025*
 - onliner.by / [Какие фантастические технологии возможны на самом деле](https://tech.onliner.by/2025/07/16/materiya-nevozmozhnogo)  *16 июля 2025*
 - [Choose Boring Technology](https://boringtechnology.club/)
+- freeCodeCamp.org / [From Idea to Launch – The Ultimate Tool Stack for Indie Hackers](https://www.freecodecamp.org/news/ultimate-tool-stack-for-indie-hackers/)
 
 # Extremums
 

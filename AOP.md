@@ -9,3 +9,7 @@
    - *For instance, if writing an application for handling medical records, the indexing of such records is a core concern, while logging a history of changes to the record database or user database, or an authentication system, would be cross-cutting concerns since they interact with more parts of the program.*
    - [Examples](https://en.wikipedia.org/wiki/Cross-cutting_concern#Examples)
 - [Aspect weaver](https://en.wikipedia.org/wiki/Aspect_weaver)  *is a metaprogramming utility for aspect-oriented languages designed to take instructions specified by aspects (isolated representations of significant concepts in a program) and generate the final implementation code.*
+
+# GitHub
+
+- [vescon/MethodBoundaryAspect.Fody](https://github.com/vescon/MethodBoundaryAspect.Fody)  *A Fody weaver which allows to decorate methods and hook into method start, method end and method exceptions.*

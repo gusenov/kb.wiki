@@ -6,6 +6,10 @@
 - [Pattern Matching in C#: A Simple Guide with Real-World Examples](https://www.arungudelli.com/csharp-tips/pattern-matching-in-csharp/) by *Arunkumar Gudelli*
    - Хабр / [Сопоставление с образцом на C#: объяснение и примеры](https://habr.com/ru/articles/907264/)
 
+# GitHub
+
+- [vescon/MethodBoundaryAspect.Fody](https://github.com/vescon/MethodBoundaryAspect.Fody)  *A Fody weaver which allows to decorate methods and hook into method start, method end and method exceptions.*
+
 # History, evolution
 
 - Хабр / [История C#: эволюция версий, .NET, Unity, Blazor, MAUI](https://habr.com/ru/companies/pvs-studio/articles/905080/)
@@ -32,3 +36,7 @@
 # Versus
 
 - YouTube / [C# is Java done right](https://www.youtube.com/watch?v=Kj22GriXU9s)
+
+# Logging
+
+- Хабр / [C#, Логи которые пишут себя сами](https://habr.com/ru/articles/931416/)

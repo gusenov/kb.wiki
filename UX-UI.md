@@ -6,6 +6,8 @@
 - [Origami Studio](https://origami.design/)  *is a free design tool created by Facebook and available for Mac. It allows designers to rapidly build and share interactive interfaces.*
    - [facebookarchive/origami](https://github.com/facebookarchive/origami)  *A Quartz Composer framework that enables interactive design prototyping without programming.*
 - Хабр / [UX и ограничения памяти: как принципы геймдева помогают проектировать интерфейсы](https://habr.com/ru/companies/bitrix/articles/928270/)
+- Хабр / [Бенто-дизайн: как японские ланч-боксы завоевали мир интерфейсов](https://habr.com/ru/companies/selectel/articles/918540/)
+- Хабр / [Почему топовые UX дизайнеры используют фракталы с D 1.3–1.7: новый тренд или наука?](https://habr.com/ru/articles/910796/)
 
 # Books
 

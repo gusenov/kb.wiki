@@ -32,6 +32,7 @@
    - [Hacker News](https://news.ycombinator.com/item?id=34101251)
 - [r/picocad](https://www.reddit.com/r/picocad/)
 - YouTube / [@gamefromscratch](https://www.youtube.com/@gamefromscratch) / [picoCAD -- A Tiny Modeller For Tiny Models](https://www.youtube.com/watch?v=KNzL5QCHZj0)
+- DTF / [picoCAD – минималистичный инструмент для 3D-моделирования](https://dtf.ru/gamedev/3230462-picocad-minimalistichnyi-instrument-dlya-3d-modelirovaniya-sohranyaem)
 
 # AI
 

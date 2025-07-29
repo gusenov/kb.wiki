@@ -1,5 +1,9 @@
 - [[3D|3D]]
 
+# What's next
+
+- Хабр / [Каким будет следующее поколение игровой графики (некстген 2030)](https://habr.com/ru/companies/ggsel/articles/930246/)  *2025-07-24*
+
 # misc.
 
 - [videoinfographica — блог о видео, дизайне, графике и маркетинге](https://videoinfographica.com/)

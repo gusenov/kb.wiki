@@ -53,3 +53,4 @@
 
 - [VALL-E](https://valle-demo.github.io/)  *Neural Codec Language Models are Zero-Shot Text to Speech Synthesizers*
    - [IXBT.COM / Искусственный интеллект Microsoft VALL-E может имитировать любой человеческий голос, послушав оригинал всего три секунды](https://www.ixbt.com/news/2023/01/10/microsoft-vall-e.html)
+- Skillbox Media / [Бесплатные нейросети для озвучки текста: топ-10 онлайн-сервисов для генерации речи и дубляжа](https://skillbox.ru/media/code/10-luchshih-neyrosetey-dlya-ozvuchki-teksta/)

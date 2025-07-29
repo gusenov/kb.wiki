@@ -262,6 +262,7 @@
 - [[Complexity|Complexity]]
 - [[Automation|Automation]]
 - [[Terminal|Terminal]]
+- [[Shell|Shell]]
 - [[Emergent|Emergent]]
 - [[Superconductivity|Superconductivity]]
 - [[Gravity|Gravity]]

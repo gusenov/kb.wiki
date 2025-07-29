@@ -210,6 +210,8 @@
 
 - ITC.ua / [Изучаем язык программирования Golang/Go: курсы для новичков и не только](https://itc.ua/articles/yzuchaem-yazyk-programmyrovanyya-golang-go-kursy-dlya-novychkov-y-ne-tolko/)
 - Яндекс Практикум / [Онлайн-курс «Go-разработчик с нуля»: обучение бэкенд-разработке на Go](https://practicum.yandex.ru/go-developer-basic/)
+- [Бесплатный практический курс по Go](https://selectel.ru/blog/courses/practical-go/)
+   - Хабр / [Selectel выпустил бесплатный курс по Go](https://habr.com/ru/companies/selectel/news/931662/)  *2025-07-28*
 
 # Equality
 

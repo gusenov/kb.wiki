@@ -1,3 +1,5 @@
+# misc.
+
 - Хабр
    - [Cello — язык программирования живой клетки](https://habr.com/ru/companies/icover/articles/392725/)
    - [Самое сложное устройство на Земле: живая клетка](https://habr.com/ru/companies/beget/articles/916674/)
@@ -15,6 +17,7 @@
 - naukatv.ru / [Новое исследование намекает, как организмы стали многоклеточными](https://naukatv.ru/news/mekhanicheskoe_szhatie_vyzyvaet_mnogokletochnuyu_organizatsiyu_u_arkhej)  *11.04.2025*
 - Overclockers.ru / [Ученые научили клетки записывать свою историю жизнедеятельности в ДНК](https://overclockers.ru/blog/Fantoci/show/193707/Uchenye-nauchili-kletki-zapisyvat-svoju-istoriju-zhiznedeyatel-nosti-v-DNK)  *27 ноя 2024*
 - [Неравное деление клетки оказалось строго запрограммированным](https://science.mail.ru/news/3037-neravnoe-delenie-kletki-okazalos-strogo-zaprogrammirovannym/)  *3 июня 2025*
+- iXBT / [Переосмысление биологии: Клетки тела могут слышать звук](https://www.ixbt.com/live/science/pereosmyslenie-biologii-kletki-tela-mogut-slyshat-zvuk.html)  *16 апреля 2025*
 
 # Rules
 
