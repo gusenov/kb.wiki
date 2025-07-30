@@ -48,6 +48,7 @@
 - APNIC Blog / [Zen: A general framework for compositional network modelling](https://blog.apnic.net/2021/03/25/zen-a-general-framework-for-compositional-network-modelling/) by *Ryan Beckett*
 - [netbox-community/netbox](https://github.com/netbox-community/netbox)  *The premier source of truth powering network automation. Open source under Apache 2. Try NetBox Cloud free: https://netboxlabs.com/free-netbox-cloud/*
 - [iDebugAll/nextbox-ui-plugin](https://github.com/iDebugAll/nextbox-ui-plugin)  *Next-Gen Topology Visualization Plugin for NetBox Powered by topoSphere SDK*
+- [What are the most important trends in computer networking?](https://www.linkedin.com/posts/association-for-computing-machinery_what-are-the-most-important-trends-in-computer-activity-7356021405102006272-R5RK/)
 
 # Overview, birdseye view
 

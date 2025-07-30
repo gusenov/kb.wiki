@@ -34,3 +34,7 @@
 # AI
 
 - Mechanize Inc. / [How to fully automate software engineering](https://www.mechanize.work/blog/how-to-fully-automate-software-engineering/)
+
+# Curriculum, roadmaps
+
+- [Software Engineer Success Roadmap](https://www.linkedin.com/feed/update/urn:li:groupPost:6773411-7334526342228537344/)

@@ -314,6 +314,7 @@
 - freeCodeCamp.org / [AI Engineering Roadmap](https://www.freecodecamp.org/news/ai-engineering-roadmap/)
 - r/learnmachinelearning / [Roadmap to Becoming an AI Engineer in 8 to 12 Months (From Scratch).](https://www.reddit.com/r/learnmachinelearning/comments/1g6d4cz/roadmap_to_becoming_an_ai_engineer_in_8_to_12/)
 - roadmap.sh / [AI Engineer Roadmap](https://roadmap.sh/ai-engineer)
+- [Step-by-Step AI Engineer Roadmap!](https://www.linkedin.com/feed/update/urn:li:groupPost:7039829-7259422581030596610/)
 
 # LOLZ
 

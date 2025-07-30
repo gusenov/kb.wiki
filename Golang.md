@@ -50,6 +50,7 @@
 
 - [elastic/go-fastjson](https://github.com/elastic/go-fastjson)  *fast JSON encoder for Go*
 - [valyala/fastjson](https://github.com/valyala/fastjson)  *Fast JSON parser and validator for Go. No custom structs, no code generation, no reflection*
+- Хабр / [Полиморфизм в JSON в Go](https://habr.com/ru/articles/927732/)
 
 # Typing
 

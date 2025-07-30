@@ -172,3 +172,8 @@
 # Versus
 
 - Хабр / [Python vs Java: кто быстрее и дешевле](https://habr.com/ru/companies/ru_mts/articles/912730/)
+
+# Curriculum, roadmaps
+
+- [Python Engineer Roadmap!](https://www.linkedin.com/feed/update/urn:li:groupPost:101591-7261238636723998721/)
+- [Python learning roadmap](https://www.linkedin.com/feed/update/urn:li:groupPost:10350430-7280235440761147392/)

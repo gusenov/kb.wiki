@@ -160,3 +160,8 @@
 # Use cases, case studies
 
 - N+1 / [Машинное обучение снизило смертность в канадской больнице. Почти на 30 процентов](https://nplus1.ru/news/2024/09/16/machine-learning-patient-deterioration)  *16.09.24*
+
+# Curriculum, roadmaps
+
+- [𝐌𝐚𝐜𝐡𝐢𝐧𝐞 𝐋𝐞𝐚𝐫𝐧𝐢𝐧𝐠 𝐄𝐧𝐠𝐢𝐧𝐞𝐞𝐫 Roadmap](https://www.linkedin.com/feed/update/urn:li:groupPost:7037632-7242864174127562752/)
+- [𝐌𝐚𝐜𝐡𝐢𝐧𝐞 𝐋𝐞𝐚𝐫𝐧𝐢𝐧𝐠 𝐑𝐨𝐚𝐝𝐦𝐚𝐩 𝐭𝐨 𝐒𝐮𝐜𝐜𝐞𝐬𝐬](https://www.linkedin.com/feed/update/urn:li:groupPost:6773411-7280198484094308352/)
