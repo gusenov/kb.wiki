@@ -4,7 +4,7 @@
 - [[Программирование|Programming]]
 
 
-- [[Языки моделирования|Modeling languages]]
+- Языки моделирования [🔗]()
 - [[Знания|Knowledge]]
 - [[Игры|Games]]
 - [[Разработка компьютерных игр|GameDev]]
@@ -79,7 +79,7 @@
 - [[Build|Build]]
 
 
-- [[AI|AI]]
+- AI [🔗]()
 
 
 - [[Network|Network]]

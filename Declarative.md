@@ -1,1 +1,0 @@
-- [Toptal / Declarative Programming Pros And Cons](https://www.toptal.com/software/declarative-programming)

@@ -1,4 +1,4 @@
-- [[Парадигмы программирования|Programming paradigms]]
+- Парадигмы программирования [🔗]()
 - [[Языки программирования|Programming languages]]
 
 # History
