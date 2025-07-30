@@ -111,6 +111,7 @@
 - Stepik / [Школа глубокого обучения МФТИ](https://stepik.org/org/dlschool)
 - [O’Reilly / Build a super fast deep learning machine for under $1,000](https://www.oreilly.com/content/build-a-super-fast-deep-learning-machine-for-under-1000/)
 - HuggingFace.com / [Learn](https://huggingface.co/learn) / [Deep Reinforcement Learning Course](https://huggingface.co/learn/deep-rl-course/)
+- freeCodeCamp.org / [Understanding Deep Learning Research Tutorial - Theory, Code, and Math](https://www.freecodecamp.org/news/understanding-deep-learning-research-tutorial-theory-code-and-math/)
 
 # Reinforcement Learning
 
