@@ -112,6 +112,7 @@
 - [PGlite](https://pglite.dev/)  *is a WASM Postgres build packaged into a TypeScript/JavaScript client library, that enables you to run Postgres in the browser, Node.js and Bun, with no need to install any other dependencies.*
 - Хабр / [Транзакции в базах данных на примере PostgreSQL](https://habr.com/ru/articles/860982/)
 - [Snaplet](https://github.com/snaplet)  *Seed your Postgres database with production-like data so you can code, debug, and test with ease*
+- Tproger / [Энтузиаст замедлил PostgreSQL в 42 000 раз с помощью 32 параметров и ни одной строчки кода](https://tproger.ru/news/--entuziast-zamedlil-postgresql-v-42-000-raz-s-pomoshhyu-32-parametrov---i-ni-odnoj-strochki-koda)
 
 # SQLite
 

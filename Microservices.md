@@ -1,8 +1,8 @@
 # misc.
 
-- [Microservice Roadmap](https://www.linkedin.com/posts/sina-riyahi_backend-fullstack-developer-activity-7238833758898970626-f1Q8/)
 - VentureBeat.com / [Why microservices might be finished as monoliths return with a vengeance](https://venturebeat.com/data-infrastructure/why-microservices-might-be-finished-as-monoliths-return-with-a-vengeance/)
 - Uber Blog / [Introducing Domain-Oriented Microservice Architecture](https://www.uber.com/blog/microservice-architecture/)
+- [Master These 12 Microservices Patterns to Build Scalable Systems!](https://www.linkedin.com/posts/goyalshalini_master-these-12-microservices-patterns-to-activity-7354759898988978176-tQ_u/)
 
 # Books
 
@@ -30,3 +30,9 @@
 - [Service choreography](https://en.wikipedia.org/wiki/Service_choreography) *is a form of service composition in which the interaction protocol between several partner services is defined from a global perspective.*
    - "Dancers dance following a global scenario without a single point of control"
    - [Хореография (ИТ)](https://ru.wikipedia.org/wiki/%D0%A5%D0%BE%D1%80%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F_(%D0%98%D0%A2)) *в информатике описывает последовательность и условия, при которых происходит обмен данными между двумя или более участниками для достижения какой-то полезной цели.*
+
+# Curriculum, roadmaps
+
+- Microservice Roadmap
+   - [1](https://www.linkedin.com/posts/sina-riyahi_backend-fullstack-developer-activity-7238833758898970626-f1Q8/)
+   - [2](https://www.linkedin.com/posts/sina-riyahi_microservice-roadmap-main-sections-and-components-activity-7337380540410388482-L6F-/)

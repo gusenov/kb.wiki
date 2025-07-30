@@ -6,3 +6,8 @@
    - [Как незрячему системному администратору не потеряться в мире IT](https://habr.com/ru/articles/928522/)
 - [Accessibility in Computing: Trends, Challenges, and Opportunities](https://www.linkedin.com/posts/association-for-computing-machinery_acm-accessibility-inclusivedesign-activity-7212166905166499840-jgLi/)
 - DTF / [Инвалид Шрёдингера: журналисты разоблачили фальшивого консультанта, помогавшего разработчикам игр](https://dtf.ru/gameindustry/3038691-invalid-shredingera-zhurnalisty-razoblachili-falshivogo-konsultanta-pomogavshego-razrabotchikam-igr)
+
+# AI
+
+- Reuters / [‘It’s the most empathetic voice in my life’: How AI is transforming the lives of neurodivergent people](https://www.reuters.com/lifestyle/its-most-empathetic-voice-my-life-how-ai-is-transforming-lives-neurodivergent-2025-07-26/)
+   - Хабр / [Как ИИ меняет жизнь нейроотличных людей](https://habr.com/ru/articles/931956/)

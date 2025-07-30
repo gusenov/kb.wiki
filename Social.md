@@ -41,6 +41,8 @@
 
 # AI
 
+- MIT Technology Review / [The AI relationship revolution is already here](https://www.technologyreview.com/2025/02/13/1111366/ai-relationships-chatbots-parenting-self-care-dating-marriage-mental-health/)  *February 13, 2025*
+   - [LinkedIn](https://www.linkedin.com/posts/mit-technology-review_the-ai-relationship-revolution-is-already-activity-7355510500392091650-DmUI/)
 - Хабр / [OpenAI создает свою социальную сеть — The Verge](https://habr.com/ru/news/901146/)  *15 апр*
 - poisknews.ru / [Поразительно неумелый ИИ: почему даже лучшие ИИ еще не умеют «читать» окружение как человек](https://poisknews.ru/iskusstvennyj-intellekt/porazitelno-neumelyj-ii-pochemu-dazhe-luchshie-ii-eshhe-ne-umeyut-chitat-okruzhenie-kak-chelovek/)  *24 апреля 2025*
 - dev.by / [Цукерберг знает, как решить проблему вашего одиночества](https://devby.io/news/tsukerberg-ii-boty-zamenyat-nam-druzei-i-psihoterapevtov)  *8 мая 2025*

@@ -216,3 +216,7 @@
 # Equality
 
 - [go-test/deep](https://github.com/go-test/deep)  *Golang deep variable equality test that returns human-readable differences*
+
+# Curriculum, roadmaps
+
+- [Go-Roadmap 2025 0 -> Middle](https://www.figma.com/board/wggq517IfGNDpw63hLvSGa/Go-Roadmap-2025-0--%3E-Middle)

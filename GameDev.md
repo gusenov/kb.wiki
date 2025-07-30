@@ -368,6 +368,7 @@
 - Udemy / [Make Amazing Pixel Art for Games (Techniques + Principles)](https://www.udemy.com/course/learn-to-create-pixel-art-for-your-game/?couponCode=LETSLEARNNOW)
 - [Aseprite.org](https://www.aseprite.org/)  *Animated sprite editor & pixel art tool*
 - [aseprite/aseprite](https://github.com/aseprite/aseprite)  *Animated sprite editor & pixel art tool (Windows, macOS, Linux)*
+- [Jam2go knows: no one can censor your game if you do it first, so he created a nice pixelization effect that can cover your whole screen if your game is that spicy.](https://www.linkedin.com/posts/80-lv_games-gamenews-videogames-activity-7355608364292157442-khZK/)
 
 # Character controller
 

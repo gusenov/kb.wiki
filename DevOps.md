@@ -89,3 +89,5 @@
 # Curriculum, roadmaps
 
 - dev.by / [Мы изучили DevOps за вас. Карта по миру Kubernetes и CI/CD для разработчика, которому страшно](https://devby.io/news/devops-glubinka-adviser-2025-07-04)  *4 июля 2025*
+- [DevOps RoadMap and resources (bit old but still good enough)](https://www.linkedin.com/feed/update/urn:li:groupPost:3983267-7347620525487083520/)
+- ['DevOps Day 0' Roadmap](https://www.linkedin.com/posts/govardhana-miriyala-kannaiah_90-of-devops-roadmaps-are-inaccurate-typical-activity-7334807287196209155-Y9Ix/)

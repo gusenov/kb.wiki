@@ -152,3 +152,7 @@
 
 - Хабр / [System Design: Чек-лист для расчета нагрузки и стоимости системы на все случаи жизни](https://habr.com/ru/articles/925748/)
 - Хабр / [Магия чисел в System Design: эти формулы спасут вас от банкротства и помогут оптимизировать вашу систему](https://habr.com/ru/articles/925324/)
+
+# Curriculum, roadmaps
+
+- [System Design Roadmap for 2024](https://www.linkedin.com/feed/update/urn:li:activity:7194566279171649536/)

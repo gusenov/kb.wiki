@@ -176,3 +176,7 @@
 - [Hurl](https://hurl.dev/)  *Run and Test HTTP Requests*
    - [Orange-OpenSource/hurl:](https://github.com/Orange-OpenSource/hurl)  *Hurl, run and test HTTP requests with plain text.*
 - [wg/wrk](https://github.com/wg/wrk)  *Modern HTTP benchmarking tool*
+
+# HTTPS
+
+- [How HTTPS Works?](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7355986800470827010-cnFk/)

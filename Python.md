@@ -167,6 +167,7 @@
 # Debugging
 
 - [gruns/icecream](https://github.com/gruns/icecream)  *🍦 Never use print() to debug again.*
+- Real Python / [How to Debug Common Python Errors](https://realpython.com/debug-python-errors/)
 
 # Versus
 

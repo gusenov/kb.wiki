@@ -1,3 +1,5 @@
+# misc.
+
 - [Хендбуки Академии Яндекса / ПАНДАН в социальных науках](https://academy.yandex.ru/handbook/data-analysis)
 - [Яндекс Практикум](https://practicum.yandex.ru/) / [Блог](https://practicum.yandex.ru/blog) / [Анализ данных](https://practicum.yandex.ru/blog/data-science/)
 - [MIT Statistics and Data Science Center](https://stat.mit.edu/)  *is an MIT-wide focal point for advancing research and education programs related to statistics and data science.*
@@ -40,3 +42,9 @@
    - [Статистическое мышление](https://openedu.ru/course/mipt/STAT_THINK/)
    - [Анализ данных на практике](https://openedu.ru/course/mipt/DATA_AN/)
 - [ossu/data-science](https://github.com/ossu/data-science)  *Path to a free self-taught education in Data Science*
+
+# Curriculum, roadmaps
+
+- roadmap.sh / [AI and Data Scientist Roadmap](https://roadmap.sh/ai-data-scientist)
+- Хабр / [Как стать Data Scientist с нуля? Бесплатная программа обучения](https://habr.com/ru/articles/883416/)
+- KDnuggets.com / [A Free Data Science Learning Roadmap: For All Levels with IBM](https://www.kdnuggets.com/a-free-data-science-learning-roadmap-for-all-levels-with-ibm)

@@ -309,9 +309,11 @@
    - Хабр / [Почему традиционные тесты не отражают реальный потенциал ИИ](https://habr.com/ru/companies/bothub/news/900956/)
 - [В математическом бенчмарке FrontierMath модель o3 от OpenAI показала результаты ниже заявленных](https://overclockers.ru/blog/technoboom/show/220407/Model-o3-ot-OpenAI-pokazala-v-benchmarkah-rezul-taty-huzhe-zayavlennyh)  *21 апр 2025*
 
-# Roadmaps
+# Curriculum, roadmaps
 
 - freeCodeCamp.org / [AI Engineering Roadmap](https://www.freecodecamp.org/news/ai-engineering-roadmap/)
+- r/learnmachinelearning / [Roadmap to Becoming an AI Engineer in 8 to 12 Months (From Scratch).](https://www.reddit.com/r/learnmachinelearning/comments/1g6d4cz/roadmap_to_becoming_an_ai_engineer_in_8_to_12/)
+- roadmap.sh / [AI Engineer Roadmap](https://roadmap.sh/ai-engineer)
 
 # LOLZ
 

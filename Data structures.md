@@ -2,6 +2,7 @@
 
 - [Simplilearn / Data Structure Tutorial](https://www.simplilearn.com/tutorials/data-structure-tutorial)
 - [Quora / Which is the most amazing data structure?](https://www.quora.com/Which-is-the-most-amazing-data-structure)
+- [Data Structures in Everyday Tech](https://www.linkedin.com/posts/sahnlam_systemdesign-coding-interviewtips-activity-7355450449774202880-lKot/)
 
 # Probabilistic data structures
 

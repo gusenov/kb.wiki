@@ -187,3 +187,7 @@
 # AI
 
 - [jamesmurdza/awesome-ai-devtools](https://github.com/jamesmurdza/awesome-ai-devtools)  *Curated list of AI-powered developer tools.*
+
+# Curriculum, roadmaps
+
+- DEV Community / [From Junior to Senior: The Skills Roadmap No One Talks About](https://dev.to/teamcamp/from-junior-to-senior-the-skills-roadmap-no-one-talks-about-18fn)
