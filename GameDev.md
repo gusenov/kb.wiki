@@ -203,6 +203,7 @@
 - [Making Games with Python & Pygame](https://inventwithpython.com/pygame/)
    - [Squirrel Eat Squirrel](https://inventwithpython.com/pygame/chapter8.html)
 - **[Human-Computer Interaction in Game Development with Python. Design and Develop a Game Interface Using HCI Technologies and Techniques](https://link.springer.com/book/10.1007/978-1-4842-8182-6)** by *Joseph Thachil George, Meghna Joseph George* - 323 pages
+- [pygamelib/pygamelib](https://github.com/pygamelib/pygamelib)  *A (not so) small python library for console (as in terminal) game development. It is developed as a framework to help learn development and python in an entertaining way.*
 
 ## Go
 
@@ -408,6 +409,7 @@
    - [Our Machinery / Fiber based job system](https://ourmachinery.com/post/fiber-based-job-system/)
    - [Pastagames / Fiber based job system](http://danglingpointers.com/post/job-system/)
    - [Implementation of a fiber based job system as stb like single header library](https://pjako.github.io/fiber-based-job-system/)
+- Хабр / [Task-based мышление в игровых движках](https://habr.com/ru/articles/861540/)
 
 # Games
 

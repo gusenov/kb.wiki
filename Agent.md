@@ -71,6 +71,7 @@
    - *Autonomous agents can make decisions & take actions on their own to achieve goals, often using LLMs.*
    - *how to build an agentic system using Langbase's prompt chaining*
    - *you'll learn about the Langbase SDK, Pipes, adding logic*
+- The Verge / [Former Android leaders are building an ‘operating system for AI agents’](https://www.theverge.com/2024/11/27/24307525/android-leaders-dev-agents-ai-agent-operating-system-startup)  *Nov 27, 2024*
 
 # Monetization
 

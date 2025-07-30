@@ -42,3 +42,4 @@
 - [Jon Pearce](https://www.cs.sjsu.edu/~pearce/pearce.html)
    - [Lectures](https://www.cs.sjsu.edu/~pearce/modules/lectures/index.htm)
       - [Functional Programming in Haskell (HUGS)](https://www.cs.sjsu.edu/~pearce/modules/lectures/hugs/haskell.htm)
+- Senior Junior / [Haskell](https://senjun.ru/courses/haskell/)

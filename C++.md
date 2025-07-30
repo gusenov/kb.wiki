@@ -52,6 +52,7 @@
 - Red Hat Developer / [Compare tools for C and C++ error checking](https://developers.redhat.com/blog/2021/05/05/memory-error-checking-in-c-and-c-comparing-sanitizers-and-valgrind)
 - timur.audio / [Contracts for C++ explained in 5 minutes](https://timur.audio/contracts_explained_in_5_mins)
 - Andrzej's C++ blog / [Concepts vs type traits](https://akrzemi1.wordpress.com/2025/05/24/concepts-vs-type-traits/)
+- Хабр / [constexpr Game of Life](https://habr.com/ru/articles/860150/)
 
 # Syntax
 
@@ -292,6 +293,8 @@
    - [Lectures](https://www.cs.sjsu.edu/~pearce/modules/lectures/index.htm)
       - [C++ Programming](https://www.cs.sjsu.edu/~pearce/modules/lectures/cpp/index.html)
       - [Pattern-Oriented Programming with C++](https://www.cs.sjsu.edu/~pearce/modules/lectures/pop/front/front.htm)
+- Senior Junior / [C++ по спирали](https://senjun.ru/courses/cpp/)
+   - Хабр / [Делаем опенсорс курс C++ 17+. Присоединяйтесь](https://habr.com/ru/articles/859040/)
 
 # Blogs
 

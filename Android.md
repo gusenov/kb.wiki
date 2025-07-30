@@ -23,6 +23,7 @@
    - Tproger.ru / [Как мы писали Android-приложение на ассемблере](https://tproger.ru/translations/android-assembler)
 - Лайфхакер / [Google случайно раскрыла большой редизайн Android — крупнейший в истории ОС](https://lifehacker.ru/utechka-material-3-expressive/)
 - 4PDA.to / [В Android для смартфонов появится планшетная функция](https://4pda.to/2025/05/07/441835/v_android_dlya_smartfonov_poyavitsya_planshetnaya_funktsiya/)  *7.05.25*
+- Хабр / [Пишем Android приложение для фильтрации спам-звонков](https://habr.com/ru/articles/860118/)
 
 # Books
 

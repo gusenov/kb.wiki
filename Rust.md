@@ -48,6 +48,7 @@
 # Courses
 
 - Stepik / [Rust 🦀: Начальный уровень](https://stepik.org/course/195449/promo)
+- Senior Junior / [Rust](https://senjun.ru/courses/rust/)
 
 # Versus
 

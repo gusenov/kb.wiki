@@ -177,3 +177,7 @@
 
 - [Python Engineer Roadmap!](https://www.linkedin.com/feed/update/urn:li:groupPost:101591-7261238636723998721/)
 - [Python learning roadmap](https://www.linkedin.com/feed/update/urn:li:groupPost:10350430-7280235440761147392/)
+
+# Courses
+
+- Senior Junior / [Python](https://senjun.ru/courses/python/)

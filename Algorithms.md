@@ -12,6 +12,7 @@
 - [mauriciovieira/awesome-challenges](https://github.com/mauriciovieira/awesome-challenges)  *A curated list of algorithmic challenges websites.*
 - Математическая составляющая / [Теория сложности](https://book.etudes.ru/articles/complexity/)
 - WIRED / [For Algorithms, Memory Is a Far More Powerful Resource Than Time](https://www.wired.com/story/for-algorithms-a-little-memory-outweighs-a-lot-of-time/)
+- DEV Community / [Must Know Algorithms](https://dev.to/nozibul_islam_113b1d5334f/must-know-algorithms-3735)
 
 # Big O
 

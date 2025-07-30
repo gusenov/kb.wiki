@@ -89,3 +89,7 @@
 # LOLZ
 
 - [Choosing an OS in 2025: A Scientific Flowchart](https://www.linkedin.com/feed/update/urn:li:activity:7332641682745622529/)
+
+# From scratch, reinventing a wheel
+
+- Хабр / [Своя ОС?](https://habr.com/ru/articles/921490/)

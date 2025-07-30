@@ -213,6 +213,7 @@
 - Яндекс Практикум / [Онлайн-курс «Go-разработчик с нуля»: обучение бэкенд-разработке на Go](https://practicum.yandex.ru/go-developer-basic/)
 - [Бесплатный практический курс по Go](https://selectel.ru/blog/courses/practical-go/)
    - Хабр / [Selectel выпустил бесплатный курс по Go](https://habr.com/ru/companies/selectel/news/931662/)  *2025-07-28*
+- Senior Junior / [Golang](https://senjun.ru/courses/golang/)
 
 # Equality
 
