@@ -13,6 +13,8 @@
 
 # AI
 
+- Forbes.com / [ChatGPT Is Coming For Excel](https://www.forbes.com/sites/johnwerner/2025/07/30/chatgpt-is-coming-for-excel/)  *Jul 30, 2025*
+
 ## Gemini
 
 - Хабр / [Gemini научили создавать диаграммы и визуализировать данные в Google Таблицах](https://habr.com/ru/news/877918/)  *30 янв 2025*

@@ -1,3 +1,5 @@
+- WIRED.com / [Programmers Aren’t So Humble Anymore—Maybe Because Nobody Codes in Perl](https://www.wired.com/story/programmers-arent-humble-anymore-nobody-codes-in-perl/)
+
 # Wikipedia
 
 - [Raku (programming language)](https://en.wikipedia.org/wiki/Raku_(programming_language))  *is a member of the Perl family of programming languages.*

@@ -21,6 +21,7 @@
 - Хабр
    - [Собеседование по System Design: как запроектировать и не потеряться](https://habr.com/ru/companies/yandex_praktikum/articles/834230/)
    - [Лучшие практики создания отказоустойчивых систем](https://habr.com/ru/articles/896638/)
+   - [Системное мышление: когда разработчик становится архитектором](https://habr.com/ru/articles/925354/)
 - Пикабу / [Чем занимается системный аналитик](https://pikabu.ru/story/chem_zanimaetsya_sistemnyiy_analitik_11730979)
 - [Top 50 System Design Terminologies You Must Know](https://medium.com/@TharunKumarReddyPolu/top-50-system-design-terminologies-you-must-know-3c78f5fb99c1) by *Tharun Kumar Reddy Polu*
    - Хабр / [50 терминов системного дизайна, которые должен знать каждый разработчик](https://habr.com/ru/companies/timeweb/articles/846420/)
@@ -34,6 +35,8 @@
 - [System design addresses how different parts of a system communicate, manage data, & handle requests.](https://www.linkedin.com/posts/free-code-camp_system-design-addresses-how-different-parts-activity-7314980615685120000-GoZa/)
 - [Which latency numbers you should know?](https://www.linkedin.com/posts/bytebytego_systemdesign-coding-interviewtips-activity-7312693031994884097-ky84/) by *ByteByteGo*
 - Хабр / [System Design: Чек-лист по сбору и фиксации требований на все случае жизни](https://habr.com/ru/articles/924570/)  *3 июл 2025*
+- Medium / [Tools for Systems Thinkers: The 6 Fundamental Concepts of Systems Thinking](https://medium.com/disruptive-design/tools-for-systems-thinkers-the-6-fundamental-concepts-of-systems-thinking-379cdac3dc6a) by *Leyla Acaroglu*
+   - Хабр / [6 базовых концепций системного мышления](https://habr.com/ru/companies/otus/articles/932642/)
 
 # [ByteByteGo.com](https://bytebytego.com/)  *Ace Your Next System Design Interview*
 

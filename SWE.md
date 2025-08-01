@@ -24,6 +24,8 @@
 - [Reliability engineering](https://en.wikipedia.org/wiki/Reliability_engineering)
 - [Model-driven engineering](https://en.wikipedia.org/wiki/Model-driven_engineering)  *is a software development methodology that focuses on creating and exploiting domain models, which are conceptual models of all the topics related to a specific problem.*
 - [Category:Engineering concepts](https://en.wikipedia.org/wiki/Category:Engineering_concepts)
+- [Outline of software engineering](https://en.wikipedia.org/wiki/Outline_of_software_engineering)
+- [Computer-aided software engineering](https://en.wikipedia.org/wiki/Computer-aided_software_engineering)
 
 # Courses
 

@@ -24,6 +24,7 @@
 
 - [Category:Software development books](https://en.wikipedia.org/wiki/Category:Software_development_books)
 - [List of software development philosophies](https://en.wikipedia.org/wiki/List_of_software_development_philosophies)
+- [Category:Software development philosophies](https://en.wikipedia.org/wiki/Category:Software_development_philosophies)
 - [Category:Software project management](https://en.wikipedia.org/wiki/Category:Software_project_management)
 - [Category:Software development philosophies](https://en.wikipedia.org/wiki/Category:Software_development_philosophies)
 - [Planning poker](https://en.wikipedia.org/wiki/Planning_poker)
@@ -45,9 +46,11 @@
    - *A language that was designed to explicitly support programming in the large is BPEL.*
 - [Category:Software engineering folklore](https://en.wikipedia.org/wiki/Category:Software_engineering_folklore)
 - [Phabricator](https://en.wikipedia.org/wiki/Phabricator)  *is a suite of web-based development collaboration tools, which includes Differential code review tool, Diffusion repository browser, Herald change monitoring tool, Maniphest bug tracker, Phriction wiki.*
-- [Category:Software development philosophies](https://en.wikipedia.org/wiki/Category:Software_development_philosophies)
 - [Software prototyping](https://en.wikipedia.org/wiki/Software_prototyping#Application_definition_or_simulation_software)  *is the activity of creating prototypes of software applications, i.e., incomplete versions of the software program being developed.*
    - [Tools](https://en.wikipedia.org/wiki/Software_prototyping#Tools)
+- [Adaptive software development](https://en.wikipedia.org/wiki/Adaptive_software_development)
+- [Rapid application development](https://en.wikipedia.org/wiki/Rapid_application_development)
+   - [RAD (программирование)](https://ru.wikipedia.org/wiki/RAD_(%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5))  *концепция организации технологического процесса разработки программных продуктов, ориентированная на максимально быстрое получение результата в условиях сильных ограничений по срокам и бюджету и нечётко определённых требований к продукту.*
 
 # Methodology
 

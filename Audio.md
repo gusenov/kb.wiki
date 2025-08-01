@@ -13,6 +13,7 @@
 - [Winamp](https://winamp.com/)
    - [WinampDesktop/winamp](https://github.com/WinampDesktop/winamp)  *Iconic media player*
    - Хабр / [Llama Group открыла исходный код Winamp в рамках перевода проекта на модель для совместного развития](https://habr.com/ru/news/845760/)
+- freeCodeCamp.org / [Improve Your C++ Skills by Coding an Audio Plugin](https://www.freecodecamp.org/news/improve-you-c-skills-by-coding-an-audio-plugin/)  *You'll code in C++ and use the powerful open-source JUCE framework to build an audio plugin. You'll also gain a solid understanding of digital signal processing concepts, learn how to create a responsive GUI for your plugin, and more.*
 
 # Courses
 

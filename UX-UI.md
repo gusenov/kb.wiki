@@ -36,6 +36,8 @@
 - [Human–computer interaction (HCI)](https://en.wikipedia.org/wiki/Human%E2%80%93computer_interaction)
 - [Template:Brain–computer interface](https://en.wikipedia.org/wiki/Template:Brain%E2%80%93computer_interface)
 - [Layout (computing)](https://en.wikipedia.org/wiki/Layout_(computing))  *is the process of calculating the position of objects in space subject to various constraints.*
+- [Tangible user interface](https://en.wikipedia.org/wiki/Tangible_user_interface)  *is a user interface in which a person interacts with digital information through the physical environment.*
+   - [Осязательный интерфейс пользователя](https://ru.wikipedia.org/wiki/%D0%9E%D1%81%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D1%84%D0%B5%D0%B9%D1%81_%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8F)
 
 # HIG
 

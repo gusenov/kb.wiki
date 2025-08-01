@@ -1,8 +1,10 @@
 # misc.
 
 - [Python documentation](https://docs.python.org)
+   - [The Official Python Tutorial](https://docs.python.org/tutorial/)
    - [The Python Standard Library](https://docs.python.org/library/)
       - [traceback — Print or retrieve a stack traceback](https://docs.python.org/library/traceback.html)
+      - [venv — Creation of virtual environments](https://docs.python.org/library/venv.html)
 - Stepik
    - [Программирование на Python](https://stepik.org/67)
 - [Хендбуки Академии Яндекса / Основы Python](https://academy.yandex.ru/handbook/python)
@@ -33,6 +35,7 @@
 - Хабр / Python в Enterprise-разработке: почему популярность ЯП распространилась и на корпоративный сектор.
    - [Часть 1](https://habr.com/ru/companies/ru_mts/articles/926932/)
    - [Часть 2](https://habr.com/ru/companies/ru_mts/articles/927802/)
+- [Learn Python in 10 minutes](https://www.stavros.io/tutorials/python/) by *Stavros Korokithakis*
 
 # Project Structure
 
@@ -74,6 +77,7 @@
 - [**Essential SQLAlchemy**](https://www.oreilly.com/library/view/essential-sqlalchemy-2nd/9781491916544/) by *Jason Myers and Rick Copeland* - 206 pages
 - [**Math Adventures with Python. An Illustrated Guide to Exploring Math with Code**](https://nostarch.com/mathadventures) by *Peter Farrell* - 304 pages
 - **[Publishing Python Packages. TEST, SHARE, AND AUTOMATE YOUR PROJECTS](https://www.manning.com/books/publishing-python-packages)** by *DANE HILLARD* - 248 pages
+- [Learn Python the Hard Way](https://learnpythonthehardway.org/)
 
 # Коллекции
 

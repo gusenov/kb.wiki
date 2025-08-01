@@ -16,7 +16,7 @@
 
 # Overview, birdseye view
 
-# [Key|core|essential] concepts, terminology, nomenclature
+# [Key|core|major|essential] concepts, terminology, nomenclature
 
 # Extremums
 
@@ -79,3 +79,5 @@
 # Quit
 
 # Examples
+
+# Best practices

@@ -5,6 +5,7 @@
 - Хабр / [C#, Кодогенерация и DDD Часть 1 — Настраиваем проект и запускаем простой кодогенератор](https://habr.com/ru/articles/906778/)  *как можно легко и быстро делать на C# любые однотипные действия просто навешивая атрибуты на доменные сущности*
 - [Pattern Matching in C#: A Simple Guide with Real-World Examples](https://www.arungudelli.com/csharp-tips/pattern-matching-in-csharp/) by *Arunkumar Gudelli*
    - Хабр / [Сопоставление с образцом на C#: объяснение и примеры](https://habr.com/ru/articles/907264/)
+- Хабр / [Expression: всё что нужно для старта](https://habr.com/ru/articles/932110/)
 
 # GitHub
 
@@ -40,3 +41,7 @@
 # Logging
 
 - Хабр / [C#, Логи которые пишут себя сами](https://habr.com/ru/articles/931416/)
+
+# Persistence
+
+- Хабр / [Пример реализации слоя приложения persistence layer без использования ORM фреймворка](https://habr.com/ru/articles/928616/)

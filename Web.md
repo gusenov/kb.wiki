@@ -11,6 +11,7 @@
 # History
 
 - SecurityLab.ru / [35 лет ошибке 404: как баг стал иконой интернета](https://www.securitylab.ru/news/558042.php)
+- Хабр / [Артефакты интернета: GeoCities, «Народ», uCoz и другие хостинг-экспонаты нулевых](https://habr.com/ru/companies/ruvds/articles/930876/)
 
 # Server
 

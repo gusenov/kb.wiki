@@ -28,3 +28,12 @@
 # AI
 
 - 3ДНьюс / [Сэм Альтман признал, что ChatGPT не заменит Google в качестве основной поисковой системы](https://3dnews.ru/1122601/sem-altman-priznal-chto-chatgpt-ne-zamenit-google-v-kachestve-osnovnoy-poiskovoy-sistemy)  *10.05.2025*
+- dev.by / [«Если мы это не исправим, интернет умрёт»: CEO Cloudflare о крахе открытой сети](https://devby.io/news/esli-my-eto-ne-ispravim-internet-umryot-ceo-cloudflare-o-krahe-otkrytoi-seti)  *30 июня 2025*
+
+# Яндекс
+
+- Forbes.ru / [Без лишних слов: «Яндекс» внедрил векторный поиск для повышения точности рекомендаций](https://www.forbes.ru/tekhnologii/541874-bez-lisnih-slov-andeks-vnedril-vektornyj-poisk-dla-povysenia-tocnosti-rekomendacij)  *15 июля 2025*
+
+# Versus
+
+- YouTube / [Kagi VS Google](https://www.youtube.com/watch?v=7ZLOBHAtjxk)

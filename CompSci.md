@@ -157,6 +157,12 @@
 
 # Papers
 
+- **Ideas That Created the Future: Classic Papers of Computer Science** by *Harry R. Lewis*
+   - MIT Press Direct / [Ideas That Created the Future: Classic Papers of Computer Science](https://direct.mit.edu/books/edited-volume/5003/Ideas-That-Created-the-FutureClassic-Papers-of)
+   - MIT Press / [Ideas That Created the Future](https://mitpress.mit.edu/9780262045308/ideas-that-created-the-future/)
+      - r/computerscience / [MIT Press recently released: "Ideas That Created the Future: Classic Papers of Computer Science." The book features 46 papers that show the development of the field.](https://www.reddit.com/r/computerscience/comments/lbuppj/mit_press_recently_released_ideas_that_created/)
+         - r/programming / [MIT Press recently released: "Ideas That Created the Future: Classic Papers of Computer Science." The book features 46 papers that show the development of the field.](https://www.reddit.com/r/programming/comments/lcg7fu/mit_press_recently_released_ideas_that_created/)
+   - YouTube / [Главная книга для айтишника](https://www.youtube.com/watch?v=oK0BhTcwcoM) *(Олег Бартунов)*
 - Wikipedia
    - [Considered harmful](https://en.wikipedia.org/wiki/Considered_harmful)
       - [«считается вредным», «опасным»](https://ru.wikipedia.org/wiki/Considered_harmful)

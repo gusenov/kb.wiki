@@ -39,3 +39,19 @@
 # Web Server
 
 - [Racket Documentation](https://docs.racket-lang.org/) / [How to build a secure, multi-threaded, servlet-extensible, continuation-based web server](https://docs.racket-lang.org/more/index.html)
+
+# Pong
+
+- Kivy documentation / [Pong Game Tutorial](https://kivy.org/doc/stable/tutorials/pong.html)
+
+# Paint
+
+- Kivy documentation / [A Simple Paint App](https://kivy.org/doc/stable/tutorials/firstwidget.html)
+
+# To-Do
+
+- Real Python / [Build a Command-Line To-Do App With Python and Typer (library for building command-line interfaces)](https://realpython.com/python-typer-cli/)
+
+# URL Shortener
+
+- Real Python / [Building a URL Shortener With FastAPI and Python](https://realpython.com/courses/url-shortener-fastapi/)
