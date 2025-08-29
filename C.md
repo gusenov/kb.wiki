@@ -1,3 +1,5 @@
+# misc.
+
 - [How Do I Declare A Function Pointer in C?](https://fuckingfunctionpointers.com/)
 - [cdecl: C gibberish ↔ English](https://cdecl.org/)
 - [C Programming Boot Camp](https://gribblelab.org/teaching/CBootCamp/)
@@ -14,6 +16,12 @@
 - [Hacking Coroutines into C](https://wiomoc.de/misc/posts/hacking_coroutines_into_c.html) by *Christoph Walcher*
    - [Hackaday](https://hackaday.com/2025/07/14/coroutines-in-c/)
    - Хабр / [Хакаем корутины в C](https://habr.com/ru/companies/ruvds/articles/928860/)
+
+# Typing
+
+- Wiki
+   - [C data types](https://en.wikipedia.org/wiki/C_data_types)
+      - [Система типов Си](https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0_%D1%82%D0%B8%D0%BF%D0%BE%D0%B2_%D0%A1%D0%B8)
 
 # Books
 
