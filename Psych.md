@@ -2,6 +2,12 @@
 - Газета.Ru
    - [Исследование: иностранный язык помогает справиться с моралью](https://www.gazeta.ru/science/2017/08/18_a_10837304.shtml)
    - [Как способность говорить на нескольких языках влияет на самосознание человека](https://www.gazeta.ru/science/2015/11/24_a_7910411.shtml)
+- THE UNIVERSITY OF EDINBURGH
+   - [Reflection Toolkit](https://reflection.ed.ac.uk/reflectors-toolkit)
+      - [Producing reflections](https://reflection.ed.ac.uk/reflectors-toolkit/producing-reflections)
+         - [Structured or free-form reflection](https://reflection.ed.ac.uk/reflectors-toolkit/producing-reflections/structure-or-free-form)
+            - [Free-form reflection](https://reflection.ed.ac.uk/reflectors-toolkit/producing-reflections/structure-or-free-form/free-from)
+   - [Facilitators' Toolkit](https://reflection.ed.ac.uk/facilitators-toolkit)
 
 # Wikipedia
 
