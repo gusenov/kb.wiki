@@ -27,6 +27,8 @@
 
 - **[Building Python Web APIs with FastAPI. A fast-paced guide to building high-performance, robust web APIs with very little boilerplate code](https://www.packtpub.com/product/building-web-apis-with-fastapi-and-python/9781801076630)** by *Abdulazeez Abdulazeez Adeshina* - 216 pages
 - **[High-Performance Web Apps with FastAPI. The Asynchronous Web Framework Based on Modern Python](https://link.springer.com/book/10.1007/978-1-4842-9178-8)** by *Malhar Lathkar* - 309 pages
+- Хабр
+   - [Структура FastAPI приложения](https://habr.com/ru/articles/871018/)
 
 # Strapi
 

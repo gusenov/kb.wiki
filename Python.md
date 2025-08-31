@@ -36,6 +36,15 @@
    - [Часть 1](https://habr.com/ru/companies/ru_mts/articles/926932/)
    - [Часть 2](https://habr.com/ru/companies/ru_mts/articles/927802/)
 - [Learn Python in 10 minutes](https://www.stavros.io/tutorials/python/) by *Stavros Korokithakis*
+- [How to build a query language in Python](https://jamesg.blog/2024/08/17/build-a-query-language) by *James*
+- Medium / [10 Ways to Work with Large Files in Python: Effortlessly Handle Gigabytes of Data!](https://blog.devgenius.io/10-ways-to-work-with-large-files-in-python-effortlessly-handle-gigabytes-of-data-aeef19bc0429) by *Aleksei Aleinikov*
+
+# Syntax
+
+- Real Python
+   - [Python Keywords: An Introduction](https://realpython.com/python-keywords/)  *There are 35 keywords and four soft keywords in Python. Python keywords are the fundamental building blocks of any Python program. Learn each keyword's basic syntax and usage to write more efficient and readable code.*
+   - [Control Flow Structures in Python](https://realpython.com/python-control-flow/)
+- Хабр / [30 трюков на Python с описанием преимущества](https://habr.com/ru/companies/datafeel/articles/870920/)
 
 # History, evolution
 
@@ -47,11 +56,15 @@
 
 # Project Structure
 
+- Real Python
+   - [Structuring a Python Application](https://realpython.com/courses/structuring-python-application/)  *common Python application layouts and project structures for command-line applications, web applications*
+   - [How Can You Structure Your Python Script?](https://realpython.com/python-script-structure/)
 - Хабр / [Анатомия проекта по автоматизации на Python: как не запутаться в тестах](https://habr.com/ru/articles/929178/)
 
 # Data Structures and Algorithms (DSA)
 
-- Real Python / [Build a Hash Table in Python With TDD](https://realpython.com/python-hash-table/)
+- Real Python
+   - [Build a Hash Table in Python With TDD](https://realpython.com/python-hash-table/)  *classic hash table data structure*
 
 # JSON
 
@@ -65,15 +78,36 @@
 
 - RealPython.com / [Python Development Tools](https://realpython.com/tutorials/tools/)  *the most common tools used in the Python ecosystem*
 - Хабр / [Ускоряем разработку: инструменты экосистемы Python](https://habr.com/ru/companies/ru_mts/articles/907622/)
+- MachineLearningMastery.com / [Exploring the Python Ecosystem](https://machinelearningmastery.com/exploring-the-python-ecosystem/)
+- Medium
+   - [Understanding the Python Ecosystem: A Comprehensive Guide](https://medium.com/@instailyacademy/understanding-the-python-ecosystem-a-comprehensive-guide-1fe78b7c6440) by *Instaily Academy*
+   - [Pithy guide to Python ecosystem](https://itnext.io/pithy-guide-to-python-ecosystem-ad9dd334a844) by *Héla Ben Khalfallah*
+   - [Understanding the Python Ecosystem: Modules, Packages, Libraries, and Frameworks, with a Focus on TensorFlow](https://medium.com/@ajeet214/understanding-the-python-ecosystem-modules-packages-libraries-and-frameworks-with-a-focus-on-cb4602b5d31c) by *Ajeet Verma*
 
 # Typing
 
 - RealPython.com / [Duck Typing in Python: Writing Flexible and Decoupled Code](https://realpython.com/duck-typing-python/)
-- [mypy-lang.org](https://www.mypy-lang.org/)  *is an optional static type checker for Python that aims to combine the benefits of dynamic (or "duck") typing and static typing.*
-   - [python/mypy](https://github.com/python/mypy)  *Optional static typing for Python*
 - [microsoft/pyright](https://github.com/microsoft/pyright)  *Static Type Checker for Python*
 - [Pyrefly](https://pyrefly.org/)  *A Static Type Checker for Python*
    - [facebook/pyrefly](https://github.com/facebook/pyrefly)
+- Dropbox / [Our journey to type checking 4 million lines of Python](https://dropbox.tech/application/our-journey-to-type-checking-4-million-lines-of-python) by *Jukka Lehtosalo*
+- Towards Data Science / [Type Hints in Python](https://towardsdatascience.com/type-hints-in-python-1c096f44f375/)
+- [astral-sh/ty](https://github.com/astral-sh/ty)  *An extremely fast Python type checker and language server, written in Rust.*
+
+## Strings
+
+- Real Python / [Unicode & Character Encodings in Python: A Painless Guide](https://realpython.com/python-encodings-guide/)
+
+## mypy
+
+- [mypy-lang.org](https://www.mypy-lang.org/)  *is an optional static type checker for Python that aims to combine the benefits of dynamic (or "duck") typing and static typing.*
+   - [python/mypy](https://github.com/python/mypy)  *Optional static typing for Python*
+- Real Python / [Type Checking With Mypy (Video)](https://realpython.com/lessons/type-checking-mypy/)
+- DEV Community / **Advanced Static Typing with mypy** by *Chad Dombrova*
+   - [part 1](https://dev.to/chadrik/the-missing-guide-to-python-static-typing-532i)
+   - [part 2](https://dev.to/chadrik/advanced-static-typing-with-mypy-part2-1f5h)
+   - [r/Python](https://www.reddit.com/r/Python/comments/10vnuxf/lessons_learned_from_7_years_of_using_mypy/)
+- Medium / [The Comprehensive Guide to mypy](https://tusharsadhwani.medium.com/the-comprehensive-guide-to-mypy-b7cd502d04e3) by *Tushar Sadhwani*
 
 # Wikipedia
 
@@ -81,6 +115,7 @@
 
 # Books
 
+- Real Python / [The Best Python Books](https://realpython.com/best-python-books/)
 - **Automate the Boring Stuff with Python. Practical Programming for Total Beginners** by *Al Sweigart*
 - [**Essential SQLAlchemy**](https://www.oreilly.com/library/view/essential-sqlalchemy-2nd/9781491916544/) by *Jason Myers and Rick Copeland* - 206 pages
 - [**Math Adventures with Python. An Illustrated Guide to Exploring Math with Code**](https://nostarch.com/mathadventures) by *Peter Farrell* - 304 pages
@@ -96,6 +131,7 @@
 - **Python API Development Fundamentals. Develop a full-stack web application with Python and Flask** by *Jack Chan, Ray Chung, Jack Huang*
 - **Flask: Building Python Web Services. Unleash the full potential of the Flask web framework by creating small to large and powerful web applications. A course in three modules** by *Gareth Dwyer, Shalabh Aggarwal, Jack Stouffer*
 - RealPython.com / [Use a Flask Blueprint to Architect Your Applications](https://realpython.com/flask-blueprint/)
+- The GitHub Blog / [GitHub for Beginners: Building a REST API with Copilot](https://github.blog/ai-and-ml/github-copilot/github-for-beginners-building-a-rest-api-with-copilot/)  *creating a Python/Flask backend with GitHub Copilot's help, covering database setup, user authentication, endpoints*
 
 # Django
 
@@ -106,12 +142,21 @@
 - [JetBrains](https://www.youtube.com/@JetBrainsTV) / [Working with Django in PyCharm Professional Edition](https://www.youtube.com/playlist?list=PLQ176FUIyIUaa3jJ2LJFg05-xlO5bdEsK)
 - [encode/django-rest-framework](https://github.com/encode/django-rest-framework)  *Web APIs for Django. 🎸*
 
-# Test
+# Test-Driven Development (TDD)
 
 - [**Python Unit Test Automation. Automate, Organize, and Execute Unit Tests in Python**](https://link.springer.com/book/10.1007/978-1-4842-7854-3#about) by *Ashwin Pajankar* - 209 pages
-- [**Python Testing with pytest. Simple, Rapid, Effective, and Scalable**](https://pragprog.com/titles/bopytest2/python-testing-with-pytest-second-edition/) by *Brian Okken* - 272 pages
 - [Hypothesis](https://hypothesis.works/) *is a modern implementation of property based testing*
    - [documentation](https://hypothesis.readthedocs.io/en/latest/)
+
+## pytest
+
+- [**Python Testing with pytest. Simple, Rapid, Effective, and Scalable**](https://pragprog.com/titles/bopytest2/python-testing-with-pytest-second-edition/) by *Brian Okken* - 272 pages
+- журнал «Код» / [Pytest: что это и как фреймворк помогает тестировать приложения на Python](https://thecode.media/pytest-testirovanie-na-python/)
+- [pytest fixtures are magic!](https://www.revsys.com/tidbits/pytest-fixtures-are-magic/)
+   - [r/programming](https://www.reddit.com/r/programming/comments/14wxk2j/pytest_fixtures_are_magic/)
+- YouTube / [pytest magic](https://www.youtube.com/watch?v=5n5REOA8PFA)
+   - Medium / [PyTest Magic Screencast](https://wbrucek.medium.com/pytest-magic-screenca-28bd4aaf207)  *by Bruce Krayenhoff*
+- [Harnessing the magic of pytest and mocking for transformers models](https://flaviasalutari.github.io//blog/2023/pytest-for-transformers/) by *Flavia Salutari*
 
 # Tkinter (Python's de-facto standard GUI)
 
@@ -141,17 +186,28 @@
 # Object-oriented (OO)
 
 - freeCodeCamp.org / [What is Polymorphism in Python? Explained with an Example](https://www.freecodecamp.org/news/what-is-polymorphism-in-python-example/)  *The word Polymorphism comes from the Greek and means "having many forms".*
+- [20 most common magic methods in Python OOP](https://www.linkedin.com/posts/avi-chawla_20-most-common-magic-methods-in-python-oop-activity-7279786643962699777-q4nx/)
+- Real Python
+   - [Implementing an Interface in Python](https://realpython.com/python-interface/)  *how to implement formal and informal interfaces*
+   - [Understanding Informal Interfaces (Video)](https://realpython.com/videos/understanding-informal-interfaces/)
+   - [SOLID Principles: Improve Object-Oriented Design in Python](https://realpython.com/solid-principles-python/)  *These principles can help you create code that is more maintainable, extensible, scalable, and testable.*
 
 # Error Handling
 
 - freeCodeCamp.org / [Error Handling in Python – try, except, else, & finally Explained with Code Examples](https://www.freecodecamp.org/news/error-handling-in-python-introduction/)  *When you're coding in Python, you'll need to know how to handle errors effectively. So Gage wrote this guide to teach you about basic error handling techniques in Python. He covers try, except, else, and finally & demos how they work with code examples.*
-- KDnuggets.com / [5 Error Handling Patterns in Python (Beyond Try-Except)](https://www.kdnuggets.com/5-error-handling-patterns-in-python-beyond-try-except)
+- KDnuggets.com
+   - [5 Error Handling Patterns in Python (Beyond Try-Except)](https://www.kdnuggets.com/5-error-handling-patterns-in-python-beyond-try-except)
+   - [7 Python Errors That Are Actually Features](https://www.kdnuggets.com/7-python-errors-that-are-actually-features)
 
 # Logging
 
-- RealPython.com / [Logging in Python: Introduction (Video)](https://realpython.com/videos/logging-python-introduction/)
+- RealPython.com
+   - [Logging in Python: Introduction (Video)](https://realpython.com/videos/logging-python-introduction/)
+   - [How to Use Loguru for Simpler Python Logging](https://realpython.com/python-loguru/)  *spend less time wrestling with logging configuration and more time using logs effectively to debug issues*
 - Хабр / [Тонкости работы с логгированием в Python: краткий гайд для разработчиков](https://habr.com/ru/articles/899244/)
 - [DogukanUrker/Tamga](https://github.com/dogukanurker/tamga)  *Modern, logging utility for Python with multiple output formats and colorful console output.*
+- [The Hitchhiker's Guide to Python](https://docs.python-guide.org/) / Writing Great Python Code / [Logging](https://docs.python-guide.org/writing/logging/)
+- Dash0 / [Application Logging in Python: Recipes for Observability](https://www.dash0.com/guides/logging-in-python)
 
 # Persistence
 
@@ -159,12 +215,15 @@
 
 # Memory Management
 
+- Real Python / [Memory Management in Python](https://realpython.com/python-memory-management/)  *about Python’s internal memory management algorithms*
 - Хабр / [Управление памятью в Python: как язык заботится о ресурсах за вас и когда стоит вмешаться](https://habr.com/ru/companies/ibs/articles/905376/)
 
 # ORM
 
 - GitHub / [Tortoise](https://github.com/tortoise)  *Familiar asyncio ORM for python, built with relations in mind*
    - [tortoise/orm-benchmarks](https://github.com/tortoise/orm-benchmarks)  *Simple benchmark suite so we can make tortoise go faster*
+- Хекслет / [Python: Django ORM](https://ru.hexlet.io/courses/python-django-orm)
+   - [Эффективное использование ORM](https://ru.hexlet.io/courses/python-django-orm/lessons/efficiency/theory_unit)
 
 # Critique
 
@@ -173,8 +232,15 @@
 # Command-Line
 
 - [tomerfiliba/plumbum](https://github.com/tomerfiliba/plumbum)  *is a small yet feature-rich library for shell script-like programs*
-- RealPython.com / [Click and Python: Build Extensible and Composable CLI Apps](https://realpython.com/python-click/)  *how to use the Click library to build robust, extensible, and user-friendly command-line interfaces (CLI) for your Python automation and tooling scripts.*
+- RealPython.com
+   - [Click and Python: Build Extensible and Composable CLI Apps](https://realpython.com/python-click/)  *how to use the Click library to build robust, extensible, and user-friendly command-line interfaces (CLI) for your Python automation and tooling scripts.*
+   - [4 Techniques for Testing Python Command-Line (CLI) Apps](https://realpython.com/python-cli-testing/)  *"lo-fi" print debugging, using a visual debugger, unit testing, and integration testing*
+   - [Command Line Interfaces in Python (Overview) (Video)](https://realpython.com/videos/cli-python-overview/)
 - [pexpect/pexpect](https://github.com/pexpect/pexpect)  *A Python module for controlling interactive programs in a pseudo-terminal*
+
+# GUI
+
+- Real Python / [Build Cross-Platform GUI Apps With Kivy](https://realpython.com/courses/cross-platform-gui-apps-kivy/)
 
 # Debugging
 
@@ -183,15 +249,22 @@
 
 # Versus
 
+- Real Python / [Python vs JavaScript for Pythonistas](https://realpython.com/python-vs-javascript/)
 - Хабр / [Python vs Java: кто быстрее и дешевле](https://habr.com/ru/companies/ru_mts/articles/912730/)
 
 # Curriculum, roadmaps
 
 - [Python Engineer Roadmap!](https://www.linkedin.com/feed/update/urn:li:groupPost:101591-7261238636723998721/)
 - [Python learning roadmap](https://www.linkedin.com/feed/update/urn:li:groupPost:10350430-7280235440761147392/)
+- Хабр / [Самый полный Роадмеп бэкенд-разработчика на Python с нуля 2025](https://habr.com/ru/articles/919588/)
 
 # Courses
 
+- Coursera
+   - [Microsoft Python Development Professional Certificate](https://www.coursera.org/professional-certificates/microsoft-python-developer)
+- Selectel
+   - [Изучаем Python: теория, практика, настройка инструментов](https://selectel.ru/blog/courses/course-python/)
+      - Хабр / [Selectel выпустил бесплатный курс по Python](https://habr.com/ru/companies/selectel/news/878306/)
 - Senior Junior / [Python](https://senjun.ru/courses/python/)
 
 # Design Patterns
@@ -201,3 +274,7 @@
       - Хабр / [Паттерны проектирования в Python, о которых следует забыть](https://habr.com/ru/companies/piter/articles/939022/)
    - [Part 2](https://www.lihil.cc/blog/design-patterns-you-should-unlearn-in-python-part2/)
       - Хабр / [Часть вторая](https://habr.com/ru/companies/piter/articles/941606/)
+
+# Games
+
+- HowToGeek.com / [4 Great Games That Teach You Python (Without Feeling Like Work)](https://www.howtogeek.com/great-games-that-teach-you-python-without-feeling-like-work/)

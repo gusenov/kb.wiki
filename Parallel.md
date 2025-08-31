@@ -9,6 +9,7 @@
 - freeCodeCamp.org
    - [Learn CUDA Programming](https://www.freecodecamp.org/news/learn-cuda-programming/)
       - Хабр / [freeCodeCamp выпустила бесплатный курс по программированию CUDA](https://habr.com/ru/news/846984/)
+- Towards Data Science / [How to Process 10k Images in Seconds](https://towardsdatascience.com/how-to-process-10k-images-in-seconds-e99661f5c2b5/)  *how to efficiently process an image dataset by running the processing in parallel on all available cores*
 
 # Books
 

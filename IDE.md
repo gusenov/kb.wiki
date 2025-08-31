@@ -88,6 +88,7 @@
 # Emacs
 
 - [Emacs Stack Exchange](https://emacs.stackexchange.com/)
+- Real Python / [Emacs: The Best Python Editor?](https://realpython.com/emacs-the-best-python-editor/)
 
 # Xcode
 

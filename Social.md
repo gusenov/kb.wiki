@@ -31,6 +31,10 @@
 
 - [davidteather/TikTok-Api](https://github.com/davidteather/TikTok-Api)  *The Unofficial TikTok API Wrapper In Python*
 
+# Instagram
+
+- Real Python / [How to Make an Instagram Bot With Python and InstaPy](https://realpython.com/instagram-bot-python-instapy/)
+
 # Courses
 
 - [Jon Pearce](https://www.cs.sjsu.edu/~pearce/pearce.html)
