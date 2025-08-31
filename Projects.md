@@ -14,10 +14,6 @@
 
 - freeCodeCamp.org / [How to Build a Countdown Timer with React – A Step-by-Step Guide](https://www.freecodecamp.org/news/build-a-countdown-timer-with-react-step-by-step/)  *You'll create the components and forms, handle start, stop, & reset functionality, format the time, & more.*
 
-# Memory Card Game
-
-- freeCodeCamp.org / [How to Build a Memory Card Game Using React](https://www.freecodecamp.org/news/how-to-build-a-memory-card-game-using-react/)  *You'll add game features like dynamic gameplay, card shuffling, animations, & more.*
-
 # Blog
 
 - [Racket Documentation](https://docs.racket-lang.org/) / [Simple web journal—a “blog”](https://docs.racket-lang.org/continue/index.html)
@@ -55,3 +51,7 @@
 # URL Shortener
 
 - Real Python / [Building a URL Shortener With FastAPI and Python](https://realpython.com/courses/url-shortener-fastapi/)
+
+# Marketplace
+
+- freeCodeCamp / [Learn Django by Building a Marketplace](https://www.freecodecamp.org/news/learn-django-by-building-a-marketplace/)  *authentication, a sleek dashboard*

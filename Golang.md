@@ -35,6 +35,8 @@
    - [Часть первая: скелет, НТТР-сервер и конфигурация](https://habr.com/ru/companies/yandex_praktikum/articles/854482/)
    - [Часть 2: отправка ответов в формате JSON](https://habr.com/ru/companies/yandex_praktikum/articles/885946/)
    - [Часть 3: форматирование и обёртывание ответов JSON](https://habr.com/ru/companies/yandex_praktikum/articles/927524/)
+- [Hyrum's Law in Golang](https://abenezer.ca/blog/hyrum-law-in-golang) by *Abenezer Belachew*
+   - [Радио-Т Подкаст 936](https://radio-t.com/p/2024/11/23/podcast-936/) / Hyrum Law
 
 # Collections
 

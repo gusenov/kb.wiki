@@ -257,6 +257,9 @@
 - [r/StardewValley](https://www.reddit.com/r/StardewValley/)
    - [How do you begin creating something like Stardew Valley?](https://www.reddit.com/r/StardewValley/comments/4acds9/how_do_you_begin_creating_something_like_stardew/)
 - Fungies.io / [How to make a Stardew Valley clone in GoDot](https://fungies.io/how-to-make-a-stardew-valley-clone-in-godot/)
+- freeCodeCamp / [Create Stardew Valley Using Python and Pygame](https://www.freecodecamp.org/news/create-stardew-valley-using-python-and-pygame/)
+- iXBT
+   - [Игрок запустил Stardew Valley 10 000 раз и получил неожиданное сообщение от разработчика](https://ixbt.games/news/2025/01/29/igrok-zapustil-stardew-valley-10-000-raz-i-polucil-neozidannoe-soobshhenie-ot-razrabotcika.html)
 
 ## RPG (role-playing game)
 
@@ -304,7 +307,10 @@
 - iXBT
    - [Extraction-шутер - мертворождённый жанр или нет?](https://www.ixbt.com/live/games/extraction-shuter-mertvorozhdennyy-zhanr-ili-net.html)
    - [Вспоминаем .kkrieger — 3D-шутер, который весит всего 96 килобайт](https://www.ixbt.com/live/games/kkrieger-3d-shuter-kotoryy-vesit-vsego-96-kilobayt.html)
-- Хабр / [Как мы написали самый¹ быстрый 2.5D шутерный движок за историю человечества и как он работает](https://habr.com/ru/articles/904680/)
+- Хабр
+   - [Как сделать 3D шутер на JavaScript за пару дней](https://habr.com/ru/articles/164003/)
+   - [Как мы написали самый¹ быстрый 2.5D шутерный движок за историю человечества и как он работает](https://habr.com/ru/articles/904680/)
+- YouTube / [(COMPLETE) How to Make a Shooter Game in Scratch](https://www.youtube.com/playlist?list=PLYXukbXFJeKumTPNnFQGjryeJ-ZboM3gU)
 
 # Wikipedia
 
@@ -441,6 +447,7 @@
 - [Это случилось, Doom запустили на видеокарте. Без процессора и остального](https://itc.ua/news/eto-sluchylos-doom-zapustyly-na-vydeokarte-bez-protsessora-y-ostalnogo/)
 - DTF / [ИИ от Google имитирует DOOM в режиме реального времени, открывая новые возможности для разработки игр](https://dtf.ru/games/2984133-ii-ot-google-imitiruet-doom-v-rezhime-realnogo-vremeni-otkryvaya-novye-vozmozhnosti-dlya-razrabotki-igr)
 - Overclockers.ru / [Джон Кармак написал движок самого первого Doom в течение 28-часового кодинг-марафона](https://overclockers.ru/games/show/139145/dzhon-karmak-napisal-dvizhok-samogo-pervogo-doom-v-techenie-28-chasovogo-koding-marafona)
+- 3ДНьюс / [Энтузиаст портировал Doom прямо в документ Word — игра работает хорошо, но звука нет](https://3dnews.ru/1116976/entuziast-portiroval-doom-pryamo-v-dokument-word-igra-rabotaet-horosho-no-zvuka-net)
 
 # Arkane Studios
 
@@ -610,6 +617,8 @@
 - iPhones.ru / [Взял чужую игру и переделал в культовый хит. Как появился Minecraft, в который играет весь мир](https://www.iphones.ru/iNotes/istoriya-minecraft-kto-pridumal-glavnuyu-igru-sovremennoy--industrii#google_vignette)
 - GeekBrains / [В чем суть Майнкрафта: свобода творчества и развитие](https://gb.ru/blog/sut-mainkrafta/)
 - 3ДНьюс / [Minecraft запустили на 20-летней видеокарте с 8 Мбайт видеопамяти](https://3dnews.ru/1122274/minecraft-zapustili-na-20letney-videokarte-s-8-mbayt-videopamyati)
+- CQ / [На каком языке программирования написали Minecraft](https://cq.ru/articles/gaming/na-kakom-iazyke-napisan-minecraft)
+- Хабр / [Представлен сервер Minecraft, написанный на COBOL](https://habr.com/ru/news/870228/)
 
 # KZ
 
@@ -619,6 +628,19 @@
 
 - [lichess.org](https://lichess.org/)  *Free Online Chess*
    - [GitHub](https://github.com/lichess-org)
+- freeCodeCamp / [Code A Chess Game with an AI Opponent](https://www.freecodecamp.org/news/code-a-chess-game-with-ai-opponent/)  *chessboard dynamics, game mechanics, AI integration*
+
+# Backgammon
+
+- Wikipedia
+   - [Backgammon](https://en.wikipedia.org/wiki/Backgammon)
+- Хабр
+   - Как я создавал онлайн игру «нарды»
+      - [(часть первая)](https://habr.com/ru/articles/832796/)
+      - [(часть вторая). Сервер / Хабр](https://habr.com/ru/articles/836698/)
+      - [(часть третья). Сервер / Хабр](https://habr.com/ru/articles/838342/)
+      - [(часть четвертая). Сервер / Хабр](https://habr.com/ru/articles/840146/)
+      - [(часть пятая). Сервер / Хабр](https://habr.com/ru/articles/841546/)
 
 # Twisted Metal
 
@@ -633,3 +655,66 @@
 # Казаки
 
 - [ereb-thanatos/cossacks-revamp-2017](https://github.com/ereb-thanatos/cossacks-revamp-2017)
+
+# Memory Card Game
+
+- freeCodeCamp.org / [How to Build a Memory Card Game Using React](https://www.freecodecamp.org/news/how-to-build-a-memory-card-game-using-react/)  *You'll add game features like dynamic gameplay, card shuffling, animations, & more.*
+
+# Snake
+
+- Wikipedia
+   - [Snake (video game genre)](https://en.wikipedia.org/wiki/Snake_(video_game_genre))
+- freeCodeCamp.org / [How to Build a Snake Game using Phaser.js](https://www.freecodecamp.org/news/how-to-build-a-snake-game-using-phaserjs/)  *Who doesn't love the good old 90s Snake game?*
+- 3ДНьюс / [Представлена самая маленькая игра «Змейка» — она «поедает» субпиксели дисплея](https://3dnews.ru/1117294/razrabotchik-sozdal-versiyu-igri-zmeyka-ispolzuya-krohotnie-subpikseli-displeya)
+- 4PDA / [Легендарную «Змейку» сжали до 56 байт. Она помещается даже в QR-коде](https://4pda.to/2025/01/15/437437/legendarnuyu_zmejku_szhali_do_56_bajt_ona_pomeschaetsya_dazhe_v_qr_kode/)
+
+# Asteroids
+
+- Wikipedia
+   - [Asteroids (video game)](https://en.wikipedia.org/wiki/Asteroids_(video_game))
+- Real Python / [Build an Asteroids Game With Python and Pygame](https://realpython.com/asteroids-game-python/)  *Step by step, you'll add images, input handling, game logic, sounds, and text to your program*
+
+# Tic Tac Toe
+
+- freeCodeCamp.org / [How to Build a Tic Tac Toe Game with Phaser.js](https://www.freecodecamp.org/news/how-to-build-a-tic-tac-toe-game-with-phaserjs/)  *You'll set up the game config, preload assets, draw the grid, start and stop the game, check for a winner, and more.*
+
+# Minesweeper
+
+- Wikipedia
+   - [Minesweeper (video game)](https://en.wikipedia.org/wiki/Minesweeper_(video_game))
+- Хабр
+   - От консоли к GUI: Как написать игру «Сапёр» на Python с нуля
+      - [версия консоли (часть первая)](https://habr.com/ru/articles/936038/)
+      - [версия GUI (часть вторая)](https://habr.com/ru/articles/937688/)
+
+# Hangman
+
+- Real Python / [Build a Hangman Game With Python and PySimpleGUI](https://realpython.com/hangman-python-pysimplegui/)
+
+# The Sims
+
+- 4PDA / [Почему у The Sims не было конкурентов? Автор inZOI понял это на своей шкуре](https://4pda.to/2025/03/16/439745/pochemu_u_the_sims_ne_bylo_konkurentov_avtor_inzoi_ponyal_eto_na_svoej_shkure/)
+   - *Проблемы возникают не только при добавлении новых вещей — они растут по экспоненте. В какой-то момент поиск багов в такой огромной игре превращается в догонялки с невидимыми призраками.*
+
+# Pong
+
+- GDevelop / [Ping pong - a game example](https://gdevelop.io/game-example/free/ping-pong)
+- Instructables / [Pong : 9 Steps (with Pictures)](https://www.instructables.com/Pong/)
+- IndieGameDev.net / [How To Make Pong: The Architecture](https://indiegamedev.net/2020/02/09/making-your-first-game-pong-the-architecture/)
+- Godot
+   - gameidea.org / [Make Pong Game in Godot](https://gameidea.org/2024/10/05/make-pong-game-in-godot/)
+      - [Godot Forum](https://forum.godotengine.org/t/how-to-make-a-pong-game-beginner-tutorial/87074)
+- r/gamedev / [Is Pong really a good starting point?](https://www.reddit.com/r/gamedev/comments/3aguu7/is_pong_really_a_good_starting_point/)
+- Scratch Wiki / [How to Make a Pong Game](https://en.scratch-wiki.info/wiki/How_to_Make_a_Pong_Game)
+- MIT App Inventor / [Pong](https://appinventor.mit.edu/explore/teach/pong)
+- Construct.net / [Pong Game Beginner](https://www.construct.net/en/tutorials/pong-game-beginner-937)
+
+# Kirby
+
+- Wikipedia
+   - [Kirby (series)](https://en.wikipedia.org/wiki/Kirby_(series))
+- freeCodeCamp.org / [Code a Kirby Clone with TypeScript and Kaboom.js](https://www.freecodecamp.org/news/code-a-kirby-clone-with-typescript-and-kaboomjs/)
+
+# Wordle
+
+- Real Python / [Create a Python Wordle Clone With Rich](https://realpython.com/courses/python-wordle-clone/)

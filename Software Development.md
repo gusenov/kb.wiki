@@ -8,6 +8,8 @@
    - [harmful.cat-v.org/software](https://harmful.cat-v.org/software/)  *harmful stuff*
       - [Dynamic Linking](https://harmful.cat-v.org/software/dynamic-linking/)
          - [Hacker News](https://news.ycombinator.com/item?id=4245815)
+- Quora / [What part of software development do you think is the most difficult?](https://code.quora.com/What-part-of-software-development-do-you-think-is-the-most-difficult)
+- r/programming / [What is the hardest thing in software development?](https://www.reddit.com/r/programming/comments/10942n3/what_is_the_hardest_thing_in_software_development/)
 
 # Books
 
@@ -19,6 +21,7 @@
 
 - **[Software Requirements Essentials. Core Practices for Successful Business Analysis](http://www.softwarereqs.com/)** by *Karl Wiegers and Candase Hokanson* - 208 pages
 - **[Managing Software Requirements the Agile Way](https://www.packtpub.com/product/managing-software-requirements-the-agile-way/9781800206465)** by *Fred Heath* - 214 pages
+- Stack Overflow / [The hardest part of building software is not coding, it's requirements](https://stackoverflow.blog/2023/12/29/the-hardest-part-of-building-software-is-not-coding-its-requirements/)
 
 # Wikipedia
 
@@ -194,3 +197,8 @@
 # Curriculum, roadmaps
 
 - DEV Community / [From Junior to Senior: The Skills Roadmap No One Talks About](https://dev.to/teamcamp/from-junior-to-senior-the-skills-roadmap-no-one-talks-about-18fn)
+
+# Race
+
+- The GitHub Blog / [Q1 2025 Innovation Graph update: Bar chart races, data visualization on the rise, and key research](https://github.blog/news-insights/policy-news-and-insights/q1-2025-innovation-graph-update-bar-chart-races-data-visualization-on-the-rise-and-key-research/)
+   - [Who's winning the global software development race? 🚀](https://www.linkedin.com/posts/github_whos-winning-the-global-software-development-activity-7366760495170641921-17Bw/)

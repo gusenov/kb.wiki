@@ -6,6 +6,8 @@
 - Skillbox Media / [Разработчик, талантливый бизнесмен и создатель Steam. Gabe Newell в цитатах](https://skillbox.ru/media/gamedev/geyb-nyuell-v-tsitatakh/)
 - Hvitis.dev / [Solo Game Development Adventure 1 - Beginning of The C# Adventure](https://www.hvitis.dev/blog/how-to-start-developing-a-game-like-stardew-valley-using-monogames-xna)
 - [I wish game development was mostly making swords and dragons but it turns out it's mostly buttons and dialogs.](https://www.linkedin.com/posts/richtaur_i-wish-game-development-was-mostly-making-activity-7330754243810811904-sZYi/)
+- [Programming Vehicles in Games](https://wassimulator.com/blog/programming/programming_vehicles_in_games.html)
+   - Хабр / [Программирование автомобилей в играх](https://habr.com/ru/articles/931822/)
 
 # Books
 
@@ -16,8 +18,9 @@
 # History
 
 - Хабр
-   - [Простой советский геймдев: многокадровый, цветной](https://habr.com/ru/companies/ruvds/articles/835628/)
    - [Изометрия в играх. С чего все начиналось?](https://habr.com/ru/articles/568194/)
+   - [Простой советский геймдев: многокадровый, цветной](https://habr.com/ru/companies/ruvds/articles/835628/)
+   - [Геймдев XX века: как делались игры нашего детства](https://habr.com/ru/companies/ispsystem/articles/905878/)
    - История Flash-игр
       - [Часть 1: Энтузиасты](https://habr.com/ru/articles/911058/)
       - [Часть 2: Монетизация](https://habr.com/ru/articles/911238/)
@@ -28,6 +31,12 @@
 
 - DTF / [Кадровый голод, бесплатный банк ассетов, требовательная аудитория: как выглядит российский геймдев сегодня](https://dtf.ru/gameindustry/2806818-kadrovyi-golod-besplatnyi-bank-assetov-trebovatelnaya-auditoriya-kak-vyglyadit-rossiiskii-geimdev-segodnya)  *11 июля 2024*
 - Инде / [«Имеет смысл выпускать игры чаще, но проще»: что происходит в 2024 году](https://inde.io/article/90407-imeet-smysl-vypuskat-igry-chasche-no-prosche-chto-proishodit-s-tatarstanskim-geymdevom-v-2024-godu)  *27.08.2024*
+
+# What's next
+
+- DeconstructorOfFun.com / [AI Gaming Revolution: Shaping the Future of Play](https://www.deconstructoroffun.com/blog/2023/9/19/ai-gaming-revolution-shaping-the-future-of-play)  *2023/9/19*
+   - Хабр / [Революция искусственного интеллекта в игровой индустрии: Формирование будущего видеоигр](https://habr.com/ru/companies/otus/articles/838222/)
+- iXBT / [Какими будут игры через 25 лет? Будущее игровой индустрии глазами разработчиков](https://ixbt.games/articles/2024/11/14/kakimi-budut-igry-cerez-25-let-budushhee-igrovoi-industrii-glazami-razrabotcikov.html)  *14 ноя 2024*
 
 # Device
 
@@ -132,7 +141,9 @@
    - [Создаем изометрические уровни игры с помощью Stable Diffusion](https://habr.com/ru/articles/806573/)
    - [В социальной сети X рассказали историю создания мобильной игры, которую полностью разработали с помощью нейросетей](https://habr.com/ru/news/829624/)
    - [Лучшие нейросети для создания игр](https://habr.com/ru/companies/ggsel/articles/925196/)
-- Пикабу / [Использование нейросетей и процедурной генерации в играх. Хорошо или плохо?](https://pikabu.ru/story/ispolzovanie_neyrosetey_i_protsedurnoy_generatsii_v_igrakh_khorosho_ili_plokho_11716606)
+- Пикабу
+   - [Использование нейросетей и процедурной генерации в играх. Хорошо или плохо?](https://pikabu.ru/story/ispolzovanie_neyrosetey_i_protsedurnoy_generatsii_v_igrakh_khorosho_ili_plokho_11716606)
+   - [Как нейросети упрощают мне разработку игр в плане графики](https://pikabu.ru/story/kak_neyroseti_uproshchayut_mne_razrabotku_igr_v_plane_grafiki_11965974)
 - MIT Technology Review
    - [What impact will AI have on video game development?](https://www.technologyreview.com/2024/09/10/1103752/what-impact-will-ai-have-on-video-game-development/)
 - Tales
@@ -145,6 +156,8 @@
    - [“Living games”: Generative AI in the video game industry](https://blog.google/products/google-cloud/generative-ai-video-games/)  *Mar 17, 2025*
 - Hugging Face.com / [Machine Learning for Games Course](https://huggingface.co/learn/ml-games-course/)
    - [huggingface/making-games-with-ai-course](https://github.com/huggingface/making-games-with-ai-course)
+- Skillbox Media
+   - [Как создать игру с помощью нейросети](https://skillbox.ru/media/code/kak-razrabotat-igru-s-pomoschyu-neyrosetey-opyt-kreativnogo-prodyusera/)
 
 ## Midjourney
 
@@ -158,10 +171,17 @@
 - LetsTryAI.com / [Midjourney Prompts for Game Assets + Prompt Examples](https://letstryai.com/midjourney-prompts-for-game-assets/) by *Milan K*
 - Хабр
    - [Midjourney научился генерировать одинаковых персонажей](https://habr.com/ru/companies/cloud4y/news/799887/)
+- OpenArt.ai / [The Best 25 Midjourney Prompts for Game Assets](https://openart.ai/blog/post/midjourney-prompts-for-game-assets)
+
+## Muse AI
+
+- УНИАН / [Microsoft представила Muse AI, первый в мире искусственный интеллект для генерации видеоигр](https://www.unian.net/techno/neiroseti/microsoft-predstavila-muse-ai-pervyy-v-mire-iskusstvennyy-intellekt-dlya-generacii-videoigr-12923709.html)  *22.02.25*
 
 # Languages
 
-- [A collection of videos on programming and scripting languages relevant to game development](https://www.youtube.com/playlist?list=PLS9MbmO_ssyCzjONn8v796nUGRXMX389H) by *[Gamefromscratch](https://www.youtube.com/@gamefromscratch)*
+- [Gamefromscratch](https://www.youtube.com/@gamefromscratch)
+   - [A collection of videos on programming and scripting languages relevant to game development](https://www.youtube.com/playlist?list=PLS9MbmO_ssyCzjONn8v796nUGRXMX389H)
+   - [Game Engines by Language](https://www.youtube.com/playlist?list=PLS9MbmO_ssyBf6rqCLj0nwaz_uCJ8_XZq)
 
 ## Rust
 
@@ -215,9 +235,11 @@
 - **Making Games with JavaScript** by *Christopher Pitt*
 - [JavaScript for Games](https://jsforgames.com/)
 - freeCodeCamp.org
+   - [Powerful JavaScript Frameworks for Game Developers](https://www.freecodecamp.org/news/javascript-frameworks-for-game-developers/)
    - [JavaScript GameDev with Kaboom.js](https://www.freecodecamp.org/news/javascript-gamedev-with-kaboomjs/)
    - [Create an Animated Physics Game with JavaScript](https://www.freecodecamp.org/news/create-an-animated-physics-game-with-javascript/)
       - [LinkedIn](https://www.linkedin.com/posts/free-code-camp_create-an-animated-physics-game-with-javascript-activity-7188930565247496192-cGSd/)
+   - YouTube / [20 Award-Winning JavaScript Games – js13kGames 2021 Winners](https://www.youtube.com/watch?v=UiYhTcqx_wk)
 - [proyecto26/awesome-jsgames](https://github.com/proyecto26/awesome-jsgames)  *A curated list of awesome JavaScript Games*
 
 ## C#
@@ -322,6 +344,11 @@
 - [pafuhana1213/KawaiiPhysics](https://github.com/pafuhana1213/KawaiiPhysics)  *Simple Pseudo Physics for UnrealEngine4 & 5*
 - Shazoo / [Разработчик плагина Kawaii Physics для Unreal Engine обрадовался его использованию в Clair Obscur: Expedition 33](https://shazoo.ru/2025/07/26/170780/razrabotcik-plagina-kawaii-physics-dlia-unreal-engine-obradovalsia-ego-ispolzovaniiu-v-clair-obscur-expedition-33)
 
+## Havok
+
+- 3ДНьюс / [Первое за 10 лет технодемо легендарного физического движка Havok впечатлило геймеров](https://3dnews.kz/1117094/pervoye-za-10-let-tekhnodemo-legendarnogo-fizicheskogo-dvizhka-havok-vpechatlilo-geymerov)  *22.01.2025*
+- Overclockers.ru / [Havok представил первую за 10 лет обновленную технологию физического движка](https://overclockers.ru/blog/goldas/show/204151/Havok-predstavil-pervuju-za-10-let-obnovlennuju-tehnologicheskuju-fizicheskogo-dvizhka)  *22 янв 2025*
+
 # Audio
 
 - **Getting Started with C++ Audio Programming for Game Development. A hands-on guide to audio programming in game development with the FMOD audio library and toolkit** by *David Gouveia*
@@ -359,11 +386,13 @@
 - DTF
    - [Эффекты для игр](https://dtf.ru/gamedev/1582863-ya-u-mamy-veefykser)  *с чего начать?*
 - Хабр
-   - [Как работает графика в видеоиграх?](https://habr.com/ru/companies/serverspace/articles/829774/)
    - [Сам написал, сам полетал: как и зачем я разработал 3D-игру с нуля под компьютеры из 90-х в 2024 году?](https://habr.com/ru/companies/timeweb/articles/827116/)
+   - [Как работает графика в видеоиграх?](https://habr.com/ru/companies/serverspace/articles/829774/)
+   - [Нужен ли играм фотореализм?](https://habr.com/ru/companies/ggsel/articles/903972/)
 - r/gamedev / [For 3D modeling mechanical systems for a game would Solidworks be better than 3DS Max?](https://www.reddit.com/r/gamedev/comments/1z9wos/for_3d_modeling_mechanical_systems_for_a_game/)
 - Quora / [Am I insane for using SolidWorks to design 3D objects for my game?](https://www.quora.com/Am-I-insane-for-using-SolidWorks-to-design-3D-objects-for-my-game)
 - [Visibility Volumes](https://www.linkedin.com/posts/oskar-schramm_the-quake-inspired-trick-that-devs-forgot-activity-7316407216402538496-AjTn/) by *Oskar Schramm*
+- iXBT / [Почему графика в играх не становится лучше](https://www.ixbt.com/live/games/pochemu-grafika-v-igrah-ne-stanovitsya-luchshe.html)  *15 мая 2025*
 
 # Pixel Art
 
@@ -380,6 +409,8 @@
 
 # AI
 
+- Wikipedia
+   - [Machine learning in video games](https://en.wikipedia.org/wiki/Machine_learning_in_video_games)
 - [**Beginning Game AI with Unity. Programming Artificial Intelligence with C#**](https://link.springer.com/book/10.1007/978-1-4842-6355-6#about) by *Sebastiano M. Cossu* - 143 pages
 
 # GUI
@@ -425,6 +456,7 @@
 - Wikipedia
    - [Lag (video games)](https://en.wikipedia.org/wiki/Lag_(video_games))
       - [Cloud gaming](https://en.wikipedia.org/wiki/Lag_(video_games)#Cloud_gaming)
+   - [Netcode](https://en.wikipedia.org/wiki/Netcode)  *is a blanket term most commonly used by gamers relating to networking in online games, often referring to synchronization issues between clients and servers.*
 - [GitHub / A Curated List of Game Network Programming Resources](https://github.com/MFatihMAR/Game-Networking-Resources)
 - [Development and Deployment of Multiplayer Online Games: from social games to MMOFPS, with stock exchanges in between](http://ithare.com/contents-of-development-and-deployment-of-massively-multiplayer-games-from-social-games-to-mmofps-with-stock-exchanges-in-between/)
    - [Leanpub](https://leanpub.com/u/nobugs)
@@ -441,6 +473,7 @@
 - [Amazon GameLift](https://aws.amazon.com/gamelift/) Enhance session-based multiplayer experiences with dedicated cloud servers
 - [PRISM-games](https://www.prismmodelchecker.org/games/) *is an extension of PRISM for the verification of probabilistic systems that can incorporate competitive or collaborative behaviour, modelled as stochastic multi-player games.*
 - [Going Super Sonic with Asio](https://mmoemulator.com/p/going-super-sonic-with-asio/)
+- Хабр / [Как работает сетевой код в многопользовательских играх](https://habr.com/ru/articles/905356/)
 
 # Security
 
@@ -701,7 +734,13 @@
 - YouTube / [Which Engine is the Best Game Engine?](https://www.youtube.com/watch?v=-uoaasddkjg) by *Tony Albrecht* (2014)
 - YouTube / [GCAP 2016: Engines: The Past and Future](https://www.youtube.com/watch?v=IqCPjDGwviY) by *Tony Albrecht*
 - YouTube / [Solving the Right Problems for Engine Programmers](https://www.youtube.com/watch?v=4B00hV3wmMY) by *Mike Acton‌ (TGC 2017)*
-- Хабр / [Разбираемся, на чём делают игры: обзор 13 лучших движков для геймдева](https://habr.com/ru/companies/netologyru/articles/930990/)
+- Хабр
+   - [Не одними Unity и Unreal Engine. Альтернативные игровые движки](https://habr.com/ru/companies/timeweb/articles/876900/)
+   - [Разбираемся, на чём делают игры: обзор 13 лучших движков для геймдева](https://habr.com/ru/companies/netologyru/articles/930990/)
+- YouTube / [Independent Games Summit: A Case for Making Your Own Engine](https://www.youtube.com/watch?v=Qj6dCd8KPKc)
+   - Skillbox Media / [Разработка игрового движка с нуля: шаг к инновациям или безумие?](https://skillbox.ru/media/gamedev/razrabotka-igrovogo-dvizhka-s-nulya-shag-k-innovaciyam-ili-bezumie/)  *13 май 2025*
+- Пикабу / [Разработчики массово отказываются от собственных движков](https://pikabu.ru/story/razrabotchiki_massovo_otkazyivayutsya_ot_sobstvennyikh_dvizhkov_12368544)  *12 февраля 2025*
+- Игромания / [Творец Minecraft посоветовал всем разработчикам создавать собственные движки](https://www.igromania.ru/news/146519/tvorets-minecraft-posovetoval-vsem-razrabotchikam-sozdavat-sobstvennyie-dvizhki/)
 
 ## [Unreal Engine](https://www.unrealengine.com/)
 
@@ -765,6 +804,11 @@
    - [How To Create A First Person Shooter In Unreal Engine 5](https://www.udemy.com/course/how-to-create-a-first-person-shooter-in-unreal-engine/)
 - [retopology tool for Unreal Engine 5](https://www.linkedin.com/posts/ayattache_retopology-unrealengine-gamedev-ugcPost-7236587794180034560-XlLM/) by *Ayoub Attache*
 
+### 6
+
+- iXBT / [Движок Unreal Engine 6 появится в ближайшие годы? Босс Epic Games Тим Суини поделился виденьем будущего](https://ixbt.games/news/2025/05/01/dvizok-unreal-engine-6-poyavitsya-v-blizaisie-gody-boss-epic-games-tim-suini-podelilsya-videnem-budu.html)  *01 мая 2025*
+- Overclockers.ru / [Ключевым улучшением Unreal Engine 6 станет переход на многопоточную архитектуру](https://overclockers.ru/blog/Razg0n_blog/show/222867/Kljuchevym-uluchsheniem-Unreal-Engine-6-stanet-perehod-na-mnogopotochnuju-arhitekturu)  *6 май 2025*
+
 ## Unity
 
 - Books
@@ -824,6 +868,9 @@
 - Toptal.com / [Unity MVC Tutorial: Level Up Your Game Development with MVC](https://www.toptal.com/unity-unity3d/unity-with-mvc-how-to-level-up-your-game-development)
 - GameDeveloper.com / [Quickly Learn to Create Isometric Games Like Clash of Clans or AOE](https://www.gamedeveloper.com/business/quickly-learn-to-create-isometric-games-like-clash-of-clans-or-aoe)
 - [proyecto26/RestClient](https://github.com/proyecto26/RestClient)  *🦄 A Promise based REST and HTTP client for Unity 🎮*
+- [Unity Physics in 60 seconds](https://www.linkedin.com/posts/peter-m-2a0427145_unity3d-gamedev-unitytips-activity-7361006890018861056-9aNJ/)
+- Хабр / [На защите GameDev'a: статический анализ и Unity](https://habr.com/ru/companies/pvs-studio/articles/932356/)
+- freeCodeCamp / [Create a simple MMO Game in Unity](https://www.freecodecamp.org/news/create-a-simple-mmo-game-in-unity/)  *A Massively Multiplayer Online game is a video game where tons of players can interact in one virtual world. And in this course, Beau teaches you how to build your own MMO game. You'll power it with the Unity game engine, write scripts to control player movement in C#, & use SpacetimeDB to manage player data.*
 
 ## Godot
 
@@ -1131,8 +1178,11 @@
 
 # [Nau Engine](https://nauengine.org/)
 
+- [GitHub](https://github.com/NauEngine)
 - ВКонтакте / [Nau Engine](https://vk.com/nauengine) / [Nau Engine: взгляд под капот. Ядро движка](https://vk.com/@-220611591-nau-engine-vzglyad-pod-kapot-yadro-dvizhka)
 - Хабр / [Nau Engine](https://habr.com/ru/companies/nau_engine/profile/) / [Nau Engine: взгляд под капот. Ядро движка](https://habr.com/ru/companies/nau_engine/articles/848238/)
+- PVS-Studio
+   - [Первая часть исследования Nau Engine](https://pvs-studio.ru/ru/blog/posts/cpp/1221/)
 
 # [Claw Engine](https://bearheadstudio.ru/claw_engine)
 
@@ -1146,6 +1196,17 @@
 # [HaxeFlixel](https://haxeflixel.com/)  *Free, cross-platform 2D game engine powered by Haxe and OpenFL*
 
 - [GitHub](https://github.com/HaxeFlixel)
+
+# [RPG Developer Bakin](https://rpgbakin.com/en/)
+
+- Shazoo / [Японский движок Bakin упрощает создание RPG в стиле HD-2D без программирования](https://shazoo.ru/2025/08/28/172213/iaponskii-dvizok-bakin-uproshhaet-sozdanie-rpg-v-stile-hd-2d-bez-programmirovaniia)
+
+# CryEngine
+
+- Overclockers.ru / [Краткий обзор игр на движке CryEngine](https://overclockers.ru/blog/wwr222/show/209725/Kratkij-obzor-igr-na-dvizhke-CryEngine)
+- iXBT
+   - [CryEngine не уступает UE5 даже без трассировки лучей, заговор против PS5](https://ixbt.games/news/2025/02/12/cryengine-ne-ustupaet-ue5-daze-bez-trassirovki-lucei-zagovor-protiv-ps5-samoe-interesnoe-za-11-fevra.html)  *12 февраля 2025*
+   - [CryEngine «уделывает» Unreal Engine 5 даже на старых процессорах. Digital Foundry исследовали Kingdom Come 2](https://ixbt.games/news/2025/02/21/cryengine-udelyvaet-unreal-engine-5-daze-na-staryx-processorax-digital-foundry-issledovali-kingdom-c.html)  *21 фев 2025*
 
 # Roadmap
 
@@ -1219,7 +1280,15 @@
    - [«Любая игра — это система механизмов»](https://skillbox.ru/media/gamedev/story-aleksandr-eryomin/)
 - Хабр
    - [Ортогональный дизайн — один из важнейших принципов геймдизайна](https://habr.com/ru/companies/serverspace/articles/842642/)
+   - [Кто съедает AAA игры и зачем?](https://habr.com/ru/articles/892358/)
 - Overclockers.ru / [Кодзима мечтает создавать игры, которыми будут восхищаться в далёком будущем](https://overclockers.ru/blog/amogus54/show/187510/Kodzima-mechtaet-sozdavat-igry-kotorye-vpechatlyat-ne-tol-ko-ljudej-no-i-inoplanetyan)
+- Горящая изба / [5 приёмов, которые заставляют нас играть часами](https://burninghut.ru/priemy-geimdisaina/)
+- udemy.com / [Game Design Courses](https://www.udemy.com/courses/design/game-design/)
+
+# Игровые механики
+
+- Хабр
+   - [Уникальные редкие игровые механики в забытых играх](https://habr.com/ru/companies/timeweb/articles/871864/)
 
 ## Platformers
 
@@ -1338,7 +1407,9 @@
 - **Video Game Careers Demystified: Trifecta of Game Makers, Athletes, and Ecosystem in a Thriving Industry** by *Michael Chang*
 - [«Я шла не за деньгами, я шла за мечтой». Белоруска бросила работу с мозаикой ради игр](https://tech.onliner.by/2024/08/23/tekst)
 - DigitalBusiness.kz / [Вырос в деревне без света, но пробился в люди и теперь зарабатывает 1 млн тенге](https://digitalbusiness.kz/2024-07-11/-istoriya-parnya-iz-derevni-kotoriy-stal-geym-razrabotchikom/)
-- Skillbox Media / [«Мне говорили, что денег на играх не заработать»: как в 47 лет начать путь в геймдеве](https://skillbox.ru/media/code/story-martin-shlembert/)
+- Skillbox Media
+   - [Карьера в игровой индустрии: как её начать и кем стать](https://skillbox.ru/media/gamedev/karera-v-igrovoy-industrii-kak-ee-nachat-i-kem-stat/)
+   - [«Мне говорили, что денег на играх не заработать»: как в 47 лет начать путь в геймдеве](https://skillbox.ru/media/code/story-martin-shlembert/)
 - iXBT
    - [Средний возраст создателей видеоигр растёт](https://ixbt.games/news/2024/07/25/srednii-vozrast-sozdatelei-videoigr-rastyot.html)
    - [За огромным Steam стоит небольшая команда. В среднем сотрудник Valve получает больше 1.3 миллиона долларов в год](https://ixbt.games/news/2024/07/14/za-ogromnym-steam-stoit-nebolsaya-komanda-v-srednem-sotrudnik-valve-polucaet-bolse-13-milliona-dolla.html)
@@ -1388,6 +1459,8 @@
       - [GitHub Game Off Winners](https://github.blog/2012-12-18-github-game-off-winners/)
    - [Top five Godot games and source code from Game Off 2022](https://dev.to/github/top-five-godot-games-and-source-code-from-game-off-2022-3690)
 - [The 20 Games Challenge](https://20_games_challenge.gitlab.io/)
+- Хабр
+   - [Успеть за 48 часа: мой опыт участия в гейм-джемах](https://habr.com/ru/articles/899162/)
 
 # News
 
@@ -1416,6 +1489,8 @@
    - [Выручка инди-игр в Steam сравнялась с доходами ААА-проектов впервые в истории](https://overclockers.ru/blog/amogus54/show/185936/Vyruchka-indi-igr-v-Steam-sravnyalas-s-dohodami-AAA-proektov-vpervye-v-istorii)
 - Хабр
    - [Как создавались валюты для онлайн-игр](https://habr.com/ru/companies/onlinepatent/articles/848804/)
+   - [500к₽ в 17 лет или как заработать на создании игр в 2024](https://habr.com/ru/articles/860694/)
+   - [Исследование: ПК-гейминг в последние годы приносит больше дохода, чем консольный, и рынок продолжает расти](https://habr.com/ru/news/875142/)
    - [Как я заработал первый миллион за год с нуля в геймдеве, продавая ассеты на UE Marketplace](https://habr.com/ru/articles/895150/) *([Khamzat](https://habr.com/ru/users/Azr4el/articles/))*
 - App2top.ru
    - [Как разработчику получать деньги от Steam, находясь в России — Слава Грис об основных способах и подводных камнях](https://app2top.ru/platforms/steam-v-rossii-vyplaty-razrabotchiku-sposoby-slava-gris-219767.html)
@@ -1426,6 +1501,10 @@
    - [Gabe Newell богаче Дональда Трампа](https://droider.ru/post/geyb-nyuell-bogache-donalda-trampa-16-01-2017/)  *16 января 2017*
 - Shazoo / [Руководитель по издательству Larian заявил, что игры не должны быть бесплатными, они должны быть хорошими](https://shazoo.ru/2025/07/08/170002/rukovoditel-po-izdatelstvu-larian-zaiavil-cto-igry-ne-dolzny-byt-besplatnymi-oni-dolzny-byt-xorosimi)  *8 июля 2025*
    - *Одно из фундаментальных заблуждений – идея о том, что игроки хотят "бесплатные игры". Они хотят хорошие игры. Они могут быть free-to-play или платными, но должны быть хорошими. Нельзя избежать того факта, что это индустрия хитов. Проблема в том, что не хватает ментального пространства для количества игр, которые в идеале могли бы стать хитами. Поэтому большинство не может быть хитами, даже если они хорошие. Если у вас есть аудитория и вы гиперфокусируетесь на своей нише, вам не нужно получать традиционно высокие оценки для успеха. Широкая привлекательность не обязательно означает успех. Farming Simulator переживёт всех нас.*
+- [this solo developer made $186,000 from his android game, organically](https://www.linkedin.com/posts/anulagarwal_videogames-gamedevelopment-activity-7346404146201124865-0xw0/)
+- goha.ru / [Айтишники и геймдев Москвы заработал в прошлом году 3,9 триллиона рублей](https://www.goha.ru/ajtishniki-i-gejmdev-moskvy-zarabotal-v-proshlom-godu-39-trilliona-rublej-xzBBjX)  *17 июля 2025*
+- НГС.ру / [Как сибирские программисты создали игру и заработали миллионы](https://ngs.ru/text/entertainment/2025/05/23/75487637/)  *23 мая 2025*
+- DigitalBusiness.kz / [Казахстанец заработал $18 млн на мобильной игре! И вот как ему удалось](https://digitalbusiness.kz/2025-03-30/kazahstanets-zapustil-mobilnuyu-igru-i-za-proshliy-god-zarabotal-18-mln-istoriya-grand-mobile/)
 
 # Open Source
 
@@ -1601,7 +1680,9 @@
 - DTF
    - [Инди](https://dtf.ru/indie)  *Истории из жизни инди-разработчиков.*
       - [Как я подписал издательский контракт с разработчиком Crypt of the Necrodancer и лишился его за две недели до релиза](https://dtf.ru/indie/2756711-kak-ya-podpisal-izdatelskii-kontrakt-s-razrabotchikom-crypt-of-the-necrodancer-i-lishilsya-ego-za-dve-nedeli-do-reliza)
-- iXBT.com / [Взлёт инди-игр или парадокс соврменной игровой индустрии](https://www.ixbt.com/live/games/vzlet-indi-igr-ili-paradoks-sovrmennoy-igrovoy-industrii.html)
+- iXBT.com
+   - [Взлёт инди-игр или парадокс соврменной игровой индустрии](https://www.ixbt.com/live/games/vzlet-indi-igr-ili-paradoks-sovrmennoy-igrovoy-industrii.html)
+   - [Как инди-игры убивают игровую индустрию](https://www.ixbt.com/live/games/kak-indi-igry-ubivayut-igrovuyu-industriyu.html)  *15 января 2025*
 
 # From scratch, reinventing a wheel
 
@@ -1611,3 +1692,4 @@
 # LOLZ
 
 - iXBT.games / [Разработчик Overthrown убрал урон от падения из своей игры, чтобы доказать маме, что он может делать «все что угодно», потому что уже взрослый](https://ixbt.games/news/2024/09/17/razrabotcik-overthrown-ubral-uron-ot-padeniya-iz-svoei-igry-ctoby-dokazat-mame-cto-on-mozet-delat-vs.html)
+- [NOW where are you at on the game dev map?](https://www.linkedin.com/posts/richtaur_now-where-are-you-at-on-the-game-dev-map-activity-7359237347210612736-qcEm/)

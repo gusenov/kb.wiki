@@ -9,6 +9,7 @@
    - [Part 3: Optimizing for Prod Systems](https://blog.px.dev/cpu-profiling-3)
 - ByteByteGo / [What are the top 𝐜𝐚𝐜𝐡𝐞 strategies?](https://www.linkedin.com/posts/bytebytego_systemdesign-coding-interviewtips-activity-7248188205756219392-d1zc/)
 - Хабр / [Конвейеризация: универсальный способ повышения пропускной способности](https://habr.com/ru/articles/863198/)
+- [Python, C, Assembly - 2'500x Faster Cosine Similarity 📐](https://ashvardanian.com/posts/python-c-assembly-comparison/) by *Ash Vardanian*
 
 # Wikipedia
 

@@ -12,3 +12,7 @@
 # Books
 
 - **[BDD in Action. Behavior-Driven Development for the whole software lifecycle](https://www.manning.com/books/bdd-in-action-second-edition)** by *John Ferguson Smart, Jan Molak* - 488 pages
+
+# Versus
+
+- Semaphore / [TDD vs. BDD: What's the Difference? (Complete Comparison)](https://semaphore.io/blog/tdd-vs-bdd)

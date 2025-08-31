@@ -3,8 +3,10 @@
 - [Python documentation](https://docs.python.org)
    - [The Official Python Tutorial](https://docs.python.org/tutorial/)
    - [The Python Standard Library](https://docs.python.org/library/)
-      - [traceback — Print or retrieve a stack traceback](https://docs.python.org/library/traceback.html)
-      - [venv — Creation of virtual environments](https://docs.python.org/library/venv.html)
+      - [argparse](https://docs.python.org/library/argparse.html)  *Parser for command-line options, arguments and subcommands*
+      - [parser](https://docs.python.org/3.9/library/parser.html)  *Access Python parse trees*
+      - [traceback](https://docs.python.org/library/traceback.html)  *Print or retrieve a stack traceback*
+      - [venv](https://docs.python.org/library/venv.html)  *Creation of virtual environments*
 - Stepik
    - [Программирование на Python](https://stepik.org/67)
 - [Хендбуки Академии Яндекса / Основы Python](https://academy.yandex.ru/handbook/python)
@@ -38,13 +40,17 @@
 - [Learn Python in 10 minutes](https://www.stavros.io/tutorials/python/) by *Stavros Korokithakis*
 - [How to build a query language in Python](https://jamesg.blog/2024/08/17/build-a-query-language) by *James*
 - Medium / [10 Ways to Work with Large Files in Python: Effortlessly Handle Gigabytes of Data!](https://blog.devgenius.io/10-ways-to-work-with-large-files-in-python-effortlessly-handle-gigabytes-of-data-aeef19bc0429) by *Aleksei Aleinikov*
+- freeCodeCamp.org / [Python Curriculum 2024 Upgrade – Interactive Python Learning in your Browser](https://www.freecodecamp.org/news/python-curriculum-upgrade/)
 
 # Syntax
 
 - Real Python
    - [Python Keywords: An Introduction](https://realpython.com/python-keywords/)  *There are 35 keywords and four soft keywords in Python. Python keywords are the fundamental building blocks of any Python program. Learn each keyword's basic syntax and usage to write more efficient and readable code.*
    - [Control Flow Structures in Python](https://realpython.com/python-control-flow/)
-- Хабр / [30 трюков на Python с описанием преимущества](https://habr.com/ru/companies/datafeel/articles/870920/)
+   - [BNF Notation: Dive Deeper Into Python's Grammar](https://realpython.com/python-bnf-notation/)
+- Хабр
+   - [30 трюков на Python с описанием преимущества](https://habr.com/ru/companies/datafeel/articles/870920/)
+   - [5 листингов для лучшего понимания Python](https://habr.com/ru/companies/dockhost/articles/891544/)
 
 # History, evolution
 
@@ -69,6 +75,7 @@
 # JSON
 
 - [ijl/orjson](https://github.com/ijl/orjson)  *Fast, correct Python JSON library supporting dataclasses, datetimes, and numpy*
+- Хабр / [Ускоряем сериализацию JSON в Python с orjson и Rust](https://habr.com/ru/companies/stm_labs/articles/670576/)
 
 # YAML
 
@@ -93,6 +100,8 @@
 - Dropbox / [Our journey to type checking 4 million lines of Python](https://dropbox.tech/application/our-journey-to-type-checking-4-million-lines-of-python) by *Jukka Lehtosalo*
 - Towards Data Science / [Type Hints in Python](https://towardsdatascience.com/type-hints-in-python-1c096f44f375/)
 - [astral-sh/ty](https://github.com/astral-sh/ty)  *An extremely fast Python type checker and language server, written in Rust.*
+- timeweb.cloud / [Типизация в Python: гайд](https://timeweb.cloud/tutorials/python/tipizaciya-v-python-gajd)
+- [Книга «Типизированный Python для профессиональной разработки»](https://to.digital/typed-python/)
 
 ## Strings
 
@@ -130,8 +139,14 @@
 
 - **Python API Development Fundamentals. Develop a full-stack web application with Python and Flask** by *Jack Chan, Ray Chung, Jack Huang*
 - **Flask: Building Python Web Services. Unleash the full potential of the Flask web framework by creating small to large and powerful web applications. A course in three modules** by *Gareth Dwyer, Shalabh Aggarwal, Jack Stouffer*
-- RealPython.com / [Use a Flask Blueprint to Architect Your Applications](https://realpython.com/flask-blueprint/)
+- RealPython.com
+   - [Use a Flask Blueprint to Architect Your Applications](https://realpython.com/flask-blueprint/)
+   - [Build a Scalable Flask Web Project From Scratch](https://realpython.com/flask-project/)
 - The GitHub Blog / [GitHub for Beginners: Building a REST API with Copilot](https://github.blog/ai-and-ml/github-copilot/github-for-beginners-building-a-rest-api-with-copilot/)  *creating a Python/Flask backend with GitHub Copilot's help, covering database setup, user authentication, endpoints*
+- The Flask Mega-Tutorial
+   - [Part I: Hello, World!](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world)
+   - [Part VII: Error Handling](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-vii-error-handling)
+      - Хабр / [Мега-Учебник Flask Глава 7: Обработка ошибок (издание 2024)](https://habr.com/ru/articles/809743/)
 
 # Django
 
@@ -147,6 +162,7 @@
 - [**Python Unit Test Automation. Automate, Organize, and Execute Unit Tests in Python**](https://link.springer.com/book/10.1007/978-1-4842-7854-3#about) by *Ashwin Pajankar* - 209 pages
 - [Hypothesis](https://hypothesis.works/) *is a modern implementation of property based testing*
    - [documentation](https://hypothesis.readthedocs.io/en/latest/)
+- freeCodeCamp / [How to Write Unit Tests in Python – with Example Test Code](https://www.freecodecamp.org/news/unit-testing-in-python/)  *Unit testing lets you test individual parts of your software applications.*
 
 ## pytest
 
@@ -185,7 +201,9 @@
 
 # Object-oriented (OO)
 
-- freeCodeCamp.org / [What is Polymorphism in Python? Explained with an Example](https://www.freecodecamp.org/news/what-is-polymorphism-in-python-example/)  *The word Polymorphism comes from the Greek and means "having many forms".*
+- freeCodeCamp.org
+   - [How to Use Object-Oriented Programming in Python – Key OOP Concepts and Interview Questions for Beginners](https://www.freecodecamp.org/news/object-oriented-programming-in-python-interview-questions/)  *Object-oriented programming encourages you to structure your code around objects. And it can help you write more modular, reusable, and scalable software.*
+   - [What is Polymorphism in Python? Explained with an Example](https://www.freecodecamp.org/news/what-is-polymorphism-in-python-example/)  *The word Polymorphism comes from the Greek and means "having many forms".*
 - [20 most common magic methods in Python OOP](https://www.linkedin.com/posts/avi-chawla_20-most-common-magic-methods-in-python-oop-activity-7279786643962699777-q4nx/)
 - Real Python
    - [Implementing an Interface in Python](https://realpython.com/python-interface/)  *how to implement formal and informal interfaces*
@@ -202,6 +220,7 @@
 # Logging
 
 - RealPython.com
+   - [Logging in Python](https://realpython.com/python-logging/)  *If you use Python's print() function to get information about the flow of your programs, then logging is the natural next step for you.*
    - [Logging in Python: Introduction (Video)](https://realpython.com/videos/logging-python-introduction/)
    - [How to Use Loguru for Simpler Python Logging](https://realpython.com/python-loguru/)  *spend less time wrestling with logging configuration and more time using logs effectively to debug issues*
 - Хабр / [Тонкости работы с логгированием в Python: краткий гайд для разработчиков](https://habr.com/ru/articles/899244/)
@@ -220,6 +239,7 @@
 
 # ORM
 
+- InfoWorld / [The best ORMs for database-powered Python apps](https://www.infoworld.com/article/2335270/6-orms-for-every-database-powered-python-app.html)
 - GitHub / [Tortoise](https://github.com/tortoise)  *Familiar asyncio ORM for python, built with relations in mind*
    - [tortoise/orm-benchmarks](https://github.com/tortoise/orm-benchmarks)  *Simple benchmark suite so we can make tortoise go faster*
 - Хекслет / [Python: Django ORM](https://ru.hexlet.io/courses/python-django-orm)
@@ -237,6 +257,8 @@
    - [4 Techniques for Testing Python Command-Line (CLI) Apps](https://realpython.com/python-cli-testing/)  *"lo-fi" print debugging, using a visual debugger, unit testing, and integration testing*
    - [Command Line Interfaces in Python (Overview) (Video)](https://realpython.com/videos/cli-python-overview/)
 - [pexpect/pexpect](https://github.com/pexpect/pexpect)  *A Python module for controlling interactive programs in a pseudo-terminal*
+- KDnuggets / [Python Typer Tutorial: Build CLIs with Python in Minutes](https://www.kdnuggets.com/python-typer-tutorial-build-clis-python)
+- [google/python-fire](https://github.com/google/python-fire)  *Python Fire is a library for automatically generating command line interfaces (CLIs) from absolutely any Python object.*
 
 # GUI
 
@@ -246,6 +268,12 @@
 
 - [gruns/icecream](https://github.com/gruns/icecream)  *🍦 Never use print() to debug again.*
 - Real Python / [How to Debug Common Python Errors](https://realpython.com/debug-python-errors/)
+- YouTube / [NeuralNine](https://www.youtube.com/@NeuralNine) / [Debugging 101: Replace print() with icecream ic()](https://www.youtube.com/watch?v=JJ9zZ8cyaEk)
+- Hackaday / [Roll Your Own Python Debugger](https://hackaday.com/2023/11/11/roll-your-own-python-debugger/)
+
+# Profiling
+
+- PolarSignals.com / [Profiling Python and Ruby using eBPF](https://www.polarsignals.com/blog/posts/2023/10/04/profiling-python-and-ruby-with-ebpf)
 
 # Versus
 
@@ -260,12 +288,19 @@
 
 # Courses
 
+- KDnuggets
+   - [5 Free Advanced Python Programming Courses](https://www.kdnuggets.com/5-free-advanced-python-programming-courses)
 - Coursera
    - [Microsoft Python Development Professional Certificate](https://www.coursera.org/professional-certificates/microsoft-python-developer)
+   - [Crash Course on Python by Google](https://www.coursera.org/learn/python-crash-course)
+      - dev.by / [Начните изучать Python по программе от Google — мы нашли короткий вводный курс](https://devby.io/news/krash-kurs-po-phyton-ot-google-1694701634)
+- Яндекс Практикум
+   - [Бесплатный курс обучения Python для начинающих](https://practicum.yandex.ru/python-free/)
 - Selectel
    - [Изучаем Python: теория, практика, настройка инструментов](https://selectel.ru/blog/courses/course-python/)
       - Хабр / [Selectel выпустил бесплатный курс по Python](https://habr.com/ru/companies/selectel/news/878306/)
 - Senior Junior / [Python](https://senjun.ru/courses/python/)
+- [Free Python Course by Cisco: No Prior Experience Necessary!](https://www.netacad.com/courses/python-essentials-1)
 
 # Design Patterns
 
@@ -278,3 +313,17 @@
 # Games
 
 - HowToGeek.com / [4 Great Games That Teach You Python (Without Feeling Like Work)](https://www.howtogeek.com/great-games-that-teach-you-python-without-feeling-like-work/)
+
+# Packaging
+
+- [Poetry](https://python-poetry.org/)  *Python dependency management and packaging made easy*
+- The Data Quarry / [uv: Towards a unified vision for Python tooling](https://thedataquarry.com/blog/towards-a-unified-python-toolchain/)
+
+# Concurrency
+
+- freeCodeCamp.org / [Entering into the World of Concurrency with Python](https://www.freecodecamp.org/news/concurrency-in-python/)
+- Хабр / [Различные вычисления, многопоточность, асинхронность и мультипроцессность в Python](https://habr.com/ru/companies/sberbank/articles/829098/)
+
+# Use cases, case studies, applications
+
+- Bits.Media / [Код для кода: как язык программирования Python применяется в криптоиндустрии](https://bits.media/kod-dlya-koda-kak-yazyk-programmirovaniya-python-primenyaetsya-v-kriptoindustrii/)

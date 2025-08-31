@@ -1,8 +1,11 @@
+# misc.
+
 - [musicforprogramming.net](https://musicforprogramming.net/)
 - [Curated Music For Coding By JetBrains](https://www.youtube.com/@JetBrainsTV/playlists?view=50&sort=dd&shelf_id=10)
 - [coffitivity.com](https://coffitivity.com/)
 - [Glicol](https://glicol.org/)
    - [chaosprint/glicol: Graph-oriented live coding language and music DSP library written in Rust](https://github.com/chaosprint/glicol)
+- Real Python / [Build a Guitar Synthesizer: Play Musical Tablature in Python](https://realpython.com/python-guitar-synthesizer/)  *In this tutorial, you'll build a guitar synthesizer using Python. You'll model vibrating strings, simulate strumming techniques, read tablature, and apply audio effects. By the end, you'll have created a digital guitar that can play any song.*
 
 # Wikipedia
 
