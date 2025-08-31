@@ -37,6 +37,14 @@
    - [Часть 2](https://habr.com/ru/companies/ru_mts/articles/927802/)
 - [Learn Python in 10 minutes](https://www.stavros.io/tutorials/python/) by *Stavros Korokithakis*
 
+# History, evolution
+
+- YouTube / [CultRepo (formerly Honeypot)](https://www.youtube.com/@cultrepo) / [Python: The Documentary | An origin story](https://www.youtube.com/watch?v=GfH4QL4VqJ0)
+   - The New Stack
+      - [How Python Grew From a Language to a Community](https://thenewstack.io/how-python-grew-from-a-language-to-a-community/)
+      - [Guido van Rossum Revisits Python's Life in a New Documentary](https://thenewstack.io/guido-van-rossum-revisits-pythons-life-in-a-new-documentary/)
+   - Хабр / [Вышел документальный фильм «Python: The Documentary»](https://habr.com/ru/news/941924/)
+
 # Project Structure
 
 - Хабр / [Анатомия проекта по автоматизации на Python: как не запутаться в тестах](https://habr.com/ru/articles/929178/)
@@ -185,3 +193,11 @@
 # Courses
 
 - Senior Junior / [Python](https://senjun.ru/courses/python/)
+
+# Design Patterns
+
+- **Design Patterns You Should Unlearn in Python** by *Racey Chan*
+   - [Part 1](https://www.lihil.cc/blog/design-patterns-you-should-unlearn-in-python-part1)
+      - Хабр / [Паттерны проектирования в Python, о которых следует забыть](https://habr.com/ru/companies/piter/articles/939022/)
+   - [Part 2](https://www.lihil.cc/blog/design-patterns-you-should-unlearn-in-python-part2/)
+      - Хабр / [Часть вторая](https://habr.com/ru/companies/piter/articles/941606/)

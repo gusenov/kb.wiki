@@ -38,6 +38,8 @@
    - [pixie-io/pixie](https://github.com/pixie-io/pixie)  *Instant Kubernetes-Native Application Observability*
 - [Talos Linux](https://www.talos.dev/)  *The Kubernetes Operating System*
 - [No, we don’t use Kubernetes](https://ably.com/blog/no-we-dont-use-kubernetes) by *Maik Zumstrull*
+- freeCodeCamp.org
+   - [How to Debug Kubernetes Pods with Traceloop: A Complete Beginner's Guide](https://www.freecodecamp.org/news/how-to-debug-kubernetes-pods-with-traceloop-a-complete-beginners-guide/)  *debugging k8s pods with Traceloop so you can trace system calls and figure out exactly what went wrong*
 
 # [Oracle](https://www.oracle.com/)
 

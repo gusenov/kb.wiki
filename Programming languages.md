@@ -155,6 +155,8 @@
 - [Every programming language needs its killer app to succeed](https://www.grilly.com/posts/programming-languages-reason-to-exist/) by *Nicolas Grilly*
    - [Every programming language has its 'killer' domain](https://huijzer.xyz/posts/67) by *Rik Huijzer*
    - Хабр / [Как выжить новому языку программирования?](https://habr.com/ru/articles/929834/)
+- [From math to machine](https://blog.briansteffens.com/2017/02/20/from-math-to-machine.html)
+   - Хабр / [От математики к машине: преобразуем функцию в машинный код](https://habr.com/ru/articles/942064/)
 
 # Wikipedia
 

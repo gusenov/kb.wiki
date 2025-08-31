@@ -22,6 +22,8 @@
 # AI
 
 - The Register / [AI coding tools make developers slower, study finds](https://www.theregister.com/2025/07/11/ai_code_tools_slow_down/)  *Fri 11 Jul 2025*
+- The Economist / [Superstar coders are raking it in. Others, not so much](https://www.economist.com/business/2025/07/01/superstar-coders-are-raking-it-in-others-not-so-much)  *Jul 1st 2025*
+   - ["[T]he future of programming will belong less to those who write it, and more to those who build the systems that do."](https://www.linkedin.com/posts/association-for-computing-machinery_the-future-of-programming-will-belong-activity-7357108467637096448-22aQ/)
 
 ## Gemini
 

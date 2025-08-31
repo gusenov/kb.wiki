@@ -1,3 +1,5 @@
+# misc.
+
 - [**PROGRAMMING WITH OPENSCAD. A Beginner’s Guide to Coding 3D-Printable Objects**](https://nostarch.com/programmingopenscad) by *Justin Gohde and Marius Kintel* - 206 pages
 - [Shape Interrogation for Computer Aided Design and Manufacturing](https://web.mit.edu/hyperbook/Patrikalakis-Maekawa-Cho/mathe.html)
    - *Shape interrogation is the process of extraction of information from a geometric model.*
@@ -5,6 +7,8 @@
 - [Theia 2D to 3D](https://spare-parts-3d.com/theia-beta/)
    - [Французский стартап Spare Parts 3D разработал программу для конвертации «бумажных» чертежей в 3D-модели](https://3dtoday.ru/blogs/news3dtoday/francuzskii-startap-spare-parts-3d-razrabotal-programmu-dlya-konvertacii-bumaznyx-certezei-v-3d-modeli)
 - [a geometric modeling system (GMS). Such systems might form the kernel of a CAD/CAM system.](https://www.cs.sjsu.edu/faculty/pearce/modules/lectures/tdd/testing.htm)
+- [marcuswu/makercad](https://github.com/marcuswu/makercad)  *Go library for Computer Aided Design*
+   - Hackaday / [CAD, From Scratch: MakerCAD](https://hackaday.com/2025/08/29/cad-from-scratch-makercad/)
 
 # Tools
 
