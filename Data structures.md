@@ -50,3 +50,7 @@
       - [node representations](https://geidav.wordpress.com/2014/08/18/advanced-octrees-2-node-representations/)
       - [non-static Octrees](https://geidav.wordpress.com/2014/11/18/advanced-octrees-3-non-static-octrees/)
       - [finding neighbor nodes](https://geidav.wordpress.com/2017/12/02/advanced-octrees-4-finding-neighbor-nodes/)
+
+# LOLZ
+
+- [tree](https://www.linkedin.com/posts/eric-vyacheslav-156273169_mathematicians-throw-shade-like-no-others-activity-7365352297981243392-jr6X/)

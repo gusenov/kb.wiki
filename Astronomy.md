@@ -3,6 +3,8 @@
 - [SpaceX Илона Маска научилась ловить ракеты «палочками»](https://kz.kursiv.media/2024-10-19/roku-starship-chopsticks/)
 - [DataCarpentry.org](https://datacarpentry.org/) / Lessons / [Astronomy](https://datacarpentry.org/lessons/#astronomy)
 - [Space Math @ NASA](https://spacemath.gsfc.nasa.gov/)
+- freeCodeCamp.org
+   - [Learn Data Analysis and Visualization with Python Using Astronomical Data](https://www.freecodecamp.org/news/learn-data-analysis-and-visualization-with-python-using-astrongomical-data/)
 
 # Wikipedia
 
