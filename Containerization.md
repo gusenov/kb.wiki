@@ -18,6 +18,7 @@
 - [Основы Docker. Большой практический выпуск](https://www.youtube.com/watch?v=QF4ZF857m44) by *[Артем Матяшов](https://www.youtube.com/@matyashov)*
 - XDA / [25 essential commands every Docker beginner should know](https://www.xda-developers.com/essential-docker-commands/)
 - [NilsIrl/dockerc](https://github.com/NilsIrl/dockerc)  *container image to single executable compiler*
+- [9 Docker Best Practices You Should Know](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7368670330774507521-a2zg/) by *Alex Xu*
 
 # Kubernetes
 

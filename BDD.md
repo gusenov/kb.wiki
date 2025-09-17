@@ -1,5 +1,6 @@
 - [Thoughtworks / Applying BDD acceptance criteria in user stories](https://www.thoughtworks.com/insights/blog/applying-bdd-acceptance-criteria-user-stories)
 - [spockframework/spock](https://github.com/spockframework/spock)  *The Enterprise-ready testing and specification framework.*
+- The Engineering Room with Dave Farley / [The Origins Of Behaviour Driven Development (BDD)](https://www.linkedin.com/posts/dave-farley-a67927_welcome-to-the-engineering-room-daniel-terhorst-north-activity-7372977445182025728-sV-n/)
 
 # Wikipedia
 

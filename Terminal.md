@@ -1,3 +1,11 @@
+# [Key|core|major|essential] concepts, terminology, nomenclature
+
+- ZDNET / [7 Linux terminal basics every beginner should learn first - and why](https://www.zdnet.com/article/7-linux-terminal-basics-every-beginner-should-learn-first-and-why/)
+
+# misc.
+
+- Hackaday / [Everything In A Linux Terminal](https://hackaday.com/2025/09/10/everything-in-a-linux-terminal/)
+
 # Rules
 
 - ["Rules" that terminal programs follow](https://jvns.ca/blog/2024/11/26/terminal-rules/)

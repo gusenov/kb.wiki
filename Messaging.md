@@ -67,3 +67,7 @@ It uses *memory barriers* instead of locks to allow Java Threads to exchange mes
 
 - [Getting Started with CoralQueue](https://www.coralblocks.com/index.php/getting-started-with-coralqueue/)
 - [Demultiplexing with CoralQueue for Parallel Processing](https://www.coralblocks.com/index.php/demultiplexing-with-coralqueue-for-parallel-processing/)
+
+# Versus
+
+- [RabbitMQ vs Kafka](https://www.linkedin.com/posts/sina-riyahi_rabbitmq-vs-kafka-rabbitmq-type-message-activity-7372186509413785601-Wd-m/)

@@ -41,6 +41,7 @@
 - [How to build a query language in Python](https://jamesg.blog/2024/08/17/build-a-query-language) by *James*
 - Medium / [10 Ways to Work with Large Files in Python: Effortlessly Handle Gigabytes of Data!](https://blog.devgenius.io/10-ways-to-work-with-large-files-in-python-effortlessly-handle-gigabytes-of-data-aeef19bc0429) by *Aleksei Aleinikov*
 - freeCodeCamp.org / [Python Curriculum 2024 Upgrade – Interactive Python Learning in your Browser](https://www.freecodecamp.org/news/python-curriculum-upgrade/)
+- [How to build Hot Module Replacement in Python](https://www.gauge.sh/blog/how-to-build-hot-module-replacement-in-python)
 
 # Syntax
 
@@ -59,6 +60,7 @@
       - [How Python Grew From a Language to a Community](https://thenewstack.io/how-python-grew-from-a-language-to-a-community/)
       - [Guido van Rossum Revisits Python's Life in a New Documentary](https://thenewstack.io/guido-van-rossum-revisits-pythons-life-in-a-new-documentary/)
    - Хабр / [Вышел документальный фильм «Python: The Documentary»](https://habr.com/ru/news/941924/)
+- Real Python / [A History of Python Versions and Features](https://realpython.com/courses/history-python-versions-features/)
 
 # Project Structure
 

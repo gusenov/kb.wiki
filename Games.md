@@ -196,6 +196,8 @@
 - [Catlike Coding](https://catlikecoding.com/) / [Unity](https://catlikecoding.com/unity/) / [Tutorials](https://catlikecoding.com/unity/tutorials/) / [Prototypes](https://catlikecoding.com/unity/tutorials/prototypes/) / [Match 3](https://catlikecoding.com/unity/tutorials/prototypes/match-3/)
 - r/gamedev / [Algorithms to test puzzle games (Match 3)](https://www.reddit.com/r/gamedev/comments/399k3v/algorithms_to_test_puzzle_games_match_3/)
 - [Playtesting in Match 3 Game Using Strategic Plays via Reinforcement Learning](https://typeset.io/pdf/playtesting-in-match-3-game-using-strategic-plays-via-1uwxg51ngi.pdf)
+- freeCodeCamp.org
+   - [C Game Development with Raylib](https://www.freecodecamp.org/news/c-game-development-with-raylib/)  *Making games is one of the best ways to learn programming. It pushes you learn new tech and interesting solve problems. Here, Erik Yuzwa teaches you how to use C and Raylib to build a match-3 game with graphics, music, and points.*
 
 ## Endless runner, infinite runner
 
@@ -612,6 +614,10 @@
 - iXBT.games / [Игрок впервые прошёл «Тетрис» до конца и достиг «мифического перерождения»](https://ixbt.games/news/2024/10/08/igrok-vpervye-prosyol-tetris-do-konca-i-dostig-mificesokgo-pererozdeniya.html)
 - MIT News / [MIT’s Justin Yu wins Classic Tetris World Championship](https://news.mit.edu/2023/justin-yu-wins-tetris-world-championship-1027)
 
+# Pinball
+
+- Shazoo / [Бывший инженер Microsoft случайно заставил классический Pinball работать на частоте 5000 кадров в секунду](https://shazoo.ru/2025/09/10/172762/byvsii-inzener-microsoft-slucaino-zastavil-klassiceskii-pinball-rabotat-na-castote-5000-kadrov-v-sekundu)
+
 # Minecraft
 
 - iPhones.ru / [Взял чужую игру и переделал в культовый хит. Как появился Minecraft, в который играет весь мир](https://www.iphones.ru/iNotes/istoriya-minecraft-kto-pridumal-glavnuyu-igru-sovremennoy--industrii#google_vignette)
@@ -619,6 +625,7 @@
 - 3ДНьюс / [Minecraft запустили на 20-летней видеокарте с 8 Мбайт видеопамяти](https://3dnews.ru/1122274/minecraft-zapustili-na-20letney-videokarte-s-8-mbayt-videopamyati)
 - CQ / [На каком языке программирования написали Minecraft](https://cq.ru/articles/gaming/na-kakom-iazyke-napisan-minecraft)
 - Хабр / [Представлен сервер Minecraft, написанный на COBOL](https://habr.com/ru/news/870228/)
+- iXBT / [Энтузиаст запустил cамый маленький в мире сервер Minecraft на микроконтроллере за 1$](https://www.ixbt.com/live/games/entuziast-zapustil-camyy-malenkiy-v-mire-server-minecraft-na-mikrokontrollere-za-1.html)
 
 # KZ
 

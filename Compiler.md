@@ -25,6 +25,7 @@
    - Хабр / [Compiler Explorer — уникальный проект для исследования компилируемого кода](https://habr.com/ru/companies/ruvds/articles/815675/)
 - [Programming Language Design and Implementation Stack Exchange](https://langdev.stackexchange.com/)
    - [parsing - Why do compilers typically convert code into abstract syntax/parse trees before the final product?](https://langdev.stackexchange.com/questions/3662/why-do-compilers-typically-convert-code-into-abstract-syntax-parse-trees-before)
+- [gingerBill/titania](https://github.com/gingerBill/titania)  *This is designed to be a language to teach compiler development with.*
 
 # Books
 

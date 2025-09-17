@@ -12,6 +12,7 @@
 - [JetBrains](https://www.jetbrains.com/) / [Guide](https://www.jetbrains.com/guide/) / [Databases](https://www.jetbrains.com/guide/databases/)
 - [typedb/typedb](https://github.com/typedb/typedb)  *TypeDB: the power of programming, in your database*
 - [apple/foundationdb](https://github.com/apple/foundationdb)  *FoundationDB - the open source, distributed, transactional key-value store*
+- [How To Learn Databases?](https://www.linkedin.com/posts/sina-riyahi_how-to-learn-databases-database-fundamentals-activity-7368994655666966532-fGaC/)
 
 # History, evolution
 

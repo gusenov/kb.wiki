@@ -9,6 +9,7 @@
 - [win32.runl](https://win32.run/)  *Microsoft Windows XP Professiona*
    - [ducbao414/win32.run](https://github.com/ducbao414/win32.run)  *Windows XP in the browser, with a File System, programs, XP-style File Picker and Saver dialogs, 3rd-party program, etc. 🦄 🚀 💽*
    - 4PDA / [Энтузиаст создал сайт с полной имитацией Windows XP](https://4pda.to/2025/07/18/444674/entuziast_sozdal_sajt_s_polnoj_imitatsiej_windows_xp/)
+- Хабр / [Не XP единой — почему Windows 2000 была настоящим шедевром Microsoft](https://habr.com/ru/companies/ispsystem/articles/947220/)
 
 # Books
 

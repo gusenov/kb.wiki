@@ -150,6 +150,7 @@
       - [TCP/IP proxy на Erlang'e](https://demin.ws/blog/russian/2011/11/22/tcpip-proxy-in-erlang/)
       - [Улучшенный TCP/IP proxy на Erlang'e](https://demin.ws/blog/russian/2011/11/26/improved-tcpip-proxy-in-erlang/)
    - [TCP/IP proxy на Go](https://demin.ws/blog/russian/2012/04/21/tcpip-proxy-in-go/)
+- [The only way to learn a new programming language is by writing programs in it.](https://www.linkedin.com/posts/association-for-computing-machinery_otd-acmturingaward-activity-7371173358077493249-QXOS/) (Dennis M. Ritchie)
 - YouTube / [Whitespace Programming Language Tutorial](https://www.youtube.com/watch?v=ea7HZ96dwqs)
    - Хабр / [Основы Whitespace: невидимого языка программирования](https://habr.com/ru/articles/844450/)
 - [Every programming language needs its killer app to succeed](https://www.grilly.com/posts/programming-languages-reason-to-exist/) by *Nicolas Grilly*

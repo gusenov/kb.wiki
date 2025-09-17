@@ -8,6 +8,7 @@
 - freeCodeCamp.org
    - [JavaScript Refresher for React Beginners – Key JS Concepts to Know](https://www.freecodecamp.org/news/javascript-refresher-for-react-beginners/)  *template literals, arrow functions, destructuring, map, filter, reduce*
    - [Mobile App Development with React Native](https://www.freecodecamp.org/news/mobile-app-development-with-react-native/)  *navigation, data storage, dynamic routing*
+   - [Create a MacOS App with React Native](https://www.freecodecamp.org/news/create-a-macos-app-with-react-native/)  *components, integrating APIs, managing state, routing*
 - [React UI Component Libraries in 2025](https://www.builder.io/blog/react-component-library)
    - Хабр / [Библиотеки UI-компонентов для React в 2025 году](https://habr.com/ru/companies/otus/articles/927846/)
 

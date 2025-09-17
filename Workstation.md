@@ -230,6 +230,7 @@ Wan Hazmer
 - Лайфхакер
    - [Как организовать рабочее пространство для ноутбука и монитора](https://lifehacker.ru/organizovat-prostranstvo-dlya-noutbuka-i-monitora/)
    - [Как обустроить рабочую зону у компьютера](https://lifehacker.ru/kak-obustroit-rabochuyu-zonu-kompyutera/)
+- [Setup used to develop Linux vs Setup for copying code from ChatGPT](https://www.linkedin.com/posts/javascript-developer_activity-7373616745993125888-_x_F/)
 
 # Mr. Robot
 

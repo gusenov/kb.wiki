@@ -4,6 +4,8 @@
 - ByteByteGo / [What does API gateway do?](https://www.linkedin.com/posts/bytebytego_systemdesign-coding-interviewtips-activity-7234418153793998848-6Vvw/)
 - TheNewStack.io / [Introduction to API Management](https://thenewstack.io/introduction-to-api-management/)
 - [whizkydee/Awesome-APIs](https://github.com/whizkydee/Awesome-APIs)  *📚 A curated list of APIs from round the web.*
+- freeCodeCamp.org
+   - [How to Extend CRUD Operations to Align with Business Workflows](https://www.freecodecamp.org/news/extend-crud-operations-to-align-with-business-workflows/)  *CRUD operations are the basic way we interact with databases and APIs. But in real-world systems, they’re often not enough. In this article, Tim shows you how to extend CRUD operations and design your APIs to align with business workflows. You'll learn about domain actions and authorization, and how upsert, archive, and bulk operations work.*
 
 # Naming conventions
 

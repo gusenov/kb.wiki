@@ -439,6 +439,9 @@
       - [Code and Deploy an Instagram Clone with React and Firebase](https://www.freecodecamp.org/news/code-and-deploy-an-instagram-clone-with-react-and-firebase/)  *learn about handling user interactions, authentication, data storage, search*
 - Slack
    - InfoQ / [Slack's Migration to a Cellular Architecture](https://www.infoq.com/presentations/slack-cellular-architecture/)
+- WhatsApp
+   - [How WhatsApp Works](https://xianxu.github.io/2025/09/13/whatsapp-architecture.html) by *Xian Xu*
+      - [LinkedIn](https://www.linkedin.com/posts/xianxu_how-whatsapp-works-activity-7373117106411909120-lWIo/)
 
 # Evaluation, metrics, benchmarks
 

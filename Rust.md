@@ -18,6 +18,7 @@
 # History
 
 - ZDNET.com / [Rust turns 10: How a broken elevator changed software forever](https://www.zdnet.com/article/rust-turns-10-how-a-broken-elevator-changed-software-forever/)
+- Хабр / [История Rust: от стартапа до продакшена](https://habr.com/ru/companies/selectel/articles/945534/)
 
 # [Key|core|essential] concepts, terminology, nomenclature
 

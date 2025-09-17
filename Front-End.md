@@ -17,6 +17,8 @@
 - freeCodeCamp.org / [Create a front end portfolio project with Next.js and Three.js](https://www.freecodecamp.org/news/create-a-front-end-portfolio-project-with-nextjs-and-threejs/)  *As a developer, you should have an eye-catching portfolio that helps demo your skills. And this course helps you build your own using Next.js and Three.js You'll add 3D elements, slick animations, dynamic stats, and more. Plus it'll be responsive, too.*
 - devby.io / [Фронтендер — это фуллстак. Примите реальность. Разработчик рассказывает, как изменился рынок](https://devby.io/blogs/posts/how-to-be-frontend)
 - [Frontend Development Tech Stack](https://www.linkedin.com/posts/shubham-soni-374a86175_connections-softwareengineer-linkedin-activity-7354003406891487234-i7eY/)
+- [You no longer need JavaScript](https://lyra.horse/blog/2025/08/you-dont-need-js/)  *2025-08-28*
+   - Хабр / [Вам больше не нужен JavaScript](https://habr.com/ru/articles/946498/)
 
 # Interview
 
