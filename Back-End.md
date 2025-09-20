@@ -1,5 +1,6 @@
 - [backend.turing.edu](https://backend.turing.edu/)
 - Kt.Academy / [The best dispatcher for a backend framework](https://kt.academy/article/dispatcher-for-backend)
+- [7 Chakras of Backend](https://www.linkedin.com/posts/sina-riyahi_7-chakras-of-backend-1-muladhara-root-activity-7374834759799218176-JNY_/)
 
 # Backend as a service (BaaS)
 

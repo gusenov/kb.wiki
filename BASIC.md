@@ -5,9 +5,10 @@
 - r/learnprogramming / [Modern BASIC IDE?](https://www.reddit.com/r/learnprogramming/comments/xs0l6a/modern_basic_ide/)
 
 # Lines
-
 - r/c64 / [A historical question: why does BASIC have line numbers in the first place?](https://www.reddit.com/r/c64/comments/mdzp4k/a_historical_question_why_does_basic_have_line/)
-- Stack Overflow / [programming languages - Why BASIC had numbered lines?](https://stackoverflow.com/questions/2435488/why-basic-had-numbered-lines)
+- Stack Overflow
+   - [programming languages - Why BASIC had numbered lines?](https://stackoverflow.com/questions/2435488/why-basic-had-numbered-lines)
+   - [Why are labels in BASIC increments of 10?](https://stackoverflow.com/questions/71330902/why-are-labels-in-basic-increments-of-10)
 - Software Engineering Stack Exchange / [language design - Why did BASIC use line numbers?](https://softwareengineering.stackexchange.com/questions/309767/why-did-basic-use-line-numbers)
 - Quora
    - [Is there any real reason that basic programs often start at line number 10?](https://www.quora.com/Is-there-any-real-reason-that-basic-programs-often-start-at-line-number-10)

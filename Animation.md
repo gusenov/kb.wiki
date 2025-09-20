@@ -5,12 +5,19 @@
 - [Understanding Linear Interpolation in UI Animation](https://www.freecodecamp.org/news/understanding-linear-interpolation-in-ui-animations-74701eb9957c/)
 - [12 principles (Gif)](https://twitter.com/KaiokenBlast/status/1314967191717117958)
 - KDAB / [What makes for good animation?](https://www.kdab.com/makes-good-animation/)
-- 80.lv / [Bizarre 3D+Live2D Combination That Was Ahead of Its Time](https://80.lv/articles/this-unusual-combination-of-3d-and-live2d-was-ahead-of-its-time/)
+- 80.lv
+   - [Bizarre 3D+Live2D Combination That Was Ahead of Its Time](https://80.lv/articles/this-unusual-combination-of-3d-and-live2d-was-ahead-of-its-time/)
+   - [Step-By-Step Guide To Procedurally Animating A Lizard](https://80.lv/articles/indie-dev-breaks-down-procedural-lizard-animation-in-ten-steps)
+      - LinkedIn / [how to create a procedurally animated lizard in ten steps](https://www.linkedin.com/posts/80-lv_ue5-unrealengine5-3danimation-activity-7374787056650125312-wEjc/)
 - [How to do procedural 2D aim animation in GameMaker using only pixel art](https://www.linkedin.com/posts/hitmarker_how-to-do-procedural-2d-aim-animation-by-activity-7252355144812564483-Hm0N/)
 
 # History
 
 - Хабр / [Как гении мультипликации научились зарабатывать на своём творчестве](https://habr.com/ru/articles/839268/)  *о том пути, который проделали в Pixar, прежде чем стали независимой и прибыльной студией.*
+
+# Pixel art
+
+- [Fire animation tutorial: Shading and Animation basics](https://www.linkedin.com/posts/jettelly_animation-pixelart-gamedev-activity-7374895062729760768-lI2s/)
 
 # Solutions
 

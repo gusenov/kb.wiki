@@ -285,3 +285,4 @@
 - [[Docs|Docs]]
 - [[Enterprise|Enterprise]]
 - [[regex|regex]]
+- [[Thinking|Thinking]]

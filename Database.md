@@ -13,6 +13,7 @@
 - [typedb/typedb](https://github.com/typedb/typedb)  *TypeDB: the power of programming, in your database*
 - [apple/foundationdb](https://github.com/apple/foundationdb)  *FoundationDB - the open source, distributed, transactional key-value store*
 - [How To Learn Databases?](https://www.linkedin.com/posts/sina-riyahi_how-to-learn-databases-database-fundamentals-activity-7368994655666966532-fGaC/)
+- r/learnprogramming / [What is the difference between an entity and a class in Databases?](https://www.reddit.com/r/learnprogramming/comments/mx9qlm/what_is_the_difference_between_an_entity_and_a/?show=original)
 
 # History, evolution
 
@@ -133,6 +134,7 @@
 # Redis
 
 - SkillFactory.ru / [Redis — что это за СУБД: для чего нужна и как работает](https://blog.skillfactory.ru/glossary/redis/)
+- [The Life of a Redis Query](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7374468570229022721-ssqY/)
 
 ## single-threaded
 

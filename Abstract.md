@@ -20,6 +20,8 @@
 - [Concept mining](https://en.wikipedia.org/wiki/Concept_mining)  *is an activity that results in the extraction of concepts from artifacts.*
 - [Category:Concepts](https://en.wikipedia.org/wiki/Category:Concepts)
 - [Category:Concepts by field](https://en.wikipedia.org/wiki/Category:Concepts_by_field)
+- [Entity](https://en.wikipedia.org/wiki/Entity)  *is something that exists as itself. It does not need to be of material existence. In particular, abstractions and legal fictions are usually regarded as entities.*
+   - [Сущность](https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D1%89%D0%BD%D0%BE%D1%81%D1%82%D1%8C)  *смысл данной вещи, то, что составляет ее суть, в отличие от всех других вещей и в отличие от изменчивых (под влиянием тех или иных обстоятельств) состояний вещи.*
 
 # Papers
 

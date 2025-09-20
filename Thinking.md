@@ -1,0 +1,4 @@
+- [Butte College](https://www.butte.edu/)
+   - [Center for Academic Success](https://www.butte.edu/cas/)
+      - [Tip Sheets](https://www.butte.edu/cas/tipsheets/index.php)
+         - [Critical Thinking Skills](https://www.butte.edu/departments/cas/tipsheets/thinking/)
