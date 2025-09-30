@@ -13,6 +13,7 @@
 
 - [Top 20 System Design Concepts You Should Know](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7320110326635520001-mdMb/) by *Alex Xu*
 - [System design is key to building scalable, reliable, and efficient applications. Let's look at a breakdown of essential concepts](https://www.linkedin.com/posts/goyalshalini_system-design-is-key-to-building-scalable-activity-7302938456576409600-fbWw/) by *Shalini GoyalShalini Goyal*
+- [11 System Design Concepts Explained, Simply](https://newsletter.systemdesign.one/p/11-system-design-concepts-explained)
 
 # misc.
 
@@ -37,6 +38,7 @@
 - Хабр / [System Design: Чек-лист по сбору и фиксации требований на все случае жизни](https://habr.com/ru/articles/924570/)  *3 июл 2025*
 - Medium / [Tools for Systems Thinkers: The 6 Fundamental Concepts of Systems Thinking](https://medium.com/disruptive-design/tools-for-systems-thinkers-the-6-fundamental-concepts-of-systems-thinking-379cdac3dc6a) by *Leyla Acaroglu*
    - Хабр / [6 базовых концепций системного мышления](https://habr.com/ru/companies/otus/articles/932642/)
+- [Most Engineers Want Both Consistency and Scalability.](https://newsletter.systemdesignclassroom.com/p/most-engineers-want-both-consistency-and-scalability)
 
 # [ByteByteGo.com](https://bytebytego.com/)  *Ace Your Next System Design Interview*
 
@@ -126,7 +128,9 @@
 - **[A collection of System Design Interview Questions](https://www.amazon.com/gp/product/B01IL2W45W/)** by *[Antonio Gulli](https://www.amazon.com/Antonio-Gulli/e/B00IVUHQX0/)* (Eng Director for the Office of the CTO)
 - [Udemy / Mastering the System Design Interview](https://www.udemy.com/course/system-design-interview-prep/)
 - [System design interviews aren't about memorizing complex case studies. It's more about mastering the core concepts.](https://www.linkedin.com/posts/progressivethinker_systemdesign-activity-7301827878185299968-N78F/) by *Pallavi A.Pallavi A.*
-- Хабр / [Как провалить собеседование по System Design: ошибки, которые допускают даже опытные разработчики](https://habr.com/ru/articles/925106/)
+- Хабр
+   - [Как провалить собеседование по System Design: ошибки, которые допускают даже опытные разработчики](https://habr.com/ru/articles/925106/)
+   - [System Design интервью: как его проходить и что проверяют работодатели](https://habr.com/ru/companies/mango_telecom/articles/950578/)
 
 # Courses
 

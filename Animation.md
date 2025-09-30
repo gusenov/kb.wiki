@@ -57,6 +57,10 @@
    - ['animation' questions](https://gamedev.stackexchange.com/questions/tagged/animation)
    - [c++ - Animation Blending Basics](https://gamedev.stackexchange.com/questions/22402/animation-blending-basics)
 
+# Apps
+
+- [Top 8 3D Animation Software](https://www.linkedin.com/posts/the-blender-launchpad-by-muzahid-maruf_3d-animation-is-no-longer-just-for-hollywood-activity-7369312951960334339-LwO1) by *Muzahid Maruf*
+
 # Lottie
 
 - [LottieFiles: Download Free lightweight animations for website & apps.](https://lottiefiles.com/)

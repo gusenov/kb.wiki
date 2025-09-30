@@ -163,3 +163,7 @@
 - YouTube / O'Reilly / ["Public Static Void"](https://www.youtube.com/watch?v=5kj5ApnhPAE) by *Rob Pike (OSCON 2010)*
    - [Роб Пайк критикует С++ и Java](https://demin.ws/blog/russian/2010/08/19/rob-pike-criticise-cpp-and-java/) (Александр Дëмин)
 - Хабр / [Одноклассовый энтерпрайз](https://habr.com/ru/articles/916450/)
+
+# LOLZ
+
+- [Java 8 code is like fine wine - stable, aged, and priceless.](https://www.linkedin.com/feed/update/urn:li:activity:7375549017495306240/)

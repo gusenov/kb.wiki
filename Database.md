@@ -14,6 +14,13 @@
 - [apple/foundationdb](https://github.com/apple/foundationdb)  *FoundationDB - the open source, distributed, transactional key-value store*
 - [How To Learn Databases?](https://www.linkedin.com/posts/sina-riyahi_how-to-learn-databases-database-fundamentals-activity-7368994655666966532-fGaC/)
 - r/learnprogramming / [What is the difference between an entity and a class in Databases?](https://www.reddit.com/r/learnprogramming/comments/mx9qlm/what_is_the_difference_between_an_entity_and_a/?show=original)
+- [Database Scaling Techniques](https://www.linkedin.com/posts/nk-systemdesign-one_if-i-had-to-scale-a-database-here-are-6-activity-7378394019262853120-uYyz/)
+   - Connection Pooling
+   - Caching
+   - Query Optimization
+   - Concurrency
+   - Vertical Scaling
+   - Horizontal Scaling
 
 # History, evolution
 
@@ -116,6 +123,8 @@
 - [Snaplet](https://github.com/snaplet)  *Seed your Postgres database with production-like data so you can code, debug, and test with ease*
 - Tproger / [Энтузиаст замедлил PostgreSQL в 42 000 раз с помощью 32 параметров и ни одной строчки кода](https://tproger.ru/news/--entuziast-zamedlil-postgresql-v-42-000-raz-s-pomoshhyu-32-parametrov---i-ni-odnoj-strochki-koda)
 - YouTube / [Большое интервью про Postgres / В офисе Олег Бартунов](https://www.youtube.com/watch?v=Y-xrv80ONzo)
+- freeСodeСamp.org
+   - [PostgreSQL Course for Beginners](https://www.freecodecamp.org/news/posgresql-course-for-beginners/)  *PostgreSQL is an open-source database that you can customize in many ways.*
 
 # SQLite
 

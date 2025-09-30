@@ -1,3 +1,5 @@
+# misc.
+
 - [VentureBeat](https://venturebeat.com/)
    - [GamesBeat News](https://venturebeat.com/category/games/)
 - [Премиальные инструменты самовыражения будут ведущей бизнес-моделью… Этот рынок на десятки, если не сотни миллиардов долларов.](https://vc.ru/social/151392-mezhdu-facebook-i-telegram-vypuskniki-y-combinator-iz-rossii-sdelali-messendzher-openland-i-rasskazali-zachem-on-nuzhen)
@@ -24,6 +26,7 @@
          - [Request for Startups: Water](https://www.ycombinator.com/blog/request-for-startups-water) by *Y Combinator* (1/3/2017)
          - [New Requests for Startups](https://www.ycombinator.com/blog/new-requests-for-startups) by *Sam Altman* (9/12/2014)
          - [New RFS: One Million Jobs](https://www.ycombinator.com/blog/new-rfs-one-million-jobs) by *Sam Altman* (7/2/2014)
+- *[They used to build prototypes. Fast. Frequently. Even if they’re throwaway.](https://www.linkedin.com/posts/ckmandal9_99-of-high-performing-software-engineers-activity-7378281322571755520-GQZO/)*
 
 # Extremums
 

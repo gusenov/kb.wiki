@@ -50,6 +50,10 @@
 - [List of fictional cyborgs](https://en.wikipedia.org/wiki/List_of_fictional_cyborgs)
 - [List of fictional gynoids](https://en.wikipedia.org/wiki/List_of_fictional_gynoids)
 
+# Demo, showcase
+
+- [This is actually insane how quickly it gets back on its feet](https://www.linkedin.com/feed/update/urn:li:activity:7375765996860706816/)
+
 # See also
 
 - [[Электроника|Electronics]]

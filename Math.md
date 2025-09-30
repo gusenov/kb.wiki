@@ -682,3 +682,4 @@
 - xenaproject.wordpress.com / [Can AI do maths yet? Thoughts from a mathematician.](https://xenaproject.wordpress.com/2024/12/22/can-ai-do-maths-yet-thoughts-from-a-mathematician/)  *December 22, 2024*
 - SecurityLab.ru / [Математика больше не эксклюзивна человеку. И это — начало новой эры](https://www.securitylab.ru/news/560166.php)  *7 июня, 2025*
 - Хабр / [Как DeepSeek создает новые (мета)математические теории](https://habr.com/ru/articles/900426/)  *13 апр 2025*
+- [gpt5 can solve MINOR open math problems, those that would require a day/few days of a good PhD student](https://www.linkedin.com/posts/sebastien-bubeck-6b558a1a5_its-becoming-increasingly-clear-that-gpt5-activity-7376678284044120064-sbDr/)

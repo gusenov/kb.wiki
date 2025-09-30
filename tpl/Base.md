@@ -81,3 +81,7 @@
 # Examples
 
 # Best practices
+
+# Community
+
+# Mistakes, traps

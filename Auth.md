@@ -8,7 +8,9 @@
    - *With this free app, you can sign in to your personal or work/school Microsoft account without using a password. You’ll use a fingerprint, face recognition, or a PIN for security.*
 - [Authy | Two-factor Authentication (2FA) App & Guides](https://authy.com/)
    - [Authy vs. Google Authenticator](https://authy.com/blog/authy-vs-google-authenticator/)
-- freeCodeCamp.org / [How to Set Up Social Authentication with Strapi and Nuxt.js](https://www.freecodecamp.org/news/how-to-set-up-social-authentication-with-strapi-and-nuxtjs/)
+- freeCodeCamp.org
+   - [How to Set Up Social Authentication with Strapi and Nuxt.js](https://www.freecodecamp.org/news/how-to-set-up-social-authentication-with-strapi-and-nuxtjs/)
+   - [Learn AWS Cognito for Authentication](https://www.freecodecamp.org/news/learn-aws-incognito-for-authentication/)  *AWS Cognito can help you simplify your user management, authentication, & access control processes. And this course teaches you how it works by building a secure file-sharing app. You'll learn how to work with JWTs, integrate Cognito with React and Node.js, secure APIs with authorizers & AWS API Gateway, & lots more.*
 
 # Identity and access management (IAM)
 

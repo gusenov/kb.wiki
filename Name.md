@@ -1,6 +1,7 @@
 # misc.
 
 - r/editors / [What is your file naming structure for versions & revisions?](https://www.reddit.com/r/editors/comments/uxsrok/what_is_your_file_naming_structure_for_versions/)
+- Stack Overflow / [database - What does "slug" mean](https://stackoverflow.com/questions/4357007/what-does-slug-mean)
 
 # Wikipedia
 

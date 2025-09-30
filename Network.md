@@ -178,6 +178,7 @@
 - [Hurl](https://hurl.dev/)  *Run and Test HTTP Requests*
    - [Orange-OpenSource/hurl:](https://github.com/Orange-OpenSource/hurl)  *Hurl, run and test HTTP requests with plain text.*
 - [wg/wrk](https://github.com/wg/wrk)  *Modern HTTP benchmarking tool*
+- [HTTP 2 vs HTTP 3 — What's the Difference?](https://www.linkedin.com/posts/nikkisiapno_http-2-vs-http-3-whats-the-difference-activity-7374770177235857408-uq2g/)
 
 # HTTPS
 

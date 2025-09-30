@@ -41,3 +41,4 @@
 
 - [Microservices - Not a free lunch!](https://highscalability.com/microservices-not-a-free-lunch/)  *08 Apr 2014*
    - Хабр / [Бенджамин Вуттон «Микросервисы — не бесплатный сыр!»](https://habr.com/ru/articles/947158/)
+- *[When I interview a developer who puts “Microservices” on their résumé - and the company they worked for wasn’t Google, Netflix, or Amazon - I’m already bracing myself for a lot of bullsh*t.](https://www.linkedin.com/posts/iamalexei_when-i-interview-a-developer-who-puts-microservices-activity-7376921294564651008-sG6o/)*

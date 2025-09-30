@@ -116,6 +116,7 @@
 # LOLZ
 
 - [You don't have to pass parameters if every variable is a global variable](https://twitter.com/nixcraft/status/1538842814905458688)
+- [Be like a Programmer](https://www.linkedin.com/feed/update/urn:li:activity:7378613106807316480/)
 
 # Games
 

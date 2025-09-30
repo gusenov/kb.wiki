@@ -41,6 +41,7 @@
 - [No, we don’t use Kubernetes](https://ably.com/blog/no-we-dont-use-kubernetes) by *Maik Zumstrull*
 - freeCodeCamp.org
    - [How to Debug Kubernetes Pods with Traceloop: A Complete Beginner's Guide](https://www.freecodecamp.org/news/how-to-debug-kubernetes-pods-with-traceloop-a-complete-beginners-guide/)  *debugging k8s pods with Traceloop so you can trace system calls and figure out exactly what went wrong*
+- [The Lifecycle of a Kubernetes Pod](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7366496050024513536-nK1l/)
 
 # [Oracle](https://www.oracle.com/)
 

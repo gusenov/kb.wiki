@@ -50,6 +50,7 @@
 # REST
 
 - [Леонард Ричардсон предложил использовать модель уровней зрелости для проверки соответствия API архитектурному стилю REST](https://martinfowler.com/articles/richardsonMaturityModel.html)
+- [Rest Api Design](https://www.linkedin.com/posts/sina-riyahi_backend-csharp-efcore-activity-7371565019081293824-I7Jg/)
 
 # RESTler
 

@@ -18,6 +18,7 @@
 - Overclockers.ru / [Ученые научили клетки записывать свою историю жизнедеятельности в ДНК](https://overclockers.ru/blog/Fantoci/show/193707/Uchenye-nauchili-kletki-zapisyvat-svoju-istoriju-zhiznedeyatel-nosti-v-DNK)  *27 ноя 2024*
 - [Неравное деление клетки оказалось строго запрограммированным](https://science.mail.ru/news/3037-neravnoe-delenie-kletki-okazalos-strogo-zaprogrammirovannym/)  *3 июня 2025*
 - iXBT / [Переосмысление биологии: Клетки тела могут слышать звук](https://www.ixbt.com/live/science/pereosmyslenie-biologii-kletki-tela-mogut-slyshat-zvuk.html)  *16 апреля 2025*
+- QuantaMagazine.org / [What does a cell know of itself?](https://www.quantamagazine.org/what-can-a-cell-remember-20250730/)  *much more than you think*
 
 # Rules
 

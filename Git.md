@@ -1,3 +1,5 @@
+# misc.
+
 - [Git](https://git-scm.com/)
    - [Documentation](https://git-scm.com/doc)
       - [Reference](https://git-scm.com/docs)
@@ -18,6 +20,7 @@
 - Хабр / [15 команд Git, которые покрывают 90% повседневной работы разработчика](https://habr.com/ru/articles/905658/)
 - [gitui-org/gitui](https://github.com/gitui-org/gitui)  *Blazing 💥 fast terminal-ui for git written in rust 🦀*
 - [altsem/gitu](https://github.com/altsem/gitu)  *A TUI Git client inspired by Magit*
+- [How Git Reset Works?](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7377005285632024576-oEDd/)
 
 # History, evolution
 

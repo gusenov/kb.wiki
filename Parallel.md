@@ -1,3 +1,5 @@
+# misc.
+
 - [Linda Language ("coordination language")](https://wiki.c2.com/?LindaLanguage)
 - [wiki.c2.com/?SynchronizationStrategies](https://wiki.c2.com/?SynchronizationStrategies)
 - [Concurrency Freaks](http://concurrencyfreaks.blogspot.com/)
@@ -36,3 +38,7 @@
 - [Single instruction, multiple data](https://en.wikipedia.org/wiki/Single_instruction,_multiple_data)
 - [Bulk synchronous parallel (BSP)](https://en.wikipedia.org/wiki/Bulk_synchronous_parallel)  *abstract computer is a bridging model for designing parallel algorithms.*
 - [Semaphore (programming)](https://en.wikipedia.org/wiki/Semaphore_(programming))  *is a variable or abstract data type used to control access to a common resource by multiple threads and avoid critical section problems in a concurrent system such as a multitasking operating system.*
+
+# LOLZ
+
+- [A programmer had a problem. He thought to himself, "I know, I'll solve it with threads!". has Now problems. two he](https://www.linkedin.com/posts/jasongauci_concurrency-is-hard-its-hard-because-side-effects-activity-7376284477762973696-j-jE/)

@@ -7,6 +7,7 @@
    - [Twitter](https://twitter.com/ballerinalang)
 - [Pluralsight / Patterns of Cloud Integration](https://www.pluralsight.com/courses/cloud-integration-patterns)
 - Forbes / [Топ-100 облачных компаний мира](https://forbes.kz/articles/top-100-oblachnyh-kompaniy-mira)
+- [How to Learn Cloud Computing](https://www.linkedin.com/posts/sahnlam_systemdesign-coding-interviewtips-activity-7376107306582859777-C5cr/)
 
 # Wikipedia
 

@@ -1,3 +1,5 @@
+# misc.
+
 - [Standard C++](https://isocpp.org/std/the-standard)
 - General unofficial reference
    - [cppreference.com](https://en.cppreference.com/w/Main_Page)
@@ -64,6 +66,10 @@
 - Хабр
    - История C и C++
       - [Часть первая: появление и стандартизация C, C with Classes становится C++](https://habr.com/ru/companies/pvs-studio/articles/860206/)
+
+# Rise & Fall
+
+- SecurityLab.ru / [Эпоха C++ подходит к концу? Microsoft делает ставку на Rust для самого важного кода](https://www.securitylab.ru/news/563664.php)  *19 сентября, 2025*
 
 # Ecosystem
 

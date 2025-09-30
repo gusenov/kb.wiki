@@ -14,7 +14,9 @@
       - [PDF](webcademy-chek-list-uzhe-dzhunior-ili-esche-lamer.pdf)
 - [frontend.turing.edu](https://frontend.turing.edu/)
 - Хабр / [Что должен знать Junior Frontend разработчик в 2024 году](https://habr.com/ru/articles/855640/)
-- freeCodeCamp.org / [Create a front end portfolio project with Next.js and Three.js](https://www.freecodecamp.org/news/create-a-front-end-portfolio-project-with-nextjs-and-threejs/)  *As a developer, you should have an eye-catching portfolio that helps demo your skills. And this course helps you build your own using Next.js and Three.js You'll add 3D elements, slick animations, dynamic stats, and more. Plus it'll be responsive, too.*
+- freeCodeCamp.org
+   - [Create a front end portfolio project with Next.js and Three.js](https://www.freecodecamp.org/news/create-a-front-end-portfolio-project-with-nextjs-and-threejs/)  *As a developer, you should have an eye-catching portfolio that helps demo your skills. And this course helps you build your own using Next.js and Three.js You'll add 3D elements, slick animations, dynamic stats, and more. Plus it'll be responsive, too.*
+   - [The Micro-Frontend Architecture Handbook](https://www.freecodecamp.org/news/complete-micro-frontends-guide/)  *It's common to use single monolithic apps for frontend development. But there can be problems as projects grow. Here, Andrew dives into micro frontends, which break frontends into smaller apps for more flexibility.*
 - devby.io / [Фронтендер — это фуллстак. Примите реальность. Разработчик рассказывает, как изменился рынок](https://devby.io/blogs/posts/how-to-be-frontend)
 - [Frontend Development Tech Stack](https://www.linkedin.com/posts/shubham-soni-374a86175_connections-softwareengineer-linkedin-activity-7354003406891487234-i7eY/)
 - [You no longer need JavaScript](https://lyra.horse/blog/2025/08/you-dont-need-js/)  *2025-08-28*

@@ -5,7 +5,10 @@
 
 # Courses
 
-- freeCodeCamp.org / [Build a Full Stack App with Next.js and Strapi](https://www.freecodecamp.org/news/build-a-full-stack-app-with-nextjs-and-strapi/)  *dynamic content loading, search functionality, and form submissions*
+- freeCodeCamp.org
+   - [Build a Full Stack App with Next.js and Strapi](https://www.freecodecamp.org/news/build-a-full-stack-app-with-nextjs-and-strapi/)  *dynamic content loading, search functionality, and form submissions*
+   - [Build & Deploy a Full Stack Dating App](https://www.freecodecamp.org/news/build-deploy-a-full-stack-dating-app/)  *There are many tools you can use to build a full-stack application. And this course will teach you some popular options while you build your own dating app. You'll use Next.js, Prisma, NextAuth, and Cloudinary to build the app & Vercel to deploy it.*
+   - [How to Build a Social Learning Platform using Next.js, Stream, and Supabase](https://www.freecodecamp.org/news/how-to-build-a-social-learning-platform-using-nextjs-stream-and-supabase/)  *If you want to practice your full-stack development skills, this one's for you. In it, David walks you through all the details of building a social learning platform. You'll use Next.js, Stream, and Supabase and set up real-time chat, a video conferencing feature, and more.*
 
 # Books
 
@@ -16,3 +19,9 @@
 - **[Full-Stack Web Development with GraphQL and React. Taking React from frontend to full-stack with GraphQL and Apollo](https://www.packtpub.com/product/full-stack-web-development-with-graphql-and-react-second-edition/9781801077880)** by *Sebastian Grebe* - 472 pages
 - **[Modern Full-Stack Development Using TypeScript, React, Node.js, Webpack, and Docker](https://www.oreilly.com/library/view/modern-full-stack-development/9781484257388/)** by *Frank Zammetti* - 395 pages
 - [**Beginning Node.js, Express & MongoDB Development**](https://github.com/greglim81) by *Greg Lim* - 154 pages
+
+# Curriculum, roadmaps
+
+- [Full-Stack Roadmap 2025](https://www.linkedin.com/posts/zaheer-ahmad-web-developer-digital-strategist_6-stages-to-master-full-stack-in-2025-build-activity-7375898577530765312-biR2/)
+- freeCodeCamp.org
+   - [How to Become a Full-Stack Developer in 2025 (and Get a Job) – A Handbook for Beginners](https://www.freecodecamp.org/news/become-a-full-stack-developer-and-get-a-job/)  *As a full-stack developer, you're responsible for coding both the front and back ends of a website. And in this handbook, Prankur explains what's involved in full stack development. You'll learn about popular tools and languages, DevOps practices, how to approach the job hunt, and how to effectively use AI in your projects.*

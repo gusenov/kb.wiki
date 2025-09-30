@@ -16,6 +16,7 @@
    - *With a better understanding of the DNA composition and functions of cells of specific types, scientists can manipulate and redesign those cells to drive a particular outcome, from biofuels to disease-resistant plants.*
 - МФТИ / [Физтех-школа биологической и медицинской физики](https://mipt.ru/dbmp/)
 - Forbes Woman / [Как иммигрантка из Ирана заработала миллиарды благодаря точным инвестициям в биотех](https://www.forbes.ru/forbes-woman/522207-kak-immigrantka-iz-irana-zarabotala-milliardy-blagodara-tocnym-investiciam-v-bioteh)
+- MIT Technology Review / [The Checkup](https://www.technologyreview.com/tag/the-checkup/)  *health, medical science, and biotech news*
 
 # Wikipedia
 

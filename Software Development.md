@@ -1,3 +1,7 @@
+# What's next
+
+- MongoDB / [The Future of AI Software Development is Agentic](https://www.mongodb.com/company/blog/product-release-announcements/future-of-ai-software-development-is-agentic)  *September 17, 2025*
+
 # misc.
 
 - [**The ReadME Project** is part of GitHub's ongoing effort to amplify the voices of the developer community.](https://github.com/readme)

@@ -45,6 +45,8 @@
    - [for macOS](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-macos.pdf)
 - [r/vscode](https://www.reddit.com/r/vscode/)
    - [VSTerm?](https://www.reddit.com/r/vscode/comments/a7hzss/vsterm/)
+- KDAB
+   - [GitHub Copilot Agent Mode: Cross-Language Refactoring in VS Code](https://www.kdab.com/exploring-github-copilot-agent-mode-in-vs-code/)
 
 # [Haystack](https://haystackeditor.com/)  *An IDE built on top of a canvas, Haystack takes care of the tedious and confusing parts of coding for you*
 
@@ -109,6 +111,8 @@
 
 - [Zed](https://zed.dev/)  *is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.*
 - [zed-industries/zed](https://github.com/zed-industries/zed)  *Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.*
+- Google Developers Blog / [Beyond the terminal: Gemini CLI comes to Zed](https://developers.googleblog.com/en/gemini-cli-is-now-integrated-into-zed/)
+   - [LinkedIn](https://www.linkedin.com/posts/googledevelopers_gemini-cli-is-now-integrated-into-zed-the-activity-7373521003882397696-peRe)
 
 # [micro](https://micro-editor.github.io/)  *a modern and intuitive terminal-based text editor*
 

@@ -19,6 +19,7 @@
 - [Big O notation](https://web.mit.edu/16.070/www/lecture/big_o.pdf)  *definition*
 - [Big-O Cheat Sheet](https://www.bigocheatsheet.com/)
 - [ro31337/bigoposter](https://github.com/ro31337/bigoposter)  *Big-O Complexities / Poster of common algorithms used in Computer Science*
+- ByteByteGo / [Big O Notation 101](https://www.linkedin.com/posts/sahnlam_systemdesign-coding-interviewtips-activity-7376472966135496705-96Tm/)
 
 # History
 

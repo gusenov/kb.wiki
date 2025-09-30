@@ -31,12 +31,14 @@
 
 - DTF / [Кадровый голод, бесплатный банк ассетов, требовательная аудитория: как выглядит российский геймдев сегодня](https://dtf.ru/gameindustry/2806818-kadrovyi-golod-besplatnyi-bank-assetov-trebovatelnaya-auditoriya-kak-vyglyadit-rossiiskii-geimdev-segodnya)  *11 июля 2024*
 - Инде / [«Имеет смысл выпускать игры чаще, но проще»: что происходит в 2024 году](https://inde.io/article/90407-imeet-smysl-vypuskat-igry-chasche-no-prosche-chto-proishodit-s-tatarstanskim-geymdevom-v-2024-godu)  *27.08.2024*
+- Хабр / [Какие технические ограничения остались у разработчиков игр в 2025 году](https://habr.com/ru/companies/ggsel/articles/950902/)  *26 сен 2025*
 
 # What's next
 
 - DeconstructorOfFun.com / [AI Gaming Revolution: Shaping the Future of Play](https://www.deconstructoroffun.com/blog/2023/9/19/ai-gaming-revolution-shaping-the-future-of-play)  *2023/9/19*
    - Хабр / [Революция искусственного интеллекта в игровой индустрии: Формирование будущего видеоигр](https://habr.com/ru/companies/otus/articles/838222/)
 - iXBT / [Какими будут игры через 25 лет? Будущее игровой индустрии глазами разработчиков](https://ixbt.games/articles/2024/11/14/kakimi-budut-igry-cerez-25-let-budushhee-igrovoi-industrii-glazami-razrabotcikov.html)  *14 ноя 2024*
+- [Game as a Platform](https://www.linkedin.com/posts/sergeivasjuk_the-old-way-of-making-games-is-breaking-activity-7375831228006154240-iEnu/)
 
 # Device
 
@@ -240,6 +242,7 @@
    - [Create an Animated Physics Game with JavaScript](https://www.freecodecamp.org/news/create-an-animated-physics-game-with-javascript/)
       - [LinkedIn](https://www.linkedin.com/posts/free-code-camp_create-an-animated-physics-game-with-javascript-activity-7188930565247496192-cGSd/)
    - YouTube / [20 Award-Winning JavaScript Games – js13kGames 2021 Winners](https://www.youtube.com/watch?v=UiYhTcqx_wk)
+   - [Powerful JavaScript Frameworks for Game Developers](https://www.freecodecamp.org/news/javascript-frameworks-for-game-developers/)  *key features and use cases for Phaser, Pixi.js, Three.js, Babylon.js, and PlayCanvas*
 - [proyecto26/awesome-jsgames](https://github.com/proyecto26/awesome-jsgames)  *A curated list of awesome JavaScript Games*
 
 ## C#
@@ -338,6 +341,7 @@
          - [Физика](https://gamedev.ru/code/articles/?physics)
             - [Физика «на пальцах»: Position-Based подход](https://gamedev.ru/code/articles/PositionBasedPhysics)
 - [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics)  *A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West.*
+- [What makes game physics so satisfying to watch?](https://www.linkedin.com/posts/muzahidmaruf_what-makes-game-physics-so-satisfying-to-activity-7375177667177869313-NeOe) by *Muzahid Maruf*
 
 ## KawaiiPhysics
 
@@ -1688,6 +1692,10 @@
 
 - Tproger.ru / [Энтузиаст создал игру на чистом ассемблере без использования библиотек](https://tproger.ru/news/--entuziast-sozdal-igru-na-chistom-assemblere-bez-ispolzovaniya-bibliotek)
 - [What are the cons of coding a game engine in Assembly?](https://github.com/orgs/community/discussions/73498)
+
+# Mistakes, traps
+
+- [10 common game dev mistakes](https://www.linkedin.com/posts/aslashcev_10-common-game-dev-mistakes-and-how-activity-7368583565720096769-YD3q/)
 
 # LOLZ
 

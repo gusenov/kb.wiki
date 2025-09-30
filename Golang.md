@@ -38,6 +38,11 @@
 - [Hyrum's Law in Golang](https://abenezer.ca/blog/hyrum-law-in-golang) by *Abenezer Belachew*
    - [Радио-Т Подкаст 936](https://radio-t.com/p/2024/11/23/podcast-936/) / Hyrum Law
 
+# Design Patterns
+
+- freeCodeCamp.org
+   - [How to Implement Dependency Injection in Go - Explained with Code Examples](https://www.freecodecamp.org/news/how-to-use-dependency-injection-in-go/)  *As Go projects grow, tangled dependencies make code hard to work with. One way to fix this is with dependency injection, or DI. Here, Gabor goes over implementing DI, and some real examples + trades-offs.*
+
 # Collections
 
 - Хабр
@@ -216,6 +221,8 @@
 - [Бесплатный практический курс по Go](https://selectel.ru/blog/courses/practical-go/)
    - Хабр / [Selectel выпустил бесплатный курс по Go](https://habr.com/ru/companies/selectel/news/931662/)  *2025-07-28*
 - Senior Junior / [Golang](https://senjun.ru/courses/golang/)
+- Stepik
+   - [Golang + SQLx: построение высоконагруженных сервисов](https://stepik.org/course/254544/promo)
 
 # Equality
 

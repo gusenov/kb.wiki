@@ -49,6 +49,7 @@
    - [Python Keywords: An Introduction](https://realpython.com/python-keywords/)  *There are 35 keywords and four soft keywords in Python. Python keywords are the fundamental building blocks of any Python program. Learn each keyword's basic syntax and usage to write more efficient and readable code.*
    - [Control Flow Structures in Python](https://realpython.com/python-control-flow/)
    - [BNF Notation: Dive Deeper Into Python's Grammar](https://realpython.com/python-bnf-notation/)
+   - [Structural Pattern Matching in Python](https://realpython.com/structural-pattern-matching/)
 - Хабр
    - [30 трюков на Python с описанием преимущества](https://habr.com/ru/companies/datafeel/articles/870920/)
    - [5 листингов для лучшего понимания Python](https://habr.com/ru/companies/dockhost/articles/891544/)
@@ -250,6 +251,9 @@
 # Critique
 
 - [Python Is Not A Great Programming Language](https://gist.github.com/RobertAKARobin/a1cba47d62c009a378121398cc5477ea)
+- [Terrible Horrible No Good Very Bad Python](https://jyn.dev/terrible-horrible-no-good-very-bad-python/)
+- The New Stack / [Why Python Is So Slow (And What Is Being Done About It)](https://thenewstack.io/why-python-is-so-slow-and-what-is-being-done-about-it/)
+   - Хабр / [Почему Python такой медленный? И вот что об этом думают эксперты](https://habr.com/ru/articles/948858/)
 
 # Command-Line
 
@@ -265,6 +269,8 @@
 # GUI
 
 - Real Python / [Build Cross-Platform GUI Apps With Kivy](https://realpython.com/courses/cross-platform-gui-apps-kivy/)
+- freeСodeСamp.org
+   - [How to Run Python GUI Apps in GitHub Codespaces with Xvfb and noVNC](https://www.freecodecamp.org/news/run-python-gui-in-github-codespaces/)  *GitHub Codespaces provides a cloud-based development environment, but it doesn't support graphical applications by default. Here, Ayodele shows you how to set up a virtual display server in your browser to run GUI apps directly inside Codespaces. You’ll learn how to use Xvfb and noVNC, add setup scripts, and more.*
 
 # Debugging
 
@@ -329,3 +335,12 @@
 # Use cases, case studies, applications
 
 - Bits.Media / [Код для кода: как язык программирования Python применяется в криптоиндустрии](https://bits.media/kod-dlya-koda-kak-yazyk-programmirovaniya-python-primenyaetsya-v-kriptoindustrii/)
+
+# Podcasts
+
+- [Talk Python To Me Podcast](https://talkpython.fm/)
+   - [#499 - BeeWare and the State of Python on Mobile](https://talkpython.fm/episodes/show/499/beeware-and-the-state-of-python-on-mobile)
+
+# GitHub
+
+- [CZ-NIC/mininterface](https://github.com/CZ-NIC/mininterface)  *CLI & dialog toolkit – a minimal interface to Python application (GUI, TUI, CLI, web)*

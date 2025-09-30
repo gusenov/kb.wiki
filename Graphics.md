@@ -22,6 +22,8 @@
 - [Shadertoy](https://www.shadertoy.com/)
 - [Computer Graphics and Computer Animation: A Retrospective Overview](https://ohiostate.pressbooks.pub/graphicshistory/) by *Wayne E. Carlson*
 - [DataCarpentry.org](https://datacarpentry.org/) / Lessons / [Image processing](https://datacarpentry.org/lessons/#image-processing)
+- [Free & Open Source Alternative to Adobe](https://www.linkedin.com/posts/muzahidmaruf_you-dont-need-adobe-to-create-like-a-pro-activity-7375091382262276096-yKGz/) by *Muzahid Maruf*
+- [Understanding PBR Texture Maps](https://www.linkedin.com/posts/muzahidmaruf_understanding-texture-maps-doesnt-have-to-activity-7377990475594731520-tyCU) by *Muzahid Maruf*
 
 # Pixar
 
