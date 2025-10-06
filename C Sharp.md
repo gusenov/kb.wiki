@@ -1,3 +1,13 @@
+# Typing
+
+- [Microsoft Learn: Build skills that open doors in your career](https://learn.microsoft.com/en-us/)
+   - [.NET documentation](https://learn.microsoft.com/en-us/dotnet/)
+      - [C# language documentation](https://learn.microsoft.com/en-us/dotnet/csharp/)
+         - [The C# type system](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/)
+            - [Система типов C#](https://learn.microsoft.com/ru-ru/dotnet/csharp/fundamentals/types/)
+
+# misc.
+
 - freeCodeCamp.org
    - [Advanced C# Programming Course](https://www.youtube.com/watch?v=YT8s-90oDC0)
 - [Дорожная карта: от Middle C# developer до Senior C#](https://tproger.ru/articles/dorozhnaya-karta-iz-c-middle-razrabotchika-v-senior-c-erid-ljn8kvpnf/)

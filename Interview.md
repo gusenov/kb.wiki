@@ -1,3 +1,5 @@
+# misc.
+
 - [interviewing.io](https://interviewing.io/recordings)
 - [Tproger / Материалы для подготовки к собеседованию и разборы распространенных задач](https://tproger.ru/tag/job-interview/)
 - [data engineer interview](https://www.linkedin.com/posts/eczachly_dataengineering-activity-7220217725929893889-rTGo/) by *Zach Wilson*
@@ -5,6 +7,7 @@
 - Хабр
    - [Собеседование Яндекса, как обряд инициации: для чего нужны такие собеседования](https://habr.com/ru/articles/882724/)
 - Существует один вопрос, который помогает отбросить всю "воду" и раскрывает реальные ценности компании: "Какой человек не должен работать в вашей компании?". [🔗](https://focus.ua/lifestyle/712863-kakie-voprosy-zadavat-na-sobesedovanii-professor-nazvala-osnovnoy)
+- [Recommended materials for cracking your next technical interview](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7372656603675721728-TCV6/)
 
 # Books
 

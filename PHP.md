@@ -1,6 +1,16 @@
+# misc.
+
 - [PEAR](https://pear.php.net/)  *PHP Extension and Application Repository*
 - [Xdebug](https://xdebug.org/)  *Debugger and Profiler Tool for PHP*
    - [GitHub](https://github.com/xdebug/xdebug)
+
+# Typing
+
+- [PHP Manual](https://www.php.net/manual/en/index.php)
+   - [Language Reference](https://www.php.net/manual/en/langref.php)
+      - [Types](https://www.php.net/manual/en/language.types.php)
+         - [Type System](https://www.php.net/manual/en/language.types.type-system.php)
+            - [Система типов](https://www.php.net/manual/ru/language.types.type-system.php)
 
 # Books
 

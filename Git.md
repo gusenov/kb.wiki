@@ -21,6 +21,7 @@
 - [gitui-org/gitui](https://github.com/gitui-org/gitui)  *Blazing 💥 fast terminal-ui for git written in rust 🦀*
 - [altsem/gitu](https://github.com/altsem/gitu)  *A TUI Git client inspired by Magit*
 - [How Git Reset Works?](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7377005285632024576-oEDd/)
+- [GIT WORKFLOW](https://www.linkedin.com/posts/nk-systemdesign-one_i-struggled-with-git-until-i-learned-these-activity-7378754722163343361-dVdg/)
 
 # History, evolution
 

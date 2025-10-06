@@ -78,3 +78,7 @@
 # AI
 
 - freeCodeCamp.org / [From Concept to Code: How to Use AI Tools to Design and Build UI Components](https://www.freecodecamp.org/news/how-to-design-and-build-ui-components-with-ai/)  *how to use Cody to design & build UI components.*
+
+# LOLZ
+
+- [Dev: creates simple and intuitive UI](https://www.linkedin.com/posts/javascript-developer_activity-7380876086349410304-ZInh/)

@@ -719,6 +719,10 @@
 
 - [roadmap.sh/cpp](https://roadmap.sh/cpp)
 
+# Packaging
+
+- Хабр / [Как из букв C N O A собрать «удобный современный С++»](https://habr.com/ru/articles/951060/)
+
 # Career
 
 - Skillbox Media / [«У меня началась вторая жизнь»: как Юрий прошёл обучение по C++ и нашёл работу в 66 лет](https://skillbox.ru/media/code/story-uriy-suhoparov/)

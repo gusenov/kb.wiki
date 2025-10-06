@@ -1,6 +1,9 @@
+# misc.
+
 - freeCodeCamp.org / [What Are Logs in Programming?](https://www.freecodecamp.org/news/what-are-logs-in-programming/)  *If you've ever had a program crash silently with no error message, then you know how important good logging is. Logs help you keep track of what your program is doing so that, if something goes wrong, you know where to look first.*
 - Honeycomb.io / [Logging Best Practices: An Engineer’s Checklist](https://www.honeycomb.io/blog/engineers-checklist-logging-best-practices)
    - Хабр / [10 лучших приёмов логирования для разработчиков](https://habr.com/ru/companies/netologyru/articles/861800/)
+- Dash0.com / [A Programmer's Guide to Logging Best Practices](https://www.dash0.com/guides/logging-best-practices)
 
 # Versus
 

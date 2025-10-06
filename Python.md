@@ -93,6 +93,7 @@
    - [Understanding the Python Ecosystem: A Comprehensive Guide](https://medium.com/@instailyacademy/understanding-the-python-ecosystem-a-comprehensive-guide-1fe78b7c6440) by *Instaily Academy*
    - [Pithy guide to Python ecosystem](https://itnext.io/pithy-guide-to-python-ecosystem-ad9dd334a844) by *Héla Ben Khalfallah*
    - [Understanding the Python Ecosystem: Modules, Packages, Libraries, and Frameworks, with a Focus on TensorFlow](https://medium.com/@ajeet214/understanding-the-python-ecosystem-modules-packages-libraries-and-frameworks-with-a-focus-on-cb4602b5d31c) by *Ajeet Verma*
+- [Python Toolkit](https://www.linkedin.com/feed/update/urn:li:activity:7378771803587911680)
 
 # Typing
 

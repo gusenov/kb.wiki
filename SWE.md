@@ -44,3 +44,11 @@
 # Curriculum, roadmaps
 
 - [Software Engineer Success Roadmap](https://www.linkedin.com/feed/update/urn:li:groupPost:6773411-7334526342228537344/)
+
+# Evaluation, metrics, benchmarks
+
+- Google for Developers / [When a time estimate turns into a never-ending tennis match between PM and SWE ⏱️](https://www.linkedin.com/posts/googledevelopers_when-a-time-estimate-turns-into-a-never-ending-activity-7378775630009749504-PL2c)
+
+# Books
+
+- [10 books that will make you a 10x software engineer](https://www.linkedin.com/posts/nk-systemdesign-one_10-books-that-will-make-you-a-10x-software-activity-7379115145203044352-rNVf/)

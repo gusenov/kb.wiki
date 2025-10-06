@@ -12,6 +12,7 @@
 
 # Typing
 
+- [Блог Хекслета](https://ru.hexlet.io/blog) / [TypeScript: типы и их устройство](https://ru.hexlet.io/blog/posts/sistema-tipov-v-typescript)
 - [Typia.io](https://typia.io/)  *is a transformer library converting TypeScript types to runtime function.*
 
 # Books

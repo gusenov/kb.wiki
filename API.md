@@ -6,6 +6,7 @@
 - [whizkydee/Awesome-APIs](https://github.com/whizkydee/Awesome-APIs)  *📚 A curated list of APIs from round the web.*
 - freeCodeCamp.org
    - [How to Extend CRUD Operations to Align with Business Workflows](https://www.freecodecamp.org/news/extend-crud-operations-to-align-with-business-workflows/)  *CRUD operations are the basic way we interact with databases and APIs. But in real-world systems, they’re often not enough. In this article, Tim shows you how to extend CRUD operations and design your APIs to align with business workflows. You'll learn about domain actions and authorization, and how upsert, archive, and bulk operations work.*
+- [Top 8 API Protocols](https://www.linkedin.com/posts/sina-riyahi_csharp-efcore-dotnet-activity-7372629965831389184-X6ZH/)
 
 # Naming conventions
 
