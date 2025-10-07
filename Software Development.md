@@ -207,6 +207,10 @@
 - The GitHub Blog / [Q1 2025 Innovation Graph update: Bar chart races, data visualization on the rise, and key research](https://github.blog/news-insights/policy-news-and-insights/q1-2025-innovation-graph-update-bar-chart-races-data-visualization-on-the-rise-and-key-research/)
    - [Who's winning the global software development race? 🚀](https://www.linkedin.com/posts/github_whos-winning-the-global-software-development-activity-7366760495170641921-17Bw/)
 
+# Versus
+
+- Хабр / [Coder vs. Developer vs. Engineer — а какой Job Title у тебя, %username%?](https://habr.com/ru/articles/135865/)
+
 # LOLZ
 
 - [Users/Developers seeing the feature work as expected](https://www.linkedin.com/posts/javascript-developer_activity-7371077523683713024-5Dxp/)
