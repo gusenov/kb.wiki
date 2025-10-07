@@ -48,6 +48,8 @@
          - "God is above that which they describe".
       - [Mashallah](https://en.wikipedia.org/wiki/Mashallah)  *literally translates to 'God has willed it', implying that something has happened.*
 - [Mandala](https://en.wikipedia.org/wiki/Mandala)  *a spiritual guidance tool, for establishing a sacred space and as an aid to meditation and trance induction.*
+- [Classical element](https://en.wikipedia.org/wiki/Classical_element)
+   - [Стихии (философия)](https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D0%B8%D1%85%D0%B8%D0%B8_(%D1%84%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84%D0%B8%D1%8F))
 
 # Blogs
 
