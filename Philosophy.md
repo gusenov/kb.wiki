@@ -50,6 +50,8 @@
 - [Mandala](https://en.wikipedia.org/wiki/Mandala)  *a spiritual guidance tool, for establishing a sacred space and as an aid to meditation and trance induction.*
 - [Classical element](https://en.wikipedia.org/wiki/Classical_element)
    - [Стихии (философия)](https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D0%B8%D1%85%D0%B8%D0%B8_(%D1%84%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84%D0%B8%D1%8F))
+- [Five elements](https://en.wikipedia.org/wiki/Five_elements)
+   - [Пять элементов](https://ru.wikipedia.org/wiki/%D0%9F%D1%8F%D1%82%D1%8C_%D1%8D%D0%BB%D0%B5%D0%BC%D0%B5%D0%BD%D1%82%D0%BE%D0%B2)
 
 # Blogs
 
