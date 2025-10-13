@@ -4,3 +4,5 @@
 # Wiki
 
 - [Software documentation](https://en.wikipedia.org/wiki/Software_documentation)
+- [Release notes](https://en.wikipedia.org/wiki/Release_notes)  *are documents that are distributed with software products or hardware products, sometimes when the product is still in the development or test state (e.g., a beta release).*
+   - [Release notes, what’s new, changelog](https://ru.wikipedia.org/wiki/Release_notes)  *часть документации программного обеспечения, в которой описываются изменения между выпускаемой и предыдущей версиями этого ПО.*

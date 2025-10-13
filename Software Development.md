@@ -14,6 +14,7 @@
          - [Hacker News](https://news.ycombinator.com/item?id=4245815)
 - Quora / [What part of software development do you think is the most difficult?](https://code.quora.com/What-part-of-software-development-do-you-think-is-the-most-difficult)
 - r/programming / [What is the hardest thing in software development?](https://www.reddit.com/r/programming/comments/10942n3/what_is_the_hardest_thing_in_software_development/)
+- Stack Overflow / [Measurable and meaningful skill levels for developers](https://stackoverflow.blog/2022/07/28/measurable-and-meaningful-skill-levels-for-developers/)
 
 # Books
 

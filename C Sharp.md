@@ -24,6 +24,7 @@
 # History, evolution
 
 - Хабр / [История C#: эволюция версий, .NET, Unity, Blazor, MAUI](https://habr.com/ru/companies/pvs-studio/articles/905080/)
+- [Non-Obvious Facts from C#'s History You Should Know](https://www.linkedin.com/posts/yegor-sychev_non-obvious-facts-from-cs-history-you-should-activity-7381343613445726208-muCF/)
 
 # Memory Management
 

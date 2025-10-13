@@ -17,6 +17,7 @@
 
 - [VentureBeat / What is data orchestration? Definition, key stages, automation and best practices](https://venturebeat.com/data-infrastructure/data-orchestration-and-best-practices-everything-you-need-to-know/)
 - [DataCarpentry.org](https://datacarpentry.org/)
+- [Data is the new gold - but can you turn chaos into gold with one API call?](https://www.linkedin.com/posts/onepx_hyperproperties-agent-graphs-ugcPost-7381413319838056448-Fgt7/)
 
 # Wikipedia
 

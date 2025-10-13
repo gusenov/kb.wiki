@@ -5,6 +5,7 @@
 # misc.
 
 - Hackaday / [Everything In A Linux Terminal](https://hackaday.com/2025/09/10/everything-in-a-linux-terminal/)
+- [rothgar/awesome-tuis](https://github.com/rothgar/awesome-tuis)  *List of projects that provide terminal user interfaces*
 
 # Rules
 

@@ -1,6 +1,6 @@
 - Мел / [«Мне нравится работать с хулиганами. Они проверяют системы на прочность»: учитель информатики — об учениках ИТ-классов](https://mel.fm/ucheba/uchitelya/6783190-nravitsya-rabotat-s-khuliganami-oni-proveryayut-sistemy-na-prochnost-uchitel-informatiki--ob-uchenik)
 
-# Wikipedia
+# Wiki
 
 - [Virtual learning environment](https://en.wikipedia.org/wiki/Virtual_learning_environment)  *in educational technology is a web-based platform for the digital aspects of courses of study, usually within educational institutions.*
 - [Instructional simulation](https://en.wikipedia.org/wiki/Instructional_simulation)  *is a simulation of some type of reality (system or environment) but which also includes instructional elements that help a learner explore, navigate or obtain more information about that system or environment that cannot generally be acquired from mere experimentation.*
@@ -14,6 +14,7 @@
 - [Moodle](https://en.wikipedia.org/wiki/Moodle)  *is a free and open-source learning management system*
 - [List of learning management systems](https://en.wikipedia.org/wiki/List_of_learning_management_systems)
 - [Category:Learning management systems](https://en.wikipedia.org/wiki/Category:Learning_management_systems)
+- [Bloom's taxonomy](https://en.wikipedia.org/wiki/Bloom%27s_taxonomy)  *is a framework for categorizing educational goals*
 
 # Monetization
 

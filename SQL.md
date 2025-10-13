@@ -3,9 +3,10 @@
 - [sqlc-dev/sqlc](https://github.com/sqlc-dev/sqlc)  *Generate type-safe code from SQL*
 - Хабр / [SQL: бесплатные курсы и тренажёры, которые стоит попробовать](https://habr.com/ru/companies/yandex_praktikum/articles/904104/)
 
-# Wikipedia
+# Wiki
 
 - [Check constraint](https://en.wikipedia.org/wiki/Check_constraint)  *is a type of integrity constraint in SQL which specifies a requirement that must be met by each row in a database table.*
+- [View (SQL)](https://en.wikipedia.org/wiki/View_(SQL))  *is the result set of a stored query that presents a limited perspective of the database to a user.*
 
 # Books
 

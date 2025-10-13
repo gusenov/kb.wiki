@@ -7,6 +7,7 @@
 - freeCodeCamp.org
    - [How to Extend CRUD Operations to Align with Business Workflows](https://www.freecodecamp.org/news/extend-crud-operations-to-align-with-business-workflows/)  *CRUD operations are the basic way we interact with databases and APIs. But in real-world systems, they’re often not enough. In this article, Tim shows you how to extend CRUD operations and design your APIs to align with business workflows. You'll learn about domain actions and authorization, and how upsert, archive, and bulk operations work.*
 - [Top 8 API Protocols](https://www.linkedin.com/posts/sina-riyahi_csharp-efcore-dotnet-activity-7372629965831389184-X6ZH/)
+- [𝟗 𝐊𝐞𝐲 𝐒𝐭𝐫𝐚𝐭𝐞𝐠𝐢𝐞𝐬 𝐭𝐨 𝐁𝐨𝐨𝐬𝐭 𝐀𝐏𝐈 𝐏𝐞𝐫𝐟𝐨𝐫𝐦𝐚𝐧𝐜𝐞](https://www.linkedin.com/posts/adnan-maqbool-khan-0b4531a1_%F0%9D%9F%97-%F0%9D%90%8A%F0%9D%90%9E%F0%9D%90%B2-%F0%9D%90%92%F0%9D%90%AD%F0%9D%90%AB%F0%9D%90%9A%F0%9D%90%AD%F0%9D%90%9E%F0%9D%90%A0%F0%9D%90%A2%F0%9D%90%9E%F0%9D%90%AC-%F0%9D%90%AD%F0%9D%90%A8-%F0%9D%90%81%F0%9D%90%A8%F0%9D%90%A8%F0%9D%90%AC%F0%9D%90%AD-activity-7383416676949671936-ELqI/)
 
 # Naming conventions
 

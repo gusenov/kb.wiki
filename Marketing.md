@@ -2,8 +2,12 @@
    - [Маркетинг](https://vc.ru/marketing)
       - [Школа Nimax закрыла коммерческое направление и выложила курсы в открытый доступ](https://vc.ru/marketing/380505-shkola-nimax-zakryla-kommercheskoe-napravlenie-i-vylozhila-kursy-v-otkrytyy-dostup)
       - [Подробное руководство по эмоциональному маркетингу](https://vc.ru/marketing/25579-kolenda-emotional-marketing)
-- [Яндекс Практикум](https://practicum.yandex.ru/) / [Блог](https://practicum.yandex.ru/blog) / [Маркетинг](https://practicum.yandex.ru/blog/marketing/)
+      - [Jobs to Be Done, или всё, что следует знать о желаниях пользователей](https://vc.ru/marketing/73830-jobs-to-be-done-ili-vse-chto-sleduet-znat-o-zhelaniyah-polzovatelei)
+- [Яндекс Практикум](https://practicum.yandex.ru/) / [Блог](https://practicum.yandex.ru/blog)
+   - [Маркетинг](https://practicum.yandex.ru/blog/marketing/)
+   - [CJM (Customer Journey Map): что это и для чего нужна - как построить путь клиента, примеры, шаблоны](https://practicum.yandex.ru/blog/customer-journey-map/)
 - [Tone of voice: что это, зачем бренду нужен голос - виды ToV, успешные примеры коммуникации](https://practicum.yandex.ru/blog/chto-takoe-tone-of-voice/)
+- [Don’t talk about the product](https://www.linkedin.com/posts/entrepreneurs-nextgen_dont-talk-about-the-product-thats-the-ugcPost-7382380817098063872-iJY5/) by *Steve Jobs*
 
 # Wikipedia
 

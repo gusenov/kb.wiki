@@ -1,3 +1,5 @@
+# misc.
+
 - [Информатика-21. Научно-образовательный проект](https://informatika-21.ru/)
 - [ACM Digital Library](https://dl.acm.org/)
    - [Computing Classification System](https://dl.acm.org/ccs)
@@ -16,6 +18,7 @@
 - Medium / [On the Nature of Computation](https://medium.com/@dyordan2/on-the-nature-of-computation-71f58b3780f7) by *Dobri Yordanov*
 - Nautilus / [In the Beginning, There Was Computation](https://nautil.us/in-the-beginning-there-was-computation-787023/)
    - [Hacker News](https://news.ycombinator.com/item?id=41426714)
+- r/cscareerquestions / [Which type of knowledge do you expect to have at each level?](https://www.reddit.com/r/cscareerquestions/comments/1fo23i3/which_type_of_knowledge_do_you_expect_to_have_at/)
 
 # Everything Is Computation
 
