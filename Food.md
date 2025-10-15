@@ -65,3 +65,7 @@
 # GitHub
 
 - [jrhizor/awesome-nutrition-tracking](https://github.com/jrhizor/awesome-nutrition-tracking)  *List of awesome nutrition tracking software.*
+
+# AI
+
+- ВФокусе Mail / [ИИ-кулинария: эксперт рассказал, как нейросети могут изобретать вкусные блюда и когда ИИ появились в ресторанах](https://vfokuse.mail.ru/article/ekspert-rasskazal-kak-pridumyvayut-ii-blyuda-66676731/)

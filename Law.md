@@ -23,3 +23,7 @@
 
 - Открытое образование
    - [Закон стартапа юридические основы технологического бизнеса](https://openedu.ru/course/mipt/STARTUP_LEGAL/)
+
+# AI
+
+- Хабр / [Что происходит на рынке LegalTech, и как в него интегрируют искусственный интеллект](https://habr.com/ru/companies/technokratos/articles/936640/)

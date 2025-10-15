@@ -57,3 +57,7 @@
 # Blogs
 
 - [The n-Category Café](https://golem.ph.utexas.edu/category/)
+
+# AI
+
+- Хабр / [Как ИИ меняет философию: от рефлексии к мышлению через prompt](https://habr.com/ru/articles/935516/)

@@ -87,3 +87,4 @@
 # AI
 
 - [Anthropic уничтожила миллионы книг ради обучения ИИ](https://wtftime.ru/articles/154225/anthropic-unichtozhila-milliony-knig-radi-obuchenija-ii/)  *26.06.2025*
+- [В «Яндекс Книги» добавили неиронично полезную функцию — пересказ прочитанного!](https://www.mirf.ru/news/v-yandeks-knigi-dobavili-ochen-poleznuu-funkciu-pereskaz-prochitannogo)  *17 июня 2025*

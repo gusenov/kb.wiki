@@ -22,3 +22,7 @@
 # Books
 
 [Business Process Flow Mapping Succinctly](https://www.syncfusion.com/ebooks/business-process-flow-mapping-succinctly)
+
+# AI
+
+- Entrepreneur.com / [How to Train AI to Actually Understand Your Business](https://www.entrepreneur.com/growing-a-business/how-to-train-ai-to-actually-understand-your-business/494496)

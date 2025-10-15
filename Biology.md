@@ -37,6 +37,7 @@
 # AI
 
 - [Gemini can remember an entire biology textbook (491,002 tokens) and pull every detail perfectly](https://www.linkedin.com/posts/eric-vyacheslav-156273169_this-changes-everything-gemini-can-remember-activity-7168664332766052352-dX-m/)
+- Ars Technica / [Some AI tools don’t understand biology yet](https://arstechnica.com/science/2025/08/some-ai-tools-dont-understand-biology-yet/)
 
 # Curriculum, roadmaps
 

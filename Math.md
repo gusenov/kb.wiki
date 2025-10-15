@@ -680,6 +680,12 @@
 
 - YouTube / @Google / [Math & physics with AI | Gemini](https://www.youtube.com/watch?v=K4pX1VAxaAI)  *Dec 6, 2023*
 - xenaproject.wordpress.com / [Can AI do maths yet? Thoughts from a mathematician.](https://xenaproject.wordpress.com/2024/12/22/can-ai-do-maths-yet-thoughts-from-a-mathematician/)  *December 22, 2024*
-- SecurityLab.ru / [Математика больше не эксклюзивна человеку. И это — начало новой эры](https://www.securitylab.ru/news/560166.php)  *7 июня, 2025*
-- Хабр / [Как DeepSeek создает новые (мета)математические теории](https://habr.com/ru/articles/900426/)  *13 апр 2025*
+- MIT Technology Review / [What’s next for AI and math](https://www.technologyreview.com/2025/06/04/1117753/whats-next-for-ai-and-math/)  *The last year has seen rapid progress in the ability of large language models to tackle math at high school level and beyond. Is AI closing in on human mathematicians?* [🔗](https://www.linkedin.com/posts/mit-technology-review_whats-next-for-ai-and-math-activity-7381950168834715648-QcTG/)
+- SecurityLab.ru
+   - [Математика больше не эксклюзивна человеку. И это — начало новой эры](https://www.securitylab.ru/news/560166.php)  *7 июня, 2025*
+   - [Тест Гёделя пройден: GPT-5 первым из ИИ создал новую математику вместо решения старых задач](https://www.securitylab.ru/news/564002.php)
+- Хабр
+   - [Как DeepSeek создает новые (мета)математические теории](https://habr.com/ru/articles/900426/)  *13 апр 2025*
+   - [Google DeepMind представила ИИ, который помогает математикам открывать новые теоремы](https://habr.com/ru/companies/bothub/news/952780/)
+   - [GPT-5-Pro необычным способом «закрыла» нерешенную математическую задачу](https://habr.com/ru/news/955704/)
 - [gpt5 can solve MINOR open math problems, those that would require a day/few days of a good PhD student](https://www.linkedin.com/posts/sebastien-bubeck-6b558a1a5_its-becoming-increasingly-clear-that-gpt5-activity-7376678284044120064-sbDr/)

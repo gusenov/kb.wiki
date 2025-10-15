@@ -29,6 +29,7 @@
 
 - 3ДНьюс / [Сэм Альтман признал, что ChatGPT не заменит Google в качестве основной поисковой системы](https://3dnews.ru/1122601/sem-altman-priznal-chto-chatgpt-ne-zamenit-google-v-kachestve-osnovnoy-poiskovoy-sistemy)  *10.05.2025*
 - dev.by / [«Если мы это не исправим, интернет умрёт»: CEO Cloudflare о крахе открытой сети](https://devby.io/news/esli-my-eto-ne-ispravim-internet-umryot-ceo-cloudflare-o-krahe-otkrytoi-seti)  *30 июня 2025*
+- MIT Technology Review / [AI is weaving itself into the fabric of the internet with generative search](https://www.technologyreview.com/2025/01/06/1108679/ai-generative-search-internet-breakthroughs/)  *The biggest change to the way search engines have delivered information to us since the 1990s is happening right now. And despite fewer clicks, copyright fights, and sometimes iffy answers, AI could unlock new ways to summon all the world’s knowledge.* [🔗](https://www.linkedin.com/posts/mit-technology-review_ai-means-the-end-of-internet-search-as-we-activity-7383913472042102784-wC-U/)
 
 # Яндекс
 

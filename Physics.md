@@ -115,3 +115,7 @@
 # Blogs
 
 - [The n-Category Café](https://golem.ph.utexas.edu/category/)
+
+# AI
+
+- PopularMechanics.com / [An AI System Found a Kind of Physics Scientists Hadn’t Seen Before](https://www.popularmechanics.com/science/a65606443/ai-discovery/)

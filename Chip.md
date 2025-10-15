@@ -13,3 +13,7 @@
 - 4PDA.to / [Microsoft показала квантовый процессор, который создавала 17 лет](https://4pda.to/2025/02/20/438872/microsoft_pokazala_kvantovyj_protsessor_kotoryj_sozdavala_17_let/)  *20.02.25*
 - iXBT.com / [В чем принципиальное отличие нового квантового чипа Microsoft? Откроет ли Majorana 1 новую эру вычислений?](https://www.ixbt.com/live/science/v-chem-principialnoe-otlichie-novogo-kvantovogo-chipa-microsoft-otkroet-li-majorana-1-novuyu-eru-vychisleniy.html)  *20 февраля 2025*
 - SecurityLab.ru / [Microsoft меняет правила реальности с помощью квантовых вычислений](https://www.securitylab.ru/news/556599.php)  *20 февраля, 2025*
+
+# AI
+
+- zmescience.com / [AI Designs Computer Chips We Can't Understand — But They Work Really Well](https://www.zmescience.com/science/ai-designs-chip-repubz/)

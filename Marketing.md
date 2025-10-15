@@ -19,3 +19,7 @@
 - Открытое образование
    - [Маркетинг инновационных продуктов](https://openedu.ru/course/mipt/PRODMARKETING/)
    - [Брендинг в инновациях - новая коммуникационная реальность](https://openedu.ru/course/mipt/BRANDING/)
+
+# AI
+
+- БИЗНЕС-СЕКРЕТЫ / [Почему ИИ не заменит маркетологов](https://secrets.tbank.ru/blogi-kompanij/pochemu-marketologi-ne-boyatsya-ii/)

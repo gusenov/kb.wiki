@@ -21,6 +21,7 @@
    - Хабр / [Эра корпоративной агентной автоматизации наступила](https://habr.com/ru/articles/955112/)
 - dev.by / [OpenAI показала внутренние ИИ-сервисы — и вызвала панику на рынке софта](https://devby.io/news/openai-pokazala-vnutrennie-ii-servisy-i-vyzvala-paniku-na-rynke-softa)
 - The New Stack / [5 Challenges With Vibe Coding for Enterprises](https://thenewstack.io/5-challenges-with-vibe-coding-for-enterprises/)
+- dev.by / [Кто выигрывает гонку на корпоративном ИИ-рынке](https://devby.io/news/kto-vyigryvaet-gonku-na-korporativnom-ii-rynke)
 
 # Versus
 
