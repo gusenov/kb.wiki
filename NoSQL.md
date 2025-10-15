@@ -18,3 +18,7 @@
 # Amazon DocumentDB
 
 - [Amazon DocumentDB (with MongoDB compatibility)](https://aws.amazon.com/documentdb/)
+
+# Versus
+
+- Хабр / [SQL против NoSQL: мифы и реальность](https://habr.com/ru/companies/otus/articles/949468/)

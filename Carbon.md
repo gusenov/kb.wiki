@@ -10,3 +10,8 @@
 # Wiki
 
 - [Carbon (programming language)](https://en.wikipedia.org/wiki/Carbon_(programming_language))  *is an experimental programming language designed for connectiveness with C++.*
+
+# Versus
+
+- LWN.net / [Comparing Rust to Carbon](https://lwn.net/Articles/1036912/)
+   - Хабр / [Rust не станет (С++)++, а Carbon — возможно, но нескоро](https://habr.com/ru/articles/952854/)

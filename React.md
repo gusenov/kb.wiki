@@ -12,6 +12,7 @@
    - [Learn React from Bob Ziroll](https://www.freecodecamp.org/news/learn-react-2024/)  *Learning React can be tough - but building projects and solving coding challenges can help. And this hands-on course helps you do just that. In it, Bob walks you through 170+ coding challenges and 6 projects to teach you React fundamentals.*
 - [React UI Component Libraries in 2025](https://www.builder.io/blog/react-component-library)
    - Хабр / [Библиотеки UI-компонентов для React в 2025 году](https://habr.com/ru/companies/otus/articles/927846/)
+- SecurityLab.ru / [Создан React Foundation — независимый фонд с участием Amazon, Microsoft и Vercel. Вот что это меняет для миллионов разработчиков](https://www.securitylab.ru/news/564396.php)
 
 # Test-Driven Development (TDD)
 

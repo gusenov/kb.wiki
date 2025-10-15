@@ -46,6 +46,8 @@
 
 - YouTube / Theo - t3․gg / [Why is everyone so unhappy with JavaScript?](https://www.youtube.com/watch?v=EEUiPjLY1c0)
 - Хабр / [Почему JS (и TS) это плохой язык](https://habr.com/ru/articles/905480/)
+- [A better future for JavaScript that won't happen](https://drewdevault.com/2025/09/17/2025-09-17-An-impossible-future-for-JS.html)
+   - Хабр / [У JavaScript не будет прекрасного будущего](https://habr.com/ru/articles/951238/)
 
 # Versus
 

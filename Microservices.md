@@ -3,6 +3,7 @@
 - VentureBeat.com / [Why microservices might be finished as monoliths return with a vengeance](https://venturebeat.com/data-infrastructure/why-microservices-might-be-finished-as-monoliths-return-with-a-vengeance/)
 - Uber Blog / [Introducing Domain-Oriented Microservice Architecture](https://www.uber.com/blog/microservice-architecture/)
 - [Master These 12 Microservices Patterns to Build Scalable Systems!](https://www.linkedin.com/posts/goyalshalini_master-these-12-microservices-patterns-to-activity-7354759898988978176-tQ_u/)
+- [.NET 9 is the best platform for microservices](https://www.linkedin.com/posts/juliocasal_net-9-is-the-best-platform-for-microservices-activity-7381312455525793792-8ifo/)
 
 # Books
 
@@ -42,3 +43,4 @@
 - [Microservices - Not a free lunch!](https://highscalability.com/microservices-not-a-free-lunch/)  *08 Apr 2014*
    - Хабр / [Бенджамин Вуттон «Микросервисы — не бесплатный сыр!»](https://habr.com/ru/articles/947158/)
 - *[When I interview a developer who puts “Microservices” on their résumé - and the company they worked for wasn’t Google, Netflix, or Amazon - I’m already bracing myself for a lot of bullsh*t.](https://www.linkedin.com/posts/iamalexei_when-i-interview-a-developer-who-puts-microservices-activity-7376921294564651008-sG6o/)*
+- Хабр / [Микросервисы — это зло](https://habr.com/ru/articles/955148/)

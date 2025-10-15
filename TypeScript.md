@@ -9,6 +9,8 @@
 - DEV Community / [Building simple event-driven applications with Pub/Sub](https://dev.to/encore/building-simple-event-driven-applications-with-pubsub-k57)
 - Piccalilli / [Advanced TypeScript manipulation features for the real world](https://piccalil.li/blog/advanced-typescript-manipulation-features-for-the-real-world/) by *Jordan Seiler*
    - Хабр / [Продвинутые методы использования TypeScript в реальных проектах](https://habr.com/ru/companies/timeweb/articles/906842/)
+- DEV Community / [Keeping TypeScript Interfaces and Implementations in Sync](https://dev.to/eavam/keeping-typescript-interfaces-and-implementations-in-sync-4n3a)
+   - Хабр / [Синхронизация интерфейсов и их реализаций в TypeScript](https://habr.com/ru/articles/955746/)
 
 # Typing
 

@@ -7,6 +7,7 @@
 - Хабр
    - [Ваш первый A/B-тест: гайд для тех, кто ещё ничего не пробовал](https://habr.com/ru/companies/otus/articles/859334/)
    - [50 оттенков линейной регрессии, или почему всё, что вы знаете об A/B тестах, помещается в одно уравнение](https://habr.com/ru/companies/X5Tech/articles/846298/)
+   - [Автоматизация A/B-экспериментирования](https://habr.com/ru/articles/953334/)
 - [How to Perform A/B Testing with Hypothesis Testing in Python: A Comprehensive Guide](https://towardsdatascience.com/how-to-perform-a-b-testing-with-hypothesis-testing-in-python-a-comprehensive-guide-17b555928c7e) by *Sabrine Bendimerad*
 - Netflix TechBlog
    - Sequential A/B Testing Keeps the World Streaming

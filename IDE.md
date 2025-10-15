@@ -113,6 +113,7 @@
 - [zed-industries/zed](https://github.com/zed-industries/zed)  *Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.*
 - Google Developers Blog / [Beyond the terminal: Gemini CLI comes to Zed](https://developers.googleblog.com/en/gemini-cli-is-now-integrated-into-zed/)
    - [LinkedIn](https://www.linkedin.com/posts/googledevelopers_gemini-cli-is-now-integrated-into-zed-the-activity-7373521003882397696-peRe)
+- SecurityLab.ru / [Zed теперь и на Windows — редактор кода без визуального мусора и фоновых пожирателей ОЗУ](https://www.securitylab.ru/news/564106.php)
 
 # [micro](https://micro-editor.github.io/)  *a modern and intuitive terminal-based text editor*
 

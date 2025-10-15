@@ -21,6 +21,7 @@
 - [Frontend Development Tech Stack](https://www.linkedin.com/posts/shubham-soni-374a86175_connections-softwareengineer-linkedin-activity-7354003406891487234-i7eY/)
 - [You no longer need JavaScript](https://lyra.horse/blog/2025/08/you-dont-need-js/)  *2025-08-28*
    - Хабр / [Вам больше не нужен JavaScript](https://habr.com/ru/articles/946498/)
+- Хабр / [Просто о сложном: архитектура фронта для техлида](https://habr.com/ru/companies/oleg-bunin/articles/918502/)
 
 # Interview
 

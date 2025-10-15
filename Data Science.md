@@ -29,6 +29,7 @@
    - **[A collection of Data Science Interview Questions Solved in Python and Spark: BigData and Machine Learning in Python and Spark (A Collection of Programming Interview Questions Book 6)](https://www.amazon.com/gp/product/B016RM5JPU/)**
    - **[Special Edition Data Science Interview Questions Solved in Python and Spark: with Deep Learning and Reinforcement Learning Bonus Questions (BigData and Machine Learning in Python and Spark)](https://www.amazon.com/gp/product/B01HVSRTNO/)**
    - **[A collection of Advanced Data Science and Machine Learning Interview Questions Solved in Python and Spark (II) (A Collection of Programming Interview Questions Book 7)](https://www.amazon.com/gp/product/B01I02UDD8/)**
+- Хабр / [Топ вопросов с Data Science собеседований: Деревья и ансамбли, кластеризация, метрические модели](https://habr.com/ru/articles/955636/)
 
 # Math
 

@@ -37,6 +37,8 @@
    - [Часть 3: форматирование и обёртывание ответов JSON](https://habr.com/ru/companies/yandex_praktikum/articles/927524/)
 - [Hyrum's Law in Golang](https://abenezer.ca/blog/hyrum-law-in-golang) by *Abenezer Belachew*
    - [Радио-Т Подкаст 936](https://radio-t.com/p/2024/11/23/podcast-936/) / Hyrum Law
+- [Understand Go pointers in less than 800 words or your money back](https://dave.cheney.net/2017/04/26/understand-go-pointers-in-less-than-800-words-or-your-money-back) by *Dave Cheney*
+   - Хабр / [Поймите указатели в Go меньше чем за 800 слов или вернём деньги](https://habr.com/ru/articles/956040/)
 
 # Design Patterns
 
@@ -213,6 +215,8 @@
 - Medium / [Why Big Tech Is Quietly Abandoning Golang](https://medium.com/@akshatkapil2249/why-big-tech-is-quietly-abandoning-golang-09328a520a4c) by *Debugged Thoughts* (Apr 22, 2025)
    - Хабр / [Почему Big Tech тихонько уходит от Go](https://habr.com/ru/articles/905248/)
       - Простота Go не справляется со сложностью. Простота Go становится ограничением. Rust и Kotlin, предлагают более богатые абстракции.
+- [Go is still not good](https://blog.habets.se/2025/07/Go-is-still-not-good.html)
+   - Хабр / [Почему Go до сих пор меня раздражает?](https://habr.com/ru/articles/951218/)
 
 # Courses
 

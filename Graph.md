@@ -10,6 +10,7 @@
 - [kuzudb/kuzu](https://github.com/kuzudb/kuzu)  *Embedded property graph database built for speed. Vector search and full-text search built in. Implements Cypher.*
 - [Аэропорт стал полем боя графов, теории информации и неожиданного математического прорыва](https://www.securitylab.ru/news/559288.php)
 - [Один говорил «очень редко» , другой — «очень часто». 35-летний спор ученых о графах завершился неожиданностью](https://www.securitylab.ru/news/558546.php)
+- WIRED / [A New Algorithm Makes It Faster to Find the Shortest Paths](https://www.wired.com/story/new-method-is-the-fastest-way-to-find-the-best-routes/)
 
 # Wikipedia
 

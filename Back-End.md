@@ -4,6 +4,7 @@
 - Kt.Academy / [The best dispatcher for a backend framework](https://kt.academy/article/dispatcher-for-backend)
 - [7 Chakras of Backend](https://www.linkedin.com/posts/sina-riyahi_7-chakras-of-backend-1-muladhara-root-activity-7374834759799218176-JNY_/)
 - Хабр / [Я упаковал 10 веб-фреймворков в Docker, чтобы вы могли запустить любой из них одной командой](https://habr.com/ru/articles/951148/)
+- Хабр / [Go, Rust или всё же C++? Куда мы переписываем наш высоконагруженный бэкенд в 2025](https://habr.com/ru/articles/953364/)
 
 # Backend as a service (BaaS)
 

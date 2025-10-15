@@ -42,6 +42,7 @@
 - Medium / [10 Ways to Work with Large Files in Python: Effortlessly Handle Gigabytes of Data!](https://blog.devgenius.io/10-ways-to-work-with-large-files-in-python-effortlessly-handle-gigabytes-of-data-aeef19bc0429) by *Aleksei Aleinikov*
 - freeCodeCamp.org / [Python Curriculum 2024 Upgrade – Interactive Python Learning in your Browser](https://www.freecodecamp.org/news/python-curriculum-upgrade/)
 - [How to build Hot Module Replacement in Python](https://www.gauge.sh/blog/how-to-build-hot-module-replacement-in-python)
+- Хабр / [Декораторы в Python для начинающих с домашним заданием](https://habr.com/ru/articles/956494/)
 
 # Syntax
 
@@ -167,6 +168,7 @@
 - [Hypothesis](https://hypothesis.works/) *is a modern implementation of property based testing*
    - [documentation](https://hypothesis.readthedocs.io/en/latest/)
 - freeCodeCamp / [How to Write Unit Tests in Python – with Example Test Code](https://www.freecodecamp.org/news/unit-testing-in-python/)  *Unit testing lets you test individual parts of your software applications.*
+- RealPython.com / [4 Techniques for Testing Python Command-Line (CLI) Apps](https://realpython.com/python-cli-testing/)
 
 ## pytest
 
@@ -177,6 +179,7 @@
 - YouTube / [pytest magic](https://www.youtube.com/watch?v=5n5REOA8PFA)
    - Medium / [PyTest Magic Screencast](https://wbrucek.medium.com/pytest-magic-screenca-28bd4aaf207)  *by Bruce Krayenhoff*
 - [Harnessing the magic of pytest and mocking for transformers models](https://flaviasalutari.github.io//blog/2023/pytest-for-transformers/) by *Flavia Salutari*
+- Хабр / [Pytest. Гайд для тех, кто ни разу про него не слышал](https://habr.com/ru/companies/beget/articles/948806/)
 
 # Tkinter (Python's de-facto standard GUI)
 

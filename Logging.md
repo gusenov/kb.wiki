@@ -4,6 +4,7 @@
 - Honeycomb.io / [Logging Best Practices: An Engineer’s Checklist](https://www.honeycomb.io/blog/engineers-checklist-logging-best-practices)
    - Хабр / [10 лучших приёмов логирования для разработчиков](https://habr.com/ru/companies/netologyru/articles/861800/)
 - Dash0.com / [A Programmer's Guide to Logging Best Practices](https://www.dash0.com/guides/logging-best-practices)
+- Skillbox Media / [Лог-файлы (log): что это простыми словами, зачем нужно логирование, как читать логи](https://skillbox.ru/media/code/log-fayly-kak-otyskat-oshibku-v-sisteme/)
 
 # Versus
 
