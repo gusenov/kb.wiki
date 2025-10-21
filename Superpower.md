@@ -28,6 +28,7 @@
 # Комар
 
 - [Чувствуют выдыхаемую теплокровными существами углекислоту, а также выделяемое ими тепло за 3 км.](https://www.kommersant.ru/doc/2296114)
+- [Cамое смертоносное создание на планете](https://www.gismeteo.ru/news/animals/kakoe-sozdanie-samoe-smertonosnoe-na-planete/)
 
 # Медведь
 

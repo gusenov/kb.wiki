@@ -4,6 +4,7 @@
 - iXBT / [Мы живем в тени другой реальности? Новая теория утверждает, что наш космос – это мембрана на краю другой Вселенной](https://www.ixbt.com/live/science/my-zhivem-v-teni-drugoy-realnosti-novaya-teoriya-utverzhdaet-chto-nash-kosmos-eto-membrana-na-krayu-drugoy-vselennoy.html)  *22 марта 2025*
 - Хайтек / [Старая модель не работает: ученые ищут новые объяснения устройства Вселенной](https://hightech.fm/2025/05/06/model-new-universe)  *6 мая 2025*
 - TheConversation.com / [Where is the center of the universe?](https://theconversation.com/where-is-the-center-of-the-universe-252695)  *June 10, 2025*
+- iXBT / [Форма Вселенной — это просто геометрия? Как одна элегантная форма описывает и частицы, и галактики](https://www.ixbt.com/live/science/forma-vselennoy-eto-prosto-geometriya-kak-odna-elegantnaya-forma-opisyvaet-i-chasticy-i-galaktiki.html)  *14 августа 2025*
 
 # Origin
 

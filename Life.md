@@ -5,6 +5,7 @@
 - TheGuardian.com / [Biology](https://www.theguardian.com/science/biology) / [Luca is the progenitor of all life on Earth. But its genesis has implications far beyond our planet](https://www.theguardian.com/science/2025/jan/19/luca-is-the-progenitor-of-all-life-on-earth-but-its-genesis-has-implications-far-beyond-our-planet)  *19 Jan 2025*
 - UniverseToday.com / [Failing to Find Life Tells Us a Lot About Life in the Universe](https://www.universetoday.com/articles/failing-to-find-life-tells-us-a-lot-about-life-in-the-universe)  *April 14, 2025*
    - Хабр / [То, что мы до сих пор не можем найти жизнь за пределами Земли, говорит нам многое о жизни во Вселенной](https://habr.com/ru/articles/902956/)
+- Space.com / [The physics of the universe appear to be fine-tuned for life. Why?](https://www.space.com/science/astrophysics/the-physics-of-the-universe-appear-to-be-fine-tuned-for-life-why)  *May 21, 2025*
 
 # Rules
 
@@ -24,6 +25,14 @@
    - *Первые органические молекулы — ключевые компоненты будущей жизни. Одним из них стала рибоза — сахар, на котором основана структура РНК, ключевой молекулы, участвующей в хранении и передаче генетической информации. Долгое время считалось, что рибоза могла возникнуть сама собой в результате формозной реакции. Однако новое исследование ставит эту гипотезу под сомнение.*
 - iXBT / [Древний рецепт жизни воссоздан: Ученые нашли "энергетик", который запустил жизнь на Земле](https://www.ixbt.com/live/science/drevniy-recept-zhizni-vossozdan-uchenye-nashli-energetik-kotoryy-zapustil-zhizn-na-zemle.html)  *1 мая 2025*
    - *Могли ли простые геохимические реакции дать достаточно «топлива» для первых живых организмов?*
+- Рамблер/новости / [Ученые впервые воссоздали процесс, с которого началась жизнь на Земле](https://news.rambler.ua/tech/54891779-uchenye-vpervye-vossozdali-protsess-s-kotorogo-nachalas-zhizn-na-zemle/)  *26 июня 2025*
+- Хабр / [С чего началась РНК-ДНК и значит жизнь](https://habr.com/ru/articles/928068/)  *16 июл 2025*
+- iXBT / [Жизнь может быть неизбежна. Эксперимент доказал, что она зарождается из хаоса сама по себе](https://www.ixbt.com/live/science/zhizn-mozhet-byt-neizbezhna-eksperiment-dokazal-chto-ona-zarozhdaetsya-iz-haosa-sama-po-sebe.html)  *23 июля 2025*
+- science.mail.ru / [Математика против самозарождения жизни: выводы биофизика Эндреса](https://science.mail.ru/news/6049-zarozhdenie-zhizni/)  *1 августа 2025*
+- SecurityLab.ru / [Жизнь, как ошибка математики? Новый взгляд на начало всего](https://www.securitylab.ru/news/561968.php)  *2 августа, 2025*
+- Хабр / [Нерешённые вопросы о происхождении жизни](https://habr.com/ru/companies/ruvds/articles/932208/)  *2 авг 2025*
+- Хабр / [Новое открытие даёт аргументы в пользу космического происхождения жизни](https://habr.com/ru/news/933624/)  *3 авг 2025*
+- Cornell Chronicle / [Nobel laureate shares research exploring the origins of life](https://news.cornell.edu/stories/2025/10/nobel-laureate-shares-research-exploring-origins-life)  *October 15, 2025*
 
 # Искусственные формы жизни
 

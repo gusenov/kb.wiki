@@ -31,6 +31,7 @@
 - ВФокусе Mail / [Ученые нашли способность к эволюции у самого процесса эволюции](https://vfokuse.mail.ru/article/uchenye-nashli-sposobnost-k-evolyucii-u-samogo-processa-evolyucii-65104857/)  *3 марта 2025*
 - iXBT / [Земля взяла эволюцию в свои руки: представлена новая модель эволюции разумной жизни на планете](https://www.ixbt.com/news/2025/03/09/zemlja-vzjala-jevoljuciju-v-svoi-ruki-predstavlena-novaja-model-jevoljucii-razumnoj-zhizni-na-planete.html)  *09 марта 2025*
 - iXBT / [Клетка-хозяин заставила бактерию делиться по своим правилам — учёные нашли ключевой механизм эволюции](https://www.ixbt.com/news/2025/03/20/kletkahozjain-zastavila-bakteriju-delitsja-po-svoim-pravilam--uchjonye-nashli-kljuchevoj-mehanizm-jevoljucii.html)  *20 марта 2025*
+- PopularMechanics.com / [A Bold but Controversial Theory Could Redefine How Life Evolved](https://www.popularmechanics.com/science/a65606334/assembly-theory-of-evolution/)  *AUG 06, 2025*
 
 # Plants
 

@@ -75,3 +75,5 @@
 - [Kong/insomnia](https://github.com/Kong/insomnia)  *The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE and gRPC. With Cloud, Local and Git storage.*
 - [Bruno](https://www.usebruno.com/)  *Re-Inventing the API Client*
    - [usebruno/bruno](https://github.com/usebruno/bruno)  *Opensource IDE For Exploring and Testing Api's (lightweight alternative to postman/insomnia)*
+- [Yaak](https://yaak.app/)  *The API client for modern developers*
+   - [mountain-loop/yaak](https://github.com/mountain-loop/yaak)  *The most intuitive desktop API client. Organize and execute REST, GraphQL, WebSockets, Server Sent Events, and gRPC 🦬*
