@@ -2,6 +2,9 @@
 - [What happens when you type a URL into a browser?](https://www.linkedin.com/posts/bytebytego_systemdesign-coding-interviewtips-activity-7243109214888284160-2PIO/)
 - [The URL Journey: Navigating the Web](https://www.linkedin.com/posts/rocky-bhatia-a4801010_the-url-journey-navigating-the-web-when-activity-7268949462050332673-_YLm/)
 - [What Happens When You Type a URL Into the Browser](https://www.linkedin.com/posts/sahnlam_systemdesign-coding-interviewtips-activity-7355814094681108480-xHn4/)
+- r/browsers
+   - [is there any browser with a VPN always on](https://www.reddit.com/r/browsers/comments/1b9rijd/is_there_any_browser_with_a_vpn_always_on/)
+   - [Browsers With Built-In VPN](https://www.reddit.com/r/browsers/comments/1cihi0i/browsers_with_builtin_vpn/)
 
 # Wikipedia
 

@@ -256,7 +256,6 @@
 - [[webcademy-chek-list-uzhe-dzhunior-ili-esche-lamer.pdf|webcademy-chek-list-uzhe-dzhunior-ili-esche-lamer.pdf]]
 - [[what-cs-majors-should-know.pdf|what-cs-majors-should-know.pdf]]
 - [[Worldbuilding|Worldbuilding]]
-- [[XML|XML]]
 - [[Yandex|Yandex]]
 - [[План лекций.docx|План лекций.docx]]
 - [[Complexity|Complexity]]

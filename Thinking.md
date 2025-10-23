@@ -1,7 +1,10 @@
+# misc.
+
 - [Butte College](https://www.butte.edu/)
    - [Center for Academic Success](https://www.butte.edu/cas/)
       - [Tip Sheets](https://www.butte.edu/cas/tipsheets/index.php)
          - [Critical Thinking Skills](https://www.butte.edu/departments/cas/tipsheets/thinking/)
+- Reminder / [Мыслить как животное](https://reminder.media/post/myslit-kak-zhivotnoe)  *Остановите бесконечный поток мыслей и посмотрите на мир глазами собственного кота*
 
 # AI
 

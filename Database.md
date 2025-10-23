@@ -21,6 +21,7 @@
    - Concurrency
    - Vertical Scaling
    - Horizontal Scaling
+- Stack Overflow / [database - What is the format of a data dictionary?](https://stackoverflow.com/questions/3095742/what-is-the-format-of-a-data-dictionary)
 
 # History, evolution
 
@@ -69,6 +70,8 @@
 - [Propagation constraint](https://en.wikipedia.org/wiki/Propagation_constraint)  *"details what should happen to a related table when we update a row or rows of a target table"*
 - [Entity integrity](https://en.wikipedia.org/wiki/Entity_integrity)  *is concerned with ensuring that each row of a table has a unique and non-null primary key value; this is the same as saying that each row in a table represents a single instance of the entity type modelled by the table.*
 - [Anchor modeling](https://en.wikipedia.org/wiki/Anchor_modeling)  *is an agile database modeling technique suited for information that changes over time both in structure and content.*
+- [Relation (database)](https://en.wikipedia.org/wiki/Relation_(database))
+   - [Отношение (реляционная модель)](https://ru.wikipedia.org/wiki/%D0%9E%D1%82%D0%BD%D0%BE%D1%88%D0%B5%D0%BD%D0%B8%D0%B5_(%D1%80%D0%B5%D0%BB%D1%8F%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F_%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C))
 
 # IMDB (in-memory database)
 

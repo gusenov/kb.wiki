@@ -99,12 +99,21 @@
 
 - [Tor Project](https://www.torproject.org/)
    - [GitHub](https://github.com/torproject)
+      - [torproject/torbrowser-launcher](https://github.com/torproject/torbrowser-launcher)  *Securely and easily download, verify, install, and launch Tor Browser in Linux. This repository is a mirror of https://gitlab.torproject.org/tpo/applications/torbrowser-launcher*
    - [Community](https://community.torproject.org/)
       - [Grow your .onion](https://community.torproject.org/onion-services/)
    - [Tor Metrics](https://metrics.torproject.org/)
       - [Development](https://metrics.torproject.org/development.html)
 - 3ДНьюс / [Немецкие правоохранительные органы взломали Tor](https://3dnews.ru/1111339/nemetskie-pravoohranitelnie-organi-vzlomali-tor)
 - DW / [Даркнет: сеть Tor все еще безопаснa?](https://www.dw.com/ru/darknet-set-tor-vse-ese-bezopasna/a-70460567)  *11.10.2024*
+
+# People
+
+- [Micah Lee](https://micahflee.com/)
+   - [GitHub](https://github.com/micahflee)
+   - [YouTube](https://www.youtube.com/@micahflee)
+   - [WIRED](https://www.wired.com/author/micah-lee/)
+   - [The Intercept](https://theintercept.com/staff/micah-lee/)
 
 # AI
 

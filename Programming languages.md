@@ -190,6 +190,7 @@
 - [Raptor (programming language)](https://en.wikipedia.org/wiki/Raptor_(programming_language))  *a product of the United States Air Force, for drawing executable flowcharts.*
 - [Passive data structure](https://en.wikipedia.org/wiki/Passive_data_structure)
    - [Простая структура данных](https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%81%D1%82%D0%B0%D1%8F_%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0_%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85)
+- [Category:Free software by programming language](https://en.wikipedia.org/wiki/Category:Free_software_by_programming_language)
 
 # Books
 

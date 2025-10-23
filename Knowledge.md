@@ -13,6 +13,7 @@
    - [Build a Sticky Notes App with React and Appwrite](https://www.freecodecamp.org/news/build-a-sticky-notes-app-with-react-and-appwrite/)
 - [AFFiNE](https://affine.pro/)  *All In One KnowledgeOS*
    - [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE)  *There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.*
+- [TBXinfo.net](https://www.tbxinfo.net/)  *TBX, or TermBase eXchange, is the international standard for representing and exchanging information about terms, words, and other lexical data.*
 
 # Wikipedia
 
@@ -95,6 +96,9 @@
 - [Comparison of reference management software](https://en.wikipedia.org/wiki/Comparison_of_reference_management_software)
 - [BibTeX](https://en.wikipedia.org/wiki/BibTeX)  *is reference management software for formatting lists of references.*
 - [Classification scheme (information science)](https://en.wikipedia.org/wiki/Classification_scheme_(information_science))  *is the product of arranging things into kinds of things (classes) or into groups of classes; this bears similarity to categorization, but with perhaps a more theoretical bent, as classification can be applied over a wide semantic spectrum.*
+- [Simple Knowledge Organization System](https://en.wikipedia.org/wiki/Simple_Knowledge_Organization_System)
+   - [простая система организации знаний](https://ru.wikipedia.org/wiki/SKOS)
+- [TermBase eXchange](https://en.wikipedia.org/wiki/TermBase_eXchange)  *"an industry standard for terminology exchange"*
 
 # Wiktionary
 
