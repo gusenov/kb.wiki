@@ -1237,66 +1237,6 @@
 
 # Game Design
 
-- Books
-   - **Game Balance** by *Ian Schreiber and Brenda Romero*
-   - **[The Way We Play. Theory of Game Design](https://link.springer.com/book/10.1007/978-1-4842-8789-7)** by *Michael Killick* - 228 pages
-   - Reverse Design by [*Patrick Holleman*](https://www.routledge.com/search?author=Patrick%20Holleman)
-      - **[Final Fantasy VI](https://www.routledge.com/Reverse-Design-Final-Fantasy-VI/Holleman/p/book/9781138323964)** 
-      - **[Chrono Trigger](https://www.routledge.com/Reverse-Design-Chrono-Trigger/Holleman/p/book/9781138323735)**
-      - **[Super Mario World](https://www.routledge.com/Reverse-Design-Super-Mario-World/Holleman/p/book/9781138323254)** 
-      - **[Half-Life](https://www.routledge.com/Reverse-Design-Half-Life/Holleman/p/book/9781138323902)**
-      - **[Final Fantasy VII](https://www.routledge.com/Reverse-Design-Final-Fantasy-VII/Holleman/p/book/9781138324107)** 
-      - **[Diablo II](https://www.routledge.com/Reverse-Design-Diablo-II/Holleman/p/book/9781138323278)**
-   - **[Exploring Game Mechanics. Principles and Techniques to Make Fun, Engaging Games](https://link.springer.com/book/10.1007/978-1-4842-8873-3)** by *Maithili Dhule* - 193 pages
-   - [How to Make a Video Game All By Yourself](https://valadria.itch.io/how-to-make-a-video-game-all-by-yourself) by *Matt Hackett*
-- [DTF](https://dtf.ru)
-   - [Riot games выпустили бесплатный курс по игровому дизайну](https://dtf.ru/gamedev/72760-riot-games-vypustili-besplatnyy-kurs-dlya-geymdizaynerov)
-   - [Хидео Кодзима: «Я хочу создать игру, которая меняется в реальном времени»](https://dtf.ru/gameindustry/865243-hideo-kodzima-ya-hochu-sozdat-igru-kotoraya-menyaetsya-v-realnom-vremeni)
-   - [Создание фейкового ИИ для прыжков на платформы — краткий гайд](https://dtf.ru/gamedev/1011558-sozdanie-feykovogo-ii-dlya-pryzhkov-na-platformy-kratkiy-gayd)
-      - [пост на Reddit](https://www.reddit.com/r/gamedev/comments/inls08/some_folks_asked_how_to_do_this_so_heres_a/)
-- YouTube
-   - [Cyberstars - Как создать игру](https://www.youtube.com/@cyberstars-5839)
-      - [Как делают игры | Все этапы создания игр - подробно](https://www.youtube.com/watch?v=ZVYpRti_7pM)
-   - [XYZ / Как делают инди-игры: The Friends of Ringo Ishikawa и Arrest of a stone Buddha. Интервью с Yeo](https://youtu.be/iUK82r0mtEU)
-   - [Как красиво упаковать игру? АБ тесты оформления мобильных игр](https://www.youtube.com/watch?v=x9xBD42LDiY) by *[Евгений Гришаков](https://www.youtube.com/@Grishakof)*
-   - [GDC](https://www.youtube.com/@Gdconf)
-      - [It's About Time: System Design for Mobile Free-to-Play](https://www.youtube.com/watch?v=tSyt0alpoyg)
-- Wikipedia
-   - [Category:Video game terminology](https://en.wikipedia.org/wiki/Category:Video_game_terminology)
-   - [4X — eXplore, eXpand, eXploit, eXterminate](https://ru.wikipedia.org/wiki/4X)
-   - [Game mechanics](https://en.wikipedia.org/wiki/Game_mechanics)
-   - [Template:Video game gameplay](https://en.wikipedia.org/wiki/Template:Video_game_gameplay)
-   - [Compulsion loop (core loop)](https://en.wikipedia.org/wiki/Compulsion_loop)  *is a habitual chain of activities that will be repeated by the user to cause them to continue the activity. Typically, this loop is designed to create a neurochemical reward in the user such as the release of dopamine.*
-   - [Player character](https://en.wikipedia.org/wiki/Player_character)  *is a fictional character in a video game or tabletop role-playing game whose actions are controlled by a player rather than the rules of the game.*
-- LINUX.ORG.RU
-   - [Хочу начать писать игру](https://www.linux.org.ru/forum/games/15694267)
-- [CoreMission.net](https://coremission.net/)  *Разработка игр, коллективный бэкстейдж-проект об играх и геймдеве*
-   - [Как придумать идею для необычной компьютерной игры](https://coremission.net/gamedev/kak-pridumat-igeyu-igry/)
-   - [Как создать игру самостоятельно? С чего начать? Как планировать?](https://coremission.net/gamedev/kak-sozdat-igru/)
-   - [Шаблон диздока для инди-разработчика](https://coremission.net/gamedev/gdd-dlya-indie/)
-   - [Поведение врагов в 2D играх. Конструктор разработчика](https://coremission.net/gamedev/povedenie-vragov-v-2d-igrah/)
-- YouTube / [DTF](https://www.youtube.com/@DTFru) / [Дизайн боевок](https://www.youtube.com/watch?v=MoS3ngI8_L8)
-- [Грабить корованы](https://wikireality.ru/wiki/%D0%93%D1%80%D0%B0%D0%B1%D0%B8%D1%82%D1%8C_%D0%BA%D0%BE%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D1%8B)
-   - *Здраствуйте. Я, Кирилл. Хотел бы чтобы вы сделали игру, 3Д-экшон суть такова... Пользователь может играть лесными эльфами, охраной дворца и злодеем. И если пользователь играет эльфами то эльфы в лесу, домики деревяные набигают солдаты дворца и злодеи. Можно грабить корованы... И эльфу раз лесные то сделать так что там густой лес...*
-- ixbt.games
-   - [Игроки ничего не понимают в разработке игр и оторваны от реалий в своих ожиданиях, считает дизайн-директор Starfield](https://ixbt.games/news/2023/12/14/igroki-nicego-ne-ponimayut-v-razrabotke-igr-i-otorvany-ot-realii-v-svoix-ozidaniyax-scitaet-dizain-d.html)
-      - *«Есть идеальная игра, которую вы ХОТИТЕ создать... и есть игра, которую вы МОЖЕТЕ создать. Иногда, если небеса вам благоволят, эти две игры оказываются очень близки друг к другу».*
-   - [Сложность против всех! Что бесит на высокой сложности в играх и как её используют разработчики](https://ixbt.games/articles/2024/06/25/sloznost-protiv-igr-cto-nas-besit-na-vysokoi-sloznosti-v-videoigrax.html)
-   - [Творческий директор Saber Interactive связывает провалы ААА-игр со стремлением разработчиков сделать слишком много всего разом](https://ixbt.games/news/2024/10/04/tvorceskii-direktor-saber-interactive-svyazyvaet-provaly-aaa-igr-so-stremleniem-razrabotcikov-sdelat.html)
-      - *то, что вы делаете каждую секунду, и то, что происходит, когда вы нажимаете эти кнопки, и основной геймплейный цикл очень важны. Поэтому мы фокусируемся...на ощущениях, которые вы испытываете.*
-- [how to never finish your indie game? try to make it perfect.](https://www.linkedin.com/posts/farrukh-sajjad_gamedev-activity-7217385898215145474-L-r9/)
-- App2Top.ru / [Что поможет в создании медитативной игры?](https://app2top.ru/industry/chto-pomozhet-v-sozdanii-meditativnoj-igry-132677.html)
-- Skillbox Media
-   - [«Поэзия в голове у играющего»](https://skillbox.ru/media/gamedev/story-artemij-vodnickij/)
-   - [«Игра — это продукт. Её нужно делать не для себя, а для других»](https://skillbox.ru/media/gamedev/story-aleksandr-berko-2/)
-   - [«Любая игра — это система механизмов»](https://skillbox.ru/media/gamedev/story-aleksandr-eryomin/)
-- Хабр
-   - [Ортогональный дизайн — один из важнейших принципов геймдизайна](https://habr.com/ru/companies/serverspace/articles/842642/)
-   - [Кто съедает AAA игры и зачем?](https://habr.com/ru/articles/892358/)
-- Overclockers.ru / [Кодзима мечтает создавать игры, которыми будут восхищаться в далёком будущем](https://overclockers.ru/blog/amogus54/show/187510/Kodzima-mechtaet-sozdavat-igry-kotorye-vpechatlyat-ne-tol-ko-ljudej-no-i-inoplanetyan)
-- Горящая изба / [5 приёмов, которые заставляют нас играть часами](https://burninghut.ru/priemy-geimdisaina/)
-- udemy.com / [Game Design Courses](https://www.udemy.com/courses/design/game-design/)
-
 # Игровые механики
 
 - Хабр
@@ -1504,6 +1444,7 @@
    - [500к₽ в 17 лет или как заработать на создании игр в 2024](https://habr.com/ru/articles/860694/)
    - [Исследование: ПК-гейминг в последние годы приносит больше дохода, чем консольный, и рынок продолжает расти](https://habr.com/ru/news/875142/)
    - [Как я заработал первый миллион за год с нуля в геймдеве, продавая ассеты на UE Marketplace](https://habr.com/ru/articles/895150/) *([Khamzat](https://habr.com/ru/users/Azr4el/articles/))*
+   - [Экономика и Монетизация игр: Краткое руководство](https://habr.com/ru/articles/855904/)
 - App2top.ru
    - [Как разработчику получать деньги от Steam, находясь в России — Слава Грис об основных способах и подводных камнях](https://app2top.ru/platforms/steam-v-rossii-vyplaty-razrabotchiku-sposoby-slava-gris-219767.html)
    - [«Ведьмак 3» заработал в Steam $50 млн чуть больше чем за год. Стор снизил ему комиссию](https://app2top.ru/money/ved-mak-3-zarabotal-v-steam-50-mln-chut-bol-she-chem-za-god-stor-snizil-emu-komissiyu-160428.html)

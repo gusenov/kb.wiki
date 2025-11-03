@@ -2,10 +2,12 @@
 
 - [Python documentation](https://docs.python.org)
    - [The Official Python Tutorial](https://docs.python.org/tutorial/)
+      - [9. Classes](https://docs.python.org/tutorial/classes.html)
    - [The Python Standard Library](https://docs.python.org/library/)
       - [argparse](https://docs.python.org/library/argparse.html)  *Parser for command-line options, arguments and subcommands*
       - [parser](https://docs.python.org/3.9/library/parser.html)  *Access Python parse trees*
       - [traceback](https://docs.python.org/library/traceback.html)  *Print or retrieve a stack traceback*
+      - [typing](https://docs.python.org/library/typing.html)  *Support for type hints*
       - [venv](https://docs.python.org/library/venv.html)  *Creation of virtual environments*
 - Stepik
    - [Программирование на Python](https://stepik.org/67)

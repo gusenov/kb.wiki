@@ -11,3 +11,7 @@
    - [Общая семантика](https://ru.wikipedia.org/wiki/%D0%9E%D0%B1%D1%89%D0%B0%D1%8F_%D1%81%D0%B5%D0%BC%D0%B0%D0%BD%D1%82%D0%B8%D0%BA%D0%B0)  *эмпирическая дисциплина, представляющая собой систематическую методологию по исследованию того, как люди взаимодействуют с миром, реагируют на мир, реагируют на собственные реакции и реакции других людей и, соответственно, каким образом они изменяют своё поведение.*
 - [Category:Cognitive biases](https://en.wikipedia.org/wiki/Category:Cognitive_biases)  *is a systematic pattern of deviation from norm or rationality in judgment.*
 - [Cognitive dissonance](https://en.wikipedia.org/wiki/Cognitive_dissonance)  *is the perception of contradictory information and the mental toll of it.*
+
+# Games
+
+- [Компьютерные игры как поле когнитивных боев](https://2050.su/cognitive-warfare-in-videogames/)
