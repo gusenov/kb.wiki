@@ -5,3 +5,8 @@
 # Games
 
 - Хабр / [CobolCraft = Cobol и Minecraft: как древний язык программирования нашел применение в популярной игре](https://habr.com/ru/companies/selectel/articles/868882/)
+
+# AI
+
+- The GitHub Blog / [How GitHub Copilot and AI agents are saving legacy systems](https://github.blog/ai-and-ml/github-copilot/how-github-copilot-and-ai-agents-are-saving-legacy-systems/)
+   - [COBOL developers are unicorns. 🦄 So how do you modernize a 65-year-old COBOL mainframe? 🤯 Thankfully, GitHub Copilot and AI agents are helping to save critical legacy systems. ⬇️](https://www.linkedin.com/posts/github_how-github-copilot-and-ai-agents-are-saving-activity-7386866195087425536-cAn4/)

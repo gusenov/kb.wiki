@@ -2,6 +2,10 @@
 
 - [16 API Terms You Must Know](https://www.linkedin.com/posts/sina-riyahi_16-api-terms-you-must-know-resource-the-activity-7380161808441098240-n3v5/)
 
+# Today
+
+- Хабр / [От REST к gRPC и GraphQL: современный подход к API](https://habr.com/ru/articles/961000/)
+
 # misc.
 
 - [Behind the scenes of minimal APIs](https://andrewlock.net/series/behind-the-scenes-of-minimal-apis/) (.NET)

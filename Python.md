@@ -271,6 +271,8 @@
 - [pexpect/pexpect](https://github.com/pexpect/pexpect)  *A Python module for controlling interactive programs in a pseudo-terminal*
 - KDnuggets / [Python Typer Tutorial: Build CLIs with Python in Minutes](https://www.kdnuggets.com/python-typer-tutorial-build-clis-python)
 - [google/python-fire](https://github.com/google/python-fire)  *Python Fire is a library for automatically generating command line interfaces (CLIs) from absolutely any Python object.*
+- Хабр
+   - [Создаем красивые и удобные CLI-приложения на Python с помощью Typer и Rich](https://habr.com/ru/articles/962608/)
 
 # GUI
 

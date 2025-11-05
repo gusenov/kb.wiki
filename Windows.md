@@ -3,6 +3,7 @@
 - [tb.rg-adguard.net](https://tb.rg-adguard.net)
 - Хабр / [Как создается операционная система](https://habr.com/ru/articles/46757/)  *11 дек 2008*
 - [microsoft/Windows-driver-samples](https://github.com/microsoft/Windows-driver-samples)  *This repo contains driver samples prepared for use with Microsoft Visual Studio and the Windows Driver Kit (WDK). It contains both Universal Windows Driver and desktop-only driver samples.*
+- Хабр / [Энтузиаст представил образ Windows 7 размером 69 МБ](https://habr.com/ru/news/962618/)
 
 # History
 
