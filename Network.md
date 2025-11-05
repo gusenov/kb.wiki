@@ -1,3 +1,9 @@
+# Today
+
+- [The Building Blocks of Modern Networking](https://www.linkedin.com/posts/alexxubyte_ai-aiengineer-machinelearning-activity-7391153518000099328-pzdN/)
+
+# misc.
+
 - [wiki.kernel.org](https://wiki.kernel.org/)
    - [wireless.wiki.kernel.org](https://wireless.wiki.kernel.org/welcome)
       - [Users](https://wireless.wiki.kernel.org/en/users)

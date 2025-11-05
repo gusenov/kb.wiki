@@ -1,3 +1,8 @@
+# History, evolution
+
+- [A Very Early History of Algebraic Data Types](https://hillelwayne.com/post/algdt-history/) by *Hillel Wayne*
+   - Хабр / [Ранняя история алгебраических типов данных](https://habr.com/ru/articles/962522/)
+
 # Wikipedia
 
 - [Type system](https://en.wikipedia.org/wiki/Type_system)  *is a logical system comprising a set of rules that assigns a property called a type (for example, integer, floating point, string) to every "term" (a word, phrase, or other set of symbols).*

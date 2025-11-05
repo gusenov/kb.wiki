@@ -15,6 +15,7 @@
 - Quora / [What part of software development do you think is the most difficult?](https://code.quora.com/What-part-of-software-development-do-you-think-is-the-most-difficult)
 - r/programming / [What is the hardest thing in software development?](https://www.reddit.com/r/programming/comments/10942n3/what_is_the_hardest_thing_in_software_development/)
 - Stack Overflow / [Measurable and meaningful skill levels for developers](https://stackoverflow.blog/2022/07/28/measurable-and-meaningful-skill-levels-for-developers/)
+- [Уровни разработчиков в Big Tech компаниях](https://www.linkedin.com/posts/nfactorial-school_%D0%BD%D0%B5-%D0%BF%D1%83%D1%82%D0%B0%D0%B9%D1%82%D0%B5%D1%81%D1%8C-%D0%B2-%D0%B1%D1%83%D0%BA%D0%B2%D0%B0%D1%85-%D0%B8-%D1%86%D0%B8%D1%84%D1%80%D0%B0%D1%85-%D0%B2-big-tech-ugcPost-7371123181564088320-Pn65/)
 
 # Books
 

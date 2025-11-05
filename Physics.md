@@ -1,3 +1,5 @@
+# misc.
+
 - [Basic Mathematics and Physics to be a Great Amateur Theoretical Physicist](http://www.madscitech.org/theoretical/bmath.html)
 - [Образовательный проект А.Н.Варгина - физика студентам и школьникам](https://web.archive.org/web/20101103011608/http://www.vargin.mephi.ru/)
 - [HELICS (Hierarchical Engine for Large-scale Infrastructure Co-Simulation) documentation](https://docs.helics.org/en/latest/index.html)
@@ -19,6 +21,7 @@
 - Пикабу / [Общая теория относительности для самых маленьких](https://pikabu.ru/story/teoriya_otnositelnosti_12197682)
 - Хабр / [Я бы в физики пошёл. Где меня научат?](https://habr.com/ru/companies/unn/articles/915064/)
 - New Scientist / [The 30-year fight over how many numbers we need to describe reality](https://www.newscientist.com/article/2498236-the-30-year-fight-over-how-many-numbers-we-need-to-describe-reality/)  *15 October 2025*
+- Quanta Magazine / [Carlo Rovelli’s Radical Perspective on Reality](https://www.quantamagazine.org/carlo-rovellis-radical-perspective-on-reality-20251029/)
 
 # Roadmap
 
