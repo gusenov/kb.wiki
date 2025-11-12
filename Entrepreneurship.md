@@ -1,3 +1,7 @@
+# misc.
+
+- [Entrepreneur: A person who risks their own money for freedom, rather than exchanging their freedom for money.](https://www.linkedin.com/posts/lets-make-maths-simple_activity-7387745878117326848-Zq8g/)
+
 # Казахстан
 
 - [cabinethelp.kz](https://cabinethelp.kz/)  *Путеводитель предпринимателя РК*

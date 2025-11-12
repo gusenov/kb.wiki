@@ -1,3 +1,5 @@
+# misc.
+
 - **[Demystifying Cryptography with OpenSSL 3.0. Discover the best techniques to enhance your network security with OpenSSL 3.0](https://www.packtpub.com/product/demystifying-cryptography-with-openssl-30/9781800560345)** by *Alexei Khlebnikov* - 342 pages
 - **[Cryptography and Cryptanalysis in Java. Creating and Programming Advanced Algorithms with Java SE 17 LTS and Jakarta EE 10](https://link.springer.com/book/10.1007/978-1-4842-8105-5)** by *Stefania Loredana Nita, Marius Iulian Mihailescu* - 227 pages
 - [randombit/botan](https://github.com/randombit/botan)  *Cryptography Toolkit*
@@ -25,3 +27,8 @@
    - [Hacker News](https://news.ycombinator.com/item?id=19563073)
 - Medium / [EverCrypt: Snake oil or a major break-through in Computer Security … Provable safe code?](https://medium.com/asecuritysite-when-bob-met-alice/evercrypt-snake-oil-or-a-major-break-through-in-computer-security-provable-safe-code-bf31d25a383a) by *Prof Bill Buchanan OBE FRSE* |
 - YouTube / [EverCrypt: a no-excuses, industrial-grade cryptographic library](https://www.youtube.com/watch?v=9L_ERP5CcHE)
+
+# Courses
+
+- freeCodeCamp.org
+   - [Cryptography for Beginners: Full Python Course (SHA-256, AES, RSA, Passwords)](https://www.freecodecamp.org/news/cryptography-for-beginners-full-python-course-sha-256-aes-rsa-passwords/)  *hashing, symmetric and asymmetric encryption*

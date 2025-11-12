@@ -34,3 +34,7 @@
 # AI
 
 - dev.by / [Студент, которого выгнали из-за ИИ-бота для техсобесов, поднял $5 млн](https://devby.io/news/skandalnyi-startap-pomogaet-prohodit-tehsobesy-s-pomoschu-ii)  *22 апреля 2025*
+
+# LOLZ
+
+- [Coding alone vs Coding in an interview](https://www.linkedin.com/feed/update/urn:li:activity:7393911626841722880/)

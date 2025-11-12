@@ -10,7 +10,9 @@
 - [win32.runl](https://win32.run/)  *Microsoft Windows XP Professiona*
    - [ducbao414/win32.run](https://github.com/ducbao414/win32.run)  *Windows XP in the browser, with a File System, programs, XP-style File Picker and Saver dialogs, 3rd-party program, etc. 🦄 🚀 💽*
    - 4PDA / [Энтузиаст создал сайт с полной имитацией Windows XP](https://4pda.to/2025/07/18/444674/entuziast_sozdal_sajt_s_polnoj_imitatsiej_windows_xp/)
-- Хабр / [Не XP единой — почему Windows 2000 была настоящим шедевром Microsoft](https://habr.com/ru/companies/ispsystem/articles/947220/)
+- Хабр
+   - [Не XP единой — почему Windows 2000 была настоящим шедевром Microsoft](https://habr.com/ru/companies/ispsystem/articles/947220/)
+   - [Как Windows покорила мир. История самой популярной ОС](https://habr.com/ru/companies/timeweb/articles/958744/)
 
 # Books
 
@@ -28,6 +30,10 @@
 # Logging
 
 - Хабр / [Три слона, на которых держится логирование в Windows](https://habr.com/ru/companies/securityvison/articles/862352/)
+
+# Debugging
+
+- SecurityLab.ru / [Бывший создатель руткитов и ботнетов — теперь официальный разработчик Microsoft. Его новый продукт: отладчик ядра](https://www.securitylab.ru/news/565661.php)
 
 # PE
 

@@ -92,6 +92,8 @@
 
 # Courses
 
+- freeCodeCamp.org
+   - [Learn Databases In-Depth](https://www.freecodecamp.org/news/learn-databases-in-depth/)  *client & network layers, execution management, storage engines, indexing*
 - [California State University, Long Beach](https://www.csulb.edu/)
    - Department of Computer Engineering and Computer Science
       - [Database Design with UML and SQL](https://web.csulb.edu/colleges/coe/cecs/dbdesign/)

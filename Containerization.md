@@ -50,3 +50,11 @@
       - [Cloud native решения](https://www.oracle.com/cis/cloud/cloud-native/)
          - [Реестр контейнеров](https://www.oracle.com/cis/cloud/cloud-native/container-registry/)
             - [Что такое Docker — реестр контейнеров](https://www.oracle.com/cis/cloud/cloud-native/container-registry/what-is-docker/)
+
+# Versus
+
+- [Docker vs Kubernetes](https://www.linkedin.com/posts/sina-riyahi_docker-vs-kubernetes-docker-a-container-activity-7385674785403523073-F-ep/)
+
+# LOLZ
+
+- [Mark Zuckerberg scaled Facebook in 2005 - without Kubernetes, Serverless Functions, Redis, Managed Auth, Rust, or Kafka.](https://www.linkedin.com/posts/anton-martyniuk_mark-zuckerberg-scaled-facebook-in-2005-activity-7393550498584371201-iqDA/)

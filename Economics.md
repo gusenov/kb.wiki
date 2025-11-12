@@ -4,6 +4,12 @@
 - [Appraisal and evaluation guidance - Logic chains](https://www.london.gov.uk/sites/default/files/4._gla_logic_model_guidance.pdf)
 - [Cat-v.ORG](https://cat-v.org/) / [harmful.cat-v.org/economics](https://harmful.cat-v.org/economics/)  *harmful stuff*
 
+# Books
+
+- Wiki
+   - [Economics: Principles, Problems, and Policies](https://en.wikipedia.org/wiki/Economics:_Principles,_Problems,_and_Policies)
+      - [Экономикс (учебник)](https://ru.wikipedia.org/wiki/%D0%AD%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%D0%B8%D0%BA%D1%81_(%D1%83%D1%87%D0%B5%D0%B1%D0%BD%D0%B8%D0%BA))
+
 # Wikipedia
 
 - [Category:Business models](https://en.wikipedia.org/wiki/Category:Business_models)

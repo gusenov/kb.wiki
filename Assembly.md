@@ -16,6 +16,7 @@
    - [Introduction to NASM](https://www.hackthissite.org/articles/read/1110/)
    - [NASM Tutorial 2: Looping](https://www.hackthissite.org/articles/read/1114/)
    - [NASM Tutorial 3: RTFM](https://www.hackthissite.org/articles/read/1116/)
+- [Assembly Programming](https://www.linkedin.com/posts/omar-sanchez-823a31278_assembly-programming-is-the-foundation-of-activity-7392301463151996929-UOpu/)
 
 # Books
 

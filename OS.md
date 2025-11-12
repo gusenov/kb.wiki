@@ -98,3 +98,4 @@
       - [Создание своего ядра на Rust. Часть 2](https://habr.com/ru/articles/921500/)
       - [Создание своего ядра на C](https://habr.com/ru/articles/939698/)
    - [Своя ОС?](https://habr.com/ru/articles/921490/)
+   - [Пишем свою мобильную ОС с нуля на Rust](https://habr.com/ru/articles/962680/)

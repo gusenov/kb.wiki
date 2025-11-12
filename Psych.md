@@ -42,6 +42,8 @@
 - [Object relations theory](https://en.wikipedia.org/wiki/Object_relations_theory)  *is a school of thought in psychoanalytic theory and psychoanalysis centered around theories of stages of ego development.*
 - [Мандала](https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BD%D0%B4%D0%B0%D0%BB%D0%B0)  *используется в психотерапии в качестве средства достижения полноты понимания собственного «я».*
 - [Окно Джохари](https://ru.wikipedia.org/wiki/%D0%9E%D0%BA%D0%BD%D0%BE_%D0%94%D0%B6%D0%BE%D1%85%D0%B0%D1%80%D0%B8)  *техника, позволяющая людям лучше понять взаимосвязь между своими личными качествами и тем, как их воспринимают окружающие.*
+- [Шаблон:Расстройства личности](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%A0%D0%B0%D1%81%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%B0_%D0%BB%D0%B8%D1%87%D0%BD%D0%BE%D1%81%D1%82%D0%B8)
+   - [Нарциссическое расстройство личности](https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D1%80%D1%86%D0%B8%D1%81%D1%81%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5_%D1%80%D0%B0%D1%81%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%BE_%D0%BB%D0%B8%D1%87%D0%BD%D0%BE%D1%81%D1%82%D0%B8)
 
 # Reaction
 

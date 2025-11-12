@@ -31,3 +31,7 @@
 # AI
 
 - Хабр / [Исследование Microsoft показывает, что модели AI по-прежнему испытывают трудности с отладкой программного обеспечения](https://habr.com/ru/companies/bothub/news/899770/)  *11 апр 2025*
+
+# LOLZ
+
+- [Debugging is like solving an escape room where you built the room yourself and forgot all the clues.](https://www.linkedin.com/posts/googledevelopers_a-moment-every-developer-knows-all-too-well-activity-7388922489407475712-qfce/)

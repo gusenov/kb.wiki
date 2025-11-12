@@ -10,6 +10,7 @@
 - ByteByteGo / [What are the top 𝐜𝐚𝐜𝐡𝐞 strategies?](https://www.linkedin.com/posts/bytebytego_systemdesign-coding-interviewtips-activity-7248188205756219392-d1zc/)
 - Хабр / [Конвейеризация: универсальный способ повышения пропускной способности](https://habr.com/ru/articles/863198/)
 - [Python, C, Assembly - 2'500x Faster Cosine Similarity 📐](https://ashvardanian.com/posts/python-c-assembly-comparison/) by *Ash Vardanian*
+- [How CPU cache lines impact your program performance?](https://www.linkedin.com/posts/vivekx08_performanceengineering-cplusplus-lowlevelprogramming-activity-7383923695460868096-6UYu/)
 
 # Wikipedia
 

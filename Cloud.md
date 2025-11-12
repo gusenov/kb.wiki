@@ -73,6 +73,7 @@
 - YouTube
    - [Amazon Web Services](https://www.youtube.com/user/AmazonWebServices)
       - [Build Data-Driven, High-Performance, Internet-Scale Applications with AWS Databases](https://www.youtube.com/watch?v=KFIjwSoHpMg)
+- [How to Learn AWS?](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7394052627371601921-BwKb/) by *Alex Xu*
 
 # Google
 

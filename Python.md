@@ -243,7 +243,9 @@
 
 # Memory Management
 
-- Real Python / [Memory Management in Python](https://realpython.com/python-memory-management/)  *about Python’s internal memory management algorithms*
+- Real Python
+   - [Memory Management in Python](https://realpython.com/python-memory-management/)  *about Python’s internal memory management algorithms*
+   - [How Python Manages Memory](https://realpython.com/courses/how-python-manages-memory/)  *about low-level computing, understand how Python abstracts lower-level operations*
 - Хабр / [Управление памятью в Python: как язык заботится о ресурсах за вас и когда стоит вмешаться](https://habr.com/ru/companies/ibs/articles/905376/)
 
 # ORM
@@ -352,3 +354,7 @@
 # GitHub
 
 - [CZ-NIC/mininterface](https://github.com/CZ-NIC/mininterface)  *CLI & dialog toolkit – a minimal interface to Python application (GUI, TUI, CLI, web)*
+
+# Expert commentary, expert pick 
+
+- [Beyond the AI Hype: Guido van Rossum on Python’s Philosophy, Simplicity, and the Future of Programming.](https://www.odbms.org/blog/2025/10/beyond-the-ai-hype-guido-van-rossum-on-pythons-philosophy-simplicity-and-the-future-of-programming/)

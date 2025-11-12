@@ -14,4 +14,6 @@
 # Versus
 
 - LWN.net / [Comparing Rust to Carbon](https://lwn.net/Articles/1036912/)
-   - Хабр / [Rust не станет (С++)++, а Carbon — возможно, но нескоро](https://habr.com/ru/articles/952854/)
+   - Хабр
+      - [Rust не станет (С++)++, а Carbon — возможно, но нескоро](https://habr.com/ru/articles/952854/)
+      - [Сравнение Rust и Carbon](https://habr.com/ru/companies/timeweb/articles/960802/)

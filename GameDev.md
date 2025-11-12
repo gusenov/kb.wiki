@@ -168,6 +168,7 @@
    - [huggingface/making-games-with-ai-course](https://github.com/huggingface/making-games-with-ai-course)
 - Skillbox Media
    - [Как создать игру с помощью нейросети](https://skillbox.ru/media/code/kak-razrabotat-igru-s-pomoschyu-neyrosetey-opyt-kreativnogo-prodyusera/)
+- [The next big thing in AI → Games](https://www.linkedin.com/posts/joseph-michael_the-next-big-thing-in-ai-games-ai-ugcPost-7393206008954654720-WD2M/)
 
 ## Midjourney
 
@@ -1223,6 +1224,7 @@
 # Roadmap
 
 - [A Study Path for Game Programmer](https://github.com/miloyip/game-programmer/)
+- [7 MAJOR DISCIPLINES OF GAME DEVELOPMENT](https://www.linkedin.com/posts/sergeivasjuk_want-to-create-your-own-video-game-hone-activity-7353000832151212032-EO75/)
 
 # Courses
 
@@ -1458,6 +1460,11 @@
 - goha.ru / [Айтишники и геймдев Москвы заработал в прошлом году 3,9 триллиона рублей](https://www.goha.ru/ajtishniki-i-gejmdev-moskvy-zarabotal-v-proshlom-godu-39-trilliona-rublej-xzBBjX)  *17 июля 2025*
 - НГС.ру / [Как сибирские программисты создали игру и заработали миллионы](https://ngs.ru/text/entertainment/2025/05/23/75487637/)  *23 мая 2025*
 - DigitalBusiness.kz / [Казахстанец заработал $18 млн на мобильной игре! И вот как ему удалось](https://digitalbusiness.kz/2025-03-30/kazahstanets-zapustil-mobilnuyu-igru-i-za-proshliy-god-zarabotal-18-mln-istoriya-grand-mobile/)
+- [Most Sold Video Games of All Time](https://www.linkedin.com/posts/sergeivasjuk_most-sold-video-games-of-all-time-1980-activity-7359161445193785344-wY5Q/)
+- [AppMagic](https://www.linkedin.com/company/appmagicrocks/)
+   - [Top Grossing Mobile Game Publishers in H1 2025](https://www.linkedin.com/posts/appmagicrocks_top-grossing-mobile-game-publishers-in-h1-activity-7350838198148730882-foLZ/)
+   - [Top 10 Grossing Sub-Genres & Their Olygopoly Index (2025)](https://www.linkedin.com/posts/appmagicrocks_top-10-grossing-sub-genres-their-olygopoly-activity-7342863028968648707-h0kl/)
+- [Как создают компьютерные игры и сколько денег приносит индустрия видеоигр?](https://informburo.kz/stati/kak-sozdayut-kompyuternye-igry-i-skolko-deneg-prinosit-industriya-videoigr.html)  *6 февраля 2019*
 
 # Open Source
 
@@ -1634,7 +1641,8 @@
    - [Инди](https://dtf.ru/indie)  *Истории из жизни инди-разработчиков.*
       - [Как я подписал издательский контракт с разработчиком Crypt of the Necrodancer и лишился его за две недели до релиза](https://dtf.ru/indie/2756711-kak-ya-podpisal-izdatelskii-kontrakt-s-razrabotchikom-crypt-of-the-necrodancer-i-lishilsya-ego-za-dve-nedeli-do-reliza)
 - iXBT.com
-   - [Взлёт инди-игр или парадокс соврменной игровой индустрии](https://www.ixbt.com/live/games/vzlet-indi-igr-ili-paradoks-sovrmennoy-igrovoy-industrii.html)
+   - [Как рождаются игры: инди-студии и творчество. То, что недоступно крупным издателям](https://ixbt.games/articles/2023/12/19/pervicnyi-bulyon-kak-rozdaetsya-zizn-v-igrovoi-industrii.html)  *19 дек 2023*
+   - [Взлёт инди-игр или парадокс соврменной игровой индустрии](https://www.ixbt.com/live/games/vzlet-indi-igr-ili-paradoks-sovrmennoy-igrovoy-industrii.html)  *12 июня 2024*
    - [Как инди-игры убивают игровую индустрию](https://www.ixbt.com/live/games/kak-indi-igry-ubivayut-igrovuyu-industriyu.html)  *15 января 2025*
 
 # From scratch, reinventing a wheel
@@ -1645,6 +1653,10 @@
 # Mistakes, traps
 
 - [10 common game dev mistakes](https://www.linkedin.com/posts/aslashcev_10-common-game-dev-mistakes-and-how-activity-7368583565720096769-YD3q/)
+
+# Quotes
+
+- Хабр / [Цитаты великих в игрострое](https://habr.com/ru/articles/876484/)
 
 # LOLZ
 

@@ -156,6 +156,7 @@
       - [Часть 1: подготовка](https://habr.com/ru/companies/miip/articles/824424/)
       - [Часть 2: сценаристика / Хабр](https://habr.com/ru/companies/miip/articles/838680/)
       - [Часть 3: геймдизайн / Хабр](https://habr.com/ru/companies/miip/articles/840926/)
+   - [Я взял кредит 700 тысяч на разработку своей визуальной новеллы, чтобы тебе не пришлось](https://habr.com/ru/articles/877084/)
 - [The Visual Novel Database](https://vndb.org/)
 - itch.io
    - [Top Visual Novel games available in English](https://itch.io/games/genre-visual-novel/lang-en)
@@ -450,6 +451,8 @@
 - DTF / [ИИ от Google имитирует DOOM в режиме реального времени, открывая новые возможности для разработки игр](https://dtf.ru/games/2984133-ii-ot-google-imitiruet-doom-v-rezhime-realnogo-vremeni-otkryvaya-novye-vozmozhnosti-dlya-razrabotki-igr)
 - Overclockers.ru / [Джон Кармак написал движок самого первого Doom в течение 28-часового кодинг-марафона](https://overclockers.ru/games/show/139145/dzhon-karmak-napisal-dvizhok-samogo-pervogo-doom-v-techenie-28-chasovogo-koding-marafona)
 - 3ДНьюс / [Энтузиаст портировал Doom прямо в документ Word — игра работает хорошо, но звука нет](https://3dnews.ru/1116976/entuziast-portiroval-doom-pryamo-v-dokument-word-igra-rabotaet-horosho-no-zvuka-net)
+- [Why fastDOOM is fast](https://fabiensanglard.net/fastdoom/index.html) by *FABIEN SANGLARD*
+   - Хабр / [В чём причина высокой скорости fastDOOM](https://habr.com/ru/articles/888166/)
 
 # Arkane Studios
 
@@ -608,6 +611,8 @@
 - reddit
    - r/patientgamers / [How did you manage to cure your gaming burnout?](https://www.reddit.com/r/patientgamers/comments/14dmsyd/how_did_you_manage_to_cure_your_gaming_burnout/)
    - r/truegaming / [Gaming Fatigue, How did YOU handle it?](https://www.reddit.com/r/truegaming/comments/2eecr6/gaming_fatigue_how_did_you_handle_it/)
+- 4PDA / [Наигрались. Исследование показало, что большинство геймеров не тратит много времени на игры](https://4pda.to/2025/03/03/439289/naigralis_issledovanie_pokazalo_chto_bolshinstvo_gejmerov_ne_tratit_mnogo_vremeni_na_igry/)  *3.03.25*
+   - *переход к созданию относительно коротких, но насыщенных тайтлов — это позволит сократить сроки разработки и попасть в аудиторию, у которой больше нет времени на игры*
 
 # Tetris
 

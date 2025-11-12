@@ -27,3 +27,7 @@
 # Concurrency
 
 - Хабр / [Использование файберов в PHP: разбор от команды СберЗдоровье](https://habr.com/ru/companies/docdoc/articles/941364/)
+
+# LOLZ
+
+- [“PHP is dead.” Again?](https://www.linkedin.com/posts/muhammad-saif-ur-rehman-983775341_laravel-php-webdevelopment-activity-7391902344461910018-sL1X/)

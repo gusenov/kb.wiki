@@ -301,6 +301,7 @@
       - [Pattern-Oriented Programming with C++](https://www.cs.sjsu.edu/~pearce/modules/lectures/pop/front/front.htm)
 - Senior Junior / [C++ по спирали](https://senjun.ru/courses/cpp/)
    - Хабр / [Делаем опенсорс курс C++ 17+. Присоединяйтесь](https://habr.com/ru/articles/859040/)
+- [Master's Course in C++ (MIPT, 2025-2026).](https://www.youtube.com/playlist?list=PL3BR09unfgcjSJXcCn7Y6VBdGfyqeix5w) by *[Konstantin Vladimirov](https://www.youtube.com/@tilir)*
 
 # Blogs
 
@@ -628,6 +629,8 @@
 # GUI
 
 - [ocornut/imgui: Dear ImGui](https://github.com/ocornut/imgui/)  *Bloat-free Graphical User interface for C++ with minimal dependencies*
+- [hyprwm/hyprtoolkit](https://github.com/hyprwm/hyprtoolkit)  *A modern C++ Wayland-native GUI toolkit*
+   - Хабр / [Представлен инструментарий Hyprtoolkit для создания графических интерфейсов на языке C++, нативно поддерживающих Wayland](https://habr.com/ru/news/964518/)
 
 # SQL
 

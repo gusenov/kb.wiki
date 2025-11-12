@@ -1,3 +1,5 @@
+# misc.
+
 - [PRQL](https://prql-lang.org/)  *a simple, powerful, pipelined SQL replacement*
 - [Интерактивный учебник по SQL](http://www.sql-tutorial.ru/ru)
 - [sqlc-dev/sqlc](https://github.com/sqlc-dev/sqlc)  *Generate type-safe code from SQL*
@@ -11,3 +13,7 @@
 # Books
 
 - **[SQL Query Design Patterns and Best Practices. A practical guide to writing readable and maintainable SQL queries using its design patterns](https://github.com/PacktPublishing/SQL-Query-Design-Best-Practices)** by *Steve Hughes, Dennis Neer, Dr. Ram Babu Singh, Shabbir H. Mala, Leslie Andrews, Chi Zhang* - 270 pages
+
+# Versus
+
+- Хабр / [Почему я отказался от ORM в пользу чистого SQL](https://habr.com/ru/companies/betboom/articles/959322/)
