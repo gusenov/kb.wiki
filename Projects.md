@@ -55,3 +55,7 @@
 # Marketplace
 
 - freeCodeCamp / [Learn Django by Building a Marketplace](https://www.freecodecamp.org/news/learn-django-by-building-a-marketplace/)  *authentication, a sleek dashboard*
+
+# LOLZ
+
+- [John decides to work on a side personal project](https://www.linkedin.com/posts/javascript-developer_activity-7394664148342685697-sJwA/)
