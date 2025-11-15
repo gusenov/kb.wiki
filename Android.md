@@ -69,3 +69,7 @@
 - [Absolutely minimal Android project](https://czak.pl/posts/minimal-android-project) by *Łukasz Adamczak*
    - [czak/minimal-android-project](https://github.com/czak/minimal-android-project)
 - [csells/min-kotlin-android](https://github.com/csells/min-kotlin-android)  *Minimal Kotlin app for Android.*
+
+# Courses
+
+- freeCodeCamp.org / [Master Kotlin & Android 60-Hour Course](https://www.freecodecamp.org/news/master-kotlin-and-android-60-hour-course/)  *Kotlin syntax, Android UI design, and how to build dynamic lists & implement features like maps & user authentication*
