@@ -39,6 +39,7 @@
 - Medium / [Tools for Systems Thinkers: The 6 Fundamental Concepts of Systems Thinking](https://medium.com/disruptive-design/tools-for-systems-thinkers-the-6-fundamental-concepts-of-systems-thinking-379cdac3dc6a) by *Leyla Acaroglu*
    - Хабр / [6 базовых концепций системного мышления](https://habr.com/ru/companies/otus/articles/932642/)
 - [Most Engineers Want Both Consistency and Scalability.](https://newsletter.systemdesignclassroom.com/p/most-engineers-want-both-consistency-and-scalability)
+- [How many HTTP requests/second can a Single Machine handle?](https://www.linkedin.com/posts/igroztr_how-many-http-requestssecond-can-a-single-activity-7395079376750440448-omkb)
 
 # [ByteByteGo.com](https://bytebytego.com/)  *Ace Your Next System Design Interview*
 
