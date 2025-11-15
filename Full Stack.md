@@ -2,6 +2,7 @@
 
 - [Create T3 App](https://create.t3.gg/)  *The best way to start a full-stack, typesafe Next.js app*
    - [t3-oss/create-t3-app](https://github.com/t3-oss/create-t3-app)
+- [List of Top Full-stack Project Ideas](https://www.linkedin.com/posts/ashishparab03_buildinpublic-codingjourney-developers-activity-7394556122336243712-RIJ7/)
 
 # Courses
 
