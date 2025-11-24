@@ -7,6 +7,7 @@
       - Seriously, anywhere!
       - Doing is researching
    - Kinesthetics is when you are interacting with something is when you learn best.
+- Хабр / [Для обычных людей, а не биороботов: 6 историй про простые системы продуктивности](https://habr.com/ru/companies/clevertec/articles/922508/)
 
 # Collections
 

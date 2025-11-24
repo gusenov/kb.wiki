@@ -1,8 +1,12 @@
+# misc.
+
 - Big Think / [How randomness can optimize your decision-making](https://bigthink.com/business/harness-power-randomness-optimize-decision-making/)
    - *Randomness can be used as a solution to “analysis paralysis” when confronted with an excess of choice.*
    - *Offering consumers fewer choices rather than more seems counterintuitive, but it can be beneficial.*
    - *For instance, research has shown that less choice can result in markedly better sales.*
 - Хабр / [Царица наук приходит в менеджмент: нечеткая математическая логика в принятии управленческих решений](https://habr.com/ru/companies/ru_mts/articles/903742/)
+- LitHub.com / [Five Essential Books For Understanding Why We Choose What We Choose](https://lithub.com/five-essential-books-for-understanding-why-we-choose-what-we-choose/)
+- BBC Radio 4 / [Free Thinking, Rational and Irrational decision making](https://www.bbc.co.uk/programmes/m002l3q8)
 
 # Wikipedia
 

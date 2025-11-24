@@ -1,3 +1,5 @@
+# misc.
+
 - [Радио-Т Подкаст 919](https://radio-t.com/p/2024/07/20/podcast-919/) / CrowdStrike случился
 
 # Wiki
