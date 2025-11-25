@@ -1,3 +1,5 @@
+# misc.
+
 - [Periodic Table of DevOps Tools](https://digital.ai/periodic-table-of-devops-tools)
 - freeCodeCamp.org / [#DevOps](https://www.freecodecamp.org/news/tag/devops/)
 - [From Code to Production: A Step-by-Step Journey](https://www.linkedin.com/posts/alireza-zabetan_from-code-to-production-a-step-by-step-activity-7232473672731574273-U-SQ/)
@@ -91,6 +93,7 @@
 - dev.by / [Мы изучили DevOps за вас. Карта по миру Kubernetes и CI/CD для разработчика, которому страшно](https://devby.io/news/devops-glubinka-adviser-2025-07-04)  *4 июля 2025*
 - [DevOps RoadMap and resources (bit old but still good enough)](https://www.linkedin.com/feed/update/urn:li:groupPost:3983267-7347620525487083520/)
 - ['DevOps Day 0' Roadmap](https://www.linkedin.com/posts/govardhana-miriyala-kannaiah_90-of-devops-roadmaps-are-inaccurate-typical-activity-7334807287196209155-Y9Ix/)
+- [DevOps Learning Roadmap (Step-by-Step)](https://www.linkedin.com/posts/kareen-ajatiton-8012b1149_devops-devopsengineer-devopslife-activity-7398314398932516864-B5PG/)
 
 # Versus
 

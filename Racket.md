@@ -1,3 +1,9 @@
+# Today
+
+- Хабр / [Выпуск языка программирования Racket 9.0](https://habr.com/ru/news/969678/)  *2025-11-25*
+
+# misc.
+
 - [Racket](https://racket-lang.org/) *the Language-Oriented Programming Language*
    - [Documentation](https://docs.racket-lang.org/)
       - Experimental Languages and Libraries

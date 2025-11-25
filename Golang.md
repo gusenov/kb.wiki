@@ -39,6 +39,8 @@
    - [Радио-Т Подкаст 936](https://radio-t.com/p/2024/11/23/podcast-936/) / Hyrum Law
 - [Understand Go pointers in less than 800 words or your money back](https://dave.cheney.net/2017/04/26/understand-go-pointers-in-less-than-800-words-or-your-money-back) by *Dave Cheney*
    - Хабр / [Поймите указатели в Go меньше чем за 800 слов или вернём деньги](https://habr.com/ru/articles/956040/)
+- Хабр / [Fullstack v2: учимся писать UI на Go](https://habr.com/ru/companies/oleg-bunin/articles/865292/)
+- SecurityLab.ru / [Go изнутри: архитектура языка и тайны его быстродействия](https://www.securitylab.ru/analytics/562378.php)
 
 # Design Patterns
 
@@ -51,7 +53,7 @@
    - [Переходим на Go: 16 материалов для самостоятельного изучения языка](https://habr.com/ru/companies/yandex_praktikum/articles/722540/)
    - [Погружение в Go: подборка ресурсов для новичков и продолжающих](https://habr.com/ru/companies/selectel/articles/929858/)
 
-# [Key|core|essential] concepts, terminology, nomenclature
+# [Key|core|major|essential] concepts, terminology, nomenclature
 
 - freeCodeCamp.org / [Key Golang Concepts You Should Learn as a Beginner Go Developer](https://www.freecodecamp.org/news/key-golang-concepts-for-beginner-go-devs/)  *variables & data types, control structures, pointers, concurrency*
 
@@ -59,7 +61,10 @@
 
 - [elastic/go-fastjson](https://github.com/elastic/go-fastjson)  *fast JSON encoder for Go*
 - [valyala/fastjson](https://github.com/valyala/fastjson)  *Fast JSON parser and validator for Go. No custom structs, no code generation, no reflection*
-- Хабр / [Полиморфизм в JSON в Go](https://habr.com/ru/articles/927732/)
+- Хабр
+   - [Полиморфизм в JSON в Go](https://habr.com/ru/articles/927732/)
+   - [Как парсить гигабайты JSON в секунду на Go](https://habr.com/ru/articles/967786/)
+- [JSON evolution in Go: from v1 to v2](https://antonz.org/go-json-v2/) by *Anton Zhiyanov*
 
 # Typing
 
@@ -130,6 +135,8 @@
    - Хабр / [Анатомия каналов в Go](https://habr.com/ru/articles/490336/)
 - **[Effective Concurrency in Go](https://www.packtpub.com/product/effective-concurrency-in-go/9781804619070)** by *Burak Serdar* - 212 pages
 - [The Beauty of Concurrency in Go](https://web.archive.org/web/20181002014622/https://pragprog.com/magazines/2012-06/the-beauty-of-concurrency-in-go) by *Alexander Demin*
+- Medium / [7 Concurrency Patterns in Go You Should Know 🐹](https://cgarciarosales97.medium.com/7-concurrency-patterns-in-go-you-should-know-4796e19ee7d4) by *Carlos García Rosales*
+   - Хабр / [7 шаблонов конкурентности в Go, которые вам стоит знать](https://habr.com/ru/articles/919754/)
 
 # Gorilla Mux
 
@@ -155,7 +162,9 @@
    - r/golang / [Golang - To ORM or not to ORM?](https://www.reddit.com/r/golang/comments/df9ey8/golang_to_orm_or_not_to_orm/)
    - Quora / [In Golang should I use an ORM or SQL to interact with the database?](https://www.quora.com/In-Golang-should-I-use-an-ORM-or-SQL-to-interact-with-the-database)
    - [Golang, ORMs, and why I am still not using one.](https://www.hydrogen18.com/blog/golang-orms-and-why-im-still-not-using-one.html)
-   - Medium / [You don’t need orm in Go](https://medium.com/@enverbisevac/you-dont-need-orm-in-go-9216fb74cdfd) by *Enver Bisevac*
+   - Medium
+      - [You don’t need orm in Go](https://medium.com/@enverbisevac/you-dont-need-orm-in-go-9216fb74cdfd) by *Enver Bisevac*
+      - [Avoid ORM in Go — Use Pure SQL Instead](https://medium.com/better-programming/avoid-orm-in-go-use-pure-sql-instead-3ae7f0485b37) by *Uxío García Andrade*
 - Comparison
    - LogRocket Blog / [Comparing the 7 best ORM packages in Go](https://blog.logrocket.com/comparing-orm-packages-go/)
    - Alibaba Cloud / [Golang ORM Comparison](https://topic.alibabacloud.com/a/golang-orm-comparison_1_38_30917126.html)
@@ -166,6 +175,10 @@
 - DEV Community / [Bun: SQL-first Golang ORM](https://dev.to/vmihailenco/bun-sql-first-golang-orm-2dpm)
 - Medium / [SQL In Go Using the Bun Module](https://theofficialurban.medium.com/sql-in-go-using-the-bun-module-db7f40da66ea) by *𝔘𝔯𝔟𝔞𝔫*
 - Хабр / [Bun: дружественный к SQL Golang ORM](https://habr.com/ru/articles/663332/)
+
+## [ent](https://entgo.io/)
+
+- DEV Community / [Stop using entgo...please](https://dev.to/shandoncodes/stop-using-entgoplease-5gm5)
 
 # Debugging
 
@@ -188,8 +201,13 @@
 
 # Error Handling
 
-- Хабр / [Ошибки в Go: Обработка, Обертки и Лучшие Практики](https://habr.com/ru/articles/904712/)
+- Хабр
+   - [Ошибки в Go: Обработка, Обертки и Лучшие Практики](https://habr.com/ru/articles/904712/)
+   - [Регламент для работы с ошибками в Go](https://habr.com/ru/companies/oleg-bunin/articles/913096/)
+   - [Обработка ошибок в Go](https://habr.com/ru/articles/916904/)
 - Tproger / [Разработчики Go окончательно отказались от изменений синтаксиса обработки ошибок](https://tproger.ru/news/--razrabotchiki-go-okonchatelno-otkazalis-ot-izmenenij-sintaksisa-obrabotki-owibok)
+- Stackademic.com / [Go Error Handling Patterns Every Developer Should Know](https://blog.stackademic.com/go-error-handling-patterns-every-developer-should-know-933de7cf1c7c?gi=ac7ac55ffd45)
+   - Хабр / [Паттерны обработки ошибок в GO: это должен знать каждый разработчик](https://habr.com/ru/articles/938928/)
 
 # Microservices
 
@@ -216,7 +234,9 @@
    - Хабр / [Почему Big Tech тихонько уходит от Go](https://habr.com/ru/articles/905248/)
       - Простота Go не справляется со сложностью. Простота Go становится ограничением. Rust и Kotlin, предлагают более богатые абстракции.
 - [Go is still not good](https://blog.habets.se/2025/07/Go-is-still-not-good.html)
-   - Хабр / [Почему Go до сих пор меня раздражает?](https://habr.com/ru/articles/951218/)
+   - Хабр
+      - [Go по-прежнему полон проблем](https://habr.com/ru/companies/ruvds/articles/941106/)
+      - [Почему Go до сих пор меня раздражает?](https://habr.com/ru/articles/951218/)
 
 # Courses
 
@@ -227,6 +247,8 @@
 - Senior Junior / [Golang](https://senjun.ru/courses/golang/)
 - Stepik
    - [Golang + SQLx: построение высоконагруженных сервисов](https://stepik.org/course/254544/promo)
+- [Route 256 — бесплатные курсы от Ozon Tech: Go, C#, QA.](https://route256.ozon.ru/)
+   - [Курс Go (middle): продвинутая разработка микросервисов](https://route256.ozon.ru/go-middle)
 
 # Equality
 
@@ -235,3 +257,27 @@
 # Curriculum, roadmaps
 
 - [Go-Roadmap 2025 0 -> Middle](https://www.figma.com/board/wggq517IfGNDpw63hLvSGa/Go-Roadmap-2025-0--%3E-Middle)
+
+# Logging
+
+- Хабр / [Go: логирование](https://habr.com/ru/articles/968196/)
+
+# Versus
+
+- Хабр
+   - [Go vs Crystal: выбираем между двумя современными языками программирования](https://habr.com/ru/articles/938330/)
+   - [Python и Go — идеальный набор (высокоуровневых языков)](https://habr.com/ru/articles/952120/)
+
+# Ecosystem
+
+- The GoLand Blog / [The Go Ecosystem in 2025: Key Trends in Frameworks, Tools, and Developer Practices](https://blog.jetbrains.com/go/2025/11/10/go-language-trends-ecosystem-2025/)
+   - Хабр / [Экосистема Go сегодня: что изменилось в 2025 году](https://habr.com/ru/articles/967330/)
+
+# Memory Management
+
+- Хабр / [Барьеры памяти «Golang»](https://habr.com/ru/articles/930864/)
+
+# Bookshelf
+
+- [Репозиторий книги "Основы Go: Community edition"](https://github.com/MADTeacher/go_basics/tree/%D1%81ommunity_edition)
+   - Хабр / [Книга «Основы Go: Community edition» 2-е издание](https://habr.com/ru/articles/935664/)

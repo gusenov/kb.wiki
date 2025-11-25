@@ -50,6 +50,7 @@
 - [ИнженеркаТех](https://inzhenerka.tech/)  *Курсы обучения для инженеров и айтишников*
 - [Академия Selectel](https://selectel.ru/blog/)
    - [Курсы](https://selectel.ru/blog/courses/)
+- [Route 256 — бесплатные курсы от Ozon Tech: Go, C#, QA.](https://route256.ozon.ru/)
 
 # University
 
