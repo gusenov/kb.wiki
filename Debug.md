@@ -35,3 +35,4 @@
 # LOLZ
 
 - [Debugging is like solving an escape room where you built the room yourself and forgot all the clues.](https://www.linkedin.com/posts/googledevelopers_a-moment-every-developer-knows-all-too-well-activity-7388922489407475712-qfce/)
+- [Debugging is just a socially acceptable form of talking to yourself. 🦆](https://www.threads.com/@googlefordevs/post/DRNvHcCD0x-)

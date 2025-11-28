@@ -26,3 +26,8 @@
 # AI
 
 - Entrepreneur.com / [How to Train AI to Actually Understand Your Business](https://www.entrepreneur.com/growing-a-business/how-to-train-ai-to-actually-understand-your-business/494496)
+
+# Courses
+
+- Skills.enbek.kz / [Обучение основам предпринимательства в рамках проекта «Бастау Бизнес»](https://skills.enbek.kz/ru/course-catalog/course/992)
+   - [Обучиться основам предпринимательства по проекту «Бастау Бизнес» можно онлайн на платформе Skills.enbek.kz](https://www.gov.kz/memleket/entities/enbek/press/news/details/403655?lang=ru)

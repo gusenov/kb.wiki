@@ -69,3 +69,7 @@
 
 - dev.by / [Вайб-кодинг изменил взгляд инвесторов на ИТ-стартаперов. Теперь от них ждут другие скиллы](https://devby.io/news/vaib-koding-izmenil-vzglyad-investorov-na-startaperov-i-ozhidaemye-skilly)  *14 апреля 2025*
    - *всё больше значения приобретают знание предметной области, деловая хватка и владение ИИ-инструментами*
+
+# LOLZ
+
+- [POV: your wife asks why you quit a $300K job to build a todo list app that made $20 in 2 years](https://www.threads.com/@kozyhere/post/DRNlO0riCu5)

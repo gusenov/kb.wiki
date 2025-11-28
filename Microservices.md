@@ -4,6 +4,7 @@
 - Uber Blog / [Introducing Domain-Oriented Microservice Architecture](https://www.uber.com/blog/microservice-architecture/)
 - [Master These 12 Microservices Patterns to Build Scalable Systems!](https://www.linkedin.com/posts/goyalshalini_master-these-12-microservices-patterns-to-activity-7354759898988978176-tQ_u/)
 - [.NET 9 is the best platform for microservices](https://www.linkedin.com/posts/juliocasal_net-9-is-the-best-platform-for-microservices-activity-7381312455525793792-8ifo/)
+- [Production Microservices Stack](https://www.threads.com/@sahnlam/post/DRBokLuEVdg)
 
 # Books
 

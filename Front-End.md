@@ -23,9 +23,10 @@
    - Хабр / [Вам больше не нужен JavaScript](https://habr.com/ru/articles/946498/)
 - Хабр / [Просто о сложном: архитектура фронта для техлида](https://habr.com/ru/companies/oleg-bunin/articles/918502/)
 
-# Interview
+# Interview Prep
 
 - **[De-Coding The Technical Interview Process. Tips and resources for nailing you next techinal interview](https://technicalinterviews.dev/)** by *Emma Bostian*
+- [Самые тупые вопросы, которые мне задавали на фронтенд собесах](https://www.threads.com/@ulios_/post/DRMVV5CDPKG)
 
 # YouTube
 

@@ -1,2 +1,3 @@
 - iXBT / [Учёные создали цвет, которого не существует в природе: Встречайте "Оло"](https://www.ixbt.com/live/science/uchenye-sozdali-cvet-kotorogo-ne-suschestvuet-v-prirode-vstrechayte-olo.html)
 - TowardsDataScience.com / [From RGB to HSV — and Back Again](https://towardsdatascience.com/from-rgb-to-hsv-and-back-again/)
+- [как Кубрик использует цвет](https://www.threads.com/@abbbooks/post/DONYlYPCFQO)

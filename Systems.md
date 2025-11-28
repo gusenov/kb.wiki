@@ -164,3 +164,8 @@
 # Curriculum, roadmaps
 
 - [System Design Roadmap for 2024](https://www.linkedin.com/feed/update/urn:li:activity:7194566279171649536/)
+
+# Blogs
+
+- Threads
+   - [@bzhik.bzhik](https://www.threads.com/@bzhik.bzhik)  *Системный аналитик 👩‍💻*
