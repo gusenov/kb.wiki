@@ -28,7 +28,9 @@
 
 # [Tinkercad](https://www.tinkercad.com/)  *Create 3D digital designs with online CAD*
 
-- Хабр / [3D-моделирование в TinkerCAD для детей: все о программе и полезные ресурсы](https://habr.com/ru/companies/pixel_study/articles/841756/)
+- Хабр
+   - [3D-моделирование в TinkerCAD для детей: все о программе и полезные ресурсы](https://habr.com/ru/companies/pixel_study/articles/841756/)
+   - [Как создать модели машин в TinkerCAD: инструкции и руководства](https://habr.com/ru/companies/pixel_study/articles/930770/)
 
 # picoCAD
 

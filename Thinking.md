@@ -9,3 +9,7 @@
 # AI
 
 - FastCompany.com / [AI can do your writing, but not your thinking](https://www.fastcompany.com/91378421/ai-can-do-your-writing-but-not-your-thinking)
+
+# Bookshelf
+
+- dobro.press / [Книги по критическому мышлению: подборка для всех](https://dobro.press/life/knigi-po-kriticheskomu-myshleniyu-podborka-dlya-vsekh)

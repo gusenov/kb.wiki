@@ -1,6 +1,7 @@
 # History, evolution
 
 - Хабр
+   - [Как выглядел интернет нулевых и почему мы по нему скучаем](https://habr.com/ru/companies/selectel/articles/930578/)
    - [Тим Бернерс-Ли: как физик из ЦЕРН практически в одиночку написал три главных протокола, чтобы создать Интернет](https://habr.com/ru/companies/finam_broker/articles/969776/)
 
 # Today

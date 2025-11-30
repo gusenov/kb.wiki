@@ -58,6 +58,8 @@
 - Inverse.com / [Does Evolution Even Matter Anymore — Or Is Human Progress Just Too Fast for Biology?](https://www.inverse.com/science/human-technology-changing-too-fast-for-evolution)  *JUNE 15, 2024*
 - iXBT Live / [Эволюция 'не забыла': зачем на самом деле нужны мышцы, шевелящие ушами?](https://www.ixbt.com/live/science/evolyuciya-ne-zabyla-zachem-na-samom-dele-nuzhny-myshcy-shevelyaschie-ushami.html)  *31 января 2025*
 - SciTechDaily.com / [Oldest Known Bone Tools Challenge Our Understanding of Human Evolution](https://scitechdaily.com/oldest-known-bone-tools-challenge-our-understanding-of-human-evolution/)  *MARCH 14, 2025*
+- PHYS.org / [Culture is overtaking genetics in shaping human evolution, researchers argue](https://phys.org/news/2025-09-culture-genetics-human-evolution.html)  *SEPTEMBER 15, 2025*
+   - Хабр / [Исследователи утверждают, что культура начинает довлеть над генетикой в формировании эволюции человека](https://habr.com/ru/articles/952280/)
 
 # Books
 

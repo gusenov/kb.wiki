@@ -26,3 +26,7 @@
 
 - Forbes / [Цифровой сценарист: как ИИ создает иллюзию свободы выбора](https://www.forbes.ru/tekhnologii/534734-cifrovoj-scenarist-kak-ii-sozdaet-illuziu-svobody-vybora)
    - *нашим выбором все чаще управляют алгоритмы рекомендаций, таргетированная реклама и персонализированный контент из рассылок, созданные искусственным интеллектом*
+
+# Games
+
+- 4PDA / [Исследование: фанаты Counter-Strike принимают решения быстрее прочих](https://4pda.to/2025/02/24/439004/issledovanie_fanaty_counter_strike_prinimayut_resheniya_bystree_prochikh_gejmerov/)

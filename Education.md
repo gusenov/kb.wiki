@@ -3,6 +3,9 @@
 - Мел / [«Мне нравится работать с хулиганами. Они проверяют системы на прочность»: учитель информатики — об учениках ИТ-классов](https://mel.fm/ucheba/uchitelya/6783190-nravitsya-rabotat-s-khuliganami-oni-proveryayut-sistemy-na-prochnost-uchitel-informatiki--ob-uchenik)
 - [Children start avoiding information at age seven](https://newatlas.com/society-health/information-avoidance-adulthood/)
    - Хабр / [Психология худшего выбора. Почему с возрастом человек выбирает невежество, даже когда осознает свое решение?](https://habr.com/ru/articles/953776/)
+- ЖЖ / [Семь свободных искусств](https://ngasanova.livejournal.com/1292252.html)
+   - грамматику, диалектику (логику) и риторику (представлявшие собой низшую ступень, «троепутье» познания — тривиум), 
+   - а также арифметику, геометрию, музыку и астрономию (высшая ступень — «четверопутье» или квадривиум).
 
 # Wiki
 

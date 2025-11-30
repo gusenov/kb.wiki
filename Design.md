@@ -15,3 +15,8 @@
 # History
 
 - Skillbox Media / [История дизайна в 2000–2010-е годы: промышленность и архитектура](https://skillbox.ru/media/design/istoriya-dizayna-v-20002010-e-gody-chast-pervaya-promyshlennost-i-arhitektura/)
+- Хабр
+   - [Камэкура Юсаку: самый известный японский графический дизайнер XX века и его логотипы](https://habr.com/ru/companies/onlinepatent/articles/914638/)
+   - [Рекламные плакаты и искусство Икко Танаки: как они повлияли на японский дизайн и Андрея Тарковского?](https://habr.com/ru/companies/onlinepatent/articles/936008/)
+- Kraska-store.ru / История интерьерного дизайна
+   - [(часть 1) – древнеегипетский дизайн](https://kraska-store.ru/articles/Istoriya-interernogo-dizayna-Interery-Drevnego-mira-Drevniy-Egipet/)

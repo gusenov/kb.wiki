@@ -27,6 +27,9 @@
 - [Шаблон:Философия сознания](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%A4%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84%D0%B8%D1%8F_%D1%81%D0%BE%D0%B7%D0%BD%D0%B0%D0%BD%D0%B8%D1%8F)
 - [Золотая ветвь](https://ru.wikipedia.org/wiki/%D0%97%D0%BE%D0%BB%D0%BE%D1%82%D0%B0%D1%8F_%D0%B2%D0%B5%D1%82%D0%B2%D1%8C)
    - «Фрейзер, разделяя идеи классического эволюционизма и предполагая, что человеческая культура в своём развитии везде проходит одинаковые ступени, разработал трехступенчатую теорию развития культуры: **магия — религия — наука»**.
+- [Anima mundi](https://en.wikipedia.org/wiki/Anima_mundi)
+   - [Мировая душа](https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%8F_%D0%B4%D1%83%D1%88%D0%B0)  *единая внутренняя природа мира*
+- [Абсолютная идея](https://ru.wikipedia.org/wiki/%D0%90%D0%B1%D1%81%D0%BE%D0%BB%D1%8E%D1%82%D0%BD%D0%B0%D1%8F_%D0%B8%D0%B4%D0%B5%D1%8F)  *идея, выражающая полноту всего сущего.*
 - [Transhumanism](https://en.wikipedia.org/wiki/Transhumanism)
    - [Трансгуманизм](https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%B0%D0%BD%D1%81%D0%B3%D1%83%D0%BC%D0%B0%D0%BD%D0%B8%D0%B7%D0%BC)
 - [Buddhism](https://en.wikipedia.org/wiki/Buddhism)
@@ -61,3 +64,10 @@
 # AI
 
 - Хабр / [Как ИИ меняет философию: от рефлексии к мышлению через prompt](https://habr.com/ru/articles/935516/)
+
+# People
+
+- Мераб Мамардашвили
+   - gtmarket.ru / [Мераб Константинович Мамардашвили: Философия — это сознание вслух](https://gtmarket.ru/library/articles/5478)
+   - CarnegieEndowment.org / [Мераб Мамардашвили: опыт свободного мышления](https://carnegieendowment.org/posts/2015/09/merab-mamardashvili-opyt-svobodnogo-myshleniya?lang=ru)
+   - psy.su / [Идеи М.К. Мамардашвили и культурно-диалогическое понимание рефлексии](https://psy.su/feed/9431/)

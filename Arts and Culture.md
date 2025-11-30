@@ -129,3 +129,9 @@
 # Draw
 
 - [Learning to draw](https://gist.github.com/jaimeiniesta/f4d4f6ab14952d14dcf6)
+- Т⁠—⁠Ж / [«Искусство можно сотворить из чего угодно»: 6 упраж­не­ний для тех, кто хочет начать рисовать](https://t-j.ru/how-to-start-drawing/)
+
+# Monetization
+
+- Финам.Ру / [11 самых дорогих коллекций искусства в мире](https://www.finam.ru/publications/item/11-samykh-dorogikh-kollektsiy-iskusstva-v-mire-20250413-1505/)  *13.04.2025*
+- Т⁠—⁠Ж / [Студия керамики «Лукоморье»: расходы на открытие бизнеса, выручка и доход в 2025 году](https://t-j.ru/lukomorie/)

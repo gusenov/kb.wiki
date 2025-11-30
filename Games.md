@@ -141,6 +141,7 @@
 - Wikipedia
    - [Template:Video game genre](https://en.wikipedia.org/wiki/Template:Video_game_genre)
    - [Video game genre](https://en.wikipedia.org/wiki/Video_game_genre)
+- GeekBrains / [23 жанра компьютерных игр](https://gb.ru/blog/zhanry-kompjuternyh-igr/)
 
 ## Visual novel
 
@@ -264,6 +265,17 @@
 - iXBT
    - [Игрок запустил Stardew Valley 10 000 раз и получил неожиданное сообщение от разработчика](https://ixbt.games/news/2025/01/29/igrok-zapustil-stardew-valley-10-000-raz-i-polucil-neozidannoe-soobshhenie-ot-razrabotcika.html)
 
+## Business simulation, economic simulation, tycoon
+
+- Wiki
+   - [Business simulation game](https://en.wikipedia.org/wiki/Business_simulation_game)
+
+### Коммерсант
+
+- Вики
+   - [Коммерсантъ](https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D0%BC%D0%B5%D1%80%D1%81%D0%B0%D0%BD%D1%82%D1%8A_(%D0%BA%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D0%B8%D0%B3%D1%80%D0%B0))  *игра в жанре экономической стратегии*
+- Old-Games.RU / [Коммерсант PRO (1999 - Windows)](https://www.old-games.ru/game/9448.html)
+
 ## RPG (role-playing game)
 
 - Wikipedia
@@ -302,7 +314,7 @@
    - [Caves of Qud](https://www.youtube.com/playlist?app=desktop&list=PLXr3aFsuMON8MbY3iSkoAzxFILd0RC7Hj) by *Big Simple*
 - iXBT.games / [Спустя 17 лет разработки выйдет Caves of Qud, рогалик-эпос в духе Dwarf Fortress. Игра получит финальный квест](https://ixbt.games/news/2024/10/23/spustya-17-let-razrabotki-vyidet-caves-of-qud-rogalik-v-duxe-dwarf-fortress.html)
 
-# Shooters
+## Shooters
 
 - Wikipedia
    - [Shooter game](https://en.wikipedia.org/wiki/Shooter_game)  *are a subgenre of action video games where the focus is on the defeat of the character's enemies using ranged weapons given to the player.*
@@ -314,6 +326,19 @@
    - [Как сделать 3D шутер на JavaScript за пару дней](https://habr.com/ru/articles/164003/)
    - [Как мы написали самый¹ быстрый 2.5D шутерный движок за историю человечества и как он работает](https://habr.com/ru/articles/904680/)
 - YouTube / [(COMPLETE) How to Make a Shooter Game in Scratch](https://www.youtube.com/playlist?list=PLYXukbXFJeKumTPNnFQGjryeJ-ZboM3gU)
+
+### Counter Strike
+
+- Спорт-Экспресс / [Топ-5 упражнений для игроков в Counter-Strike: как тренировать реакцию](https://www.sport-express.net/cybersport/esports/reviews/top-5-uprazhneniy-dlya-igrokov-v-counter-strike-kak-trenirovat-reakciyu-2316887/)
+- iXBT
+   - [Counter Strike, развитие всегда в неправильном направлении](https://www.ixbt.com/live/games/counter-strike-razvitie-vsegda-v-nepravilnom-napravlenii.html)
+   - [Один из создателей Counter-Strike рад тому, что они продали игру Valve: «Они проделали большую работу по сохранению наследия»](https://www.ixbt.com/live/games/odin-iz-sozdateley-counter-strike-rad-tomu-chto-oni-prodali-igru-valve-oni-prodelali-bolshuyu-rabotu-po-sohraneniyu-naslediya.html)
+   - [Counter-Strike, но с 10 FPS на RTX 3090. Представлен ИИ, генерирующий игровой процесс шутера Valve](https://ixbt.games/news/2024/10/14/counter-strike-no-s-10-fps-na-rtx-3090-predstavlen-ii-generiruyushhei-igrovoi-process-sutera-valve.html)
+   - [Создатель Counter-Strike признался, что жалеет об уходе из Valve](https://ixbt.games/news/2025/07/16/sozdatel-counter-strike-priznalsya-cto-zaleet-ob-uxode-iz-valve.html)
+   - [Рынок скинов CS2 потерял более полумиллиарда долларов стоимости из-за новой функции Steam](https://ixbt.games/news/2025/07/22/rynok-skinov-cs2-poteryal-bolee-polumilliarda-dollarov-stoimosti-iz-za-novoi-funkcii-steam.html)  *2025/07/22*
+- 4PDA
+   - [Исследование: фанаты Counter-Strike принимают решения быстрее прочих](https://4pda.to/2025/02/24/439004/issledovanie_fanaty_counter_strike_prinimayut_resheniya_bystree_prochikh_gejmerov/)
+   - [Настоящая эпидемия. Создатель Counter-Strike оценил масштаб проблемы с читерами в играх](https://4pda.to/2025/06/01/442583/nastoyaschaya_epidemiya_sozdatel_counter_strike_otsenil_masshtab_problemy_s_chiterami_v_igrakh/)
 
 # Wikipedia
 

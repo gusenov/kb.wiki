@@ -6,11 +6,14 @@
 - [Glicol](https://glicol.org/)
    - [chaosprint/glicol: Graph-oriented live coding language and music DSP library written in Rust](https://github.com/chaosprint/glicol)
 - Real Python / [Build a Guitar Synthesizer: Play Musical Tablature in Python](https://realpython.com/python-guitar-synthesizer/)  *In this tutorial, you'll build a guitar synthesizer using Python. You'll model vibrating strings, simulate strumming techniques, read tablature, and apply audio effects. By the end, you'll have created a digital guitar that can play any song.*
+- GISMETEO.ru / [Некоторые люди генетически более предрасположены к музыке](https://www.gismeteo.ru/news/science/nekotorye-ljudi-geneticheski-bolee-predraspolozheny-k-muzyke/)
 
 # Wikipedia
 
 - [Pure Data](https://en.wikipedia.org/wiki/Pure_Data)
 - [Template:Pop music](https://en.wikipedia.org/wiki/Template:Pop_music)
+- [Bar (music)](https://en.wikipedia.org/wiki/Bar_(music))
+   - [Такт (музыка)](https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D0%BA%D1%82_(%D0%BC%D1%83%D0%B7%D1%8B%D0%BA%D0%B0))  *единица музыкального метра, начинающаяся с наиболее сильной доли и заканчивающаяся перед следующей равной ей по силе.*
 
 # Books
 
