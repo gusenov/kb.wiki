@@ -5,6 +5,7 @@
 - [7 Chakras of Backend](https://www.linkedin.com/posts/sina-riyahi_7-chakras-of-backend-1-muladhara-root-activity-7374834759799218176-JNY_/)
 - Хабр / [Я упаковал 10 веб-фреймворков в Docker, чтобы вы могли запустить любой из них одной командой](https://habr.com/ru/articles/951148/)
 - Хабр / [Go, Rust или всё же C++? Куда мы переписываем наш высоконагруженный бэкенд в 2025](https://habr.com/ru/articles/953364/)
+- [Popular Backend Tech Stack](https://www.linkedin.com/posts/alexxubyte_popular-backend-tech-stack-activity-7397310303404711936-wdlA/)
 
 # Backend as a service (BaaS)
 

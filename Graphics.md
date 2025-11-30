@@ -173,6 +173,7 @@
    - [ssloy/tinyrenderer: A brief computer graphics / rendering course](https://github.com/ssloy/tinyrenderer)
 - [TheForge.dev](https://theforge.dev/)  *is also an open source cross-platform rendering framework*
    - [ConfettiFX/The-Forge](https://github.com/ConfettiFX/The-Forge)  *The Forge Cross-Platform Framework PC Windows, Steamdeck (native), Ray Tracing, macOS / iOS, Android, XBOX, PS4, PS5, Switch, Quest 2*
+- [How do I debug the rendering?](https://www.linkedin.com/posts/jan-mr%C3%B3z-44837a188_how-do-i-debug-the-rendering-learn-in-way-activity-7392136857267904512-lt9M/)
 
 ## Engines
 

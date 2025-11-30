@@ -45,6 +45,8 @@
 - freeCodeCamp.org / [Python Curriculum 2024 Upgrade – Interactive Python Learning in your Browser](https://www.freecodecamp.org/news/python-curriculum-upgrade/)
 - [How to build Hot Module Replacement in Python](https://www.gauge.sh/blog/how-to-build-hot-module-replacement-in-python)
 - Хабр / [Декораторы в Python для начинающих с домашним заданием](https://habr.com/ru/articles/956494/)
+- [Compiling Python to Run Anywhere](https://blog.codingconfessions.com/p/compiling-python-to-run-anywhere)
+   - Хабр / [Компилируем Python так, чтобы он работал везде](https://habr.com/ru/articles/971490/)
 
 # Syntax
 
@@ -358,3 +360,8 @@
 # Expert commentary, expert pick 
 
 - [Beyond the AI Hype: Guido van Rossum on Python’s Philosophy, Simplicity, and the Future of Programming.](https://www.odbms.org/blog/2025/10/beyond-the-ai-hype-guido-van-rossum-on-pythons-philosophy-simplicity-and-the-future-of-programming/)
+
+# Project ideas
+
+- Real Python / [13 Project Ideas for Intermediate Python Developers](https://realpython.com/intermediate-python-project-ideas/)
+- [60 Python Project Ideas — Beginner to Advanced](https://www.linkedin.com/posts/python-valley_python-codingprojects-programming-activity-7395568748214124544-jFTH/)

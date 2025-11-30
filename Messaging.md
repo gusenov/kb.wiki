@@ -73,3 +73,5 @@ It uses *memory barriers* instead of locks to allow Java Threads to exchange mes
 # Versus
 
 - [RabbitMQ vs Kafka](https://www.linkedin.com/posts/sina-riyahi_rabbitmq-vs-kafka-rabbitmq-type-message-activity-7372186509413785601-Wd-m/)
+- CloudAMQP / [When to use RabbitMQ or Apache Kafka](https://www.cloudamqp.com/blog/when-to-use-rabbitmq-or-apache-kafka.html)
+   - Хабр / [Выбор между RabbitMQ и Apache Kafka](https://habr.com/ru/companies/otus/articles/969914/)

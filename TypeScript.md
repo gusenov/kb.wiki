@@ -1,3 +1,5 @@
+# misc.
+
 - freeCodeCamp.org / [Learn TypeScript – The Ultimate Beginners Guide](https://www.freecodecamp.org/news/learn-typescript-beginners-guide/)
 - [Is TypeScript Just A Linter?](https://www.totaltypescript.com/is-typescript-just-a-linter) by *Matt Pocock*
 - [JetBrains](https://www.jetbrains.com/) / [Guide](https://www.jetbrains.com/guide/) / [JavaScript and TypeScript](https://www.jetbrains.com/guide/javascript/)
@@ -16,6 +18,7 @@
 
 - [Блог Хекслета](https://ru.hexlet.io/blog) / [TypeScript: типы и их устройство](https://ru.hexlet.io/blog/posts/sistema-tipov-v-typescript)
 - [Typia.io](https://typia.io/)  *is a transformer library converting TypeScript types to runtime function.*
+- [A simple TypeScript trick for flattening types](https://www.linkedin.com/posts/khaled-javdan_a-simple-typescript-trick-for-flattening-activity-7400549357470601216-8bFc/)
 
 # Books
 

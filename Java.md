@@ -1,3 +1,23 @@
+# Ecosystem
+
+- [THE JAVA ECOSYSTEM](https://www.linkedin.com/posts/saichandu-vadlakonda-685ba8185_java-javadeveloper-softwaredevelopment-activity-7398575647641563137-sc0S/)
+   - + Core Java (OOP, Collections, Exceptions)  *Strong Programming Foundations*
+   - + Multithreading & Concurrency  *High-Performance Applications*
+   - + JDBC  *Database Connectivity*
+   - + Spring Boot  *Modern Backend Development*
+   - + Spring MVC  *Scalable Web Applications*
+   - + Spring Security  *Authentication & Authorization*
+   - + Hibernate / JPA  *ORM & Database Persistence*
+   - + RESTful APIs  *API Development & Integration*
+   - + Microservices (Spring Cloud)  *Cloud-Native*
+   - + Maven / Gradle  *Build & Dependency Management*
+   - + JUnit / Mockito  *Unit Testing & QA Automation*
+   - + Kafka / RabbitMQ  *Event-Driven & Messaging Systems*
+   - + JavaFX / Swing  *Desktop Application Development*
+   - + Android (Java)  *Mobile App Development*
+
+# misc.
+
 - [Oracle Help Center](https://docs.oracle.com/en/)
    - [Java Platform, Standard Edition (Java SE) 8](https://docs.oracle.com/javase/8/)
       - [Documentation](https://docs.oracle.com/javase/8/docs/)
@@ -19,13 +39,15 @@
 - [kaikramer/keystore-explorer](https://github.com/kaikramer/keystore-explorer)  *KeyStore Explorer is a free GUI replacement for the Java command-line utilities keytool and jarsigner.*
 - [smallyunet/advanced-java](https://github.com/smallyunet/advanced-java)  *Internet Java Engineer Advanced Knowledge Completely Literacy*
 
-# History
+# History, evolution
 
 - Baeldung.com / [A Brief History of the Java Programming Language](https://www.baeldung.com/java-history)
    - Хабр / [Краткая история Java](https://habr.com/ru/companies/spring_aio/articles/840336/)
 - Хабр / [Сегодня — Java 30 лет: ретроспектива выдающейся экосистемы разработки](https://habr.com/ru/articles/912042/)  *23 мая 2025*
 - ZDNET.com / [Java at 30: How a language designed for a failed gadget became a global powerhouse](https://www.zdnet.com/article/java-at-30-how-a-language-designed-for-a-failed-gadget-became-a-global-powerhouse/)
    - Хабр / [30 лет Java: от провалившегося гаджета до фундамента разработки ПО](https://habr.com/ru/articles/914970/)
+- [Key Features in the Last 4 LTS Releases](https://www.linkedin.com/posts/bhuvneshyadav02_java-java8-java11-activity-7397978412008628224-cuSj/)
+- [Java features](https://www.linkedin.com/posts/raghvendra-pratap-197620221_java-javadeveloper-fullstackdeveloper-activity-7398586411555307520-y6lQ/)
 
 # Object-oriented (OO)
 

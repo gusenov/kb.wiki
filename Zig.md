@@ -5,3 +5,5 @@
    - [Пишешь на Zig? Отлично. Теперь перепиши всё. Async возвращается, и ему плевать на твой старый код](https://www.securitylab.ru/news/561173.php)  *9 июля, 2025*
 - Хабр
    - [Zig — что это за язык программирования и для чего он создан?](https://habr.com/ru/companies/ru_mts/articles/826094/)
+- [Why is Zig so Cool?](https://nilostolte.github.io/tech/articles/ZigCool.html)
+   - Хабр / [Чем же крут язык Zig?](https://habr.com/ru/companies/ruvds/articles/964856/)

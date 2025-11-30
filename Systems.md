@@ -132,6 +132,7 @@
 - Хабр
    - [Как провалить собеседование по System Design: ошибки, которые допускают даже опытные разработчики](https://habr.com/ru/articles/925106/)
    - [System Design интервью: как его проходить и что проверяют работодатели](https://habr.com/ru/companies/mango_telecom/articles/950578/)
+   - [Как пройти секцию по System Design на Senior: не проектируй системы — проектируй компромиссы](https://habr.com/ru/companies/otus/articles/965618/)
 
 # Courses
 
@@ -155,6 +156,7 @@
 # Use cases, case studies
 
 - DEV Community / [14 Case Studies: Master System Design in a Month](https://dev.to/alexr/14-case-studies-master-system-design-in-a-month-2jk2)
+- [15 case studies for software engineers](https://www.linkedin.com/posts/nk-systemdesign-one_if-you-want-to-become-good-at-system-design-activity-7400524336907960320-sPI-/)
 
 # Evaluation, metrics, benchmarks
 

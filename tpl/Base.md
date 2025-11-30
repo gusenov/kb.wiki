@@ -87,3 +87,5 @@
 # Mistakes, traps
 
 # Q&A, FAQ
+
+# Project ideas

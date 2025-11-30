@@ -42,6 +42,9 @@
 - freeCodeCamp.org
    - [How to Debug Kubernetes Pods with Traceloop: A Complete Beginner's Guide](https://www.freecodecamp.org/news/how-to-debug-kubernetes-pods-with-traceloop-a-complete-beginners-guide/)  *debugging k8s pods with Traceloop so you can trace system calls and figure out exactly what went wrong*
 - [The Lifecycle of a Kubernetes Pod](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7366496050024513536-nK1l/)
+- [Kubernetes isn’t just container orchestration — it’s a distributed system that ensures the cluster always moves toward a desired state.](https://www.linkedin.com/posts/vedant-kulkarni-a68857398_kubernetes-isnt-just-container-orchestration-activity-7399775589097730048-WIED/)
+- [Kubernetes Tools Ecosystem](https://www.linkedin.com/posts/anapedra_kubernetes-devops-cloudnative-activity-7400180195682418689-GNzU/)
+- [Kubernetes Is Overkill for 90% of Startups](https://www.linkedin.com/posts/invictovia_kubernetes-devops-startups-activity-7400574917131276288-Rafz/)
 
 # [Oracle](https://www.oracle.com/)
 

@@ -13,6 +13,7 @@
 - Хабр
    - [Не XP единой — почему Windows 2000 была настоящим шедевром Microsoft](https://habr.com/ru/companies/ispsystem/articles/947220/)
    - [Как Windows покорила мир. История самой популярной ОС](https://habr.com/ru/companies/timeweb/articles/958744/)
+   - [Программирование для Windows 1.0 в 2025 году](https://habr.com/ru/companies/timeweb/articles/969202/)
 
 # Books
 

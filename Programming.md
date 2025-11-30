@@ -1,9 +1,13 @@
 - Парадигмы программирования [🔗]()
 - [[Языки программирования|Programming languages]]
 
-# History
+# History, evolution
 
 - YouTube / [Московский клуб программистов](https://www.youtube.com/@progmsk) / [История программирования](https://www.youtube.com/playlist?list=PLfkikHwnACaVvHBmeqq2vzZg-OK2MiIN0)
+
+# What's next
+
+- The JetBrains Academy Blog / [How to Prepare for the Future of Programming](https://blog.jetbrains.com/education/2025/11/17/how-to-prepare-for-the-future-of-programming/)
 
 # misc.
 
@@ -82,7 +86,9 @@
    - [What are some really tough programming books?](https://softwareengineering.stackexchange.com/questions/73175/what-are-some-really-tough-programming-books)
 - The JetBrains Academy Blog / [5 Books Every Beginner Programmer Should Read](https://blog.jetbrains.com/education/2024/07/19/5-books-every-beginner-programmer-should-read/)
 - Skillbox Media / [16 лучших книг по программированию](https://skillbox.ru/media/code/16-klassicheskikh-knig-dlya-programmista/)
-- Хабр / [Книги, по которым мы в детстве учили программирование и будем учить детей](https://habr.com/ru/articles/265787/)
+- Хабр
+   - [Книги, по которым мы в детстве учили программирование и будем учить детей](https://habr.com/ru/articles/265787/)
+   - [Как старые учебники по программированию объясняли сложные вещи проще нас — и что будет, если решать задачи их методами](https://habr.com/ru/articles/970530/)
 
 # Courses
 

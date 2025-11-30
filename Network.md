@@ -1,3 +1,8 @@
+# History, evolution
+
+- Хабр
+   - [Тим Бернерс-Ли: как физик из ЦЕРН практически в одиночку написал три главных протокола, чтобы создать Интернет](https://habr.com/ru/companies/finam_broker/articles/969776/)
+
 # Today
 
 - [The Building Blocks of Modern Networking](https://www.linkedin.com/posts/alexxubyte_ai-aiengineer-machinelearning-activity-7391153518000099328-pzdN/)

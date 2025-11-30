@@ -3,7 +3,7 @@
 - Wikipedia / [Elixir (programming language)](https://en.wikipedia.org/wiki/Elixir_(programming_language))
 - [r/elixir](https://www.reddit.com/r/elixir/)
    - [What's special about Erlang and Elixir?](https://www.reddit.com/r/elixir/comments/13jfctn/whats_special_about_erlang_and_elixir/)
-- [An Animated Introduction to Elixir](https://www.freecodecamp.org/news/an-animated-introduction-to-elixir/)
+- freeCodeCamp.org / [An Animated Introduction to Elixir](https://www.freecodecamp.org/news/an-animated-introduction-to-elixir/)
    - *Elixir is a dynamic, functional programming language that lets you build scalable & maintainable apps. It's built on another language, Erlang, that was designed for building apps that require extreme reliability & availability.*
    - *how Elixir works & covers key concepts like functions, modules, closures, tuples, Elixir's concurrency model*
 - The New Stack / [Elixir: An Alternative to JavaScript-Based Web Development](https://thenewstack.io/elixir-an-alternative-to-javascript-based-web-development/)

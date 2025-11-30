@@ -4,6 +4,8 @@
 - **[Cryptography and Cryptanalysis in Java. Creating and Programming Advanced Algorithms with Java SE 17 LTS and Jakarta EE 10](https://link.springer.com/book/10.1007/978-1-4842-8105-5)** by *Stefania Loredana Nita, Marius Iulian Mihailescu* - 227 pages
 - [randombit/botan](https://github.com/randombit/botan)  *Cryptography Toolkit*
 - 4PDA / [Учёные зашифровали пароль внутри молекулы](https://4pda.to/2025/05/25/442267/uchyonye_zashifrovali_parol_vnutri_molekuly/)  *25.05.25*
+- [🛡️ Sealed in Rust](https://vinecksie.super.site/sealed-in-rust)
+   - [VinEckSie/sealed-in-rust](https://github.com/VinEckSie/sealed-in-rust)  *Learn cryptography by coding it in Rust. From XOR to Ed25519 — domain-driven, real-world systems, safe crates, and ZKP-ready code.*
 
 # Wikipedia
 

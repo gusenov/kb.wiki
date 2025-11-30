@@ -8,6 +8,7 @@
 - [I wish game development was mostly making swords and dragons but it turns out it's mostly buttons and dialogs.](https://www.linkedin.com/posts/richtaur_i-wish-game-development-was-mostly-making-activity-7330754243810811904-sZYi/)
 - [Programming Vehicles in Games](https://wassimulator.com/blog/programming/programming_vehicles_in_games.html)
    - Хабр / [Программирование автомобилей в играх](https://habr.com/ru/articles/931822/)
+- [studio structure](https://www.linkedin.com/posts/sergeivasjuk_stop-blaming-your-team-the-real-problem-activity-7399401606166847488-TpzX/)
 
 # Books
 
@@ -139,6 +140,9 @@
 - iXBT
    - [Тодд Говард признал ошибочность идеи сгенерировать 1000 планет для Starfield](https://ixbt.games/news/2024/09/28/todd-govard-priznal-osibocnost-idei-sgenerirovat-1000-planet-dlya-starfield.html)
       - *«…[при работе над] Starfield перед нами было много вызов....самым большим вызовом был первый: как мы сгенерируем эти планеты? [генерация] это вообще хорошая идея? Ладно, может быть, в то время — нет, но мы сделали так, чтобы это работало….И потом, когда мы смогли сгенерировать всё это, симуляция солнечных систем развернулась вокруг вас. Но в конечном итоге, что в этом интересного? Есть техническая задача — заставить это работать, но есть и дизайнерская задача — как сделать так, чтобы это было весело от минуты к минуте, а затем от часа к часу для всех, кто в это играет?».*
+- Хабр
+   - [Процедурная генерация двухмерной полигональной карты](https://habr.com/ru/articles/893454/)
+   - [Базовая процедурная генерация воксельных виртуальных миров](https://habr.com/ru/articles/969742/)
 
 # Generative AI
 
@@ -169,6 +173,8 @@
 - Skillbox Media
    - [Как создать игру с помощью нейросети](https://skillbox.ru/media/code/kak-razrabotat-igru-s-pomoschyu-neyrosetey-opyt-kreativnogo-prodyusera/)
 - [The next big thing in AI → Games](https://www.linkedin.com/posts/joseph-michael_the-next-big-thing-in-ai-games-ai-ugcPost-7393206008954654720-WD2M/)
+- iXBT
+   - [Новая революция от Илона Маска: видеоигры будущего от Grok Imagine уже в 2026 году](https://www.ixbt.com/news/2025/08/10/grok-imagine-2026.html)
 
 ## Midjourney
 
@@ -236,6 +242,8 @@
    - [Squirrel Eat Squirrel](https://inventwithpython.com/pygame/chapter8.html)
 - **[Human-Computer Interaction in Game Development with Python. Design and Develop a Game Interface Using HCI Technologies and Techniques](https://link.springer.com/book/10.1007/978-1-4842-8182-6)** by *Joseph Thachil George, Meghna Joseph George* - 323 pages
 - [pygamelib/pygamelib](https://github.com/pygamelib/pygamelib)  *A (not so) small python library for console (as in terminal) game development. It is developed as a framework to help learn development and python in an entertaining way.*
+- [Make games with Python — Raspberry Pi Official Magazine](https://magazine.raspberrypi.com/books/make-games-with-python-2nd-edition)
+   - [Make games with Python, 2nd edition — out now! - Raspberry Pi](https://www.raspberrypi.com/news/make-games-with-python-2nd-edition-out-now/)
 
 ## Go
 
@@ -790,6 +798,7 @@
 - Хабр
    - [Пишем кастомную физику для брелков в Unreal Engine](https://habr.com/ru/articles/901188/)
 - [Culling in UE4/UE5 (Precomputed Visibility Volumes, and Cull Distance Volumes)](https://www.chrismccole.com/blog/culling-in-ue4ue5) by *Chris McCole*
+- ITC.ua / [Unreal Engine 1: движок, сделавший 3D-игры по-настоящему "нереальными"](https://itc.ua/articles/unreal-engine-1-dvyzhok-sdelavshyj-3d-ygry-po-nastoyashhemu-nerealnymy/)
 
 ### Pixel Streaming
 
@@ -884,6 +893,7 @@
 - [Unity Physics in 60 seconds](https://www.linkedin.com/posts/peter-m-2a0427145_unity3d-gamedev-unitytips-activity-7361006890018861056-9aNJ/)
 - Хабр / [На защите GameDev'a: статический анализ и Unity](https://habr.com/ru/companies/pvs-studio/articles/932356/)
 - freeCodeCamp / [Create a simple MMO Game in Unity](https://www.freecodecamp.org/news/create-a-simple-mmo-game-in-unity/)  *A Massively Multiplayer Online game is a video game where tons of players can interact in one virtual world. And in this course, Beau teaches you how to build your own MMO game. You'll power it with the Unity game engine, write scripts to control player movement in C#, & use SpacetimeDB to manage player data.*
+- [How to build a Hex Grid Placement system](https://www.linkedin.com/posts/peter-m-2a0427145_unitytips-unity3d-gamedevelopment-activity-7355948841679892483-sq-_/)
 
 ## Godot
 
@@ -916,6 +926,7 @@
 - [MysteriousMilk/Godot.Composition](https://github.com/MysteriousMilk/Godot.Composition)  *This library provides an approach for doing composition in Godot.*
 - Blender Studio / Blog / [Our Workflow with Blender and Godot](https://studio.blender.org/blog/our-workflow-with-blender-and-godot/)
 - Skillbox Media / [Godot Engine: что это за игровой движок и как он работает](https://skillbox.ru/media/gamedev/chto-takoe-godot-engine-i-kak-rabotaet-etot-dvizhok/)
+- Хабр / [Представлен открытый проект Godot Pixel Renderer (Godot Pixel Studio)](https://habr.com/ru/news/935850/)
 
 ## [The Mirror](https://www.themirror.space/)
 
@@ -1438,6 +1449,7 @@
    - [100 тысяч долларов на первой игре в Steam в 16 лет. Инди-разработчик рассказал, как пришёл к успеху](https://ixbt.games/news/2024/10/23/100-tysyac-dollarov-na-pervoi-igre-v-steam-v-16-let-indi-razrabotcik-rasskazal-kak-prisyol-k-uspexu.html)
    - [Инвестиции в игровую индустрию. Краткий обзор ценных бумаг](https://www.ixbt.com/live/crypto/igrovye-kompanii-kak-dolya-investicionnogo-portfelya-vo-chto-stoit-vlozhitsya.html)  *4 октября 2023*
    - [Нестандартная инди-игра за $7 заработала больше AAA-продуктов за $70. Чарт продаж Steam подтверждает запрос на оригинальные идеи](https://ixbt.games/news/2024/10/22/indi-igra-za-7-zarabotala-bolse-futbola-ea-sports-fc-25-i-cod-black-ops-6-valve-nazvala-samye-prodav.html)  *2024/10/22*
+   - [Valve с 336 сотрудниками заработала 17 млрд долларов. Как ей это удалось?](https://ixbt.games/news/2025/11/23/valve-s-336-sotrudnikami-zarabotala-17-mlrd-dollarov-kak-ei-eto-udaetsia.html)  *2025/11/23*
 - Overclockers.ru
    - [Сооснователи Rockstar Братья Хаузеры вошли в топ-5 самых богатых разработчиков игр Великобритании](https://overclockers.ru/blog/amogus54/show/175087/Brat-ya-Hauzery-iz-Rockstar-voshli-v-top-5-samyh-bogatyh-razrabotchikov-igr-Velikobritanii)
    - [Выручка инди-игр в Steam сравнялась с доходами ААА-проектов впервые в истории](https://overclockers.ru/blog/amogus54/show/185936/Vyruchka-indi-igr-v-Steam-sravnyalas-s-dohodami-AAA-proektov-vpervye-v-istorii)
@@ -1465,6 +1477,8 @@
    - [Top Grossing Mobile Game Publishers in H1 2025](https://www.linkedin.com/posts/appmagicrocks_top-grossing-mobile-game-publishers-in-h1-activity-7350838198148730882-foLZ/)
    - [Top 10 Grossing Sub-Genres & Their Olygopoly Index (2025)](https://www.linkedin.com/posts/appmagicrocks_top-10-grossing-sub-genres-their-olygopoly-activity-7342863028968648707-h0kl/)
 - [Как создают компьютерные игры и сколько денег приносит индустрия видеоигр?](https://informburo.kz/stati/kak-sozdayut-kompyuternye-igry-i-skolko-deneg-prinosit-industriya-videoigr.html)  *6 февраля 2019*
+- УНИАН / [Ньюэлл рассказал, как ему удалось стать миллиардером](https://www.unian.net/games/geyb-nyuell-geyb-nyuell-rasskazal-kak-emu-udalos-stat-milliarderom-13078656.html)
+- Хабр / [почему зарабатывают GGG, Rockstar и CDProjekt](https://habr.com/ru/articles/910400/)
 
 # Open Source
 
@@ -1644,6 +1658,7 @@
    - [Как рождаются игры: инди-студии и творчество. То, что недоступно крупным издателям](https://ixbt.games/articles/2023/12/19/pervicnyi-bulyon-kak-rozdaetsya-zizn-v-igrovoi-industrii.html)  *19 дек 2023*
    - [Взлёт инди-игр или парадокс соврменной игровой индустрии](https://www.ixbt.com/live/games/vzlet-indi-igr-ili-paradoks-sovrmennoy-igrovoy-industrii.html)  *12 июня 2024*
    - [Как инди-игры убивают игровую индустрию](https://www.ixbt.com/live/games/kak-indi-igry-ubivayut-igrovuyu-industriyu.html)  *15 января 2025*
+   - [«Вернём игры игрокам». Инди-разработчик выступил против гигантов](https://ixbt.games/news/2025/07/14/vernyom-igry-igrokam-indi-razrabotcik-vystupil-protiv-gigantov.html)  *2025/07/14*
 
 # From scratch, reinventing a wheel
 

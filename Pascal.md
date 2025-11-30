@@ -4,8 +4,10 @@
    - [Compiling And Running Turbo Pascal In The Browser](https://hackaday.com/2024/04/17/compiling-and-running-turbo-pascal-in-the-browser/)
    - [Pascal? On My Arduino? It’s More Likely Than You Think](https://hackaday.com/2025/08/27/pascal-on-my-arduino-its-more-likely-than-you-think/)
 - Skillbox Media / [Pascal: что это за язык программирования и где его применяют](https://skillbox.ru/media/code/pascal-chto-eto-za-yazyk-chem-on-khorosh-i-pochemu-ego-do-sikh-por-prepodayut-v-shkolakh/)
-- Хабр / [Что потеряли вместе с Pascal: типобезопасность, которую мы недооценили](https://habr.com/ru/articles/958274/)
-- Хабр / [Почему Pascal лучше для обучения программированию, чем Python](https://habr.com/ru/articles/963014/)
+- Хабр
+   - [Что потеряли вместе с Pascal: типобезопасность, которую мы недооценили](https://habr.com/ru/articles/958274/)
+   - [Почему Pascal лучше для обучения программированию, чем Python](https://habr.com/ru/articles/963014/)
+   - [Никлаус Вирт и язык Pascal — легенды 80-х](https://habr.com/ru/companies/ruvds/articles/968706/)
 
 # History
 

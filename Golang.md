@@ -105,6 +105,8 @@
 - Medium / [Testing in Go — Some tools you can use](https://medium.com/@andrewdavisescalona/testing-in-go-some-tools-you-can-use-f3e79b398d8d) by *Andrew Davis Escalona*
 - r/golang / [Testing frameworks, which to use?](https://www.reddit.com/r/golang/comments/t3cbsv/testing_frameworks_which_to_use/)
 - [uber-go/mock](https://github.com/uber-go/mock)  *GoMock is a mocking framework for the Go programming language.*
+- Хабр
+   - [Monkey patching? В Go? Серьёзно? Или как писать тесты и не сойти сума](https://habr.com/ru/articles/971190/)
 
 ## Testify
 
