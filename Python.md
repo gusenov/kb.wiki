@@ -8,6 +8,7 @@
       - [parser](https://docs.python.org/3.9/library/parser.html)  *Access Python parse trees*
       - [traceback](https://docs.python.org/library/traceback.html)  *Print or retrieve a stack traceback*
       - [typing](https://docs.python.org/library/typing.html)  *Support for type hints*
+      - [unittest](https://docs.python.org/library/unittest.html)  *Unit testing framework*
       - [venv](https://docs.python.org/library/venv.html)  *Creation of virtual environments*
 - Stepik
    - [Программирование на Python](https://stepik.org/67)
@@ -173,9 +174,19 @@
    - [documentation](https://hypothesis.readthedocs.io/en/latest/)
 - freeCodeCamp / [How to Write Unit Tests in Python – with Example Test Code](https://www.freecodecamp.org/news/unit-testing-in-python/)  *Unit testing lets you test individual parts of your software applications.*
 - RealPython.com / [4 Techniques for Testing Python Command-Line (CLI) Apps](https://realpython.com/python-cli-testing/)
+- [List of unit testing frameworks](https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks) / [Python](https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks#Python)
+- Medium / [Python Test Automation Tools and Frameworks](https://bhavikjikadara.medium.com/python-test-automation-frameworks-and-tools-46c6353335d9) by *Bhavik Jikadara*
+- [cleder/awesome-python-testing](https://github.com/cleder/awesome-python-testing)  *Collection of awesome 😎️ Python resources for testing*
+- [CS50's Introduction to Programming with Python (CS50P) 2022](https://www.youtube.com/playlist?list=PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V)
+   - [CS50P - Lecture 5 - Unit Tests](https://www.youtube.com/watch?v=tIrcxwLqzjQ)
+- **How To Write Unit Tests For Existing Python Code** by [@ArjanCodes](https://www.youtube.com/@ArjanCodes)
+   - [Part 1](https://www.youtube.com/watch?v=ULxMQ57engo)
+   - [Part 2](https://www.youtube.com/watch?v=NI5IGAim8XU)
 
 ## pytest
 
+- [pytest-dev/pytest](https://github.com/pytest-dev/pytest/)  *The pytest framework makes it easy to write small tests, yet scales to support complex functional testing*
+- [pytest documentation](https://docs.pytest.org/)
 - [**Python Testing with pytest. Simple, Rapid, Effective, and Scalable**](https://pragprog.com/titles/bopytest2/python-testing-with-pytest-second-edition/) by *Brian Okken* - 272 pages
 - журнал «Код» / [Pytest: что это и как фреймворк помогает тестировать приложения на Python](https://thecode.media/pytest-testirovanie-na-python/)
 - [pytest fixtures are magic!](https://www.revsys.com/tidbits/pytest-fixtures-are-magic/)
@@ -321,6 +332,7 @@
       - Хабр / [Selectel выпустил бесплатный курс по Python](https://habr.com/ru/companies/selectel/news/878306/)
 - Senior Junior / [Python](https://senjun.ru/courses/python/)
 - [Free Python Course by Cisco: No Prior Experience Necessary!](https://www.netacad.com/courses/python-essentials-1)
+- [CS50's Introduction to Programming with Python (CS50P) 2022](https://www.youtube.com/playlist?list=PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V)
 
 # Design Patterns
 

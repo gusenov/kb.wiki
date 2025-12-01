@@ -29,6 +29,7 @@
 - *[They used to build prototypes. Fast. Frequently. Even if they’re throwaway.](https://www.linkedin.com/posts/ckmandal9_99-of-high-performing-software-engineers-activity-7378281322571755520-GQZO/)*
 - Хабр
    - [Как делать прибыльные pet-проекты](https://habr.com/ru/articles/954524/)
+- TED / [The single biggest reason why start-ups succeed](https://www.youtube.com/watch?v=bNpx7gpSqbY) by *Bill Gross*
 
 # Extremums
 
