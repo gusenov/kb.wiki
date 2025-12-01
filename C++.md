@@ -452,6 +452,7 @@
 - [C++11 Memory Model](https://people.cs.pitt.edu/~xianeizhang/notes/cpp11_mem.html)
    - Хабр / [Шпаргалка по модели памяти С++11](https://habr.com/ru/companies/otus/articles/763810/)
 - Хабр / [Разгоняем C++ с кастомными аллокаторами](https://habr.com/ru/companies/otus/articles/830104/)
+- [What is Structure Packing?](https://www.linkedin.com/posts/lakshay-malik-00at_pragma-cplusplus-programming-activity-7401119283931697152-KhJQ/)
 
 # Serialization
 
