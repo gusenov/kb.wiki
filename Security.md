@@ -245,6 +245,10 @@
    - *Проработай все кернел-Docs/FAQ/HOWTO.*
    - *надо проработать все man pages, HOWTOs, FAQs, и т.п. Конечно большинство тем ты сразу не поймешь, но читай и их, так ты позже будешь знать где их найти.*
 
+# Project ideas
+
+- [70 cybersecurity projects](https://www.tiktok.com/@jonathon_eades/photo/7514120225248267550)
+
 # Archive
 
 - WASM.RU
