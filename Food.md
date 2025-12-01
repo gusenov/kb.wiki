@@ -4,7 +4,14 @@
 - [USDA](https://www.usda.gov/)  *U.S. DEPARTMENT OF AGRICULTURE*
    - [National Agricultural Library](https://www.nal.usda.gov/)  *one of the world's largest collections devoted to agriculture and its related sciences.*
       - [FoodData Central](https://fdc.nal.usda.gov/)  *USDA’s comprehensive source of food composition data with multiple distinct data types*
-- [r/fermentation](https://www.reddit.com/r/fermentation/)  *All things fermented and cultured: Sauerkraut, kefir, yogurt, beer, wine, vinegar, cheese, miso, etc*
+- r
+   - [r/fermentation](https://www.reddit.com/r/fermentation/)  *All things fermented and cultured: Sauerkraut, kefir, yogurt, beer, wine, vinegar, cheese, miso, etc*
+   - [r/EatCheapAndHealthy](https://www.reddit.com/r/EatCheapAndHealthy/)
+- Instagram
+   - [@fermentationpassion](https://www.instagram.com/fermentationpassion/)
+   - [@nomacph](https://www.instagram.com/nomacph/)
+   - [@nomaprojects](https://www.instagram.com/nomaprojects/)
+   - [@podernik](https://www.instagram.com/podernik)
 
 # Wiki
 
