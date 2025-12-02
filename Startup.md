@@ -74,3 +74,4 @@
 # LOLZ
 
 - [POV: your wife asks why you quit a $300K job to build a todo list app that made $20 in 2 years](https://www.threads.com/@kozyhere/post/DRNlO0riCu5)
+- [Every single legendary company has three archetypes!](https://www.linkedin.com/feed/update/urn:li:activity:7401587154948091905)
