@@ -13,6 +13,7 @@
    - Хабр / [Продвинутые методы использования TypeScript в реальных проектах](https://habr.com/ru/companies/timeweb/articles/906842/)
 - DEV Community / [Keeping TypeScript Interfaces and Implementations in Sync](https://dev.to/eavam/keeping-typescript-interfaces-and-implementations-in-sync-4n3a)
    - Хабр / [Синхронизация интерфейсов и их реализаций в TypeScript](https://habr.com/ru/articles/955746/)
+- [TypeScript taught me types.](https://www.linkedin.com/posts/max-wells-learn-rust_rust-bestlanguageever-activity-7400188269994352640-L7Wh)
 
 # Typing
 
