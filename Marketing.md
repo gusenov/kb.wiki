@@ -8,6 +8,10 @@
    - [CJM (Customer Journey Map): что это и для чего нужна - как построить путь клиента, примеры, шаблоны](https://practicum.yandex.ru/blog/customer-journey-map/)
 - [Tone of voice: что это, зачем бренду нужен голос - виды ToV, успешные примеры коммуникации](https://practicum.yandex.ru/blog/chto-takoe-tone-of-voice/)
 - [Don’t talk about the product](https://www.linkedin.com/posts/entrepreneurs-nextgen_dont-talk-about-the-product-thats-the-ugcPost-7382380817098063872-iJY5/) by *Steve Jobs*
+- SendPulse.com / [Internet Marketing 101 — Terms and Definitions](https://sendpulse.com/support/glossary)
+   - [What is MRR: Basics](https://sendpulse.com/support/glossary/mrr)
+- [Словарь маркетолога от Unisender.com](https://www.unisender.com/ru/glossary/)
+   - [MRR: что это такое, как рассчитать и анализировать метрику](https://www.unisender.com/ru/glossary/chto-takoe-mrr/)
 
 # Wikipedia
 

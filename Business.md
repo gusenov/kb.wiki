@@ -2,6 +2,8 @@
    - [Статьи о бизнесе](https://jusan.kz/business/osim/articles)  *как открыть и вести бизнес, искать финансирование и решать возникающие проблемы*
 - [The 2020 World's Most Valuable Brands](https://www.forbes.com/the-worlds-most-valuable-brands/)
    - [Forbes назвал 100 самых дорогих брендов](https://www.zakon.kz/mir/6452976-Forbes-nazval-100-samykh-dorogikh-brendov.html)
+- Stripe / [Monthly recurring revenue (MRR) explained](https://stripe.com/resources/more/what-is-monthly-recurring-revenue)
+
 
 # Wikipedia
 
@@ -18,6 +20,7 @@
 - [Category:Business simulation games](https://en.wikipedia.org/wiki/Category:Business_simulation_games)  *are games that simulate a real-world, historical, or hypothetical economy or business.*
 - [Business game](https://en.wikipedia.org/wiki/Business_game)  *refers to simulation games that are used as an educational tool for teaching business.*
 - [Business performance management](https://en.wikipedia.org/wiki/Business_performance_management)
+- [Revenue stream](https://en.wikipedia.org/wiki/Revenue_stream)
 
 # Books
 

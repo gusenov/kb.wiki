@@ -11,6 +11,7 @@
 - Hackaday / [Embedded Python: MicroPython Toolkits](https://hackaday.com/2024/08/05/embedded-python-micropython-toolkits/)
 - freeСodeСamp.org
    - [Learn Embedded Systems Firmware Basics – A Handbook for Developers](https://www.freecodecamp.org/news/learn-embedded-systems-firmware-basics-handbook-for-devs/)  *We use all kinds of smart devices these days, from fridges & coffee makers to fitness trackers and ATMs. And in this handbook, Soham teaches you all about the software that powers them. You'll also learn how the hardware works, how to manage memory and power, how to handle timing and communication, & more.*
+- [Building your own embedded C/C++ library the right way](https://www.linkedin.com/posts/mark-agius_embeddedengineering-firmwaredevelopment-embeddedsoftware-activity-7402059068200112128-jNjf)
 
 # Wikipedia
 
