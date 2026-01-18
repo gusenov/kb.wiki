@@ -225,6 +225,11 @@
 - Grafana Labs / [How I write HTTP services in Go after 13 years](https://grafana.com/blog/2024/02/09/how-i-write-http-services-in-go-after-13-years/) by *Mat Ryer*
    - Хабр / [Как я пишу HTTP-сервисы спустя 13 лет работы с Go](https://habr.com/ru/articles/793166/)
 
+# Pros and Cons
+
+- [An Honest Review of Go](https://benraz.dev/blog/golang_review.html) by *Ben Raz*
+   - Хабр / [Честный взгляд на Go: сильные стороны и болезненные ограничения](https://habr.com/ru/articles/984048/)
+
 # Critique
 
 - Packt / [Is Golang truly community driven and does it really matter?](https://www.packtpub.com/en-cz/learning/how-to-tutorials/is-golang-truly-community-driven-and-does-it-really-matter)  *24 May 2019*

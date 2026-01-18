@@ -3,8 +3,10 @@
 - Hackaday / [Ask Hackaday: Should We Teach BASIC?](https://hackaday.com/2024/07/21/ask-hackaday-should-we-teach-basic/)
 - [JohnBlood/awesome-basic](https://github.com/JohnBlood/awesome-basic)  *A curated list of awesome BASIC dialects, IDEs, and tutorials*
 - r/learnprogramming / [Modern BASIC IDE?](https://www.reddit.com/r/learnprogramming/comments/xs0l6a/modern_basic_ide/)
+- Хабр / [Что было бы, если BASIC развивался вместо C и Python](https://habr.com/ru/companies/ruvds/articles/971476/)
 
 # Lines
+
 - r/c64 / [A historical question: why does BASIC have line numbers in the first place?](https://www.reddit.com/r/c64/comments/mdzp4k/a_historical_question_why_does_basic_have_line/)
 - Stack Overflow
    - [programming languages - Why BASIC had numbered lines?](https://stackoverflow.com/questions/2435488/why-basic-had-numbered-lines)

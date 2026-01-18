@@ -1,3 +1,9 @@
+# What's next
+
+- iXBT / [Личные компьютеры устарели? Основатель Amazon Джефф Безос считает, что все вычисления должны уйти в облако](https://www.ixbt.com/news/2026/01/15/lichnye-kompjutery-ustareli-osnovatel-amazon-dzheff-bezos-schitaet-chto-vse-vychislenija-dolzhny-ujti-v-oblako.html)  *15 января 2026*
+
+# misc.
+
 - TechCrunch
    - [cloud computing](https://techcrunch.com/tag/cloud-computing/)
 - [diagrams.mingrammer.com](https://diagrams.mingrammer.com/)

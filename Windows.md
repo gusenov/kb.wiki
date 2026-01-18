@@ -51,3 +51,7 @@
 # AI
 
 - 3ДНьюс / [«Блокнот» в Windows 11 научился генерировать текст, а Paint — создавать стикеры](https://3dnews.ru/1123327/bloknot-v-windows-11-nauchilsya-generirovat-tekst-a-paint-sozdavat-stikeri)  *23.05.2025*
+
+# Critique
+
+- Хабр / [Новый владелец GOG назвал Windows «невероятно некачественными программными продуктами»](https://habr.com/ru/news/985836/)

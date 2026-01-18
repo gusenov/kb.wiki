@@ -49,6 +49,10 @@
 - [Key Features in the Last 4 LTS Releases](https://www.linkedin.com/posts/bhuvneshyadav02_java-java8-java11-activity-7397978412008628224-cuSj/)
 - [Java features](https://www.linkedin.com/posts/raghvendra-pratap-197620221_java-javadeveloper-fullstackdeveloper-activity-7398586411555307520-y6lQ/)
 
+# What's next
+
+- InfoWorld.com / [Oracle unveils Java development plans for 2026](https://www.infoworld.com/article/4115794/oracle-unveils-java-development-plans-for-2026.html)
+
 # Object-oriented (OO)
 
 - freeCodeCamp.org / [A Guide to Object-Oriented Programming Principles](https://www.freecodecamp.org/news/a-guide-to-object-oriented-programming-principles/)  *Object-Oriented Programming is a programming paradigm that models real-world entities in the form of objects. These objects are instances of classes, which are like blueprints. In this guide, Anjan teaches you about the 4 principles that underpin OOP.*

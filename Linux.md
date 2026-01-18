@@ -11,6 +11,8 @@
 - Hackster.io / [A Linux Machine for a Few Bucks](https://www.hackster.io/news/a-linux-machine-for-a-few-bucks-a1106df407c2)
 - Skillbox Media / [Страх и ненависть Линуса Торвальдса: кому создатель Linux рекомендует выпить йаду](https://skillbox.ru/media/code/strakh-i-nenavist-linusa-torvaldsa/)
 - SecurityLab.ru / [Ядро Linux впервые запущено прямо в браузере — без установки и виртуальных машин](https://www.securitylab.ru/news/565662.php)
+- Хабр
+   - [Ядро Linux: Реально ли это просто программа?](https://habr.com/ru/articles/984706/)
 
 # Sandbox
 
@@ -31,6 +33,8 @@
 
 - [Build and run a minimal Linux kernel](https://www.subrat.info/build-kernel-and-userspace/)
    - Хабр / [Собираем и запускаем минимальное ядро Linux](https://habr.com/ru/companies/timeweb/articles/899312/)
+- 4PDA / [Современный дистрибутив Linux разместили на обычной дискете](https://4pda.to/2026/01/03/450638/sovremennyj_distributiv_linux_razmestili_na_obychnoj_diskete/)
+- Хабр / [Собираем Linux, который весит меньше, чем мем с котиком, ну или почти…](https://habr.com/ru/companies/ruvds/articles/963400/)
 
 # Wikipedia
 

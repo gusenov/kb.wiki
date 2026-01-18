@@ -1,8 +1,11 @@
+# misc.
+
 - [rantly-rb/rantly: Ruby Imperative Random Data Generator and Quickcheck](https://github.com/rantly-rb/rantly)
 - [Can Ruby Survive as the ‘Human-First’ Programming Language?](https://analyticsindiamag.com/ai-insights-analysis/can-ruby-survive-as-the-human-first-programming-language/)
 - JPCamara.com / [Speeding up Ruby by rewriting C… in Ruby](https://jpcamara.com/2024/12/01/speeding-up-ruby.html)
 - [Ruby Syntax](https://roberthopman.com/ruby-syntax/) by *Robert Hopman*
    - [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7373370545788047360/)
+- WIRED / [Ruby Is Not a Serious Programming Language](https://www.wired.com/story/ruby-is-not-a-serious-programming-language/)
 
 # Demo
 

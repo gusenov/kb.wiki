@@ -1,3 +1,5 @@
+# misc.
+
 - [Rust Programming Language](https://www.rust-lang.org/)
    - [doc.rust-lang.org/beta](https://doc.rust-lang.org/beta/)
       - [The Unstable Book](https://doc.rust-lang.org/beta/unstable-book/index.html)  *has documentation for unstable features.*
@@ -14,6 +16,7 @@
    - Хабр / [Rust 1.87.0: 10 лет Rust, анонимные каналы, безопасный вызов встроенных интринсиков](https://habr.com/ru/articles/910204/)
 - ["Why is the Rust compiler so slow?"](https://sharnoff.io/blog/why-rust-compiler-slow)
    - Хабр / [«Почему компилятор Rust такой медленный?»](https://habr.com/ru/articles/922534/)
+- Хабр / [Что происходит после fn main() в Rust?](https://habr.com/ru/companies/beget/articles/972248/)
 
 # History
 
@@ -61,7 +64,9 @@
 # Critique
 
 - CNews / [Rust – это яд, а не лекарство. Разработчики Linux: отказ от С и переход на другой язык – путь в бездну](https://www.cnews.ru/news/top/2025-02-06_rust_yada_ne_lekarstvorazrabotchiki)
-- Хабр / [Линус Торвальдс раскритиковал «совершенно безумную проверку формата Rust»](https://habr.com/ru/news/953094/)
+- Хабр
+   - [Линус Торвальдс раскритиковал «совершенно безумную проверку формата Rust»](https://habr.com/ru/news/953094/)
+   - [Что не так в Расте :: впечатления вкатуна](https://habr.com/ru/articles/973938/)
 
 # Interview
 

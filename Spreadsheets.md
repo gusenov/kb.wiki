@@ -5,6 +5,8 @@
    - Хабр / [PTTJS — формат текстового хранения комплексных таблиц](https://habr.com/ru/articles/908394/)
 - Хабр / [Как я допилил аналог Google Sheets, чтобы хранить данные за пазухой](https://habr.com/ru/companies/hflabs/articles/915006/)
 - [Data Organization in Spreadsheets](https://www.tandfonline.com/doi/full/10.1080/00031305.2017.1375989)
+- [We built a spreadsheet engine from scratch. Here’s what we learned.](https://medium.grid.is/we-built-a-spreadsheet-engine-from-scratch-heres-what-we-learned-e4800ab9edf1) by *Hjalmar Gislason*
+   - Хабр / [Чему мы научились, с нуля создав движок электронных таблиц](https://habr.com/ru/companies/wunderfund/articles/983444/)
 
 # Microsoft Excel
 

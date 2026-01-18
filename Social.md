@@ -5,6 +5,12 @@
 - [Cat-v.ORG](https://cat-v.org/) / [harmful.cat-v.org/society](https://harmful.cat-v.org/society/)  *harmful stuff*
 - [DataCarpentry.org](https://datacarpentry.org/) / Lessons / [Social Science](https://datacarpentry.org/lessons/#social-science)
 
+# Антисоцсети
+
+- Хабр / [Новый класс Интернет-ресурсов: антисоцсети](https://habr.com/ru/companies/lumanbox/articles/985598/)
+- 4PDA.to / [«Антисоцсеть» Palmsy без доступа в интернет стала доступна на iPhone и iPad](https://4pda.to/2024/04/01/426155/antisotsset_palmsy_bez_dostupa_v_internet_stala_dostupna_na_iphone_i_ipad/)  *1.04.24*
+- vc.ru / [Анти-соцсеть от создателей Twitter и Pinterest: как Tangle планирует вылечить нас от цифровой зависимости](https://vc.ru/services/2684791-anti-socset-tangle-novaya-platforma)
+
 # Wikipedia
 
 - [ActivityPub](https://en.wikipedia.org/wiki/ActivityPub)  *is an open, decentralized social networking protocol*

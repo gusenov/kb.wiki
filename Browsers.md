@@ -5,6 +5,9 @@
 - r/browsers
    - [is there any browser with a VPN always on](https://www.reddit.com/r/browsers/comments/1b9rijd/is_there_any_browser_with_a_vpn_always_on/)
    - [Browsers With Built-In VPN](https://www.reddit.com/r/browsers/comments/1cihi0i/browsers_with_builtin_vpn/)
+- [How modern browsers work](https://addyo.substack.com/p/how-modern-browsers-work) by *Addy Osmani*
+   - Хабр / [Как работают современные браузеры. Часть 1](https://habr.com/ru/companies/timeweb/articles/969508/)
+- [Web Browser Engineering](https://browser.engineering/)
 
 # Wikipedia
 

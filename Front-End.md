@@ -22,6 +22,7 @@
 - [You no longer need JavaScript](https://lyra.horse/blog/2025/08/you-dont-need-js/)  *2025-08-28*
    - Хабр / [Вам больше не нужен JavaScript](https://habr.com/ru/articles/946498/)
 - Хабр / [Просто о сложном: архитектура фронта для техлида](https://habr.com/ru/companies/oleg-bunin/articles/918502/)
+- dev.to / [I built an app in every frontend framework](https://dev.to/lissy93/i-built-an-app-in-every-frontend-framework-4a9g)
 
 # Interview Prep
 
