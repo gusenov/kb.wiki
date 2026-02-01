@@ -3,7 +3,9 @@
 - [PRQL](https://prql-lang.org/)  *a simple, powerful, pipelined SQL replacement*
 - [Интерактивный учебник по SQL](http://www.sql-tutorial.ru/ru)
 - [sqlc-dev/sqlc](https://github.com/sqlc-dev/sqlc)  *Generate type-safe code from SQL*
-- Хабр / [SQL: бесплатные курсы и тренажёры, которые стоит попробовать](https://habr.com/ru/companies/yandex_praktikum/articles/904104/)
+- Хабр
+   - [SQL: бесплатные курсы и тренажёры, которые стоит попробовать](https://habr.com/ru/companies/yandex_praktikum/articles/904104/)
+   - [Интерактивный SQL в браузере: как я создал встраиваемую песочницу с поддержкой 20+ СУБД](https://habr.com/ru/articles/987492/)
 
 # Wiki
 

@@ -268,6 +268,7 @@
    - [tortoise/orm-benchmarks](https://github.com/tortoise/orm-benchmarks)  *Simple benchmark suite so we can make tortoise go faster*
 - Хекслет / [Python: Django ORM](https://ru.hexlet.io/courses/python-django-orm)
    - [Эффективное использование ORM](https://ru.hexlet.io/courses/python-django-orm/lessons/efficiency/theory_unit)
+- Хабр / [Django ORM: как QuerySet ленится, цепляется и генерирует SQL](https://habr.com/ru/companies/otus/articles/988886/)
 
 # Critique
 
@@ -377,3 +378,4 @@
 
 - Real Python / [13 Project Ideas for Intermediate Python Developers](https://realpython.com/intermediate-python-project-ideas/)
 - [60 Python Project Ideas — Beginner to Advanced](https://www.linkedin.com/posts/python-valley_python-codingprojects-programming-activity-7395568748214124544-jFTH/)
+- Medium / [12 Python Projects That Made Me Feel Like a Real Engineer](https://medium.com/@asimsweet3194/12-python-projects-that-made-me-feel-like-a-real-engineer-ea22c8e01596)

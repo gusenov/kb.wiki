@@ -63,6 +63,7 @@
 - axic / [FRONTENDS.md](https://gist.github.com/axic/62d66fb9d8bccca6cc48fa9841db9241)  *LLVM Frontends*
 - [A Complete Guide to LLVM for Programming Language Creators](https://mukulrathi.com/create-your-own-programming-language/llvm-ir-cpp-api-tutorial/)
    - [Hacker News](https://news.ycombinator.com/item?id=25539797)
+- Хабр / [Я написал компилятор на C++ при помощи LLVM](https://habr.com/ru/articles/986218/)
 
 # Courses
 

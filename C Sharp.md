@@ -25,6 +25,14 @@
 
 - Хабр / [История C#: эволюция версий, .NET, Unity, Blazor, MAUI](https://habr.com/ru/companies/pvs-studio/articles/905080/)
 - [Non-Obvious Facts from C#'s History You Should Know](https://www.linkedin.com/posts/yegor-sychev_non-obvious-facts-from-cs-history-you-should-activity-7381343613445726208-muCF/)
+- YouTube / GitHub / [The history of C# and TypeScript with Anders Hejlsberg](https://www.youtube.com/watch?v=uMqx8NNT4xY)
+   - The GitHub Blog / [7 learnings from Anders Hejlsberg: The architect behind C# and TypeScript](https://github.blog/developer-skills/programming-languages-and-frameworks/7-learnings-from-anders-hejlsberg-the-architect-behind-c-and-typescript/)
+      - [LinkedIn](https://www.linkedin.com/posts/7-learnings-from-anders-hejlsberg-the-architect-share-7422638430125371392-fCYw/)
+      - A pattern that repeats across decades
+         - Fast feedback loops matter more than elegance
+         - Systems need to accommodate imperfect code written by many people
+         - Behavioral compatibility often matters more than architectural purity
+         - Visible tradeoffs build trust
 
 # Memory Management
 

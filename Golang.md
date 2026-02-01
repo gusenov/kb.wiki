@@ -1,3 +1,7 @@
+# What's next
+
+- CNews / [ИT-лиды считают, что Go станет языком большинства цифровых продуктов](https://www.cnews.ru/news/line/2026-01-22_it-lidy_schitayutchto_go_stanet)  *22 января 2026*
+
 # misc.
 
 - [golang/example](https://github.com/golang/example)  *Go example projects*
@@ -274,6 +278,7 @@
 - Хабр
    - [Go vs Crystal: выбираем между двумя современными языками программирования](https://habr.com/ru/articles/938330/)
    - [Python и Go — идеальный набор (высокоуровневых языков)](https://habr.com/ru/articles/952120/)
+- [Goodbye Java, Hello Go!](https://wso2.com/library/blogs/goodbye-java-hello-go)  *26 Jan, 2026*
 
 # Ecosystem
 

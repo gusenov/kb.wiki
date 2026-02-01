@@ -16,6 +16,8 @@
 - [Hacking Coroutines into C](https://wiomoc.de/misc/posts/hacking_coroutines_into_c.html) by *Christoph Walcher*
    - [Hackaday](https://hackaday.com/2025/07/14/coroutines-in-c/)
    - Хабр / [Хакаем корутины в C](https://habr.com/ru/companies/ruvds/articles/928860/)
+- GameFromScratch.com / [Zen C - A Better C Programming Language](https://gamefromscratch.com/zen-c-a-better-c-programming-language/)
+- [z-libs/Zen-C](https://github.com/z-libs/Zen-C)  *Write like a high-level language, run like C.*
 
 # Typing
 

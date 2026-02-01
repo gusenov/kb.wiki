@@ -85,6 +85,7 @@
    - YouTube
       - [Vim Life](https://www.youtube.com/playlist?list=PLm323Lc7iSW9CtibHhhQErDh167XfL4EU)
       - [Vim As Your Editor](https://www.youtube.com/playlist?list=PLm323Lc7iSW_wuxqmKx_xxNtJC_hJbQ7R)
+   - [ThePrimeagen/99](https://github.com/ThePrimeagen/99)  *Neovim AI agent done right*
 - [LazyVim/LazyVim](https://github.com/LazyVim/LazyVim)  *Neovim config for the lazy*
 - Catalins.Tech / [Say Goodbye to Your IDE: Meet LazyVim](https://catalins.tech/lazyvim/)
 - HowToGeek.com / [5 Reasons I Use Neovim for Text Editing on Linux](https://www.howtogeek.com/reasons-i-use-neovim-for-text-editing-on-linux/)
@@ -124,6 +125,8 @@
 
 # [Cursor](https://www.cursor.com/)  *The AI Code Editor*
 
+- [Best practices for coding with agents](https://cursor.com/blog/agent-best-practices)
+   - Хабр / [Большой гайд от Cursor: как эффективно программировать с ИИ-агентами](https://habr.com/ru/articles/985300/)
 - [PatrickJS/awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules)  *📄 A curated list of awesome .cursorrules files*
 
 # [Void](https://voideditor.com/)  *is an open source Cursor alternative. Write code with the best AI tools, use any model, and retain full control over your data.*

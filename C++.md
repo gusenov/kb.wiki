@@ -167,6 +167,7 @@
 - **[C++ Cookbook](https://www.oreilly.com/library/view/c-cookbook/0596007612/)** by *D. Ryan Stephens, Christopher Diggins, Jonathan Turkanis, Jeff Cogswell* - 594 pages
 - **[Embracing Modern C++ Safely](http://emcpps.com)** by *John Lakos, Vittorio Romeo, Rostislav Khlebnikov, Alisdair Meredith* - 1376 pages
 - **[Hands-On Design Patterns with C++](https://www.packtpub.com/product/hands-on-design-patterns-with-c/9781788832564)** by *Fedor G. Pikus* - 512 pages
+- [Designing Deterministic Systems with Modern C++](https://leanpub.com/buildingembeddedsystemsonlinuxamoderncapproach) by [Mark E. Wilson](https://www.linkedin.com/in/mew2020/)
 
 # C++17
 

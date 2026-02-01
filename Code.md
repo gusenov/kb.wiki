@@ -19,6 +19,10 @@
 - [Coding needs peace. Not pressure.](https://www.linkedin.com/posts/geeksforgeeks_agree-activity-7332626405945483267-DD0a/)
 - bartek kryza blog / [Visualizing entire Chromium include graph](https://blog.bkryza.com/posts/visualizing-chromium-include-graph/)
 
+# Rise & Fall
+
+- dev.by / [Создатель Node.js: времена, когда код писали люди, всё](https://devby.io/news/sozdatel-nodejs-vremena-kogda-kod-pisali-ludi-vsyo)  *21 января 2026*
+
 # AI
 
 - The Register / [AI coding tools make developers slower, study finds](https://www.theregister.com/2025/07/11/ai_code_tools_slow_down/)  *Fri 11 Jul 2025*

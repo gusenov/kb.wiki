@@ -17,6 +17,12 @@
 - ["Why is the Rust compiler so slow?"](https://sharnoff.io/blog/why-rust-compiler-slow)
    - Хабр / [«Почему компилятор Rust такой медленный?»](https://habr.com/ru/articles/922534/)
 - Хабр / [Что происходит после fn main() в Rust?](https://habr.com/ru/companies/beget/articles/972248/)
+- Medium / [The Secret Architecture Behind Rust’s Ultra-Fast Binaries — A Deep Linker Journey](https://medium.com/@theopinionatedev/the-secret-architecture-behind-rusts-ultra-fast-binaries-a-deep-linker-journey-7664b1c7d3a8)
+- SecurityLab.ru / [Даже создателю Rust кажется, что Rust слишком сложный. Встречайте Rue](https://www.securitylab.ru/news/567746.php)
+
+# Best practices
+
+- Хабр / [«Лучшие» практики Rust, которые вас подведут](https://habr.com/ru/companies/beget/articles/985968/)
 
 # History
 

@@ -289,3 +289,4 @@
 - [[PDF|PDF]]
 - [[Success|Success]]
 - [[Indie|Indie]]
+- [[Fashion|Fashion]]

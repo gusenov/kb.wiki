@@ -27,6 +27,11 @@
 
 - Хабр / [Как благодаря полётам в космос, лесозаготовкам и облакам появились современные СУБД](https://habr.com/ru/companies/mws/articles/876768/)
 
+# Today
+
+- [Databases in 2025: A Year in Review](https://www.cs.cmu.edu/~pavlo/blog/2026/01/2025-databases-retrospective.html) by *Andy Pavlo - Carnegie Mellon University*
+   - Хабр / [Базы данных-2025: ретроспектива](https://habr.com/ru/companies/postgrespro/articles/985698/)
+
 # Overview, birdseye view
 
 - [What Goes Around Comes Around... And Around...](https://db.cs.cmu.edu/papers/2024/whatgoesaround-sigmodrec2024.pdf)

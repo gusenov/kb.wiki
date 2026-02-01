@@ -63,6 +63,8 @@
 - #7daysOfAlgo
    - **[7 days with Dynamic Programming](https://iq.opengenus.org/)** by *Aditya Chatterjee x Ue Kiao, PhD* - 40 pages
 - ПИТЕР / [Алгоритмы и структуры данных для тех, кто ненавидит читать лонгриды](https://www.piter.com/collection/soon/product/algoritmy-i-struktury-dannyh-dlya-teh-kto-nenavidit-chitat-longridy) *(Исида М., Миядзаки С.)* - 256 страниц
+- [The Interactive Handbook on Data Structures and Algorithms](https://cartesian.app/)
+   - [A 680-page interactive book on Computer Science algorithms](https://www.linkedin.com/posts/stasbel_a-680-page-interactive-book-on-computer-science-share-7422316792494338048-jHfX/)
 
 ## Donald E. Knuth
 

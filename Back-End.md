@@ -6,6 +6,7 @@
 - Хабр / [Я упаковал 10 веб-фреймворков в Docker, чтобы вы могли запустить любой из них одной командой](https://habr.com/ru/articles/951148/)
 - Хабр / [Go, Rust или всё же C++? Куда мы переписываем наш высоконагруженный бэкенд в 2025](https://habr.com/ru/articles/953364/)
 - [Popular Backend Tech Stack](https://www.linkedin.com/posts/alexxubyte_popular-backend-tech-stack-activity-7397310303404711936-wdlA/)
+- Хабр / [Когда математика встречает бэкенд, или Как рассчитать RPS на поллинговую ручку](https://habr.com/ru/companies/yandex/articles/986956/)
 
 # Backend as a service (BaaS)
 

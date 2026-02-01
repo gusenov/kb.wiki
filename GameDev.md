@@ -9,6 +9,7 @@
 - [Programming Vehicles in Games](https://wassimulator.com/blog/programming/programming_vehicles_in_games.html)
    - Хабр / [Программирование автомобилей в играх](https://habr.com/ru/articles/931822/)
 - [studio structure](https://www.linkedin.com/posts/sergeivasjuk_stop-blaming-your-team-the-real-problem-activity-7399401606166847488-TpzX/)
+- Хабр / [12 популярных мифов про геймдев и игровую графику](https://habr.com/ru/companies/ggsel/articles/986634/)
 
 # Books
 
@@ -175,6 +176,7 @@
 - [The next big thing in AI → Games](https://www.linkedin.com/posts/joseph-michael_the-next-big-thing-in-ai-games-ai-ugcPost-7393206008954654720-WD2M/)
 - iXBT
    - [Новая революция от Илона Маска: видеоигры будущего от Grok Imagine уже в 2026 году](https://www.ixbt.com/news/2025/08/10/grok-imagine-2026.html)
+- Хабр / [Google выпустила генератор ИИ-миров — и обрушила акции игровых компаний](https://habr.com/ru/news/991186/)  *31 янв 2026*
 
 ## Midjourney
 
@@ -807,6 +809,10 @@
 - [Web browser-based Unreal Engine 3D Thanks to Pixel Streaming, you don't need to own pricey hardware or install software to interact with your 3D Unreal Engine apps in real-time and experience high quality 3D in your browser.](https://www.linkedin.com/posts/hashambashir_3d-aws-cloudcomputing-activity-7220134001842237440-o5Sw/)
 - [Pixel Streaming allows users to interact with hashtag#Unreal apps through the web browser. No need to install anything on desktop or mobile. Just send a web link to someone, and they can access the app.](https://www.linkedin.com/posts/thegabmeister_unrealengine-unreal-aws-activity-7207818240759132160-Izzd/)
 
+### 3
+
+- ITC.ua / [Unreal Engine 3: как игровой движок изменил индустрию 2000-х](https://itc.ua/articles/unreal-engine-3-kak-ygrovoj-dvyzhok-yzmenyl-yndustryyu-2000-h/)
+
 ### 4
 
 - [**Beginning Unreal Engine 4 Blueprints Visual Scripting. Using C++: From Beginner to Pro**](https://link.springer.com/book/10.1007/978-1-4842-6396-9#about) by *Satheesh Pv* - 165 pages
@@ -896,6 +902,7 @@
 - Хабр / [На защите GameDev'a: статический анализ и Unity](https://habr.com/ru/companies/pvs-studio/articles/932356/)
 - freeCodeCamp / [Create a simple MMO Game in Unity](https://www.freecodecamp.org/news/create-a-simple-mmo-game-in-unity/)  *A Massively Multiplayer Online game is a video game where tons of players can interact in one virtual world. And in this course, Beau teaches you how to build your own MMO game. You'll power it with the Unity game engine, write scripts to control player movement in C#, & use SpacetimeDB to manage player data.*
 - [How to build a Hex Grid Placement system](https://www.linkedin.com/posts/peter-m-2a0427145_unitytips-unity3d-gamedevelopment-activity-7355948841679892483-sq-_/)
+- Хабр / [Стоит ли изучать движок Unity в 2026 году](https://habr.com/ru/companies/ggsel/articles/988250/)
 
 ## Godot
 
@@ -1666,6 +1673,8 @@
 
 - Tproger.ru / [Энтузиаст создал игру на чистом ассемблере без использования библиотек](https://tproger.ru/news/--entuziast-sozdal-igru-na-chistom-assemblere-bez-ispolzovaniya-bibliotek)
 - [What are the cons of coding a game engine in Assembly?](https://github.com/orgs/community/discussions/73498)
+- [how to make a game engine](https://dgerrells.com/blog/how-to-make-a-game-engine)
+   - Хабр / [Почему свой игровой движок — это проще, чем кажется](https://habr.com/ru/articles/986110/)
 
 # Mistakes, traps
 

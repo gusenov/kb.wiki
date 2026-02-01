@@ -6,7 +6,9 @@
 - [10 Key Data Structures We Use Every Day](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7388244954717777921-2EMY/) by *Alex Xu*
 - [djiangtw/data-structures-in-practice-public](https://github.com/djiangtw/data-structures-in-practice-public/tree/main)  *A hardware-aware guide to data structures for system software engineers.*
    - [Chapter 1: The Performance Gap](https://github.com/djiangtw/data-structures-in-practice-public/blob/main/manuscript/chapters/chapter01.md)
-      - Хабр / [Структуры данных на практике. Глава 1: Разрыв в производительности](https://habr.com/ru/articles/982784/)
+      - Хабр / [Разрыв в производительности](https://habr.com/ru/articles/982784/)
+   - [Chapter 2: Memory Hierarchy](https://github.com/djiangtw/data-structures-in-practice-public/blob/main/manuscript/chapters/chapter02.md)
+      - Хабр / [Иерархия памяти](https://habr.com/ru/articles/985292/)
 
 # Probabilistic data structures
 

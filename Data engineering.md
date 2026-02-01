@@ -1,4 +1,7 @@
+# misc.
+
 - KDnuggets.com / [7 Projects to Master Data Engineering](https://www.kdnuggets.com/7-projects-master-data-engineering)
+- [The job isn’t moving data anymore. It’s designing systems that create leverage. Pipelines are becoming commodities. Judgment, modeling, and ownership are not!](https://www.linkedin.com/posts/eczachly_your-data-engineering-career-is-cooked-in-share-7422031264767086592-gA2O/) by *Zach Wilson*
 
 # Curriculum, roadmaps
 

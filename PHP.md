@@ -4,6 +4,10 @@
 - [Xdebug](https://xdebug.org/)  *Debugger and Profiler Tool for PHP*
    - [GitHub](https://github.com/xdebug/xdebug)
 
+# Today
+
+- InfoWorld / [PHP language still relevant, advocate insists](https://www.infoworld.com/article/4117738/php-language-still-relevant-advocate-insists.html)  *Jan 16, 2026*
+
 # Typing
 
 - [PHP Manual](https://www.php.net/manual/en/index.php)

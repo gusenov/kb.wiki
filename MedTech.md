@@ -62,3 +62,7 @@
    - [Введение в телемедицину. Общие вопросы](https://openedu.ru/course/mipt/telemedicine1/)
    - [Применение телемедицинских технологий. Частные вопросы](https://openedu.ru/course/mipt/telemedicine2/)
    - [Юридические и экономические вопросы телемедицины](https://openedu.ru/course/mipt/telemedicine3/)
+
+# AI
+
+- [Shopify CEO Tobi Lütke didn’t want to use commercial Windows software to analyze his MRI scans, which were on a USB stick. So he used Claude to write his own software in a short time. It gave him clearer output and highlighted the areas that mattered.](https://www.linkedin.com/posts/eric-vyacheslav-156273169_this-is-insane-shopify-ceo-tobi-l%C3%BCtke-didn-activity-7417234477422280706-3lUm/)

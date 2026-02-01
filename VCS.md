@@ -1,12 +1,13 @@
 - [[Git|Git]]
 
-# History
+# History, evolution
 
 - [Version Control Systems | A Technical Guide to VCS Internals](https://initialcommit.com/blog/Technical-Guide-VCS-Internals) by *Jacob Stopak*
    - [r/programming](https://www.reddit.com/r/programming/comments/e4k8yi/the_evolution_of_version_control_system_vcs/)
    - Хабр / [История систем управления версиями](https://habr.com/ru/articles/478752/)
 - [A History of Source Control Systems: SCCS and RCS (Part 1)](https://experimentalworks.net/posts/2024-03-18-a-history-of-vcs-part1/) by *David Soria Parra*
    - [Hacker News](https://news.ycombinator.com/item?id=39950712)
+- Хабр / [Эволюция методологий версионирования](https://habr.com/ru/articles/982740/)
 
 # misc.
 
