@@ -140,3 +140,8 @@
 - [Modular Interpreters for the Masses: Implicit Context Propagation using Object Algebras](https://pure.rug.nl/ws/portalfiles/portal/121025855/2814204.2814209.pdf) by *Inostroza, Pablo; van der Storm, Tijs*
 - [Extensible Language Implementation with Object Algebras (Short Paper)](https://homepages.cwi.nl/~storm/publications/eli-oalg-gpce14.pdf) by *Maria Gouseti, Chiel Peters, Tijs van der Storm*
 - [Evolving Languages with Object Algebras](https://inria.hal.science/hal-01110869) by *Pablo Inostroza, Tijs van Der Storm*
+
+# AI
+
+- Anthropic / [Building a C compiler with a team of parallel Claudes](https://www.anthropic.com/engineering/building-c-compiler)
+   - Хабр / [Claude Opus 4.6 написал свой полнофункциональный C-компилятор с нуля на языке Rust](https://habr.com/ru/news/993836/)

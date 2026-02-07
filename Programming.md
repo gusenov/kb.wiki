@@ -33,6 +33,7 @@
 - Хекслет / [Матрица компетентности программиста](https://kz.hexlet.io/blog/posts/infographics-programmer-competency-matrix)
    - [PDF-версия](https://ia800401.us.archive.org/7/items/CompetencyMatrix_201706/Competency%20matrix.pdf)
 - Хабр / [Программирование без условных операторов](https://habr.com/ru/companies/beget/articles/903758/)
+- [Creating something from nothing? That is magic. 🪄](https://www.linkedin.com/posts/creating-something-from-nothing-that-is-share-7425176379840954369-ynza)
 
 # Wikipedia
 

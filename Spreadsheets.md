@@ -1,4 +1,5 @@
-- [VentureBeat / Google Sheets adds ML](https://venturebeat.com/ai/top-5-stories-of-the-week-ml-meets-google-sheets-aws-eyes-trends-dangers-of-chatgpt-and-more/)
+# misc.
+
 - [vc.ru / Стартап Glide создаёт мобильные приложения из Google-таблиц — без кода и навыков программирования](https://vc.ru/services/151954-startap-glide-sozdaet-mobilnye-prilozheniya-iz-google-tablic-bez-koda-i-navykov-programmirovaniya)
 - [Etsy / Spreadsheets](https://www.etsy.com/market/spreadsheets)
 - [Sergek-Research/PTTJS](https://github.com/Sergek-Research/PTTJS)  *Plain Text Table JavaScript (PTTJS) format tooling*
@@ -7,6 +8,11 @@
 - [Data Organization in Spreadsheets](https://www.tandfonline.com/doi/full/10.1080/00031305.2017.1375989)
 - [We built a spreadsheet engine from scratch. Here’s what we learned.](https://medium.grid.is/we-built-a-spreadsheet-engine-from-scratch-heres-what-we-learned-e4800ab9edf1) by *Hjalmar Gislason*
    - Хабр / [Чему мы научились, с нуля создав движок электронных таблиц](https://habr.com/ru/companies/wunderfund/articles/983444/)
+
+#  Google Sheets
+
+- [VentureBeat / Google Sheets adds ML](https://venturebeat.com/ai/top-5-stories-of-the-week-ml-meets-google-sheets-aws-eyes-trends-dangers-of-chatgpt-and-more/)
+- [r/googlesheets](https://www.reddit.com/r/googlesheets/)
 
 # Microsoft Excel
 

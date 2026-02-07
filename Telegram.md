@@ -2,6 +2,9 @@
 
 - 24.KG / [Павел Дуров решил переформатировать Telegram в полноценную видеоплатформу](https://24.kg/tehnoblog/313437_pavel_durov_reshil_pereformatirovat_Telegram_vpolnotsennuyu_videoplatformu/)  *07 декабря 2024*
 - [Can You Believe Telegram Runs on Just 30 Engineers?](https://www.linkedin.com/posts/ilyindev_can-you-believe-telegram-runs-on-just-30-activity-7186679605062246400-aGkE/)
+- [r/Telegram](https://www.reddit.com/r/Telegram/)
+- Блог Касперского / [Мошенничество с подарочными подписками Telegram Premium](https://blog.kaspersky.kz/telegram-premium-scam/28595/)
+- Лайфхакер / [Как подарить Telegram Premium и что это даёт](https://lifehacker.ru/kak-podarit-telegram-premium/)
 
 # API
 
