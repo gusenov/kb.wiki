@@ -1,3 +1,5 @@
+# misc.
+
 - Thoughtworks 
    - [Technology Radar](https://www.thoughtworks.com/radar)
       - [Techniques | Thoughtworks](https://www.thoughtworks.com/radar/techniques)
@@ -23,6 +25,7 @@
 - ["Steam, Steel, and Infinite Minds"](https://x.com/ivanhzhao/status/2003192654545539400) by *Ivan Zhao*
    - [Пар, сталь и бесконечный разум](https://www.linkedin.com/pulse/%25D0%25BF%25D0%25B0%25D1%2580-%25D1%2581%25D1%2582%25D0%25B0%25D0%25BB%25D1%258C-%25D0%25B8-%25D0%25B1%25D0%25B5%25D1%2581%25D0%25BA%25D0%25BE%25D0%25BD%25D0%25B5%25D1%2587%25D0%25BD%25D1%258B%25D0%25B9-%25D1%2580%25D0%25B0%25D0%25B7%25D1%2583%25D0%25BC-arman-suleimenov-tfbhc/)  *(Иван Джао, основатель, Notion)*
       - [LinkedIn](https://www.linkedin.com/posts/armansu_%D0%BE%D1%87%D0%B5%D0%BD%D1%8C-%D0%B2%D0%B4%D0%BE%D1%85%D0%BD%D0%BE%D0%B2%D0%B8%D0%BB%D1%81%D1%8F-%D0%BD%D0%BE%D0%B2%D1%8B%D0%BC-%D1%8D%D1%81%D1%81%D0%B5-%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8F-notion-activity-7409934744769114112-VF6b/)
+- [Everything in tech is a wrapper](https://www.linkedin.com/posts/share-7427988734987419648-IUf4/)
 
 # Extremums
 
@@ -47,6 +50,7 @@
 
 - The Economist / [Who is ahead in the global tech race?](https://www.economist.com/graphic-detail/2025/06/06/who-is-ahead-in-the-global-tech-race)  *Jun 6th 2025*
 - Forbes / [Как восстановить технологическое лидерство Европы](https://forbes.kz/articles/kak-vosstanovit-tehnologicheskoe-liderstvo-evropy-c99957)  *22 июня 2025*
+- [Нобелевский лауреат оценил технологическое отставание Европы](https://minval.az/news/124493079)  *14 октября 2025*
 
 # What's next
 
@@ -104,7 +108,11 @@
       - [Battery recycling](https://www.technologyreview.com/2023/01/09/1064886/battery-recycling-10-breakthrough-technologies-2023/)
       - [Коммерсантъ / Hi-Tech / Массовые беспилотники и открытая архитектура чипов](https://www.kommersant.ru/doc/5759819)
    - [2024](https://www.technologyreview.com/2024/01/08/1085094/10-breakthrough-technologies-2024/)  *AI, biotech, computing, and climate*
+   - [2025](https://www.technologyreview.com/2025/01/03/1109178/10-breakthrough-technologies-2025/)
       - Хабр / [10 прорывных разработок 2025 года по версии MIT Technology Review](https://habr.com/ru/companies/ibs/articles/887704/)
+   - [2026](https://www.technologyreview.com/2026/01/12/1130697/10-breakthrough-technologies-2026/)
+      - MIT Technology Review / [4 technologies that didn’t make our 2026 breakthroughs list](https://www.technologyreview.com/2025/12/08/1128969/2026-breakthroughs-list-leftovers/)
+      - Хабр / [10 прорывных разработок 2026 года по версии MIT Technology Review](https://habr.com/ru/companies/ibs/articles/992484/)
 
 # Conferences
 
@@ -268,6 +276,9 @@
    - [Seven technologies to watch in 2024](https://www.nature.com/articles/d41586-024-00173-x)
       - [PDF](https://media.nature.com/original/magazine-assets/d41586-024-00173-x/d41586-024-00173-x.pdf)
    - [Seven science technologies to watch in 2024 according to Nature](https://partnerships.nature.com/blog/seven-science-technologies-to-watch-in-2024-according-to-nature/)
+- Scientific Data
+   - [Cosmos 1.0: a multidimensional map of the emerging technology frontier](https://www.nature.com/articles/s41597-025-06125-y)
+      - Forbes.ru / [Космос прогресса: какие технологии будущего попали в топ-100](https://www.forbes.ru/mneniya/551383-kosmos-progressa-kakie-tehnologii-budusego-popali-v-top-100)
 
 # Gartner
 

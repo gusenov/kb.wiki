@@ -1,3 +1,7 @@
+# misc.
+
+- YouTube / [Veritasium](https://www.youtube.com/@veritasium) / [The World's Most Important Machine](https://www.youtube.com/watch?v=MiUHjLxm3V0)
+   - [Fun fact, this "world's most complicated/important machine" that Veritasium just covered runs C++!](https://www.linkedin.com/posts/lefticus_the-ridiculous-engineering-of-the-worlds-activity-7414350462545612800-TVWX/)
 - iXBT / [Откуда вообще берутся чипы для процессоров и кто за этим стоит?](https://www.ixbt.com/live/mobile/otkuda-voobsche-berutsya-chipy-dlya-processorov-i-kto-za-etim-stoit.html)
 
 # Quantum

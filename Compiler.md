@@ -1,3 +1,5 @@
+# misc.
+
 - A [compiler](https://en.wikipedia.org/wiki/Compiler) and an [interpreter](https://en.wikipedia.org/wiki/Interpreter_(computing)) usually consist of two parts:
    - a [lexical analyzer](https://en.wikipedia.org/wiki/Lexical_analysis)
    - and a [parser](https://en.wikipedia.org/wiki/Parsing#Computer_languages).
@@ -26,6 +28,7 @@
 - [Programming Language Design and Implementation Stack Exchange](https://langdev.stackexchange.com/)
    - [parsing - Why do compilers typically convert code into abstract syntax/parse trees before the final product?](https://langdev.stackexchange.com/questions/3662/why-do-compilers-typically-convert-code-into-abstract-syntax-parse-trees-before)
 - [gingerBill/titania](https://github.com/gingerBill/titania)  *This is designed to be a language to teach compiler development with.*
+- [CraftingInterpreters.com](https://craftinginterpreters.com/)
 
 # Books
 
@@ -145,3 +148,4 @@
 
 - Anthropic / [Building a C compiler with a team of parallel Claudes](https://www.anthropic.com/engineering/building-c-compiler)
    - Хабр / [Claude Opus 4.6 написал свой полнофункциональный C-компилятор с нуля на языке Rust](https://habr.com/ru/news/993836/)
+   - [The Most Expensive Crappy Toy Compiler Ever Built?](https://www.linkedin.com/posts/alrikvidstrom_the-most-expensive-crappy-toy-compiler-ever-share-7425963353996443648-E9Ep)

@@ -1,3 +1,5 @@
+# misc.
+
 - ФОКУС / [Крупнейший источник аккумуляторных металлов найден на глубине 4000 м: сумеем ли мы их достать](https://focus.ua/technologies/652096-krupneyshiy-istochnik-akkumulyatornyh-metallov-nayden-na-glubine-4000-m-sumeem-li-my-ih-dostat)  *13 июня 2024*
 - ФОКУС / [Замена литий-ионным батареям — 7 супертехнологий будущего](https://focus.ua/digital/670729-7-novyh-tehnologiy-akkumulyatorov-za-kotorymi-stoit-sledit)  *01 октября 2024*
 - ФОКУС / [Ученые создали новую протонную батарею](https://focus.ua/digital/682209-uchenye-sozdali-novuyu-protonnuyu-batareyu)  *05 декабря 2024*
