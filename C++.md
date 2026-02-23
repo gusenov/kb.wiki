@@ -658,6 +658,7 @@
 
 # Interview Questions
 
+- roadmap.sh / [30 C++ Interview Questions and Answers (+Quiz!)](https://roadmap.sh/questions/cpp)
 - Хабр / [«Есть вопросы, на которые не ответит даже наниматель»: три истории о собеседованиях разработчиков на С++](https://habr.com/ru/companies/yadro/articles/772620/)
 - [Udemy / Cracking the C++ Coding Interview](https://www.udemy.com/course/cracking-the-c-coding-interview/)
 - **[Programming Problems. A Primer for The Technical Interview. Volume I: Fundamentals in C++11](https://www.amazon.in/Programming-Problems-Primer-Technical-Interview-ebook/dp/B007QO8SA2/)** by *Bradley Green* - 155 pages
@@ -721,7 +722,7 @@
    - Хабр / [C++ с точки зрения Rust-разработчика: достоинства и недостатки](https://habr.com/ru/articles/844988/)
 - Hackaday / [Dearest C++, Let Me Count The Ways I Love/Hate Thee](https://hackaday.com/2025/07/11/dearest-c-let-me-count-the-ways-i-love-hate-thee/)
 
-# Roadmaps
+# Curriculum, roadmaps
 
 - [roadmap.sh/cpp](https://roadmap.sh/cpp)
 
@@ -732,6 +733,10 @@
 # Career
 
 - Skillbox Media / [«У меня началась вторая жизнь»: как Юрий прошёл обучение по C++ и нашёл работу в 66 лет](https://skillbox.ru/media/code/story-uriy-suhoparov/)
+
+# Versus
+
+- roadmap.sh / [Java vs. C++: A Guide to Choosing the Right Language](https://roadmap.sh/java/vs-cpp)
 
 # LOLZ
 

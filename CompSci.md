@@ -1,3 +1,7 @@
+# Curriculum, roadmaps
+
+- roadmap.sh / [Computer Science Roadmap: Curriculum for the self taught developer](https://roadmap.sh/computer-science)
+
 # misc.
 
 - [Информатика-21. Научно-образовательный проект](https://informatika-21.ru/)

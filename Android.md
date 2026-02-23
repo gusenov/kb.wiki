@@ -73,3 +73,7 @@
 # Courses
 
 - freeCodeCamp.org / [Master Kotlin & Android 60-Hour Course](https://www.freecodecamp.org/news/master-kotlin-and-android-60-hour-course/)  *Kotlin syntax, Android UI design, and how to build dynamic lists & implement features like maps & user authentication*
+
+# Curriculum, roadmaps
+
+- [roadmap.sh/android](https://roadmap.sh/android)

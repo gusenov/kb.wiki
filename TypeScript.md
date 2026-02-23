@@ -1,3 +1,8 @@
+# Curriculum, roadmaps
+
+- roadmap.sh
+   - [TypeScript Roadmap: Learn to become a TypeScript developer](https://roadmap.sh/typescript)
+
 # misc.
 
 - freeCodeCamp.org / [Learn TypeScript – The Ultimate Beginners Guide](https://www.freecodecamp.org/news/learn-typescript-beginners-guide/)

@@ -87,3 +87,9 @@
 # LOLZ
 
 - [Dev: creates simple and intuitive UI](https://www.linkedin.com/posts/javascript-developer_activity-7380876086349410304-ZInh/)
+
+# Curriculum, roadmaps
+
+- roadmap.sh
+   - [ux-design](https://roadmap.sh/ux-design)
+   - [design-system](https://roadmap.sh/design-system)

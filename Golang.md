@@ -267,6 +267,7 @@
 
 # Curriculum, roadmaps
 
+- [roadmap.sh/golang](https://roadmap.sh/golang)
 - [Go-Roadmap 2025 0 -> Middle](https://www.figma.com/board/wggq517IfGNDpw63hLvSGa/Go-Roadmap-2025-0--%3E-Middle)
 
 # Logging

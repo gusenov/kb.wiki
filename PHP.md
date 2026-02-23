@@ -1,3 +1,7 @@
+# Curriculum, roadmaps
+
+- [roadmap.sh/php](https://roadmap.sh/php)
+
 # misc.
 
 - [PEAR](https://pear.php.net/)  *PHP Extension and Application Repository*

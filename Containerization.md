@@ -1,9 +1,12 @@
+# misc.
+
 - [HEP Software Foundation Training Material](https://github.com/hsf-training)
    - [Introduction to Docker](https://hsf-training.github.io/hsf-training-docker/)
    - [Introduction to Singularity](https://hsf-training.github.io/hsf-training-singularity-webpage/)
 
 # Docker
 
+- [roadmap.sh/docker](https://roadmap.sh/docker)
 - GitHub
    - [docker/buildx: Docker CLI plugin for extended build capabilities with BuildKit](https://github.com/docker/buildx)
    - [moby/buildkit: concurrent, cache-efficient, and Dockerfile-agnostic builder toolkit](https://github.com/moby/buildkit)
@@ -22,6 +25,7 @@
 
 # Kubernetes
 
+- [roadmap.sh/kubernetes](https://roadmap.sh/kubernetes)
 - **[Quick Start Kubernetes](http://leanpub.com/quickstartkubernetes)** by *Nigel Poulton* - 99 pages
 - **[OpenShift for Developers. A Guide for Impatient Beginners](https://www.redhat.com/en/openshift-developers-free-ebook-red-hat-openshift)** by *Joshua Wood and Brian Tannous* - 148 pages
 - [**kubectl: CommandLine Kubernetes in a Nutshell. Deploy, manage, and debug container workloads using the Kubernetes CLI**](https://www.packtpub.com/product/kubectl-command-line-kubernetes-in-a-nutshell/9781800561878) by *Rimantas Mocevicius* - 136 pages

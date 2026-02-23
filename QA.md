@@ -121,3 +121,7 @@
 # Interview Prep
 
 - devby.io / [Как успешно пройти собеседование в IT: советы от тестировщика с 14-летним опытом](https://devby.io/blogs/posts/successful-interview)  *11 июля 2025*
+
+# Curriculum, roadmaps
+
+- [roadmap.sh/qa](https://roadmap.sh/qa)

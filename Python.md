@@ -59,6 +59,8 @@
 - Хабр
    - [30 трюков на Python с описанием преимущества](https://habr.com/ru/companies/datafeel/articles/870920/)
    - [5 листингов для лучшего понимания Python](https://habr.com/ru/companies/dockhost/articles/891544/)
+- roadmap.sh
+   - [Python Nonlocal Keyword Explained by Our Experts](https://roadmap.sh/python/nonlocal)
 
 # History, evolution
 
@@ -80,6 +82,8 @@
 
 - Real Python
    - [Build a Hash Table in Python With TDD](https://realpython.com/python-hash-table/)  *classic hash table data structure*
+- roadmap.sh
+   - [Hashmaps in Python: Master Implementation and Use Cases](https://roadmap.sh/python/hashmap)
 
 # JSON
 
@@ -166,6 +170,7 @@
 - **[Building SPAs with Django and HTML Over the Wire. Learn to build real-time single page applications with Python](https://www.packtpub.com/product/building-spas-with-django-and-html-over-the-wire/9781803240190)** by *Andros Fenollosa* - 264 pages
 - [JetBrains](https://www.youtube.com/@JetBrainsTV) / [Working with Django in PyCharm Professional Edition](https://www.youtube.com/playlist?list=PLQ176FUIyIUaa3jJ2LJFg05-xlO5bdEsK)
 - [encode/django-rest-framework](https://github.com/encode/django-rest-framework)  *Web APIs for Django. 🎸*
+- [roadmap.sh/django](https://roadmap.sh/django)
 
 # Test-Driven Development (TDD)
 
@@ -231,6 +236,7 @@
    - [Implementing an Interface in Python](https://realpython.com/python-interface/)  *how to implement formal and informal interfaces*
    - [Understanding Informal Interfaces (Video)](https://realpython.com/videos/understanding-informal-interfaces/)
    - [SOLID Principles: Improve Object-Oriented Design in Python](https://realpython.com/solid-principles-python/)  *These principles can help you create code that is more maintainable, extensible, scalable, and testable.*
+- roadmap.sh / [Encapsulation in Python: All You Need to Know](https://roadmap.sh/python/encapsulation)
 
 # Error Handling
 
@@ -311,12 +317,16 @@
 
 - Real Python / [Python vs JavaScript for Pythonistas](https://realpython.com/python-vs-javascript/)
 - Хабр / [Python vs Java: кто быстрее и дешевле](https://habr.com/ru/companies/ru_mts/articles/912730/)
+- roadmap.sh / [Python vs. Kotlin: Which is Best for You?](https://roadmap.sh/python/vs-kotlin)
 
 # Curriculum, roadmaps
 
 - [Python Engineer Roadmap!](https://www.linkedin.com/feed/update/urn:li:groupPost:101591-7261238636723998721/)
 - [Python learning roadmap](https://www.linkedin.com/feed/update/urn:li:groupPost:10350430-7280235440761147392/)
 - Хабр / [Самый полный Роадмеп бэкенд-разработчика на Python с нуля 2025](https://habr.com/ru/articles/919588/)
+- roadmap.sh
+   - [How Long Does It Really Take To Learn Python? My Experience](https://roadmap.sh/python/how-long-does-it-take-to-learn)
+   - [Learn to become a modern Python developer](https://roadmap.sh/python)
 
 # Courses
 
@@ -379,3 +389,7 @@
 - Real Python / [13 Project Ideas for Intermediate Python Developers](https://realpython.com/intermediate-python-project-ideas/)
 - [60 Python Project Ideas — Beginner to Advanced](https://www.linkedin.com/posts/python-valley_python-codingprojects-programming-activity-7395568748214124544-jFTH/)
 - Medium / [12 Python Projects That Made Me Feel Like a Real Engineer](https://medium.com/@asimsweet3194/12-python-projects-that-made-me-feel-like-a-real-engineer-ea22c8e01596)
+
+# Interview Prep
+
+- roadmap.sh / [Top 20 Python Interview Questions and Answers](https://roadmap.sh/questions/python)

@@ -19,3 +19,7 @@
 # Versus
 
 - Хабр / [Почему я отказался от ORM в пользу чистого SQL](https://habr.com/ru/companies/betboom/articles/959322/)
+
+# Curriculum, roadmaps
+
+- roadmap.sh / [SQL Roadmap](https://roadmap.sh/sql)

@@ -1,3 +1,9 @@
+# Curriculum, roadmaps
+
+- [roadmap.sh/linux](https://roadmap.sh/linux)
+
+# misc.
+
 - [The Linux Kernel Archives](https://kernel.org/)
    - [The Linux Kernel documentation](https://www.kernel.org/doc/html/latest/index.html)
    - [people.kernel.org](https://people.kernel.org/read)  *is a collection of individual blogs authored by Linux kernel developers.*

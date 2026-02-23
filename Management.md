@@ -61,3 +61,9 @@
 # Problems, open problems
 
 - Ведомости / [Три стратегии управления пьющими трудовыми коллективами в России](https://www.vedomosti.ru/management/articles/2015/06/10/595921-tri-strategii-upravleniya-pyuschimi-trudovimi-kollektivami-v-rossii)
+
+# Curriculum, roadmaps
+
+- roadmap.sh
+   - [product-manager](https://roadmap.sh/product-manager)
+   - [engineering-manager](https://roadmap.sh/engineering-manager)

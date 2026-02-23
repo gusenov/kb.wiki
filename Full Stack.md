@@ -26,3 +26,6 @@
 - [Full-Stack Roadmap 2025](https://www.linkedin.com/posts/zaheer-ahmad-web-developer-digital-strategist_6-stages-to-master-full-stack-in-2025-build-activity-7375898577530765312-biR2/)
 - freeCodeCamp.org
    - [How to Become a Full-Stack Developer in 2025 (and Get a Job) – A Handbook for Beginners](https://www.freecodecamp.org/news/become-a-full-stack-developer-and-get-a-job/)  *As a full-stack developer, you're responsible for coding both the front and back ends of a website. And in this handbook, Prankur explains what's involved in full stack development. You'll learn about popular tools and languages, DevOps practices, how to approach the job hunt, and how to effectively use AI in your projects.*
+- roadmap.sh
+   - [full-stack](https://roadmap.sh/full-stack)
+   - [software-architect](https://roadmap.sh/software-architect)

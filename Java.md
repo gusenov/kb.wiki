@@ -1,3 +1,8 @@
+# Curriculum, roadmaps
+
+- roadmap.sh
+   - [Learn to become a modern Java developer](https://roadmap.sh/java)
+
 # Ecosystem
 
 - [THE JAVA ECOSYSTEM](https://www.linkedin.com/posts/saichandu-vadlakonda-685ba8185_java-javadeveloper-softwaredevelopment-activity-7398575647641563137-sc0S/)
@@ -114,6 +119,7 @@
 
 # Spring
 
+- roadmap.sh / [Spring Boot Roadmap](https://roadmap.sh/spring-boot)
 - **[Building Modern Business Applications. Reactive Cloud Architecture for Java, Spring, and PostgreSQL](https://link.springer.com/book/10.1007/978-1-4842-8992-1)** by *Peter Royal* - 186 pages
 - **[Introducing Spring Framework 6. Learning and Building Java-based Applications With Spring](https://link.springer.com/book/10.1007/978-1-4842-8637-1)** by *Felipe Gutierrez, Joseph B. Ottinger* - 214 pages
 - [**Spring Quick Reference Guide. A Pocket Handbook for Spring Framework, Spring Boot, and More**](https://link.springer.com/book/10.1007/978-1-4842-6144-6#about) by *Adam L. Davis* - 253 pages
@@ -131,12 +137,13 @@
 - The IntelliJ IDEA Blog / [Demystifying Spring Boot With Spring Debugger](https://blog.jetbrains.com/idea/2025/06/demystifying-spring-boot-with-spring-debugger/)
    - Хабр / [Разбираемся со Spring Boot с помощью Spring Debugger](https://habr.com/ru/companies/spring_aio/articles/924550/)
 
-# Coding Interview
+# Interview Prep
 
 - **[The Complete Coding Interview Guide in Java. An effective guide for aspiring Java developers to ace their programming interviews](https://www.packtpub.com/product/the-complete-coding-interview-guide-in-java/9781839212062)** by *Anghel Leonard* - 788 pages
 - Medium / [JP Morgan Java Developer Interview](https://medium.com/coding-odyssey/jp-morgan-java-developer-interview-d9ee16c2260d)
    - Хабр / [Реальный кейс: 22 вопроса на техническом интервью на вакансию Java Lead в JP Morgan в 2025 году](https://habr.com/ru/companies/ssp-soft/articles/882872/)
 - Хабр / [3 вопроса на собеседование о многопоточности в Java](https://habr.com/ru/companies/otus/articles/896178/)
+- roadmap.sh / [Top 100 Java Interview Questions: Ace Your Interview](https://roadmap.sh/questions/java)
 
 # Project Object Model (POM)
 
@@ -189,6 +196,12 @@
 - YouTube / O'Reilly / ["Public Static Void"](https://www.youtube.com/watch?v=5kj5ApnhPAE) by *Rob Pike (OSCON 2010)*
    - [Роб Пайк критикует С++ и Java](https://demin.ws/blog/russian/2010/08/19/rob-pike-criticise-cpp-and-java/) (Александр Дëмин)
 - Хабр / [Одноклассовый энтерпрайз](https://habr.com/ru/articles/916450/)
+
+# Versus
+
+- roadmap.sh
+   - [Java vs. C++: A Guide to Choosing the Right Language](https://roadmap.sh/java/vs-cpp)
+   - [Java vs Kotlin Comparison: Which Language Should You Choose?](https://roadmap.sh/java/vs-kotlin)
 
 # LOLZ
 

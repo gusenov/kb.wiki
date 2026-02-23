@@ -1,3 +1,8 @@
+# Curriculum, roadmaps
+
+- roadmap.sh
+   - [JavaScript Developer Roadmap: Step by step guide to learn JavaScript](https://roadmap.sh/javascript)
+
 # misc.
 
 - [Современный учебник JavaScript](https://learn.javascript.ru/)
@@ -64,3 +69,7 @@
 # Full-Stack
 
 - [🚀 JavaScript​: One Language. Infinite Power.](https://www.linkedin.com/posts/abdul-sattar-117478267_javascript-fullstackdevelopment-webdevelopment-activity-7355449719596154880-zJi7/)
+
+# Interview Prep
+
+- roadmap.sh / [Top 80 JavaScript Coding Interview Questions and Answers](https://roadmap.sh/questions/javascript-coding)

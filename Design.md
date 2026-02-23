@@ -1,3 +1,7 @@
+# Curriculum, roadmaps
+
+- roadmap.sh / [Design System Roadmap](https://roadmap.sh/design-system)
+
 # misc.
 
 - [**Drawing from the Model: Fundamentals of Digital Drawing, 3D Modeling, and Visual Programming in Architectural Design**](https://www.wiley.com/en-us/Drawing+from+the+Model%3A+Fundamentals+of+Digital+Drawing%2C+3D+Modeling%2C+and+Visual+Programming+in+Architectural+Design-p-9781119115625) by *Frank Melendez* - 352 pages

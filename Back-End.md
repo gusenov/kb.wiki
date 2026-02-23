@@ -7,6 +7,7 @@
 - Хабр / [Go, Rust или всё же C++? Куда мы переписываем наш высоконагруженный бэкенд в 2025](https://habr.com/ru/articles/953364/)
 - [Popular Backend Tech Stack](https://www.linkedin.com/posts/alexxubyte_popular-backend-tech-stack-activity-7397310303404711936-wdlA/)
 - Хабр / [Когда математика встречает бэкенд, или Как рассчитать RPS на поллинговую ручку](https://habr.com/ru/companies/yandex/articles/986956/)
+- roadmap.sh / [Backend Performance Best Practices](https://roadmap.sh/backend-performance-best-practices)
 
 # Backend as a service (BaaS)
 
@@ -17,3 +18,11 @@
 # Wikipedia
 
 - [Backend as a service (BaaS)](https://en.wikipedia.org/wiki/Backend_as_a_service)  *is a service for providing web app and mobile app developers with a way to easily build a backend to their frontend applications.*
+
+# Curriculum, roadmaps
+
+- [roadmap.sh/backend](https://roadmap.sh/backend)
+
+# Project ideas
+
+- roadmap.sh / [Backend Projects](https://roadmap.sh/backend/projects)

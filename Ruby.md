@@ -1,3 +1,9 @@
+# Curriculum, roadmaps
+
+- roadmap.sh
+   - [ruby](https://roadmap.sh/ruby)
+   - [ruby-on-rails](https://roadmap.sh/ruby-on-rails)
+
 # misc.
 
 - [rantly-rb/rantly: Ruby Imperative Random Data Generator and Quickcheck](https://github.com/rantly-rb/rantly)

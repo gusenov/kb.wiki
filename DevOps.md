@@ -27,6 +27,7 @@
 
 # Infrastructure as code (IaC)
 
+- [roadmap.sh/terraform](https://roadmap.sh/terraform)
 - **[Terraform for Google Cloud Essential Guide](https://www.packtpub.com/product/terraform-for-google-cloud-essential-guide/9781804619629)** by *Bernd Nordhausen* - 180 pages
    - *Google Cloud has adopted Terraform as the standard Infrastructure-as-Code (IaC) tool. Thus, a good understanding of Terraform is essential for any cloud architect and engineer working on Google Cloud.*
 - [**Terraform Cookbook. Efficiently define, launch, and manage Infrastructure as Code across various cloud platforms**](https://www.packtpub.com/product/terraform-cookbook/9781800207554) by *Mikael Krief* - 366 pages
@@ -94,7 +95,16 @@
 - [DevOps RoadMap and resources (bit old but still good enough)](https://www.linkedin.com/feed/update/urn:li:groupPost:3983267-7347620525487083520/)
 - ['DevOps Day 0' Roadmap](https://www.linkedin.com/posts/govardhana-miriyala-kannaiah_90-of-devops-roadmaps-are-inaccurate-typical-activity-7334807287196209155-Y9Ix/)
 - [DevOps Learning Roadmap (Step-by-Step)](https://www.linkedin.com/posts/kareen-ajatiton-8012b1149_devops-devopsengineer-devopslife-activity-7398314398932516864-B5PG/)
+- roadmap.sh
+   - [devops](https://roadmap.sh/devops)
+   - [devsecops](https://roadmap.sh/devsecops)
+   - [mlops](https://roadmap.sh/mlops)
+   - [devrel](https://roadmap.sh/devrel)
 
 # Versus
 
 - Хабр / [Sysadmin, DevOps и SRE: как понимать эти роли, чтобы они не вредили карьере и бизнесу](https://habr.com/ru/companies/ru_mts/articles/949910/)
+
+# Project ideas
+
+- roadmap.sh / [DevOps Projects](https://roadmap.sh/devops/projects)

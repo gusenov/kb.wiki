@@ -10,6 +10,7 @@
 - KnowBe4.com / [How a North Korean Fake IT Worker Tried to Infiltrate Us](https://blog.knowbe4.com/how-a-north-korean-fake-it-worker-tried-to-infiltrate-us)
 - Skillbox Media / [Топ-9 лучших менеджеров паролей для хранения и защиты ваших данных](https://skillbox.ru/media/code/top-9-menedzherov-paroley-na-kazhdyy-den/)
 - [zaproxy/zaproxy: The ZAP by Checkmarx Core project](https://github.com/zaproxy/zaproxy)  *is the world’s most widely used web app scanner.*
+- roadmap.sh / [API Security Best Practices](https://roadmap.sh/api-security-best-practices)
 
 # What's next
 
@@ -191,8 +192,12 @@
    - IdentityFile в ~/.ssh/config не указан вообще – ssh-client сам обратится к ssh-agent и попробует подключиться с доступными ключами.
    - ssh-agent пытается запросить разрешение для пользователя, а для этого используется ssh-askpass, которого может не быть в системе.
 
-# Roadmaps
+# Curriculum, roadmaps
 
+- roadmap.sh
+   - [devsecops](https://roadmap.sh/devsecops)
+   - [cyber-security](https://roadmap.sh/cyber-security)
+   - [ai-red-teaming](https://roadmap.sh/ai-red-teaming)
 - [Как стать настоящим специалистом своего дела](https://web.archive.org/web/20020724125802/https://khpi-iip.mipk.kharkiv.edu/library/cheese/haker.htm) (Б.Лаврентьев)
    - [[математические|Math]] дисциплины
       - математический анализ, 

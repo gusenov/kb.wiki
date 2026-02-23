@@ -1,3 +1,9 @@
+# Curriculum, roadmaps
+
+- [roadmap.sh/kotlin](https://roadmap.sh/kotlin)
+
+# misc.
+
 - [Kotlin Docs | Kotlin](https://kotlinlang.org/docs/home.html)
    - API reference
       - [Standard library (stdlib)](https://kotlinlang.org/api/latest/jvm/stdlib/)
@@ -35,3 +41,9 @@
 
 - [Kotlin (programming language)](https://en.wikipedia.org/wiki/Kotlin_(programming_language))
    - [Kotlin Multiplatform](https://en.wikipedia.org/wiki/Kotlin_(programming_language)#Kotlin_Multiplatform)
+
+# Versus
+
+- roadmap.sh
+   - [Java vs Kotlin Comparison: Which Language Should You Choose?](https://roadmap.sh/java/vs-kotlin)
+   - [Python vs. Kotlin: Which is Best for You?](https://roadmap.sh/python/vs-kotlin)

@@ -1,3 +1,7 @@
+# Curriculum, roadmaps
+
+- [roadmap.sh/rust](https://roadmap.sh/rust)
+
 # misc.
 
 - [Rust Programming Language](https://www.rust-lang.org/)

@@ -1,3 +1,10 @@
+# Curriculum, roadmaps
+
+- roadmap.sh
+   - [react](https://roadmap.sh/react)
+   - [react-native](https://roadmap.sh/react-native)
+   - [nextjs](https://roadmap.sh/nextjs)
+
 # Cheat sheet
 
 - BeyondIT / [The Only React Guide (2025) You Need — A Guide to Hooks, Patterns & Best Practices](https://beyondit.blog/blogs/Only-React-Cheat-Sheet-You-Need-in-2025)

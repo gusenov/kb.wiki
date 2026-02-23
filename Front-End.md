@@ -23,6 +23,7 @@
    - Хабр / [Вам больше не нужен JavaScript](https://habr.com/ru/articles/946498/)
 - Хабр / [Просто о сложном: архитектура фронта для техлида](https://habr.com/ru/companies/oleg-bunin/articles/918502/)
 - dev.to / [I built an app in every frontend framework](https://dev.to/lissy93/i-built-an-app-in-every-frontend-framework-4a9g)
+- roadmap.sh / [Frontend Performance Best Practices](https://roadmap.sh/frontend-performance-best-practices)
 
 # Interview Prep
 
@@ -35,6 +36,7 @@
 
 # Vue.js
 
+- [roadmap.sh/vue](https://roadmap.sh/vue)
 - **[Jump Start Vue.js](https://www.sitepoint.com/premium/books/jump-start-vue-js-2nd-edition/)** by *Nilson Jacques* - 164 pages
 
 # Problems, open problems
@@ -53,3 +55,11 @@
       - **Состав команды.** При работе над приложением с рендерингом на стороне сервера людям проще работать над всем приложением в целом. Специализация все еще будет присутствовать, в том смысле, что кого-то всегда будут просить проконсультировать по сложным проблемам с CSS, по тому же принципу, что кто-то в команде всегда помогает другим решать проблемы с базой данных.
       - **Публичные и приватные API.** Если вы разрабатываете веб приложение с рендерингом на сервере, и у вас есть выделенный API только для мобильного приложения, становится очевидно, какая часть должна считаться приватной, а какая является публичным API. Если вы следуете практике написания кода, при которой контроллеры являются очень тонким слоем и просто делегируют сервисам или сценариям использования, тогда никакого дублирования происходить не должно.
       - **Добавляйте сложность только тогда, когда она нужна.** Если вы используете SSR с htmx, вы можете начать с простого HTML и CSS.
+
+# Curriculum, roadmaps
+
+- [roadmap.sh/frontend](https://roadmap.sh/frontend)
+
+# Project ideas
+
+- roadmap.sh / [Frontend Projects](https://roadmap.sh/frontend/projects)

@@ -123,6 +123,7 @@
 
 # Interview Prep
 
+- roadmap.sh / [Top 30 System Design Interview Questions (+ Quiz!)](https://roadmap.sh/questions/system-design)
 - Alex Xu
    - **[System Design Interview: An Insider’s Guide](https://bytebytego.com/)** by *Alex Xu*
    - [Twitter / @alexxubyte](https://twitter.com/alexxubyte)
@@ -166,6 +167,8 @@
 # Curriculum, roadmaps
 
 - [System Design Roadmap for 2024](https://www.linkedin.com/feed/update/urn:li:activity:7194566279171649536/)
+- roadmap.sh
+   - [System Design Roadmap](https://roadmap.sh/system-design)
 
 # Blogs
 

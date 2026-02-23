@@ -1,3 +1,7 @@
+# Curriculum, roadmaps
+
+- roadmap.sh / [Flutter Roadmap: Learn to become a modern Flutter developer](https://roadmap.sh/flutter)
+
 # misc.
 
 - freeCodeCamp.org / [How to Use Streams and Services for Flutter State](https://www.freecodecamp.org/news/flutter-streams-and-services/)  *about app-wide state, working with streams, services*

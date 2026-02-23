@@ -135,6 +135,7 @@
 - YouTube / [Большое интервью про Postgres / В офисе Олег Бартунов](https://www.youtube.com/watch?v=Y-xrv80ONzo)
 - freeСodeСamp.org
    - [PostgreSQL Course for Beginners](https://www.freecodecamp.org/news/posgresql-course-for-beginners/)  *PostgreSQL is an open-source database that you can customize in many ways.*
+- [roadmap.sh/postgresql-dba](https://roadmap.sh/postgresql-dba)
 
 # SQLite
 
@@ -154,6 +155,7 @@
 
 - SkillFactory.ru / [Redis — что это за СУБД: для чего нужна и как работает](https://blog.skillfactory.ru/glossary/redis/)
 - [The Life of a Redis Query](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7374468570229022721-ssqY/)
+- [roadmap.sh/redis](https://roadmap.sh/redis)
 
 ## single-threaded
 

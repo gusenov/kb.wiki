@@ -3,6 +3,10 @@
 - https://vk.com/practice_programming
 - [Writing Toy Software Is A Joy](https://blog.jsbarretto.com/post/software-is-joy)
    - Хабр / [Радость создания хобби-программ](https://habr.com/ru/companies/ruvds/articles/922252/)
+- roadmap.sh
+   - [DevOps](https://roadmap.sh/devops/projects)
+   - [Frontend](https://roadmap.sh/frontend/projects)
+   - [Backend](https://roadmap.sh/backend/projects)
 
 # Name Generator
 

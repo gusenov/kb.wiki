@@ -1,3 +1,7 @@
+# Curriculum, roadmaps
+
+- [roadmap.sh/datastructures-and-algorithms](https://roadmap.sh/datastructures-and-algorithms)
+
 # misc.
 
 - [Simplilearn / Data Structure Tutorial](https://www.simplilearn.com/tutorials/data-structure-tutorial)
