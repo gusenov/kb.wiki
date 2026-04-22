@@ -1,8 +1,10 @@
-- [r/indiehackers](https://www.reddit.com/r/indiehackers/)
-   - [A Curated List of Indie Hackers and solopreneur to Follow on X : r/indiehackers](https://www.reddit.com/r/indiehackers/comments/1g4gx9s/a_curated_list_of_indie_hackers_and_solopreneur/)
+- reddit
+   - [r/indiehackers](https://www.reddit.com/r/indiehackers/)
+      - [A Curated List of Indie Hackers and solopreneur to Follow on X : r/indiehackers](https://www.reddit.com/r/indiehackers/comments/1g4gx9s/a_curated_list_of_indie_hackers_and_solopreneur/)
+   - [r/buildinpublic](https://www.reddit.com/r/buildinpublic/)
+   - [r/SideProject](https://www.reddit.com/r/SideProject/)
 - TheBootstrappedFounder.com / [The 7 Deadly Sins of Indie Hacking](https://thebootstrappedfounder.com/the-7-deadly-sins-of-indie-hacking/)
 - Medium / [Famous List of Indie hackers](https://medium.com/@yumaueno/famous-list-of-indie-hackers-8e6da1620af0)
-- [r/buildinpublic](https://www.reddit.com/r/buildinpublic/)
 - [buildinginpublic/buildinpublic](https://github.com/buildinginpublic/buildinpublic)  *A guide for How to build in public?*
 
 # GitHub

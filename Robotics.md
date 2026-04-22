@@ -43,6 +43,10 @@
 
 - [Cognitive Robotics](https://www.cs.cmu.edu/afs/cs/academic/class/15494-s18/index.html)
 
+# Curriculum, roadmaps
+
+- [mithi/robotics-coursework](https://github.com/mithi/robotics-coursework)  *Places where you can learn robotics (and stuff like that) online*
+
 # Wiki
 
 - [Robot Operating System](https://en.wikipedia.org/wiki/Robot_Operating_System)

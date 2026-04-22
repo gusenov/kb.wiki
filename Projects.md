@@ -7,6 +7,7 @@
    - [DevOps](https://roadmap.sh/devops/projects)
    - [Frontend](https://roadmap.sh/frontend/projects)
    - [Backend](https://roadmap.sh/backend/projects)
+- [r/SideProject](https://www.reddit.com/r/SideProject/)
 
 # Name Generator
 
