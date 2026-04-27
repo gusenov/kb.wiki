@@ -8,10 +8,12 @@
 - [Popular Backend Tech Stack](https://www.linkedin.com/posts/alexxubyte_popular-backend-tech-stack-activity-7397310303404711936-wdlA/)
 - Хабр / [Когда математика встречает бэкенд, или Как рассчитать RPS на поллинговую ручку](https://habr.com/ru/companies/yandex/articles/986956/)
 - roadmap.sh / [Backend Performance Best Practices](https://roadmap.sh/backend-performance-best-practices)
+- YouTube / [Fireship](https://www.youtube.com/@Fireship) / [Backend Development](https://www.youtube.com/playlist?list=PL0vfts4VzfNiq0-fXbVVdnngU1Ur2SzyZ)
 
 # Backend as a service (BaaS)
 
 - r/Firebase / [Hey guys what exactly is firebase?](https://www.reddit.com/r/Firebase/comments/1fj2tho/hey_guys_what_exactly_is_firebase/)
+- YouTube / [Fireship](https://www.youtube.com/@Fireship) / [Firebase](https://www.youtube.com/playlist?list=PL0vfts4VzfNj28Xp5kmNAdIqABNGhTzKF)
 - [Supabase](https://supabase.com/)  *The Open Source Firebase Alternative*
    - [GitHub](https://github.com/supabase)
 

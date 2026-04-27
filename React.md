@@ -41,6 +41,7 @@
 - LogRocket Blog / [React & TypeScript: 10 patterns for writing better code](https://blog.logrocket.com/react-typescript-10-patterns-writing-better-code/)
 - [No time to learn React](https://www.keithcirkel.co.uk/i-dont-have-time-to-learn-react/) by *Keith Cirkel*
 - [How to better organize your React Component files?](https://www.linkedin.com/posts/petarivanovv9_react-programming-softwareengineering-activity-7379040721376337920-Vdtq/)
+- YouTube / [Fireship](https://www.youtube.com/@Fireship) / [React](https://www.youtube.com/playlist?list=PL0vfts4VzfNgUUEtEjxDVfh4iocVR3qIb)
 
 # Test-Driven Development (TDD)
 

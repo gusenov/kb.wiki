@@ -21,6 +21,7 @@
    - [Understanding the JavaScript in the Wat talk](https://gist.github.com/Zarel/a425272a5f7ef6484658)
 - Хабр / [Тайная жизнь домашних V8: как движок JavaScript оптимизирует твой код](https://habr.com/ru/companies/sberbank/articles/922180/)
 - [r/javascript](https://www.reddit.com/r/javascript/)
+- YouTube / [Fireship](https://www.youtube.com/@Fireship) / [That Weird JavaScript Course](https://www.youtube.com/playlist?list=PL0vfts4VzfNixzfaQWwDUg3W5TRbE7CyI)
 
 # Test
 

@@ -1,20 +1,11 @@
-- [LeetCode - Online Programming Learning Platform](https://leetcode.com/)
-   - [Problems](https://leetcode.com/problemset/all/)
-      - [Subtree of Another Tree](https://leetcode.com/problems/subtree-of-another-tree/)
-- freeCodeCamp.org / [Prepare for Technical Interviews Using Neetcode 150 – the 150 most essential LeetCode problems](https://www.freecodecamp.org/news/prepare-for-technical-interviews-using-neetcode-150)
-- [Wolfram Challenges: Programming Puzzles for the Wolfram Language](https://challenges.wolframcloud.com/)
-- [Структуры данных и проблемы с алгоритмами](https://www.techiedelight.com/ru/data-structures-and-algorithms-problems/)
 - ABC News / [New research helps unlock the secrets of flow, an important tool for creative and problem solving tasks](https://www.abc.net.au/news/2024-07-13/new-research-helps-unlock-the-secrets-of-flow/104021608)
 - [Object-oriented systems model a problem as a set of interacting objects that enact operations referred to by name.](https://en.wikipedia.org/wiki/Dynamic_dispatch)
 
 # Books
 
-- **[Java Challenges. 100+ Proven Tasks that Will Prepare You for Anything](https://www.oreilly.com/library/view/java-challenges-100/9781484273951/)** by *Michael Inden* - 800 pages
-- **[Python Challenges. 100 Proven Programming Tasks Designed to Prepare You for Anything](https://link.springer.com/book/10.1007/978-1-4842-7398-2)** by *Michael Inden* - 660 pages    
 - **How to Solve It** by mathematician *George Pólya*
    - [Wikipedia](https://en.wikipedia.org/wiki/How_to_Solve_It)
       - [The book contains a dictionary-style set of heuristics](https://en.wikipedia.org/wiki/How_to_Solve_It#Heuristics)
-- **[Daily Coding Problem]()** by *Alex Miller and Lawrence Wu* - 299 pages
 
 # Wikipedia
 

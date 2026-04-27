@@ -38,6 +38,7 @@
 - [Robot Operating System (ROS)](https://ros.org/)
    - [Documentation](https://docs.ros.org/)
 - 4PDA.to / [Представлен первый робот-гуманоид с синтетическими мышцами](https://4pda.to/2024/12/15/436131/predstavlen_pervyj_robot_gumanoid_s_sinteticheskimi_myshtsami/)  *15.12.24*
+- YouTube / [Fireship](https://www.youtube.com/@Fireship) / [Robotics](https://www.youtube.com/playlist?list=PL0vfts4VzfNgSA65gzhATCNubiPKRrPH_)
 
 # Courses
 

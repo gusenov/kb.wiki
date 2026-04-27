@@ -16,3 +16,7 @@
 - [BitTorrent (disambiguation)](https://en.wikipedia.org/wiki/BitTorrent_(disambiguation))
 - [BitTorrent](https://en.wikipedia.org/wiki/BitTorrent)
 - [Template:BitTorrent](https://en.wikipedia.org/wiki/Template:BitTorrent)
+
+# Web3
+
+- YouTube / [Fireship](https://www.youtube.com/@Fireship) / [Web3](https://www.youtube.com/playlist?list=PL0vfts4VzfNjurgyRawm_e0RevgP7g1Ao)

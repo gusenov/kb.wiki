@@ -63,3 +63,4 @@
 # Project ideas
 
 - roadmap.sh / [Frontend Projects](https://roadmap.sh/frontend/projects)
+- YouTube / [Fireship](https://www.youtube.com/@Fireship) / [Frontend Mini Projects](https://www.youtube.com/playlist?list=PL0vfts4VzfNjfHKRKkMjm_xUXglH6HtL1)

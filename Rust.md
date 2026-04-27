@@ -5,9 +5,18 @@
 # misc.
 
 - [Rust Programming Language](https://www.rust-lang.org/)
-   - [doc.rust-lang.org/beta](https://doc.rust-lang.org/beta/)
-      - [The Unstable Book](https://doc.rust-lang.org/beta/unstable-book/index.html)  *has documentation for unstable features.*
-         - [instrument_xray](https://doc.rust-lang.org/beta/unstable-book/compiler-flags/instrument-xray.html)
+   - Rust Documentation
+      - [stable](https://doc.rust-lang.org/stable/)
+         - “the book,” [The Rust Programming Language](https://doc.rust-lang.org/stable/book/index.html)
+         - [Rust By Example](https://doc.rust-lang.org/stable/rust-by-example/)
+      - [beta](https://doc.rust-lang.org/beta/)
+         - [The Unstable Book](https://doc.rust-lang.org/beta/unstable-book/index.html)  *has documentation for unstable features.*
+            - [instrument_xray](https://doc.rust-lang.org/beta/unstable-book/compiler-flags/instrument-xray.html)
+      - [The Rust Reference](https://doc.rust-lang.org/reference/)
+   - Rust Blog
+      - [Announcing Rust 1.87.0 and ten years of Rust!](https://blog.rust-lang.org/2025/05/15/Rust-1.87.0/)
+         - Хабр / [Rust 1.87.0: 10 лет Rust, анонимные каналы, безопасный вызов встроенных интринсиков](https://habr.com/ru/articles/910204/)
+- [Rust API Guidelines](https://rust-lang.github.io/api-guidelines/)
 - [A Gentle Introduction to Rust](https://stevedonovan.github.io/rust-gentle-intro/)
 - [Tproger / Rust](https://tproger.ru/tag/rust/)
 - [Docs.rs](https://docs.rs/)
@@ -16,13 +25,19 @@
 - [tokio-rs/tokio](https://github.com/tokio-rs/tokio)  *A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ...*
 - DEV Community / [Understanding Lifetimes with Real-World Analogy](https://dev.to/sgchris/understanding-lifetimes-with-real-world-analogy-3n3k)
 - [Context-Generic Programming](https://contextgeneric.dev/)
-- Rust Blog / [Announcing Rust 1.87.0 and ten years of Rust!](https://blog.rust-lang.org/2025/05/15/Rust-1.87.0/)
-   - Хабр / [Rust 1.87.0: 10 лет Rust, анонимные каналы, безопасный вызов встроенных интринсиков](https://habr.com/ru/articles/910204/)
 - ["Why is the Rust compiler so slow?"](https://sharnoff.io/blog/why-rust-compiler-slow)
    - Хабр / [«Почему компилятор Rust такой медленный?»](https://habr.com/ru/articles/922534/)
 - Хабр / [Что происходит после fn main() в Rust?](https://habr.com/ru/companies/beget/articles/972248/)
 - Medium / [The Secret Architecture Behind Rust’s Ultra-Fast Binaries — A Deep Linker Journey](https://medium.com/@theopinionatedev/the-secret-architecture-behind-rusts-ultra-fast-binaries-a-deep-linker-journey-7664b1c7d3a8)
 - SecurityLab.ru / [Даже создателю Rust кажется, что Rust слишком сложный. Встречайте Rue](https://www.securitylab.ru/news/567746.php)
+- YouTube
+   - [Fireship](https://www.youtube.com/@Fireship) / [Rust in 100 Seconds](https://www.youtube.com/watch?v=5C_HPTJg5ek)
+   - [No Boilerplate](https://www.youtube.com/@NoBoilerplate)
+      - [Rust Talks](https://www.youtube.com/playlist?list=PLZaoyhMXgBzoM9bfb5pyUOT3zjnaDdSEP)
+      - [Great Rust Videos](https://www.youtube.com/playlist?list=PLZaoyhMXgBzozt1LeHkCv8ERUPxhXT1eE)
+      - [Showcase](https://www.youtube.com/playlist?list=PLZaoyhMXgBzpr9Czgxj953GcUDkGlwa-Y)
+      - [Convince your boss to use Rust](https://www.youtube.com/playlist?list=PLZaoyhMXgBzqkaLKR8HHWZaASMvW4gRtZ)
+- LogRocket / [#rust](https://blog.logrocket.com/tag/rust/)
 
 # Best practices
 
@@ -63,6 +78,16 @@
 
 - Stepik / [Rust 🦀: Начальный уровень](https://stepik.org/course/195449/promo)
 - Senior Junior / [Rust](https://senjun.ru/courses/rust/)
+- YouTube
+   - [Rust Crash Course Tutorial for Beginners](https://www.youtube.com/playlist?list=PLPoSdR46FgI412aItyJhj2bF66cudB6Qs) by [Francesco Ciulla](https://www.youtube.com/@francescociulla)
+   - [📈 The Rust Developer Roadmap (2026 Edition)](https://www.youtube.com/playlist?list=PLPoSdR46FgI5QaLuj6muwN2T8WHUfV3AF) by [Francesco Ciulla](https://www.youtube.com/@francescociulla)
+
+# [Axum](https://github.com/tokio-rs/axum)
+
+- [The Ultimate Guide to Axum: From Hello World to Production in Rust (2025)](https://www.shuttle.dev/blog/2023/12/06/using-axum-rust) by *Joshua Mo*
+   - Хабр / [Начало работы с Axum — самым популярным веб-фреймворком Rust](https://habr.com/ru/companies/timeweb/articles/789662/)
+- YouTube
+   - [Axum - Rust](https://www.youtube.com/playlist?list=PLPoSdR46FgI51KbAunZ-v66PezmpSlZ8l) by [Francesco Ciulla](https://www.youtube.com/@francescociulla)
 
 # Versus
 
@@ -88,3 +113,13 @@
    - [Основные идеи](https://habr.com/ru/articles/910194/)
    - [Что там под капотом?](https://habr.com/ru/articles/923178/)
    - [Rust](https://habr.com/ru/articles/925576/)
+
+# Debugging
+
+- LogRocket
+   - [Debugging Rust apps with GDB](https://blog.logrocket.com/debugging-rust-apps-with-gdb/)
+
+# GUI
+
+- LogRocket
+   - [Building cross-platform GUI apps in Rust using egui](https://blog.logrocket.com/building-cross-platform-gui-apps-rust-using-egui/)

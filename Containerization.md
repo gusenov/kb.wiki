@@ -22,6 +22,9 @@
 - XDA / [25 essential commands every Docker beginner should know](https://www.xda-developers.com/essential-docker-commands/)
 - [NilsIrl/dockerc](https://github.com/NilsIrl/dockerc)  *container image to single executable compiler*
 - [9 Docker Best Practices You Should Know](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7368670330774507521-a2zg/) by *Alex Xu*
+- YouTube
+   - [Docker & DevOps](https://www.youtube.com/playlist?list=PLPoSdR46FgI5wOJuzcPQCNqS37t39zKkg) by [Francesco Ciulla](https://www.youtube.com/@francescociulla)
+   - [🐳Docker short tutorials](https://www.youtube.com/playlist?list=PLPoSdR46FgI6A4LI-Hm4GOjCPPjJYyY0v) by [Francesco Ciulla](https://www.youtube.com/@francescociulla)
 
 # Kubernetes
 

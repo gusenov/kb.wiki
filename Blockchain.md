@@ -1,6 +1,8 @@
 # misc.
 
 - MIT Technology Review / [The computer scientist who hunts for costly bugs in crypto code](https://www.technologyreview.com/2023/01/02/1064795/certik-ronghui-gu-crypto-computer-science/)  *Programming errors on the blockchain can mean $100 million lost in the blink of an eye. Ronghui Gu and his company CertiK are trying to help.*
+- YouTube
+   - [Blockchain Videos](https://www.youtube.com/playlist?list=PLPoSdR46FgI5m0yU3l_q9RLrYhFU2V3Zq) by [Francesco Ciulla](https://www.youtube.com/@francescociulla)
 
 # Quantum
 

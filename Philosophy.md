@@ -4,6 +4,7 @@
 - Arzamas / [Настоящее значение философских афоризмов](https://arzamas.academy/materials/1640)
 - BURO. / [Как родной и иностранный языки влияют на восприятие реальности? Отвечает философ](https://www.buro247.ru/community/society/17-nov-2020-language-and-mind.html)
 - Skillbox Media / [Что происходит с мышлением при чтении сложных философских текстов](https://skillbox.ru/media/education/chto-proiskhodit-s-myshleniem-pri-chtenii-slozhnykh-filosofskikh-tekstov/)
+- [Why every AI engineer should read philosophy](https://www.linkedin.com/posts/becheung_ai-philosophy-softwareengineering-share-7453444279525519360-tsqE/)
 
 # Books
 

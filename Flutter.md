@@ -9,6 +9,7 @@
 - YouTube / [Flutter](https://www.youtube.com/@flutterdev) / [What is Impeller?](https://www.youtube.com/watch?v=gKrYWC_SDxQ)
 - Medium / [Flutter Reload: What’s Under the Hood](https://medium.com/flutter-community/flutter-reload-whats-under-the-hood-978bce8af874) by *Ajay Prabhakar*
    - Хабр / [Flutter Hot Reload: Что под капотом?](https://habr.com/ru/articles/843486/)
+- YouTube / [Fireship](https://www.youtube.com/@Fireship) / [Flutter](https://www.youtube.com/playlist?list=PL0vfts4VzfNiQYtnn1TZ6U0Ec_vjCN9VY)
 
 # Books
 

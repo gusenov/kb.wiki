@@ -8,6 +8,17 @@
    - [Frontend](https://roadmap.sh/frontend/projects)
    - [Backend](https://roadmap.sh/backend/projects)
 - [r/SideProject](https://www.reddit.com/r/SideProject/)
+- “the book,” [The Rust Programming Language](https://doc.rust-lang.org/stable/book/index.html) / [Control Flow](https://doc.rust-lang.org/stable/book/ch03-05-control-flow.html)
+   - Convert temperatures between Fahrenheit and Celsius.
+   - Generate the nth Fibonacci number.
+   - Print the lyrics to the Christmas carol “The Twelve Days of Christmas,” taking advantage of the repetition in the song.
+- YouTube
+   - [Building Projects](https://www.youtube.com/playlist?list=PLPoSdR46FgI4K36elsmeoUynDUXhjvtEn) by [Francesco Ciulla](https://www.youtube.com/@francescociulla)
+   - [Fireship](https://www.youtube.com/@Fireship) / [Frontend Mini Projects](https://www.youtube.com/playlist?list=PL0vfts4VzfNjfHKRKkMjm_xUXglH6HtL1)
+
+# Guessing Game
+
+- “the book,” [The Rust Programming Language](https://doc.rust-lang.org/stable/book/index.html) / [Programming a Guessing Game](https://doc.rust-lang.org/stable/book/ch02-00-guessing-game-tutorial.html)
 
 # Name Generator
 
@@ -60,6 +71,10 @@
 # Marketplace
 
 - freeCodeCamp / [Learn Django by Building a Marketplace](https://www.freecodecamp.org/news/learn-django-by-building-a-marketplace/)  *authentication, a sleek dashboard*
+
+# classic command line search tool `grep` (**g**lobally search a **r**egular **e**xpression and **p**rint)
+
+- “the book,” [The Rust Programming Language](https://doc.rust-lang.org/stable/book/index.html) / [An I/O Project: Building a Command Line Program](https://doc.rust-lang.org/stable/book/ch12-00-an-io-project.html)
 
 # LOLZ
 

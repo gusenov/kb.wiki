@@ -19,6 +19,7 @@
 - roadmap.sh
    - [api-design](https://roadmap.sh/api-design)
    - [api-security-best-practices](https://roadmap.sh/api-security-best-practices)
+- [Rust API Guidelines](https://rust-lang.github.io/api-guidelines/)
 
 # Naming conventions
 

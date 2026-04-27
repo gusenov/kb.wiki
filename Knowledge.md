@@ -194,6 +194,10 @@
    - [Here are some Markdown tips and tricks to improve your note taking in Obsidian](https://www.xda-developers.com/here-are-some-markdown-tips-and-tricks-to-improve-your-note-taking-in-obsidian/)
 - LifeHacker.com / [The Best Obsidian Plugins to Organize Your Notes (and Your Life)](https://lifehacker.com/tech/best-obsidian-plugins)
 - [The Ultimate Beginner's Guide to Obsidian](https://www.dsebastien.net/the-ultimate-beginners-guide-to-obsidian/) by *Sebastien Dubois*
+- YouTube
+   - [No Boilerplate](https://www.youtube.com/@NoBoilerplate)
+      - [Hack Your Brain](https://www.youtube.com/playlist?list=PLZaoyhMXgBzrbeVNhVz9_z8TvqyaOP963)
+      - [Obsidian Series](https://www.youtube.com/playlist?list=PLZaoyhMXgBzp9blLuIrwr5eRgBdnPy3BM)
 
 # OneNote
 
