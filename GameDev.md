@@ -1414,6 +1414,16 @@
 - Shazoo / [Художник Metal Slug признался, что его сложные пиксельные анимации заставляли программистов рвать на себе волосы](https://shazoo.ru/2025/07/11/170148/xudoznik-metal-slug-priznalsia-cto-ego-sloznye-pikselnye-animacii-zastavliali-programmistov-rvat-na-sebe-volosy)
    - *молодой программист так сильно любил рыбалку, что в итоге уволился из компании, чтобы осуществить свою мечту стать тестировщиком рыболовных приманок для крупной японской компании, производящей рыболовное снаряжение*
 
+# Quit
+
+- [What do you do now?](https://www.linkedin.com/posts/sergeivasjuk_game-devs-who-quit-i-have-one-question-share-7454107199208923136-r8N6)
+   - logistics
+   - teaching
+   - driving Uber
+   - aerospace
+   - automotive
+   - farming tomatoes
+
 # Competition
 
 - [Indie Cup](https://indiecup.net/)
