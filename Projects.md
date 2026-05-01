@@ -34,6 +34,7 @@
 
 - [Racket Documentation](https://docs.racket-lang.org/) / [Simple web journal—a “blog”](https://docs.racket-lang.org/continue/index.html)
 - Хабр / [Создание блога на FastAPI с нуля: JWT, Markdown и современный веб-дизайн](https://habr.com/ru/companies/amvera/articles/863130/)
+- “the book,” [The Rust Programming Language](https://doc.rust-lang.org/stable/book/index.html) / [an example of a blog post struct that has a field to hold its state, which will be a state object from the set “draft,” “review,” or “published.”](https://doc.rust-lang.org/stable/book/ch18-03-oo-design-patterns.html)
 
 # Expense Tracker
 
