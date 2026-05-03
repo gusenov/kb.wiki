@@ -8,6 +8,7 @@
    - Rust Documentation
       - [stable](https://doc.rust-lang.org/stable/)
          - “the book,” [The Rust Programming Language](https://doc.rust-lang.org/stable/book/index.html)
+            - [Язык программирования Rust](https://doc.rust-lang.ru/stable/book/)
          - [Rust By Example](https://doc.rust-lang.org/stable/rust-by-example/)
       - [beta](https://doc.rust-lang.org/beta/)
          - [The Unstable Book](https://doc.rust-lang.org/beta/unstable-book/index.html)  *has documentation for unstable features.*
