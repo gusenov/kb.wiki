@@ -127,6 +127,7 @@
 
 - Wikipedia
    - [Template:Eclipse plugins](https://en.wikipedia.org/wiki/Template:Eclipse_plugins)
+- [r/eclipse](https://www.reddit.com/r/eclipse/)
 
 # [Theia](https://theia-ide.org/)  *Cloud and Desktop IDE Platform*
 
