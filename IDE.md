@@ -131,9 +131,8 @@
 
 - InfoWorld / [Theia IDE: Eclipse's answer to Visual Studio Code](https://www.infoworld.com/article/2515117/theia-ide-eclipses-answer-to-visual-studio-code.html)
 
-# Zed
+# [Zed](https://zed.dev/)  *is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.*
 
-- [Zed](https://zed.dev/)  *is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.*
 - [zed-industries/zed](https://github.com/zed-industries/zed)  *Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.*
 - Google Developers Blog / [Beyond the terminal: Gemini CLI comes to Zed](https://developers.googleblog.com/en/gemini-cli-is-now-integrated-into-zed/)
    - [LinkedIn](https://www.linkedin.com/posts/googledevelopers_gemini-cli-is-now-integrated-into-zed-the-activity-7373521003882397696-peRe)
