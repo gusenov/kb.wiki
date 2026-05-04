@@ -107,6 +107,7 @@
 - [ArchWiki](https://wiki.archlinux.org/)
    - [Firejail](https://wiki.archlinux.org/title/Firejail)  *is an easy to use [Setuid](https://wiki.archlinux.org/title/Setuid) sandbox program that reduces the risk of security breaches by restricting the running environment of untrusted applications using Linux namespaces, seccomp-bpf and Linux capabilities.*
 - xakep.ru / [Диета для Arch Linux. Запускаем Arch на компьютерах с малым объемом памяти](https://xakep.ru/2024/06/28/arch-lowram/)
+- [r/archlinux](https://www.reddit.com/r/archlinux/)
 
 # [Alpine Linux](https://www.alpinelinux.org/)
 
