@@ -55,13 +55,22 @@
 
 # JetBrains
 
+- [Toolbox App](https://www.jetbrains.com/toolbox-app/)  *Manage your IDEs the easy way*
 - [GitHub Copilot Edits for JetBrains IDEs](https://www.linkedin.com/posts/github_github-copilot-edits-for-jetbrains-ides-is-activity-7328172272249110528-yfv4/)
 
-## IntelliJ IDEA
+## Air  *An Agentic Development Environment*
+## [RustRover](https://www.jetbrains.com/rust/)  *A powerful IDE for Rust*  (Free for non-commercial use)
+
+## IntelliJ IDEA  *The IDE for pro Java and Kotlin development*
 
 - The IntelliJ IDEA Blog / [JetBrains Terminal: A New Architecture](https://blog.jetbrains.com/idea/2025/04/jetbrains-terminal-a-new-architecture/)  *April 8, 2025*
 
-## CLion
+## GoLand  *And IDE for Go and Web*
+## PyCharm  *The Only Python IDE you need*
+## DataSpell  *The IDE for data analysis*
+## WebStorm  *A JavaScript and TypeScript IDE*  (Free for non-commercial use)
+
+## CLion  *A cross-platform C and C++ IDE*  (Free for non-commercial use)
 
 - Keyboard shortcuts
    - [CLion_ReferenceCard_mac.pdf](https://resources.jetbrains.com/storage/products/clion/docs/CLion_ReferenceCard_mac.pdf)
@@ -75,6 +84,17 @@
       - [CLion](https://www.youtube.com/playlist?list=PLQ176FUIyIUb_J7ZEi2IDe9132-dq_vQL)
       - [CLion Essentials](https://www.youtube.com/playlist?list=PLQ176FUIyIUZtuh8zmT0lmcjsImnrDSmG)
       - [CLion Debugger](https://www.youtube.com/playlist?list=PLQ176FUIyIUawCufBKmmWkRq2t5sl1xsM)
+
+## PhpStorm  *A smart IDE for PHP and Web*
+## DataGrip  *The IDE for databases and SQL*  (Free for non-commercial use)
+## Rider  *All-in-one IDE for .NET and game development*  (Free for non-commercial use)
+## dotMemory  *.NET memory profiler*
+## dotTrace  *.NET performance profiler*
+## RubyMine  *A Ruby and Rails IDE*  (Free for non-commercial use)
+## Space Desktop  *A complete software development platform*
+## MPS  *An IDE for DSL development*
+## [Android Studio]() by Google  *An IDE for Android app development*
+## Gateway  *A remote development hub*
 
 # Vi and Vim
 
