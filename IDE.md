@@ -149,6 +149,7 @@
 - [Best practices for coding with agents](https://cursor.com/blog/agent-best-practices)
    - Хабр / [Большой гайд от Cursor: как эффективно программировать с ИИ-агентами](https://habr.com/ru/articles/985300/)
 - [PatrickJS/awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules)  *📄 A curated list of awesome .cursorrules files*
+- [r/cursor](https://www.reddit.com/r/cursor/)
 
 # [Void](https://voideditor.com/)  *is an open source Cursor alternative. Write code with the best AI tools, use any model, and retain full control over your data.*
 
