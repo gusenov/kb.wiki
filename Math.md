@@ -426,6 +426,9 @@
 - [Devpractice Team. Линейная алгебра на Python](https://devpractice.ru/book-linalg-python/) - 114 страниц
 - [Immersive Math](http://immersivemath.com/ila/index.html)  *This is a nice interactive free textbook on linear algebra*
 - Courses
+   - [MIT OpenCourseWare](https://ocw.mit.edu/)
+      - [YouTube](https://www.youtube.com/@mitocw)
+         - [Gilbert Strang lectures on Linear Algebra (MIT)](https://www.youtube.com/playlist?list=PL49CF3715CB9EF31D)
    - Открытое образование
       - [Линейная алгебра](https://openedu.ru/course/mipt/LINALG/)
       - [Высшая математика. Линейная алгебра и элементы топологии](https://openedu.ru/course/mipt/HIGHMATH2/)
