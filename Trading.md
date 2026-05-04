@@ -17,6 +17,10 @@
    - [r/StockMarket](https://www.reddit.com/r/StockMarket/)
       - [A friend of mine is claiming he makes $3000 a day by daytrading. His capital is $50000. So basically he waits for a small drop, buys nd then sells as soon as it goes up little bit. Is he full of bs or cn ypu actually make such return by daytrading?](https://www.reddit.com/r/StockMarket/comments/7zb902/a_friend_of_mine_is_claiming_he_makes_3000_a_day/)
    - [r/algotrading](https://www.reddit.com/r/algotrading/)
+- Automated Trading Systems: Architecture, Protocols, Types of Latency
+   - [Part I](https://www.interactivebrokers.com/campus/ibkr-quant-news/automated-trading-systems-architecture-protocols-types-of-latency-part-i/)
+   - [Part II](https://www.interactivebrokers.com/campus/ibkr-quant-news/automated-trading-systems-architecture-protocols-types-of-latency-part-ii/)
+   - [Part III](https://www.interactivebrokers.com/campus/ibkr-quant-news/automated-trading-systems-architecture-protocols-types-of-latency-part-iii/)
 
 # History
 
