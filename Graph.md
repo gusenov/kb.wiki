@@ -1,3 +1,5 @@
+# misc.
+
 - [**The Practitioner’s Guide to Graph Data**](https://www.oreilly.com/library/view/the-practitioners-guide/9781492044062/) by *Denise Koessler Gosnell and Matthias Broecheler* - 420 pages
 - [**Hands-On Graph Analytics with Neo4j** by *Estelle Scifo*](https://www.packtpub.com/product/hands-on-graph-analytics-with-neo4j/9781839212611) - 510 pages
 - **Графы в программировании: обработка, визуализация и применение** | *Касьянов Виктор Николаевич, Евстигнеев Владимир Анатольевич* - 1104 страницы
@@ -43,8 +45,11 @@
    - *замкнутая система трубопроводов*
    - *несформировавшееся, приблизительное представление о чём-либо*
 
-# Neo4j
+# [Neo4j](https://neo4j.com/)
 
+- [Docs](https://neo4j.com/docs/)
+   - [Neo4j Visualization Library](https://neo4j.com/docs/nvl/current/)
+      - [Base library](https://neo4j.com/docs/nvl/current/base-library/)
 - [**Beginning Neo4j. Create relationships and grow your application with Neo4j**](https://link.springer.com/book/10.1007/978-1-4842-1227-1#about) by *Chris Kemper* - 153 pages
 - [**Building Web Applications with Python and Neo4j. Develop exciting real-world Python-based web applications with Neo4j using frameworks such as Flask, Py2neo, and Django **](https://www.packtpub.com/product/building-web-applications-with-python-and-neo4j/9781783983988) by *Sumit Gupta* - 184 pages
 - [**Graph Data Science (GDS). Neo4j Special Edition**](https://neo4j.com/graph-data-science-for-dummies/) by *Amy Hodler and Mark Needham* - 53 pages

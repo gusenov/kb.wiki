@@ -1,5 +1,9 @@
+# misc.
+
 - [Haskell Playground](https://play.haskell.org/)
-- [QuickCheck: Automatic testing of Haskell programs](https://hackage.haskell.org/package/QuickCheck)
+- [Hackage](https://hackage.haskell.org/)  *The Haskell Package Repository*
+   - [base](https://hackage.haskell.org/package/base)  *Core data structures and operations*
+   - [QuickCheck](https://hackage.haskell.org/package/QuickCheck)  *Automatic testing of Haskell programs*
 - r/haskell / [Solving the expression problem with Object Algebras and Tagless Interpreters](https://www.reddit.com/r/haskell/comments/2stmt6/solving_the_expression_problem_with_object/)
 
 # Typing
