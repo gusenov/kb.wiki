@@ -51,6 +51,10 @@
 - KDAB
    - [GitHub Copilot Agent Mode: Cross-Language Refactoring in VS Code](https://www.kdab.com/exploring-github-copilot-agent-mode-in-vs-code/)
 
+# [VSCodium](https://vscodium.com/)
+
+- ArchWiki / [Visual Studio Code](https://wiki.archlinux.org/title/Visual_Studio_Code)
+
 # [Haystack](https://haystackeditor.com/)  *An IDE built on top of a canvas, Haystack takes care of the tedious and confusing parts of coding for you*
 
 # JetBrains
