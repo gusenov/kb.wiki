@@ -57,3 +57,7 @@
 - incrypted.com / [Трейдер вложил в мемкоин на базе Solana $3000 и заработал за три дня $9 млн](https://incrypted.com/trejder-vlozhyl-v-memkoyn-na-baze-solana-3000-y-zarabotal-za-try-dnja-9-mln/)  *20.10.2024*
 - BeInCrypto.com / [Охотник за мемкоинами заработал $620 000 за 4 часа](https://ru.beincrypto.com/ohotnik-za-memkoinami-4-chasa/)  *21 октября 2024*
 - Хабр / [GOAT – мемкоин, который создал ИИ, меньше чем за две недели существования достиг капитализации $331.82 M](https://habr.com/ru/news/852616/)  *22 окт 2024*
+
+# Books
+
+- [Building Automated Trading Systems: With an Introduction to Visual C++.NET 2005 (Financial Market Technology)](https://www.amazon.com/Building-Automated-Trading-Systems-Introduction/dp/0750682515)
