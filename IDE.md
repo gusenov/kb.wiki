@@ -115,6 +115,7 @@
 
 - [Emacs Stack Exchange](https://emacs.stackexchange.com/)
 - Real Python / [Emacs: The Best Python Editor?](https://realpython.com/emacs-the-best-python-editor/)
+- [r/emacs](https://www.reddit.com/r/emacs/)
 
 # Xcode
 
