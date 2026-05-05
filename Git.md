@@ -13,6 +13,9 @@
 - [Atlassian / Learn Git - Tutorials, Workflows and Commands](https://www.atlassian.com/git)
    - [ATLASSIAN / Познакомьтесь с Git — обучающие материалы, процессы и команды](https://www.atlassian.com/ru/git)
    - [Git Tutorials and Training](https://www.atlassian.com/git/tutorials)
+      - Collaborating workflows
+         - Comparing Workflows
+            - [Gitflow workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
       - Advanced Tips
          - [Git LFS - large file storage](https://www.atlassian.com/git/tutorials/git-lfs)
 - [Блог HTML Academy / Как склеить коммиты и зачем это нужно](https://htmlacademy.ru/blog/boost/tools/how-to-squash-commits-and-why-it-is-needed)
