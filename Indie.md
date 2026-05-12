@@ -1,3 +1,5 @@
+# misc.
+
 - reddit
    - [r/indiehackers](https://www.reddit.com/r/indiehackers/)
       - [A Curated List of Indie Hackers and solopreneur to Follow on X : r/indiehackers](https://www.reddit.com/r/indiehackers/comments/1g4gx9s/a_curated_list_of_indie_hackers_and_solopreneur/)
@@ -18,3 +20,5 @@
 
 - [r/indiehackers](https://www.reddit.com/r/indiehackers/)
    - [I did it! My open-source company now makes $14.2k monthly as a single developer](https://www.reddit.com/r/indiehackers/comments/1p2x3gf/i_did_it_my_opensource_company_now_makes_142k/)
+- [Adam Lyttle](https://www.youtube.com/@adamlyttleapps) / [$15k → $100k/month in 12 months: the new indie dev formula](https://www.youtube.com/watch?v=harQYZVUdQo)
+   - [Viktor Seraleev](https://www.linkedin.com/posts/seraleev_on-x-ive-met-many-great-developers-but-share-7457849276132659201-B4Yp)
