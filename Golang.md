@@ -45,6 +45,7 @@
    - Хабр / [Поймите указатели в Go меньше чем за 800 слов или вернём деньги](https://habr.com/ru/articles/956040/)
 - Хабр / [Fullstack v2: учимся писать UI на Go](https://habr.com/ru/companies/oleg-bunin/articles/865292/)
 - SecurityLab.ru / [Go изнутри: архитектура языка и тайны его быстродействия](https://www.securitylab.ru/analytics/562378.php)
+- Хабр / [Как сделать идемпотентные API в Go: Idempotency-Key, дедуп в Redis/БД и защита от гонок](https://habr.com/ru/companies/otus/articles/960052/)
 
 # Design Patterns
 

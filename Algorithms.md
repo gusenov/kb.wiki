@@ -119,6 +119,7 @@
 
 - Хабр / [Как пройти алгоритмическое собеседование: полный гид по алгоритмам, сложностям и стратегиям](https://habr.com/ru/articles/883030/)
 - Хабр / [Как подготовиться к алгоритмическому собеседованию в Яндекс](https://habr.com/ru/articles/902908/)
+- YouTube / [Hello Interview - SWE Interview Preparation](https://www.youtube.com/@hello_interview/) / [Coding Interview Fundamentals](https://www.youtube.com/playlist?list=PL5q3E8eRUieUJPksWdes_M4eX2bDFyjOZ)
 
 # AI
 

@@ -20,6 +20,8 @@
    - [api-design](https://roadmap.sh/api-design)
    - [api-security-best-practices](https://roadmap.sh/api-security-best-practices)
 - [Rust API Guidelines](https://rust-lang.github.io/api-guidelines/)
+- [Idempotency in APIs: Making Sure API Requests Are Safe and Reliable](https://osamadev.medium.com/idempotency-in-apis-making-sure-api-requests-are-safe-and-reliable-7d5cb51520fe)
+- [Make Your API Idempotent, Avoid Ruining Clients Lives](https://apisyouwonthate.com/blog/idemptoency-keys/)
 
 # Naming conventions
 

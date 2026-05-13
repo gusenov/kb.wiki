@@ -191,6 +191,10 @@
    - [Orange-OpenSource/hurl:](https://github.com/Orange-OpenSource/hurl)  *Hurl, run and test HTTP requests with plain text.*
 - [wg/wrk](https://github.com/wg/wrk)  *Modern HTTP benchmarking tool*
 - [HTTP 2 vs HTTP 3 — What's the Difference?](https://www.linkedin.com/posts/nikkisiapno_http-2-vs-http-3-whats-the-difference-activity-7374770177235857408-uq2g/)
+- MDN / [HTTP: Hypertext Transfer Protocol](https://developer.mozilla.org/en-US/docs/Web/HTTP)
+   - [HTTP reference](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference)
+      - [HTTP headers](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers)
+         - [Idempotency-Key header](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Idempotency-Key)
 
 # HTTPS
 

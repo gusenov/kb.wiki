@@ -19,6 +19,7 @@
 - [Google Careers](https://www.google.com/about/careers/applications/)  *Find your next job at Google.*
 - Хабр / [Как мы создавали и внедряли свою матрицу компетенций](https://habr.com/ru/companies/reksoft/articles/770946/)
    - [Google Sheets](https://docs.google.com/spreadsheets/d/1pNpi49LxiPlIp_dmtcM3doD5hhH9MIf9yX5GiaNwlQM/edit#gid=1335088504)
+- YouTube / [@SoftwareDeveloperDiaries](https://www.youtube.com/@SoftwareDeveloperDiaries) / [Engineering Career](https://www.youtube.com/playlist?list=PL5Lsd0YA4OMHZETzXE1FYGJ8FbE8MFi3V)
 
 # What's next
 

@@ -419,6 +419,7 @@
       - [How does Uber achieve 99.99% availability across 2,000+ MySQL® clusters? Learn how we manage our MySQL fleet at scale, from architecture to control plane optimizations.](https://www.linkedin.com/posts/uberengineering_mysql-at-uber-activity-7290775848993837058-iPnW/)
    - [Quora / What technology does Uber use? What do their engineers work with?](https://www.quora.com/What-technology-does-Uber-use-What-do-their-engineers-work-with)
    - [ro31337/libretaxi](https://github.com/ro31337/libretaxi)  *is open-source Uber proof-of-concept that works through Telegram.*
+   - YouTube / [@SoftwareDeveloperDiaries](https://www.youtube.com/@SoftwareDeveloperDiaries) / [That's how I would design Uber in 2026](https://youtu.be/x6FU7BE8seU)
 - Etsy
    - [Quora / What is Etsy's technology stack?](https://www.quora.com/What-is-Etsys-technology-stack)
 - ChatGPT
@@ -438,9 +439,11 @@
 - Notion
    - [How does Notion handle 200 billion data entities?](https://blog.det.life/how-does-notion-handle-200-billion-data-entities-919b238c2846) by *Vu Trinh*
       - Хабр / [Как Notion обрабатывает 200 миллиардов объектов данных](https://habr.com/ru/articles/845446/)
+   - YouTube / [@SoftwareDeveloperDiaries](https://www.youtube.com/@SoftwareDeveloperDiaries) / [Behind the scenes of Notion's Data-Model](https://youtu.be/9fUjHYL-l2w)
 - Discord
    - [How Discord Stores Trillions of Messages](https://web.archive.org/web/20241002150428/https://discord.com/blog/how-discord-stores-trillions-of-messages)
    - ByteByteGo / [How Discord Stores 𝐓𝐫𝐢𝐥𝐥𝐢𝐨𝐧𝐬 𝐎𝐟 𝐌𝐞𝐬𝐬𝐚𝐠𝐞𝐬](https://www.linkedin.com/posts/bytebytego_systemdesign-coding-interviewtips-activity-7247455937249050624-JLyQ/)
+   - YouTube / [@SoftwareDeveloperDiaries](https://www.youtube.com/@SoftwareDeveloperDiaries) / [Inside Discord's Massive Message Storage System](https://youtu.be/O2VI2TPkF10)
 - Netflix
    - Netflix's Tech Stack by *Alex Xu*
       - [1](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7230238170825576450-jtXg/)
@@ -452,11 +455,19 @@
    - freeCodeCamp.org
       - [Code a full stack Instagram Clone with Laravel and MongoDB](https://www.freecodecamp.org/news/code-a-full-stack-instagram-clone-with-laravel-and-mongodb/)  *Building a clone of a real-world app helps you figure out how to solve common development challenges. You'll configure your tools to work together, set up user authentication & profiles, handle images, and lots more.*
       - [Code and Deploy an Instagram Clone with React and Firebase](https://www.freecodecamp.org/news/code-and-deploy-an-instagram-clone-with-react-and-firebase/)  *learn about handling user interactions, authentication, data storage, search*
+   - YouTube / [@SoftwareDeveloperDiaries](https://www.youtube.com/@SoftwareDeveloperDiaries) / [Instagram's Database Denormalization](https://youtu.be/BWW6Jti4rpc)
 - Slack
    - InfoQ / [Slack's Migration to a Cellular Architecture](https://www.infoq.com/presentations/slack-cellular-architecture/)
+   - YouTube / [@SoftwareDeveloperDiaries](https://www.youtube.com/@SoftwareDeveloperDiaries) / [Under the hood of Slack’s real-time messaging at scale](https://youtu.be/SoFjQyAB8to)
 - WhatsApp
    - [How WhatsApp Works](https://xianxu.github.io/2025/09/13/whatsapp-architecture.html) by *Xian Xu*
       - [LinkedIn](https://www.linkedin.com/posts/xianxu_how-whatsapp-works-activity-7373117106411909120-lWIo/)
+- eBay
+   - YouTube / [@SoftwareDeveloperDiaries](https://www.youtube.com/@SoftwareDeveloperDiaries) / [How does eBay utilize Contract Testing for their Microservices?](https://youtu.be/VEisAsgz3VA)
+- Tinder
+   - YouTube / [@SoftwareDeveloperDiaries](https://www.youtube.com/@SoftwareDeveloperDiaries) / [Why did Tinder build a custom API Gateway?](https://youtu.be/VDHhyseuIBs)
+- Spotify
+   - YouTube / [@SoftwareDeveloperDiaries](https://www.youtube.com/@SoftwareDeveloperDiaries) / [How Spotify's playback works under the hood](https://youtu.be/K26bGXVR-mE)
 
 # Evaluation, metrics, benchmarks
 

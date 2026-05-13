@@ -40,6 +40,11 @@
    - Хабр / [6 базовых концепций системного мышления](https://habr.com/ru/companies/otus/articles/932642/)
 - [Most Engineers Want Both Consistency and Scalability.](https://newsletter.systemdesignclassroom.com/p/most-engineers-want-both-consistency-and-scalability)
 - [How many HTTP requests/second can a Single Machine handle?](https://www.linkedin.com/posts/igroztr_how-many-http-requestssecond-can-a-single-activity-7395079376750440448-omkb)
+- [Idempotency: Designing Reliable Systems That Don’t Break Twice](https://medium.com/@sivadot007/idempotency-designing-reliable-systems-that-dont-break-twice-587e3fda23b5)
+   - r/programming / [Every software engineer must know about Idempotency concept](https://www.reddit.com/r/programming/comments/1k4c3bf/every_software_engineer_must_know_about/)
+- YouTube / [@SoftwareDeveloperDiaries](https://www.youtube.com/@SoftwareDeveloperDiaries)
+   - [Popular Software Architectures](https://www.youtube.com/playlist?list=PL5Lsd0YA4OMEIcV32mlOu-zVAAMvLPfUP)
+   - [System Design and Architecture](https://www.youtube.com/playlist?list=PL5Lsd0YA4OMFvX88T5xH93NqBALI7TENz)
 
 # [ByteByteGo.com](https://bytebytego.com/)  *Ace Your Next System Design Interview*
 
@@ -134,6 +139,10 @@
    - [Как провалить собеседование по System Design: ошибки, которые допускают даже опытные разработчики](https://habr.com/ru/articles/925106/)
    - [System Design интервью: как его проходить и что проверяют работодатели](https://habr.com/ru/companies/mango_telecom/articles/950578/)
    - [Как пройти секцию по System Design на Senior: не проектируй системы — проектируй компромиссы](https://habr.com/ru/companies/otus/articles/965618/)
+- YouTube / [Hello Interview - SWE Interview Preparation](https://www.youtube.com/@hello_interview/)
+   - [Basics](https://www.youtube.com/playlist?list=PL5q3E8eRUieVFeK1oLahJ8KONkAxDpqk2)
+   - [System Design Walkthroughs](https://www.youtube.com/playlist?list=PL5q3E8eRUieWtYLmRU3z94-vGRcwKr9tM)
+   - [Low-Level Design Breakdowns](https://www.youtube.com/playlist?list=PL5q3E8eRUieUQCl6CAF4AlOZnmICKmAec)
 
 # Courses
 

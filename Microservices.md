@@ -1,10 +1,17 @@
 # misc.
 
+- [Microservice Architecture](https://microservices.io/index.html)
+   - [Patterns](https://microservices.io/patterns/index.html)
+      - Service collaboration
+         [Saga - use sagas, which a sequences of local transactions, to maintain data consistency across services](https://microservices.io/patterns/data/saga.html)
 - VentureBeat.com / [Why microservices might be finished as monoliths return with a vengeance](https://venturebeat.com/data-infrastructure/why-microservices-might-be-finished-as-monoliths-return-with-a-vengeance/)
 - Uber Blog / [Introducing Domain-Oriented Microservice Architecture](https://www.uber.com/blog/microservice-architecture/)
 - [Master These 12 Microservices Patterns to Build Scalable Systems!](https://www.linkedin.com/posts/goyalshalini_master-these-12-microservices-patterns-to-activity-7354759898988978176-tQ_u/)
 - [.NET 9 is the best platform for microservices](https://www.linkedin.com/posts/juliocasal_net-9-is-the-best-platform-for-microservices-activity-7381312455525793792-8ifo/)
 - [Production Microservices Stack](https://www.threads.com/@sahnlam/post/DRBokLuEVdg)
+- [Mastering Distributed Transactions: From 2PC to the Saga Pattern](https://medium.com/@aseem2372005/mastering-distributed-transactions-from-2pc-to-the-saga-pattern-690483d565c8)
+- GeeksforGeeks/ [Difference Between SAGA Pattern and 2-Phase Commit in Microservices](https://www.geeksforgeeks.org/system-design/difference-between-saga-pattern-and-2-phase-commit-in-microservices/)
+- Хабр / [Распределённые транзакции в микросервисах: от SAGA до Two‑Phase Commit](https://habr.com/ru/articles/906484/)
 
 # Books
 

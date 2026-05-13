@@ -40,6 +40,7 @@
 # AI
 
 - Mechanize Inc. / [How to fully automate software engineering](https://www.mechanize.work/blog/how-to-fully-automate-software-engineering/)
+- YouTube / [@SoftwareDeveloperDiaries](https://www.youtube.com/@SoftwareDeveloperDiaries) / [AI for Software Engineers](https://www.youtube.com/playlist?list=PL5Lsd0YA4OMEl81YBPkBv6J8TTH10wsTU)
 
 # Curriculum, roadmaps
 
@@ -52,3 +53,7 @@
 # Books
 
 - [10 books that will make you a 10x software engineer](https://www.linkedin.com/posts/nk-systemdesign-one_10-books-that-will-make-you-a-10x-software-activity-7379115145203044352-rNVf/)
+
+# Interview Prep
+
+- YouTube / [Hello Interview - SWE Interview Preparation](https://www.youtube.com/@hello_interview/)
