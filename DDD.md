@@ -8,6 +8,11 @@
 - [8 Key Concepts in Domain-Driven Design](https://www.linkedin.com/posts/sina-riyahi_8-key-concepts-in-domain-driven-design-activity-7333488270682619905-Rywd/)
 - [Context Mapper](https://contextmapper.org/)  *is an open source project providing a Domain-specific Language (DSL) based on Domain-driven Design (DDD) patterns for context mapping and service decomposition.*
    - [начали осваивать Domain driven design и нашли для документирования ContextMapper](https://www.threads.com/@bzhik.bzhik/post/DRJglUoiJ2X)
+- YouTube
+   - [Milan Jovanović](https://www.youtube.com/@MilanJovanovicTech)
+      - [Learn Clean Architecture & Domain-Driven Design](https://www.youtube.com/playlist?list=PLYpjLpq5ZDGv370qMB4PLF-PlGdBhP0PA)
+      - [Domain-Driven Design](https://www.youtube.com/playlist?list=PLYpjLpq5ZDGtR5nMKGDCa031hx1jVuHXn)
+      - [Clean Architecture & DDD Series](https://www.youtube.com/playlist?list=PLYpjLpq5ZDGstQ5afRz-34o_0dexr1RGa)
 
 # Courses
 

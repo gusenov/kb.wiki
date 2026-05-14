@@ -7,6 +7,7 @@
 - [SwiftUI.Blog](SwiftUI.Blog) by *Nicola De Filippo*
    - [index](https://www.linkedin.com/feed/update/urn:li:activity:7332638728563093504/)
    - [Swift in five minutes](https://swiftui.blog/swift-in-five-minutes/)
+- [ROP: Railway Oriented Programming in Swift](https://forums.fast.ai/t/rop-railway-oriented-programming-in-swift/44428)
 
 # Books
 

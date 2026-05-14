@@ -30,6 +30,7 @@
 - Хабр
    - [Как делать прибыльные pet-проекты](https://habr.com/ru/articles/954524/)
 - TED / [The single biggest reason why start-ups succeed](https://www.youtube.com/watch?v=bNpx7gpSqbY) by *Bill Gross*
+[Three Must-Have skills For a Startup CTO](https://blog.startupstash.com/three-must-have-skills-for-a-startup-cto-f1260eead6b6) by *Omer Arshad*
 
 # Extremums
 

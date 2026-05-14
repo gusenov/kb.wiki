@@ -31,6 +31,7 @@
 - **[Terraform for Google Cloud Essential Guide](https://www.packtpub.com/product/terraform-for-google-cloud-essential-guide/9781804619629)** by *Bernd Nordhausen* - 180 pages
    - *Google Cloud has adopted Terraform as the standard Infrastructure-as-Code (IaC) tool. Thus, a good understanding of Terraform is essential for any cloud architect and engineer working on Google Cloud.*
 - [**Terraform Cookbook. Efficiently define, launch, and manage Infrastructure as Code across various cloud platforms**](https://www.packtpub.com/product/terraform-cookbook/9781800207554) by *Mikael Krief* - 366 pages
+- [The Crucial Role of Infrastructure as Code (IaC) in Modern Cloud Applications](https://blogs.solvedhq.co.uk/the-crucial-role-of-infrastructure-as-code-iac-in-modern-cloud-applications-c6b52c2f8d9) by *Omer Arshad*
 
 # CI/CD
 

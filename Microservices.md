@@ -3,7 +3,9 @@
 - [Microservice Architecture](https://microservices.io/index.html)
    - [Patterns](https://microservices.io/patterns/index.html)
       - Service collaboration
-         [Saga - use sagas, which a sequences of local transactions, to maintain data consistency across services](https://microservices.io/patterns/data/saga.html)
+         - [Saga - use sagas, which a sequences of local transactions, to maintain data consistency across services](https://microservices.io/patterns/data/saga.html)
+      - Transactional messaging
+         - [Pattern: Transactional outbox](https://microservices.io/patterns/data/transactional-outbox.html)
 - VentureBeat.com / [Why microservices might be finished as monoliths return with a vengeance](https://venturebeat.com/data-infrastructure/why-microservices-might-be-finished-as-monoliths-return-with-a-vengeance/)
 - Uber Blog / [Introducing Domain-Oriented Microservice Architecture](https://www.uber.com/blog/microservice-architecture/)
 - [Master These 12 Microservices Patterns to Build Scalable Systems!](https://www.linkedin.com/posts/goyalshalini_master-these-12-microservices-patterns-to-activity-7354759898988978176-tQ_u/)
@@ -12,6 +14,18 @@
 - [Mastering Distributed Transactions: From 2PC to the Saga Pattern](https://medium.com/@aseem2372005/mastering-distributed-transactions-from-2pc-to-the-saga-pattern-690483d565c8)
 - GeeksforGeeks/ [Difference Between SAGA Pattern and 2-Phase Commit in Microservices](https://www.geeksforgeeks.org/system-design/difference-between-saga-pattern-and-2-phase-commit-in-microservices/)
 - Хабр / [Распределённые транзакции в микросервисах: от SAGA до Two‑Phase Commit](https://habr.com/ru/articles/906484/)
+- [Modernising Legacy Systems: An Expanded Guide to Transitioning Java Applications to Microservices](https://blog.stackademic.com/modernising-legacy-systems-an-expanded-guide-to-transitioning-java-applications-to-microservices-13c4b86fac3f) by *Omer Arshad*
+- YouTube
+   - [@Confluent](https://www.youtube.com/@Confluent)
+      - [Designing Event-Driven Microservices](https://www.youtube.com/playlist?list=PLa7VYi0yPIH0IpUKXb3q7NSjpJGO9GGGZ)
+         - [What is the Transactional Outbox Pattern?](https://www.youtube.com/watch?v=5YLpjPmsPCA)
+
+# Outbox
+
+- Хабр / [Паттерн Outbox: как не растерять сообщения в микросервисной архитектуре](https://habr.com/ru/companies/lamoda/articles/678932/)
+- DesignGurus.io / [What is the Outbox Pattern?](https://www.designgurus.io/answers/detail/what-is-the-outbox-pattern)
+- Baeldung / [Outbox Pattern in Microservices](https://www.baeldung.com/cs/outbox-pattern-microservices)
+- [Outbox Pattern for Microservices Architectures](https://medium.com/design-microservices-architecture-with-patterns/outbox-pattern-for-microservices-architectures-1b8648dfaa27) by *Mehmet Ozkaya*
 
 # Books
 
@@ -33,6 +47,9 @@
 - [freeCodeCamp.org](https://www.freecodecamp.org/)
    - [Microservices and Software System Design Course](https://www.freecodecamp.org/news/microservices-and-software-system-design-course/)
       - [YouTube](https://www.youtube.com/watch?v=hmkF77F9TLw)
+- udemy
+   - [Master Microservices with Spring Boot and Spring Cloud](https://www.udemy.com/course/microservices-with-spring-boot-and-spring-cloud/)
+   - [Transactional Outbox Pattern with Debezium](udemy.com/course/transactional-outbox-pattern-with-debezium/) *Reliable Microservice Data Exchange using Transactional outbox pattern using Debezium and Mongodb (includes HANDS-ON)*
 
 # Wikipedia
 

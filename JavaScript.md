@@ -21,6 +21,7 @@
    - [Understanding the JavaScript in the Wat talk](https://gist.github.com/Zarel/a425272a5f7ef6484658)
 - Хабр / [Тайная жизнь домашних V8: как движок JavaScript оптимизирует твой код](https://habr.com/ru/companies/sberbank/articles/922180/)
 - [r/javascript](https://www.reddit.com/r/javascript/)
+   - [[AskJS] Help me understand Railway Oriented Programming. If each function depends on previous functions to validate its params, how can we write reuseable functions that aren't limited to specific chains/combinations of previous functions?](https://www.reddit.com/r/javascript/comments/1arfug8/askjs_help_me_understand_railway_oriented/)
 - YouTube / [Fireship](https://www.youtube.com/@Fireship) / [That Weird JavaScript Course](https://www.youtube.com/playlist?list=PL0vfts4VzfNixzfaQWwDUg3W5TRbE7CyI)
 
 # Test

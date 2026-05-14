@@ -35,6 +35,20 @@
 - Хабр / [Программирование без условных операторов](https://habr.com/ru/companies/beget/articles/903758/)
 - [Creating something from nothing? That is magic. 🪄](https://www.linkedin.com/posts/creating-something-from-nothing-that-is-share-7425176379840954369-ynza)
 
+# Railway Oriented Programming
+
+- [Railway Oriented Programming](https://fsharpforfunandprofit.com/rop/) by *Scott Wlaschin*
+   - Videos
+      - [NDC Oslo 2014](https://vimeo.com/97344498)
+   - r/programming
+      - [🔗](https://www.reddit.com/r/programming/comments/8rz89q/railway_oriented_programming/)
+      - [🔗](https://www.reddit.com/r/programming/comments/15uu780/railway_oriented_programming/)
+   - LogRocket / [A different approach to error handling](https://blog.logrocket.com/what-is-railway-oriented-programming/)
+- YouTube / [@TechTrainFest](https://www.youtube.com/@TechTrainFest) / [Scott Wlaschin — Railway oriented programming](https://www.youtube.com/watch?v=fYo3LN9Vf_M)
+- [Railway-Oriented Programming](https://www.youtube.com/playlist?list=PLYpjLpq5ZDGs4XtFbelLZl-bwPyNyjJSI) by [Milan Jovanović](https://www.youtube.com/@MilanJovanovicTech)
+- Medium
+   - [Railway Oriented Programming : A powerful Functional Programming pattern](https://naveenkumarmuguda.medium.com/railway-oriented-programming-a-powerful-functional-programming-pattern-ab454e467f31)
+
 # Wikipedia
 
 - [Structure and Interpretation of Computer Programs](https://en.wikipedia.org/wiki/Structure_and_Interpretation_of_Computer_Programs)

@@ -159,6 +159,7 @@
 - [From math to machine](https://blog.briansteffens.com/2017/02/20/from-math-to-machine.html)
    - Хабр / [От математики к машине: преобразуем функцию в машинный код](https://habr.com/ru/articles/942064/)
 - YouTube / [Fireship](https://www.youtube.com/@Fireship) / [Coding and Programming Languages](https://www.youtube.com/playlist?list=PL0vfts4VzfNjzjr4leSQ1_WUm_6vlpfxd)
+- YouTube / [@rockthejvm](https://www.youtube.com/@rockthejvm/) / [Language-Agnostic Tips](https://www.youtube.com/playlist?list=PLmtsMNDRU0ByxKWa4h2LMn9oXyeDEJbnC)
 
 # Wikipedia
 

@@ -46,6 +46,7 @@
 - Хабр / [Fullstack v2: учимся писать UI на Go](https://habr.com/ru/companies/oleg-bunin/articles/865292/)
 - SecurityLab.ru / [Go изнутри: архитектура языка и тайны его быстродействия](https://www.securitylab.ru/analytics/562378.php)
 - Хабр / [Как сделать идемпотентные API в Go: Idempotency-Key, дедуп в Redis/БД и защита от гонок](https://habr.com/ru/companies/otus/articles/960052/)
+- [Golang for Java Developers](https://blog.stackademic.com/golang-for-java-developers-3ce63e263b8a) by *Omer Arshad*
 
 # Design Patterns
 
@@ -142,8 +143,10 @@
    - Хабр / [Анатомия каналов в Go](https://habr.com/ru/articles/490336/)
 - **[Effective Concurrency in Go](https://www.packtpub.com/product/effective-concurrency-in-go/9781804619070)** by *Burak Serdar* - 212 pages
 - [The Beauty of Concurrency in Go](https://web.archive.org/web/20181002014622/https://pragprog.com/magazines/2012-06/the-beauty-of-concurrency-in-go) by *Alexander Demin*
-- Medium / [7 Concurrency Patterns in Go You Should Know 🐹](https://cgarciarosales97.medium.com/7-concurrency-patterns-in-go-you-should-know-4796e19ee7d4) by *Carlos García Rosales*
-   - Хабр / [7 шаблонов конкурентности в Go, которые вам стоит знать](https://habr.com/ru/articles/919754/)
+- Medium
+   - [7 Concurrency Patterns in Go You Should Know 🐹](https://cgarciarosales97.medium.com/7-concurrency-patterns-in-go-you-should-know-4796e19ee7d4) by *Carlos García Rosales*
+      - Хабр / [7 шаблонов конкурентности в Go, которые вам стоит знать](https://habr.com/ru/articles/919754/)
+   [Concurrency in Go: A Deep Dive for Java Developers](https://medium.com/@oarshad1980/concurrency-in-go-a-deep-dive-for-java-developers-724ebad53d20) by *Omer Arshad*
 
 # Gorilla Mux
 

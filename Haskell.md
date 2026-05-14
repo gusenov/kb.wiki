@@ -1,10 +1,16 @@
 # misc.
 
+- [HaskellWiki](https://wiki.haskell.org/index.php?title=Haskell)
+   - [Maybe](https://wiki.haskell.org/Maybe)
 - [Haskell Playground](https://play.haskell.org/)
 - [Hackage](https://hackage.haskell.org/)  *The Haskell Package Repository*
    - [base](https://hackage.haskell.org/package/base)  *Core data structures and operations*
    - [QuickCheck](https://hackage.haskell.org/package/QuickCheck)  *Automatic testing of Haskell programs*
-- r/haskell / [Solving the expression problem with Object Algebras and Tagless Interpreters](https://www.reddit.com/r/haskell/comments/2stmt6/solving_the_expression_problem_with_object/)
+- [r/haskell](https://www.reddit.com/r/haskell/)
+   - [Solving the expression problem with Object Algebras and Tagless Interpreters](https://www.reddit.com/r/haskell/comments/2stmt6/solving_the_expression_problem_with_object/)
+   - [Maybe type](https://www.reddit.com/r/haskell/comments/1ekqk1/maybe_type/)
+- Wikibooks / [Haskell/Understanding monads/Maybe](https://en.wikibooks.org/wiki/Haskell/Understanding_monads/Maybe)
+- EDUCBA / [Haskell maybe](https://www.educba.com/haskell-maybe/)
 
 # Typing
 
@@ -47,3 +53,8 @@
    - [Lectures](https://www.cs.sjsu.edu/~pearce/modules/lectures/index.htm)
       - [Functional Programming in Haskell (HUGS)](https://www.cs.sjsu.edu/~pearce/modules/lectures/hugs/haskell.htm)
 - Senior Junior / [Haskell](https://senjun.ru/courses/haskell/)
+- udemy
+   - [Haskell Programming](https://www.udemy.com/course/learn-haskell/)
+- [CSCI 3137: Haskell Programming](https://web.cs.dal.ca/~nzeh/Teaching/3137/haskell/) by [Norbert Zeh](https://web.cs.dal.ca/~nzeh/)
+- Future Learn / [Functional Programming in Haskell: Supercharge Your Coding](https://www.futurelearn.com/courses/functional-programming-haskell)
+   - [Example: the Maybe monad](https://www.futurelearn.com/info/courses/functional-programming-haskell/0/steps/27247)

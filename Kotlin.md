@@ -7,20 +7,25 @@
 - [Kotlin Docs | Kotlin](https://kotlinlang.org/docs/home.html)
    - API reference
       - [Standard library (stdlib)](https://kotlinlang.org/api/latest/jvm/stdlib/)
-- YouTube / [JetBrains](https://www.youtube.com/@JetBrainsTV)
-   - playlist
-      - [KotlinConf 2017](https://www.youtube.com/playlist?list=PLQ176FUIyIUY6UK1cgVsbdPYA3X5WLam5)
-      - [KotlinConf 2018 - All Sessions](https://www.youtube.com/playlist?list=PLQ176FUIyIUbVvFMqDc2jhxS-t562uytr)
-      - [Kotlin Meetup Seoul 2019](https://www.youtube.com/playlist?list=PLQ176FUIyIUYg5T9uRt5YMev9s1yAOHYA)
-      - [Kotlin](https://www.youtube.com/playlist?list=PLQ176FUIyIUa6SChjajjVc-LMzxWiz6dy)
-      - [Kotlin hands-on](https://www.youtube.com/playlist?list=PLQ176FUIyIUbkS1brTQGtLrS_CBVG0-9Q)
-      - [Kotlin/Everywhere 'Namma' Bengaluru - June 22, 2019](https://www.youtube.com/playlist?list=PLQ176FUIyIUaGo4LInr-M4pDDBfXX70kd)
-      - [KotlinConf 2019](https://www.youtube.com/playlist?list=PLQ176FUIyIUY6SKGl3Cj9yeYibBuRr3Hl)
-      - [Kotlin 1.4 Online Event](https://www.youtube.com/playlist?list=PLQ176FUIyIUankIQrXKNfXaOxOPx04D8V)
-      - [Server-side with Kotlin Webinar Series](https://www.youtube.com/playlist?list=PLQ176FUIyIUbxAHiN_LpP3JUqgZeDGR1C)
-      - [TeamCity Kotlin DSL tutorials](https://www.youtube.com/playlist?list=PLQ176FUIyIUaW-RqAJLbSZe59l6r7t8wp)
+- YouTube
+   - [JetBrains](https://www.youtube.com/@JetBrainsTV)
+      - playlist
+         - [KotlinConf 2017](https://www.youtube.com/playlist?list=PLQ176FUIyIUY6UK1cgVsbdPYA3X5WLam5)
+         - [KotlinConf 2018 - All Sessions](https://www.youtube.com/playlist?list=PLQ176FUIyIUbVvFMqDc2jhxS-t562uytr)
+         - [Kotlin Meetup Seoul 2019](https://www.youtube.com/playlist?list=PLQ176FUIyIUYg5T9uRt5YMev9s1yAOHYA)
+         - [Kotlin](https://www.youtube.com/playlist?list=PLQ176FUIyIUa6SChjajjVc-LMzxWiz6dy)
+         - [Kotlin hands-on](https://www.youtube.com/playlist?list=PLQ176FUIyIUbkS1brTQGtLrS_CBVG0-9Q)
+         - [Kotlin/Everywhere 'Namma' Bengaluru - June 22, 2019](https://www.youtube.com/playlist?list=PLQ176FUIyIUaGo4LInr-M4pDDBfXX70kd)
+         - [KotlinConf 2019](https://www.youtube.com/playlist?list=PLQ176FUIyIUY6SKGl3Cj9yeYibBuRr3Hl)
+         - [Kotlin 1.4 Online Event](https://www.youtube.com/playlist?list=PLQ176FUIyIUankIQrXKNfXaOxOPx04D8V)
+         - [Server-side with Kotlin Webinar Series](https://www.youtube.com/playlist?list=PLQ176FUIyIUbxAHiN_LpP3JUqgZeDGR1C)
+         - [TeamCity Kotlin DSL tutorials](https://www.youtube.com/playlist?list=PLQ176FUIyIUaW-RqAJLbSZe59l6r7t8wp)
+   - [@rockthejvm](https://www.youtube.com/@rockthejvm/)
+      - [Kotlin Tutorial - Kotlin at Light Speed](https://www.youtube.com/playlist?list=PLmtsMNDRU0BwGCBDIKKQNLYycRTnQzMfp)
+      - [Kotlin](https://www.youtube.com/playlist?list=PLmtsMNDRU0BxRw895WX1rh5iOTNSYpSxh)
 - [amzn/app-platform](https://github.com/amzn/app-platform)  *A lightweight application framework for state and memory management suitable for Kotlin Multiplatform projects.*
 - [Kotlin Multiplatform – Build Cross-Platform Apps](https://www.jetbrains.com/kotlin-multiplatform/)
+- Baeldung / [Railway Oriented Programming in Kotlin](https://www.baeldung.com/kotlin/rop-functional-programming)
 
 # Build
 
@@ -47,3 +52,10 @@
 - roadmap.sh
    - [Java vs Kotlin Comparison: Which Language Should You Choose?](https://roadmap.sh/java/vs-kotlin)
    - [Python vs. Kotlin: Which is Best for You?](https://roadmap.sh/python/vs-kotlin)
+
+# Courses
+
+- [Rock the JVM](https://rockthejvm.com/)
+   - Bundles
+      - [The Kotlin Bundle](https://rockthejvm.com/courses/the-kotlin-bundle)
+   - Kotlin

@@ -16,6 +16,13 @@
 - [Pattern Matching in C#: A Simple Guide with Real-World Examples](https://www.arungudelli.com/csharp-tips/pattern-matching-in-csharp/) by *Arunkumar Gudelli*
    - Хабр / [Сопоставление с образцом на C#: объяснение и примеры](https://habr.com/ru/articles/907264/)
 - Хабр / [Expression: всё что нужно для старта](https://habr.com/ru/articles/932110/)
+- YouTube / [@DotNetDevsAustria](https://www.youtube.com/@DotNetDevsAustria) / [Going Functional with Railway Oriented Programming in C#](https://www.youtube.com/watch?v=_XMUvHBBHbc) by *Paul Rohorzka & David Walser*
+- Railroad Oriented Programming in C#
+   - [Part 1 (Introduction)](https://chtenb.dev/?page=rop-cs-1)
+      - [r/csharp](https://www.reddit.com/r/csharp/comments/q3wupx/railroad_oriented_programming_in_c/)
+   - [Part 2 (A Result type implementation)](https://chtenb.dev/?page=rop-cs-2)
+   - [Part 3 (Creating Result instances)](https://chtenb.dev/?page=rop-cs-3)
+   - [Part 4 (Subtracks and failure recovery)](https://chtenb.dev/?page=rop-cs-4)
 
 # GitHub
 

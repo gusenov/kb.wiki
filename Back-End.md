@@ -16,6 +16,7 @@
 - YouTube / [Fireship](https://www.youtube.com/@Fireship) / [Firebase](https://www.youtube.com/playlist?list=PL0vfts4VzfNj28Xp5kmNAdIqABNGhTzKF)
 - [Supabase](https://supabase.com/)  *The Open Source Firebase Alternative*
    - [GitHub](https://github.com/supabase)
+- [Supabase](https://www.youtube.com/playlist?list=PLYpjLpq5ZDGvtV1cDOubGLP1vpVrV2_kv) by [Milan Jovanović](https://www.youtube.com/@MilanJovanovicTech)
 
 # Wikipedia
 

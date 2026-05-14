@@ -45,6 +45,7 @@
 - YouTube / [@SoftwareDeveloperDiaries](https://www.youtube.com/@SoftwareDeveloperDiaries)
    - [Popular Software Architectures](https://www.youtube.com/playlist?list=PL5Lsd0YA4OMEIcV32mlOu-zVAAMvLPfUP)
    - [System Design and Architecture](https://www.youtube.com/playlist?list=PL5Lsd0YA4OMFvX88T5xH93NqBALI7TENz)
+- [Multi-Regional Architecture for Highly Available Systems](https://blogs.solvedhq.co.uk/multi-regional-architecture-for-highly-available-systems-8bbc1859d3c4) by *Omer Arshad*
 
 # [ByteByteGo.com](https://bytebytego.com/)  *Ace Your Next System Design Interview*
 
@@ -139,6 +140,7 @@
    - [Как провалить собеседование по System Design: ошибки, которые допускают даже опытные разработчики](https://habr.com/ru/articles/925106/)
    - [System Design интервью: как его проходить и что проверяют работодатели](https://habr.com/ru/companies/mango_telecom/articles/950578/)
    - [Как пройти секцию по System Design на Senior: не проектируй системы — проектируй компромиссы](https://habr.com/ru/companies/otus/articles/965618/)
+   - [Outbox pattern для System Design Интервью](https://habr.com/ru/articles/962286/)
 - YouTube / [Hello Interview - SWE Interview Preparation](https://www.youtube.com/@hello_interview/)
    - [Basics](https://www.youtube.com/playlist?list=PL5q3E8eRUieVFeK1oLahJ8KONkAxDpqk2)
    - [System Design Walkthroughs](https://www.youtube.com/playlist?list=PL5q3E8eRUieWtYLmRU3z94-vGRcwKr9tM)

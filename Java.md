@@ -43,6 +43,9 @@
 - [gunnarmorling/1brc](https://github.com/gunnarmorling/1brc?tab=readme-ov-file)  *1️⃣🐝🏎️ The One Billion Row Challenge -- A fun exploration of how quickly 1B rows from a text file can be aggregated with Java*
 - [kaikramer/keystore-explorer](https://github.com/kaikramer/keystore-explorer)  *KeyStore Explorer is a free GUI replacement for the Java command-line utilities keytool and jarsigner.*
 - [smallyunet/advanced-java](https://github.com/smallyunet/advanced-java)  *Internet Java Engineer Advanced Knowledge Completely Literacy*
+- YouTube
+   - [@rockthejvm](https://www.youtube.com/@rockthejvm/)
+      - [Java tips](https://www.youtube.com/playlist?list=PLmtsMNDRU0Bw2dU_Kg_h2SM79afD-pPNh)
 
 # History, evolution
 

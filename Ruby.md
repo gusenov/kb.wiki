@@ -12,6 +12,7 @@
 - [Ruby Syntax](https://roberthopman.com/ruby-syntax/) by *Robert Hopman*
    - [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7373370545788047360/)
 - WIRED / [Ruby Is Not a Serious Programming Language](https://www.wired.com/story/ruby-is-not-a-serious-programming-language/)
+- YouTube / [@RubyAustralia](https://www.youtube.com/@RubyAustralia) / [Railway Oriented Programming, Getting Us Back On Track](https://www.youtube.com/watch?v=94ELQLqWjxM) by *Ryan Bigg*
 
 # Demo
 

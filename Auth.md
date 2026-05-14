@@ -1,3 +1,5 @@
+# misc.
+
 - Wikipedia
    - [Multi-factor authentication](https://en.wikipedia.org/wiki/Multi-factor_authentication)
    - [Universal 2nd Factor](https://en.wikipedia.org/wiki/Universal_2nd_Factor)
@@ -11,6 +13,7 @@
 - freeCodeCamp.org
    - [How to Set Up Social Authentication with Strapi and Nuxt.js](https://www.freecodecamp.org/news/how-to-set-up-social-authentication-with-strapi-and-nuxtjs/)
    - [Learn AWS Cognito for Authentication](https://www.freecodecamp.org/news/learn-aws-incognito-for-authentication/)  *AWS Cognito can help you simplify your user management, authentication, & access control processes. And this course teaches you how it works by building a secure file-sharing app. You'll learn how to work with JWTs, integrate Cognito with React and Node.js, secure APIs with authorizers & AWS API Gateway, & lots more.*
+- [Authentication & Authorization](https://www.youtube.com/playlist?list=PLYpjLpq5ZDGtJOHUbv7KHuxtYLk1nJPw5) by [Milan Jovanović](https://www.youtube.com/@MilanJovanovicTech)
 
 # Identity and access management (IAM)
 

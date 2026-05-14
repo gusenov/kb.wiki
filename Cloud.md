@@ -89,6 +89,9 @@
 - roadmap.sh
    - [aws](https://roadmap.sh/aws)
    - [aws-best-practices](https://roadmap.sh/aws-best-practices)
+- [AWS Prescriptive Guidance](https://aws.amazon.com/prescriptive-guidance/)
+   - [Cloud design patterns, architectures, and implementations](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/)
+      - [Transactional outbox pattern](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html)
 
 # Google
 
@@ -103,6 +106,7 @@
    - **[Professional Cloud Architect – Google Cloud Certification Guide. Build a solid foundation in Google Cloud Platform to achieve the most lucrative IT certification](https://www.packtpub.com/product/professional-cloud-architect-google-cloud-certification-guide-second-edition/9781801812290)** by *Konrad Cłapa, Brian Gerrard* - 664 pages
    - **[Google Cloud Certified Associate Cloud Engineer Study Guide](https://www.wiley.com/en-ie/Google+Cloud+Certified+Associate+Cloud+Engineer+Study+Guide,+2nd+Edition-p-9781119871446)** by *Dan Sullivan* - 576 pages
 - [JetBrains](https://www.jetbrains.com/) / [Guide](https://www.jetbrains.com/guide/) / [Google Cloud](https://www.jetbrains.com/guide/tags/gcp/)
+- [Demystifying GCP: Building a Simple Web Application Architecture with Cloud Run and MongoDB](https://medium.com/@oarshad1980/demystifying-gcp-building-a-simple-web-application-architecture-with-cloud-run-and-mongodb-4c811005a213) by *Omer Arshad*
 
 # Microsoft
 
