@@ -82,6 +82,9 @@
 
 - [Хабр / Физика](https://habr.com/ru/hub/physics/)
 - [Пикабу / Лига Физиков](https://pikabu.ru/community/physics)
+- reddit
+   - [r/AskPhysics](https://www.reddit.com/r/AskPhysics)
+      - [How can scientists prove that reality is probabilistic/deterministic?](https://www.reddit.com/r/AskPhysics/comments/1erpns8/how_can_scientists_prove_that_reality_is/)
 
 # Q&A
 

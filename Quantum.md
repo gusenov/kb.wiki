@@ -10,6 +10,7 @@
 - [Спасет ли квантовый компьютер цивилизацию от самой себя](https://kz.kursiv.media/2024-09-15/mksm-book-quantum-computer/)
 - iXBT / [Как работает квантовый компьютер: от кубитов до алгоритма Шора](https://www.ixbt.com/live/platform/kak-rabotaet-kvantovyy-kompyuter-ot-kubitov-do-algoritma-shora.html)
 - [r/QuantumPhysics](https://www.reddit.com/r/QuantumPhysics/)
+   - [Is the world deterministic or non deterministic?](https://www.reddit.com/r/QuantumPhysics/comments/1360zrn/is_the_world_deterministic_or_non_deterministic/?show=original)
 
 # History
 

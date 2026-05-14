@@ -6,6 +6,12 @@
 - Skillbox Media / [Что происходит с мышлением при чтении сложных философских текстов](https://skillbox.ru/media/education/chto-proiskhodit-s-myshleniem-pri-chtenii-slozhnykh-filosofskikh-tekstov/)
 - [Why every AI engineer should read philosophy](https://www.linkedin.com/posts/becheung_ai-philosophy-softwareengineering-share-7453444279525519360-tsqE/)
 
+# Community
+
+- reddit
+   - [r/PhilosophyofScience](https://www.reddit.com/r/PhilosophyofScience/)
+      - [Deterministic Universes and Scientists](https://www.reddit.com/r/PhilosophyofScience/comments/ttpgwb/deterministic_universes_and_scientists/)
+
 # Books
 
 - [Интеллектуальные уловки. Критика современной философии постмодерна](https://scepsis.net/library/id_1052.html) (Жан Брикмон, Ален Сокал)
@@ -26,6 +32,8 @@
 - [If a tree falls in a forest](https://en.wikipedia.org/wiki/If_a_tree_falls_in_a_forest)
    - [Звук падающего дерева в лесу](https://ru.wikipedia.org/wiki/%D0%97%D0%B2%D1%83%D0%BA_%D0%BF%D0%B0%D0%B4%D0%B0%D1%8E%D1%89%D0%B5%D0%B3%D0%BE_%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D0%B0_%D0%B2_%D0%BB%D0%B5%D1%81%D1%83)
 - [Шаблон:Философия сознания](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%A4%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84%D0%B8%D1%8F_%D1%81%D0%BE%D0%B7%D0%BD%D0%B0%D0%BD%D0%B8%D1%8F)
+- [Determinism](https://en.wikipedia.org/wiki/Determinism)
+   - [Детерминизм](https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D1%82%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D0%B8%D0%B7%D0%BC)
 - [Золотая ветвь](https://ru.wikipedia.org/wiki/%D0%97%D0%BE%D0%BB%D0%BE%D1%82%D0%B0%D1%8F_%D0%B2%D0%B5%D1%82%D0%B2%D1%8C)
    - «Фрейзер, разделяя идеи классического эволюционизма и предполагая, что человеческая культура в своём развитии везде проходит одинаковые ступени, разработал трехступенчатую теорию развития культуры: **магия — религия — наука»**.
 - [Anima mundi](https://en.wikipedia.org/wiki/Anima_mundi)
