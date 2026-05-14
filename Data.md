@@ -55,3 +55,20 @@
 
 - [Data centers contain 90% crap data](https://gerrymcgovern.com/data-centers-contain-90-crap-data/) by *Gerry McGovern*
    - Хабр / [Исследование: более 90% коммерческих или государственных данных в мире — это цифровой мусор](https://habr.com/ru/news/898794/)
+
+# Datasets
+
+- [U.S. Government's Open Data](https://data.gov/)
+- [World Bank Open Data](https://data.worldbank.org/)
+- kaggle / [Datasets](https://www.kaggle.com/datasets)
+- Google / [BigQuery public datasets](https://docs.cloud.google.com/bigquery/public-data)
+- tableau / [Free Public Data Sets For Analysis](https://www.tableau.com/learn/articles/free-public-data-sets)
+- [Free Publicly Available Data - Business & Economic Data Sources - Research at Boston University](https://library.bu.edu/bizdata/free-data)
+- [awesomedata/awesome-public-datasets](https://github.com/awesomedata/awesome-public-datasets)  *A topic-centric list of HQ open datasets.*
+- [Dataset links](https://www.dataset.link/)  *Discover publicly available datasets for machine learning and data science.*
+- reddit
+   - r/datasets / [Is there a "master list" of places to look for datasets anywhere? Newbie here, sorry if it's a silly question](https://www.reddit.com/r/datasets/comments/shbzwe/is_there_a_master_list_of_places_to_look_for/)
+   - r/analytics 
+      - [What sites do you all actually use to find public datasets?](https://www.reddit.com/r/analytics/comments/1r3ccjz/what_sites_do_you_all_actually_use_to_find_public/)
+      - [Websites to find datasets for projects?](https://www.reddit.com/r/analytics/comments/14mh99f/websites_to_find_datasets_for_projects/)
+- Pew Research Center / [Datasets](https://www.pewresearch.org/internet/datasets/)

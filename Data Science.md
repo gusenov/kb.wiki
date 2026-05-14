@@ -51,3 +51,8 @@
 - Хабр / [Как стать Data Scientist с нуля? Бесплатная программа обучения](https://habr.com/ru/articles/883416/)
 - KDnuggets.com / [A Free Data Science Learning Roadmap: For All Levels with IBM](https://www.kdnuggets.com/a-free-data-science-learning-roadmap-for-all-levels-with-ibm)
 - [𝗗𝗮𝘁𝗮 𝘀𝗰𝗶𝗲𝗻𝗰𝗲 𝐒𝐢𝐦𝐩𝐥𝐞 𝐬𝐭𝐞𝐩-𝐛𝐲-𝐬𝐭𝐞𝐩 𝐥𝐞𝐚𝐫𝐧𝐢𝐧𝐠 𝐩𝐥𝐚𝐧 𝐛𝐚𝐬𝐞𝐝 𝐨𝐧 𝐭𝐡𝐞 𝐫𝐨𝐚𝐝𝐦𝐚𝐩](https://www.linkedin.com/feed/update/urn:li:groupPost:101591-7322296349029212161/)
+
+# Q&A, FAQ
+
+- [datascience.stackexchange.com](https://datascience.stackexchange.com/)
+   - [Publicly Available Datasets](https://datascience.stackexchange.com/questions/155/publicly-available-datasets)
