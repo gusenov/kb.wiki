@@ -6,6 +6,9 @@
 - Хабр
    - [Julia и Engee: созданы для параллельных вычислений](https://habr.com/ru/companies/etmc_exponenta/articles/868768/)
    - [Шпаргалка по типам Julia для инженеров и не только](https://habr.com/ru/companies/etmc_exponenta/articles/882178/)
+- [JL HUB](https://www.jlhub.com/)
+   - [Julia Function Reference](https://www.jlhub.com/julia/manual/en/)
+   - [Julia Functions - grouped by functional area](https://www.jlhub.com/julia/manual/en/function-reference)
 
 # Wikipedia
 
@@ -14,3 +17,4 @@
 # Books
 
 - **[Julia as a Second Language. GENERAL PURPOSE PROGRAMMING WITH A TASTE OF DATA SCIENCE](https://www.manning.com/books/julia-as-a-second-language)** by *ERIK ENGHEIM* - 400 pages
+- [Learn Julia the Hard Way](https://scls.gitbooks.io/ljthw/content/)
