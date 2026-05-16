@@ -1,3 +1,7 @@
+# Official
+
+- App Store / [Swift Playground](https://apps.apple.com/kz/app/swift-playground/id1496833156?mt=12)  *Learn real coding the fun way*
+
 # Curriculum, roadmaps
 
 - [roadmap.sh/swift-ui](https://roadmap.sh/swift-ui)

@@ -8,6 +8,14 @@
 - Real Python / [Build a Guitar Synthesizer: Play Musical Tablature in Python](https://realpython.com/python-guitar-synthesizer/)  *In this tutorial, you'll build a guitar synthesizer using Python. You'll model vibrating strings, simulate strumming techniques, read tablature, and apply audio effects. By the end, you'll have created a digital guitar that can play any song.*
 - GISMETEO.ru / [Некоторые люди генетически более предрасположены к музыке](https://www.gismeteo.ru/news/science/nekotorye-ljudi-geneticheski-bolee-predraspolozheny-k-muzyke/)
 
+# Apps
+
+- App Store
+   - [Logic Pro](https://apps.apple.com/kz/app/logic-pro/id634148309?mt=12)  *Professional music production*
+   - [MainStage](https://apps.apple.com/kz/app/mainstage/id634159523?mt=12)  *Live rig for musicians*
+   - [GarageBand](https://apps.apple.com/kz/app/garageband/id682658836?mt=12)  *A recording studio on your Mac*
+   - [Shazam: Identify Songs](https://apps.apple.com/kz/app/shazam-identify-songs/id897118787?mt=12)  *Discover music, video & lyrics*
+
 # Wikipedia
 
 - [Pure Data](https://en.wikipedia.org/wiki/Pure_Data)

@@ -1,3 +1,5 @@
+- [[Excel|Excel]]
+
 # misc.
 
 - [vc.ru / Стартап Glide создаёт мобильные приложения из Google-таблиц — без кода и навыков программирования](https://vc.ru/services/151954-startap-glide-sozdaet-mobilnye-prilozheniya-iz-google-tablic-bez-koda-i-navykov-programmirovaniya)
@@ -9,12 +11,17 @@
 - [We built a spreadsheet engine from scratch. Here’s what we learned.](https://medium.grid.is/we-built-a-spreadsheet-engine-from-scratch-heres-what-we-learned-e4800ab9edf1) by *Hjalmar Gislason*
    - Хабр / [Чему мы научились, с нуля создав движок электронных таблиц](https://habr.com/ru/companies/wunderfund/articles/983444/)
 
-#  Google Sheets
+# Apps
+
+- App Store
+   - [Numbers: Make Spreadsheets](https://apps.apple.com/kz/app/numbers-make-spreadsheets/id361304891)  *Plan, organize, and visualize*
+
+## Google Sheets
 
 - [VentureBeat / Google Sheets adds ML](https://venturebeat.com/ai/top-5-stories-of-the-week-ml-meets-google-sheets-aws-eyes-trends-dangers-of-chatgpt-and-more/)
 - [r/googlesheets](https://www.reddit.com/r/googlesheets/)
 
-# Microsoft Excel
+## Microsoft Excel
 
 - YouTube / Fireship / [Microsoft Excel just got Python](https://www.youtube.com/watch?v=8ofsE7xiGho)
 - [Microsoft интегрировала поддержку языка программирования Python в Excel](https://3dnews.ru/1091868/microsoft-integrirovala-populyarniy-yazik-programmirovaniya-python-v-excel)

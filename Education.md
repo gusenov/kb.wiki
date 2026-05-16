@@ -37,3 +37,8 @@
 
 - dev.by / [ИИ-проект Google превращает нудные книжки в персонализированные материалы для учёбы](https://devby.io/news/ii-proekt-google-prevraschaet-nudnye-knizhki-v-personalizirovannye-materialy-dlya-uchyoby)
 - Shazoo / [Преподаватели начали использовать ИИ для борьбы со студенческим плагиатом](https://shazoo.ru/2025/06/21/169339/prepodavateli-nacali-ispolzovat-ii-dlia-borby-so-studenceskim-plagiatom)
+
+# Apps
+
+- App Store
+   - [Classroom](https://apps.apple.com/kz/app/classroom/id1358883623?mt=12)  *Your new teaching assistant*

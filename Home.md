@@ -98,10 +98,6 @@
 - [[Metaverse|Metaverse]]
 
 
-- [[Spreadsheets|Spreadsheets]]
-- [[Excel|Excel]]
-
-
 - [[3D printing|3D printing]]
 - [[CAD|CAD]]
 
@@ -293,3 +289,5 @@
 - [[BI|BI]]
 - [[HTML|HTML]]
 - [[Node.js|Node.js]]
+- [[Photo|Photo]]
+- [[Office|Office]]

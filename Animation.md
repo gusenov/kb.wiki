@@ -59,6 +59,8 @@
 
 # Apps
 
+- App Store
+   - [Motion: Animate Effects](https://apps.apple.com/kz/app/motion-animate-effects/id6746637149?mt=12)  *Create motion graphics*
 - [Top 8 3D Animation Software](https://www.linkedin.com/posts/the-blender-launchpad-by-muzahid-maruf_3d-animation-is-no-longer-just-for-hollywood-activity-7369312951960334339-LwO1) by *Muzahid Maruf*
 
 # Lottie

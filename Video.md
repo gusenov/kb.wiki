@@ -3,6 +3,13 @@
 - XDA / [I built a video editing workflow with nothing but free and open-source tools](https://www.xda-developers.com/built-video-editing-workflow-with-free-open-source-tools/)
 - MIT Technology Review / [Video is now the medium of our lives](https://www.technologyreview.com/2024/08/24/1096621/video-cultural-impact-learning-communication/)
 
+# Apps
+
+- App Store
+   - [Final Cut Pro: Create Video](https://apps.apple.com/kz/app/final-cut-pro-create-video/id1631624924)  *Tell stories that move*
+   - [Compressor: Encode media](https://apps.apple.com/kz/app/compressor-encode-media/id6746516157?mt=12)  *Export video to any format*
+   - [Compressor](https://apps.apple.com/kz/app/compressor/id424390742?mt=12)  *Powerful encoding. Delivered.*
+
 # Wikipedia
 
 - [360-degree video](https://en.wikipedia.org/wiki/360-degree_video)
