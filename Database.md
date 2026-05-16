@@ -187,3 +187,7 @@
 # Benchmarks
 
 - [ClickBench — a Benchmark For Analytical DBMS](https://benchmark.clickhouse.com/)
+
+# ClickHouse
+
+- [В ClickHouse одна плоская таблица лучше, чем несколько соединенных таблиц](https://habr.com/ru/articles/884932/)
