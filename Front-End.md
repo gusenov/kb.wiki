@@ -64,3 +64,9 @@
 
 - roadmap.sh / [Frontend Projects](https://roadmap.sh/frontend/projects)
 - YouTube / [Fireship](https://www.youtube.com/@Fireship) / [Frontend Mini Projects](https://www.youtube.com/playlist?list=PL0vfts4VzfNjfHKRKkMjm_xUXglH6HtL1)
+
+# AI
+
+- Claude
+   - [frontend-design skill](https://github.com/anthropics/skills/tree/main/skills/frontend-design)
+   - [github.com/anthropics/skills/tree/main/skills/web-artifacts-builder](https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder)

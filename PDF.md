@@ -32,3 +32,8 @@
    - Взлом зашифрованного pdf-файла
       - [Взлом зашифрованных архивов rar, zip, 7z. Утилиты pdfcrack, rarcrack и не только](https://habr.com/ru/articles/906076/)
       - [Часть 2](https://habr.com/ru/articles/907726/)
+
+# AI
+
+- Claude
+   - [skill for pdf](https://github.com/anthropics/skills/tree/main/skills/pdf)

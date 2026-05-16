@@ -125,3 +125,8 @@
 # Curriculum, roadmaps
 
 - [roadmap.sh/qa](https://roadmap.sh/qa)
+
+# AI
+
+- Claude
+   - [github.com/anthropics/skills/tree/main/skills/webapp-testing](https://github.com/anthropics/skills/tree/main/skills/webapp-testing)

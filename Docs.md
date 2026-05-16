@@ -10,3 +10,8 @@
 # Curriculum, roadmaps
 
 - [roadmap.sh/technical-writer](https://roadmap.sh/technical-writer)
+
+# AI
+
+- Claude
+   - [github.com/anthropics/skills/tree/main/skills/doc-coauthoring](https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring)

@@ -19,3 +19,8 @@
    - [Editing Excel Spreadsheets in Python With openpyxl](https://realpython.com/courses/editing-excel-python-openpyxl/)  *how to manipulate Excel spreadsheets, extract information from spreadsheets, create simple or more complex spreadsheets, including adding styles*
    - [A Guide to Excel Spreadsheets in Python With openpyxl](https://realpython.com/openpyxl-excel-spreadsheets-python/)
 - XDA / [Can Python do everything Excel can?](https://www.xda-developers.com/can-python-do-everything-excel-can/)
+
+# AI
+
+- Claude
+   - [skill for xlsx](https://github.com/anthropics/skills/tree/main/skills/xlsx)
