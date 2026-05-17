@@ -2,6 +2,7 @@
 
 - [EditorConfig](https://editorconfig.org/)  *helps maintain consistent coding styles for multiple developers working on the same project across various editors and IDEs.*
 - Хабр / [Ни одного лишнего блюра: хардкорная оптика IDE для тех, кто пишет код десятилетия подряд](https://habr.com/ru/articles/955336/)
+- [antirez/kilo](https://github.com/antirez/kilo)  *A text editor in less than 1000 LOC with syntax highlight and search.*
 
 # Wikipedia
 
