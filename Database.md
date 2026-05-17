@@ -23,6 +23,8 @@
    - Horizontal Scaling
 - Stack Overflow / [database - What is the format of a data dictionary?](https://stackoverflow.com/questions/3095742/what-is-the-format-of-a-data-dictionary)
 - YouTube / [@SoftwareDeveloperDiaries](https://www.youtube.com/@SoftwareDeveloperDiaries) / [Databases 101](https://www.youtube.com/playlist?list=PL5Lsd0YA4OME2HC5m9QSfXG9cxb9Cvz5L)
+- [ghaiklor/awesome-internals](https://github.com/ghaiklor/awesome-internals)
+   - [awesome-internals](https://ghaiklor.github.io/awesome-internals/#databases)
 
 # History, evolution
 

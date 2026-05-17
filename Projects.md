@@ -15,6 +15,9 @@
 - YouTube
    - [Building Projects](https://www.youtube.com/playlist?list=PLPoSdR46FgI4K36elsmeoUynDUXhjvtEn) by [Francesco Ciulla](https://www.youtube.com/@francescociulla)
    - [Fireship](https://www.youtube.com/@Fireship) / [Frontend Mini Projects](https://www.youtube.com/playlist?list=PL0vfts4VzfNjfHKRKkMjm_xUXglH6HtL1)
+- [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning)  *Curated list of project-based tutorials*
+- [CodeCrafters](https://codecrafters.io/)  *Rebuild the tools you use every day with your own hands. Recreate Redis, Git, SQLite - from scratch, in your language, in your IDE.*
+   - [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x)  *Master programming by recreating your favorite technologies from scratch.*
 
 # Guessing Game
 

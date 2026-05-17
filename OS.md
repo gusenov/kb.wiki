@@ -14,6 +14,8 @@
 - [Puter](https://puter.com/)
    - [HeyPuter/puter](https://github.com/heyPuter/puter/)  *🌐 The Internet OS! Free, Open-Source, and Self-Hostable.*
 - HowToGeek.com / [9 Open Source Operating Systems That Aren't Linux](https://www.howtogeek.com/open-source-operating-systems-that-arent-linux/)
+- [ghaiklor/awesome-internals](https://github.com/ghaiklor/awesome-internals)
+   - [awesome-internals](https://ghaiklor.github.io/awesome-internals/#operating-systems)
 
 # Books
 

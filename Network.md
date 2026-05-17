@@ -62,6 +62,8 @@
 - [iDebugAll/nextbox-ui-plugin](https://github.com/iDebugAll/nextbox-ui-plugin)  *Next-Gen Topology Visualization Plugin for NetBox Powered by topoSphere SDK*
 - [What are the most important trends in computer networking?](https://www.linkedin.com/posts/association-for-computing-machinery_what-are-the-most-important-trends-in-computer-activity-7356021405102006272-R5RK/)
 - Хабр / [Немного о культуре монтажа СКС: как отличить грамотный монтаж СКС от «халтуры»](https://habr.com/ru/companies/x-com/articles/931642/)
+- [ghaiklor/awesome-internals](https://github.com/ghaiklor/awesome-internals)
+   - [awesome-internals](https://ghaiklor.github.io/awesome-internals/#network)
 
 # Overview, birdseye view
 
