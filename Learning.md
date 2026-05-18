@@ -65,6 +65,7 @@
    - [МФТИ, Физтех](https://openedu.ru/university/mipt/)
 - МГУ имени М. В. Ломоносова
    - [teach-in.ru](https://teach-in.ru/)  *Открытые видеолекции учебных курсов МГУ*
+- [Это химфак МГУ, детка!](https://chembaby.ru/)
 - [Университет ИТМО](https://itmo.ru/)
    - [Электронная информационно-образовательная среда](https://de.ifmo.ru/)
       - [Электронные учебники](https://de.ifmo.ru/bk_netra/select.php)
