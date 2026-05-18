@@ -42,6 +42,7 @@
 
 - Library Genesis
    - [Википедия](https://ru.wikipedia.org/wiki/Library_Genesis)
+   - [r/libgen](https://www.reddit.com/r/libgen)
 - Z-Library
    - [Википедия](https://ru.wikipedia.org/wiki/Z-Library)
    - [CNews / ФБР заблокировали доступ к Z-Library. Студенты и преподаватели сравнивают происходящее с поджогом Александрийской библиотеки.](https://www.cnews.ru/news/top/2022-11-08_vlasti_ssha_obyavili_ohotu)

@@ -276,6 +276,7 @@
 - Courses
    - Открытое образование
       - [Аналитическая геометрия](https://openedu.ru/course/mipt/AN_GEOM/)
+- r/mathematics / [Demidovich](https://www.reddit.com/r/mathematics/comments/1jdpfsi/demidovich/?show=original)
 
 ## Computational geometry
 
@@ -316,23 +317,6 @@
 - Wikipedia
    - [Major topics in mathematical analysis](https://en.wikipedia.org/wiki/Template:Analysis-footer)
    - [Principles of Mathematical Analysis](https://en.wikipedia.org/wiki/Principles_of_Mathematical_Analysis)  *colloquially known as "PMA" or "Baby Rudin," is an undergraduate real analysis textbook written by Walter Rudin.*
-- Calculus Made Easy, by Silvanus P. Thompson, 1910
-   - [Twitter / How a book written in 1910 could teach you calculus better than several books of today](https://twitter.com/Rainmaker1973/status/1550843176851841031)
-   - [PDF](http://djm.cc/library/Calculus_Made_Easy_Thompson.pdf)
-   - [with the table of contents](http://calculusmadeeasy.org/)
-   - reddit
-      - r/interestingasfuck
-         - [How a book written in 1910 could teach you calculus better than several books of today.](https://www.reddit.com/r/interestingasfuck/comments/128ta0n/how_a_book_written_in_1910_could_teach_you/)
-      - r/calculus
-         - [How a book written in 1910 could teach you calculus better than several books of today.](https://www.reddit.com/r/calculus/comments/129yp7n/how_a_book_written_in_1910_could_teach_you/)
-- **Calculus - For The Practical Man** by *Thompson, J. E.*
-   - archive.org
-      - [🔗](https://archive.org/details/calulusforthepra000526mbp)
-      - [🔗](https://archive.org/details/in.ernet.dli.2015.462654)
-   - [Richard Feynman used this book to master calculus when he was 15.](https://x.com/PhysInHistory/status/2055355590545973417/photo/1)
-   - r/learnmath / [[High School] Does the book "Calculus for the practical man" teach all the same principles as a Calc 1 course?](https://www.reddit.com/r/learnmath/comments/aqu4up/high_school_does_the_book_calculus_for_the/)
-- [**Calculus. A Guide to Developing Lasting Intuition**](https://betterexplained.com/calculus-complete/calculus-better-explained.pdf) by *Kalid Azad*
-- Зорич «Математический анализ»
 - Courses
    - Открытое образование
       - [Введение в математический анализ для поступающих в магистратуру](https://openedu.ru/course/mipt/MA1/)
@@ -344,6 +328,45 @@
    - Рваная, чудовищная функция, которая сломала математический анализ
       - [Хабр](https://habr.com/ru/articles/883880/)
       - [Пикабу](https://pikabu.ru/story/rvanaya_chudovishchnaya_funktsiya_kotoraya_slomala_matematicheskiy_analiz_12386813)
+- Books
+   - [eqworld.ipmnet.ru](https://eqworld.ipmnet.ru/ru/library/mathematics/calculus.htm)
+   - dxdy.ru / [Книги по математическому анализу и другим дисциплинам.](https://dxdy.ru/topic24180.html)
+   - r/math
+      - [Anyone else here subsisted on a diet of these Soviet math books? (examples follow)](https://www.reddit.com/r/math/comments/txoon/anyone_else_here_subsisted_on_a_diet_of_these/?show=original)
+   - [Хинчин А.Я.](https://ru.wikipedia.org/wiki/%D0%A5%D0%B8%D0%BD%D1%87%D0%B8%D0%BD,_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%AF%D0%BA%D0%BE%D0%B2%D0%BB%D0%B5%D0%B2%D0%B8%D1%87)
+      - [publ.lib.ru](https://publ.lib.ru/ARCHIVES/H/HINCHIN_Aleksandr_Yakovlevich/_Hinchin_A.Ya..html)
+      - Восемь лекций по математическому анализу (Александр Яковлевич Хинчин)
+         - [archive.org](https://archive.org/details/B-001-037-068-ALL)
+         - [mccme.ru](https://old.mccme.ru//free-books//djvu/hinchin.htm)
+      - Краткий курс математического анализа
+         - [koob.ru](https://www.koob.ru/hinchin/kratkiy_kurs_matem_analiza)
+   - Курс математического анализа (Бермант А.Ф.)
+      - twirpx.com
+         - [Бермант А.Ф., Араманович И.Г. Краткий курс математического анализа для втузов](https://www.twirpx.com/file/70586/)
+         - Бермант А.Ф. Курс математического анализа.
+            - [Часть 1](https://www.twirpx.com/file/110037/)
+            - [Часть 2](https://www.twirpx.com/file/110042/)
+         - [Бермант А.Ф. Краткий курс математического анализа для втузов](https://www.twirpx.com/file/841610/)
+   - Calculus Made Easy, by Silvanus P. Thompson, 1910
+      - [Twitter / How a book written in 1910 could teach you calculus better than several books of today](https://twitter.com/Rainmaker1973/status/1550843176851841031)
+      - [PDF](http://djm.cc/library/Calculus_Made_Easy_Thompson.pdf)
+      - [with the table of contents](http://calculusmadeeasy.org/)
+      - reddit
+         - r/interestingasfuck
+            - [How a book written in 1910 could teach you calculus better than several books of today.](https://www.reddit.com/r/interestingasfuck/comments/128ta0n/how_a_book_written_in_1910_could_teach_you/)
+         - r/calculus
+            - [How a book written in 1910 could teach you calculus better than several books of today.](https://www.reddit.com/r/calculus/comments/129yp7n/how_a_book_written_in_1910_could_teach_you/)
+   - **Calculus - For The Practical Man** by *Thompson, J. E.*
+      - archive.org
+         - [🔗](https://archive.org/details/calulusforthepra000526mbp)
+         - [🔗](https://archive.org/details/in.ernet.dli.2015.462654)
+      - [Richard Feynman used this book to master calculus when he was 15.](https://x.com/PhysInHistory/status/2055355590545973417/photo/1)
+      - r/learnmath / [[High School] Does the book "Calculus for the practical man" teach all the same principles as a Calc 1 course?](https://www.reddit.com/r/learnmath/comments/aqu4up/high_school_does_the_book_calculus_for_the/)
+   - [**Calculus. A Guide to Developing Lasting Intuition**](https://betterexplained.com/calculus-complete/calculus-better-explained.pdf) by *Kalid Azad*
+   - Зорич «Математический анализ»
+   - Сборник задач по курсу математического анализа (Георгий Николаевич Берман)
+      - [archive.org](https://archive.org/details/Sbornik-zadach-matanaliz-Berman-2001/Berman/)
+      - [Google Books](https://books.google.kz/books/about/%D0%A1%D0%B1%D0%BE%D1%80%D0%BD%D0%B8%D0%BA_%D0%B7%D0%B0%D0%B4%D0%B0%D1%87_%D0%BF%D0%BE_%D0%BA%D1%83%D1%80%D1%81.html?id=IN4ExQEACAAJ)
 
 ## Integration
 

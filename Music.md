@@ -7,6 +7,8 @@
    - [chaosprint/glicol: Graph-oriented live coding language and music DSP library written in Rust](https://github.com/chaosprint/glicol)
 - Real Python / [Build a Guitar Synthesizer: Play Musical Tablature in Python](https://realpython.com/python-guitar-synthesizer/)  *In this tutorial, you'll build a guitar synthesizer using Python. You'll model vibrating strings, simulate strumming techniques, read tablature, and apply audio effects. By the end, you'll have created a digital guitar that can play any song.*
 - GISMETEO.ru / [Некоторые люди генетически более предрасположены к музыке](https://www.gismeteo.ru/news/science/nekotorye-ljudi-geneticheski-bolee-predraspolozheny-k-muzyke/)
+- [r/musictheory](https://www.reddit.com/r/musictheory/)
+   - [What's a good book on harmony for complete idiots?](https://www.reddit.com/r/musictheory/comments/l06g27/whats_a_good_book_on_harmony_for_complete_idiots/)
 
 # Apps
 
