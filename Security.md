@@ -11,6 +11,7 @@
 - Skillbox Media / [Топ-9 лучших менеджеров паролей для хранения и защиты ваших данных](https://skillbox.ru/media/code/top-9-menedzherov-paroley-na-kazhdyy-den/)
 - [zaproxy/zaproxy: The ZAP by Checkmarx Core project](https://github.com/zaproxy/zaproxy)  *is the world’s most widely used web app scanner.*
 - roadmap.sh / [API Security Best Practices](https://roadmap.sh/api-security-best-practices)
+- [beneath the surface, much of modern life is built on one fundamental idea: We are constantly trying to outpace guessing.](https://www.linkedin.com/posts/daniel-buchta-4355b1b6_avenue78-share-7461999745469857792--k2n)
 
 # What's next
 
