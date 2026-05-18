@@ -320,6 +320,17 @@
    - [Twitter / How a book written in 1910 could teach you calculus better than several books of today](https://twitter.com/Rainmaker1973/status/1550843176851841031)
    - [PDF](http://djm.cc/library/Calculus_Made_Easy_Thompson.pdf)
    - [with the table of contents](http://calculusmadeeasy.org/)
+   - reddit
+      - r/interestingasfuck
+         - [How a book written in 1910 could teach you calculus better than several books of today.](https://www.reddit.com/r/interestingasfuck/comments/128ta0n/how_a_book_written_in_1910_could_teach_you/)
+      - r/calculus
+         - [How a book written in 1910 could teach you calculus better than several books of today.](https://www.reddit.com/r/calculus/comments/129yp7n/how_a_book_written_in_1910_could_teach_you/)
+- **Calculus - For The Practical Man** by *Thompson, J. E.*
+   - archive.org
+      - [🔗](https://archive.org/details/calulusforthepra000526mbp)
+      - [🔗](https://archive.org/details/in.ernet.dli.2015.462654)
+   - [Richard Feynman used this book to master calculus when he was 15.](https://x.com/PhysInHistory/status/2055355590545973417/photo/1)
+   - r/learnmath / [[High School] Does the book "Calculus for the practical man" teach all the same principles as a Calc 1 course?](https://www.reddit.com/r/learnmath/comments/aqu4up/high_school_does_the_book_calculus_for_the/)
 - [**Calculus. A Guide to Developing Lasting Intuition**](https://betterexplained.com/calculus-complete/calculus-better-explained.pdf) by *Kalid Azad*
 - Зорич «Математический анализ»
 - Courses
