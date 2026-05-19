@@ -18,7 +18,7 @@
             - **[[Kotlin|Kotlin]]**
                - *считается преемником Java [🔗](https://www.cnews.ru/news/top/2022-07-21_google_sozdaet_ubijtsu_s)*
                - *Modern Java for Android (JetBrains) [🔗](https://www.grilly.com/posts/programming-languages-reason-to-exist/)*
-         - **Rust**
+         - **Rust** [🔗](https://github.com/gusenov/examples-rust/wiki/Links)
             - *promising replacement for C and C++, particularly for systems-level programming, infrastructure projects, embedded software development [🔗](https://www.zdnet.com/article/programming-languages-its-time-to-stop-using-c-and-c-for-new-projects-says-microsoft-azure-cto/)*
             - *Memory safety with zero overhead (Mozilla) [🔗](https://www.grilly.com/posts/programming-languages-reason-to-exist/)*
             - *Low-level systems programming. [🔗](https://huijzer.xyz/posts/67)*

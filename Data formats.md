@@ -1,5 +1,5 @@
 - [[XML|XML]]
-- [[JSON|JSON]]
+- JSON [🔗](https://github.com/gusenov/examples-rust/wiki/Links)
 
 # Wiki
 
