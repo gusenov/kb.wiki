@@ -80,6 +80,10 @@
 
 - “the book,” [The Rust Programming Language](https://doc.rust-lang.org/stable/book/index.html) / [An I/O Project: Building a Command Line Program](https://doc.rust-lang.org/stable/book/ch12-00-an-io-project.html)
 
+# AI Coding Agent
+
+- [How to Build an AI Coding Agent with Python and Gemini](https://www.freecodecamp.org/news/build-an-ai-coding-agent-with-python-and-gemini/)
+
 # LOLZ
 
 - [John decides to work on a side personal project](https://www.linkedin.com/posts/javascript-developer_activity-7394664148342685697-sJwA/)
