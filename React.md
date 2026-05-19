@@ -101,3 +101,7 @@
 # From scratch, reinventing a wheel
 
 - Хабр / [Быстрый старт: пишем фреймворк для фронтенда](https://habr.com/ru/companies/vk/articles/926062/)
+
+# Monetization
+
+- Т⁠—⁠Ж / [Как студия одного человека делает веб-продукты на Next.js: стек, цены, провалы](https://t-j.ru/studiia-odnogo-cheloveka-delaet-veb-produkty/)

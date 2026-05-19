@@ -36,6 +36,10 @@
 - New-Science.ru / [Квантовые компьютеры моделируют рождение частиц в расширяющейся Вселенной](https://new-science.ru/kvantovye-kompjutery-modelirujut-rozhdenie-chastic-v-rasshiryajushhejsya-vselennoj/)  *10.02.2025*
 - SecurityLab.ru / [Смоделировать невозможное: квантовый алгоритм раскрывает тайны звёздных взрывов](https://www.securitylab.ru/news/556371.php)  *12 февраля, 2025*
 
+# Monetization
+
+- Digital Business / [Продает астротуры и зарабатывает на этом больше 1 млн](https://digitalbusiness.kz/2026-04-02/svarshchik-iz-pavlodara-prodaet-astroturi-i-zarabativaet-na-etom-bolshe-1-mln-tenge-v-mesyats/)
+
 # LOLZ
 
 - Если маленький ребенок когда-нибудь спросит вас почему небо голубое, лучше, если вы посмотрите ему прямо в глаза и скажете: "Оно голубое из-за квантовых эффектов в рэлеевском рассеянии вместе с недостатком приемников фиолетового цвета в нашей сетчатке. [🔗](https://pikabu.ru/story/esli_malenkiy_rebenok_kogdanibud_sprosit_vas_pochemu_nebo_goluboe_555168)
