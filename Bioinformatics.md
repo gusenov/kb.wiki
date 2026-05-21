@@ -32,6 +32,8 @@
 - [sandbox.bio](https://sandbox.bio/)  *Interactive bioinformatics tutorials*
 - [Collection of bioinformatics resources provided by the Berkeley Library](https://guides.lib.berkeley.edu/bioinformatics)
    - [LinkedIn](https://www.linkedin.com/posts/said-el-hasnaoui-821083156_i-wanted-to-share-a-fantastic-collection-activity-7278729756622172161-ZQKR/)
+- [Bioinformatics tutorials](https://mpop.gitbook.io/bioinformatics-tutorials)
+   - [Mihai Pop](https://www.linkedin.com/posts/mihai-pop-phd_bioinformatics-tutorials-share-7462219370736381953-rTMi)
 
 # Problems, open problems, challenges
 
