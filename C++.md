@@ -118,6 +118,8 @@
    - [C++ Developer Guide](https://abseil.io/docs/cpp/)
    - [C++ Tips of the Week](https://abseil.io/tips/)
 - [cppreference.com / A list of open source C++ libraries](https://en.cppreference.com/w/cpp/links/libs)
+- [woven-by-toyota/arene-base](https://github.com/woven-by-toyota/arene-base)  *A Foundational C++ Library for Safety-Critical Software.*
+   - It is a base level C++ library intended for use in Safety Critical software, including Automotive software, so complies woth AUTOSAR guidelines. It includes fixed-capacity containers without dynamic allocation, as well as backports of recent library features like span and mdspan. [🔗](https://www.linkedin.com/posts/anthonyajwilliams_github-woven-by-toyotaarene-base-a-foundational-share-7461046006516768768-WPFi)
 
 ## Boost
 
