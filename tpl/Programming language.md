@@ -57,3 +57,5 @@
 # Project Structure
 
 # Packaging
+
+# Serialization
