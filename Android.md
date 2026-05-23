@@ -78,3 +78,11 @@
 # Curriculum, roadmaps
 
 - [roadmap.sh/android](https://roadmap.sh/android)
+
+# Reversing
+
+- [Android App Reverse Engineering 101](https://www.ragingrock.com/AndroidAppRE/)
+   - [maddiestone/AndroidAppRE](https://github.com/maddiestone/AndroidAppRE)
+- [user1342/Awesome-Android-Reverse-Engineering](https://github.com/user1342/Awesome-Android-Reverse-Engineering)  *A curated list of awesome Android Reverse Engineering training, resources, and tools.*
+- Medium
+   - [How to reverse engineering an Android App and Its API— Example with an app from the US government](https://medium.com/@francoisdexemple/how-to-reverse-engineering-an-android-app-and-its-api-example-with-an-app-from-the-us-government-5172c3bea2af)

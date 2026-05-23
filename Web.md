@@ -110,3 +110,7 @@
       - [JUL 24TH, 2014](https://pastebin.com/3VAYADCd)
       - [NOV 8TH, 2015](https://pastebin.com/ytWW0UfU)
    - [JUN 4TH, 2018](https://pastebin.com/PbhEtPAB)
+
+# Reversing
+
+- freeCodeCamp.org / [How to Reverse Engineer a Website – a Guide for Developers](https://www.freecodecamp.org/news/how-to-reverse-engineer-a-website/)
