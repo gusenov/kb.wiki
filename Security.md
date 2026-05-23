@@ -62,7 +62,15 @@
 
 - [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra)  *Ghidra is a software reverse engineering (SRE) framework*
 - ["Reverse Engineering for Beginners" free book](https://beginners.re/)
+- [mytechnotalent/Reverse-Engineering](https://github.com/mytechnotalent/Reverse-Engineering/)  *A FREE comprehensive reverse engineering tutorial covering x86, x64, 32-bit/64-bit ARM, 8-bit AVR and 32-bit RISC-V architectures.*
 - [albertan017/LLM4Decompile](https://github.com/albertan017/LLM4Decompile)  *Reverse Engineering: Decompiling Binary Code with Large Language Models*
+- [ReversingID/Awesome-Reversing](https://github.com/ReversingID/Awesome-Reversing)
+- [r/ReverseEngineering](https://www.reddit.com/r/ReverseEngineering/)
+- udemy
+   - [Reverse Engineering Bootcamp:Ghidra, IDA, Linux, and x86_64](https://www.udemy.com/course/reverse-engineering-malware-analysis/)
+   - [Reverse Engineering Essentials](https://www.udemy.com/course/reverse-engineering-essentials/)
+- [Reverse Engineering Guide for Beginners: Methodology and tools](https://archive.0x00sec.org/t/re-guide-for-beginners-methodology-and-tools/2242)
+   - [Hacker News](https://news.ycombinator.com/item?id=18776618)
 
 # Community
 
