@@ -6,6 +6,7 @@
 - Skillbox Media / [Что происходит с мышлением при чтении сложных философских текстов](https://skillbox.ru/media/education/chto-proiskhodit-s-myshleniem-pri-chtenii-slozhnykh-filosofskikh-tekstov/)
 - [Why every AI engineer should read philosophy](https://www.linkedin.com/posts/becheung_ai-philosophy-softwareengineering-share-7453444279525519360-tsqE/)
 - [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/)
+- [Internet Encyclopedia of Philosophy](https://iep.utm.edu/)  *An encyclopedia of philosophy articles written by professional philosophers.*
 
 # Community
 
