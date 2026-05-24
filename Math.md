@@ -305,6 +305,7 @@
 - [The Origins of Trigonometric Functions (sine, cosine, tangent, cotangent, secant, and cosecant)](https://www.cantorsparadise.com/the-origins-of-trigonometric-functions-sine-cosine-tangent-cotangent-secant-and-cosecant-d6dad7d8bef8) by *Sunny Labh*
 - YouTube
    - [Уроки Шаталова / Тригонометрия](https://www.youtube.com/playlist?list=PLQelkEOscFG-m50VZjkErP_Tx3C01YgV3)
+- [Trigonometry is full of repeating patterns 🔺📐](https://www.linkedin.com/posts/trigonometry-is-full-of-repeating-patterns-ugcPost-7464181767646699520-ijVY/)
 
 # Topology
 
