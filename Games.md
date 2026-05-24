@@ -300,6 +300,8 @@
       - [рогалик](https://ru.wikipedia.org/wiki/Roguelike)  *генерируемые случайным образом уровни, пошаговость и необратимость смерти персонажа*
 - YouTube
    - [Что такое РОГАЛИКИ и почему они популярны?](https://www.youtube.com/watch?v=zLu6VJcIzrw) by *[xDlate](https://www.youtube.com/@Xdlate)*
+- GitHub.blog / [Dungeons & Desktops: 10 roguelikes that never die (because their communities won’t let them)](https://github.blog/open-source/gaming/dungeons-desktops-10-roguelikes-that-never-die-because-their-communities-wont-let-them/)
+   - [LinkedIn](https://www.linkedin.com/posts/dungeons-desktops-10-roguelikes-that-never-share-7461480596104462336-AHqI/)
 
 #### [Caves of Qud](https://www.cavesofqud.com/)  *is a science fantasy RPG & roguelike epic.*
 
