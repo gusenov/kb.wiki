@@ -1,22 +1,33 @@
 - [Stepik](https://stepik.org/)
-   - [SF Education — онлайн-университет](https://stepik.org/users/110465459/teach)
    - Москва
       - [Курсы ЦРИТО МФТИ](https://stepik.org/users/176512818/teach)
       - [МГИМО МИД России](https://stepik.org/org/mgimo)
    - Санкт‑Петербург
       - [ЦНОТ СПбГЭТУ "ЛЭТИ"](https://stepik.org/users/56390506/teach)
       - [European University at St Petersburg](https://stepik.org/org/eu)
-   - [Томский государственный университет](https://stepik.org/org/tsu)
-   - [Казанский федеральный университет (КФУ)](https://stepik.org/org/kfu)
-   - [Алтайский государственный университет](https://stepik.org/org/altsu)
+      - [СПбПУ (Политех)](https://stepik.org/org/polytech)
+      - [МНМЦ СПбГУ](https://stepik.org/org/ismc-spbu)
+   - Томск
+      - [Томский государственный университет](https://stepik.org/org/tsu)
+   - Казань
+      - [Казанский федеральный университет (КФУ)](https://stepik.org/org/kfu)
+   - Самара
+      - [Самарский университет](https://stepik.org/org/ssau)
+   - Тюмень
+      - [Тюменский государственный университет (ТюмГУ)](https://stepik.org/org/utmn)
+   - Дальний Восток
+      - [Дальневосточный федеральный университет](https://stepik.org/org/fefu)
+   - Алтай
+      - [Алтайский государственный университет](https://stepik.org/org/altsu)
+   - [Академия Яндекса](https://stepik.org/org/yandex_academy)
+   - [Высшая школа экономики (НИУ ВШЭ)](https://stepik.org/org/hse)
+   - [Computer Science Center (CS центр)](https://stepik.org/org/compscicenter)
+   - [SF Education — онлайн-университет](https://stepik.org/users/110465459/teach)
    - [ИИТО ЮНЕСКО](https://stepik.org/users/119747686/teach)
    - [Южный федеральный университет](https://stepik.org/org/sfedu)
-   - [Тюменский государственный университет (ТюмГУ)](https://stepik.org/org/utmn)
    - [СЗИУ РАНХиГС](https://stepik.org/users/18316950/teach)
    - [RUDN University](https://stepik.org/org/rudn)
    - [БФУ им. И. Канта](https://stepik.org/org/bfu)
-   - [Дальневосточный федеральный университет](https://stepik.org/org/fefu)
-   - [Самарский университет](https://stepik.org/org/ssau)
    - [Открытая онлайн-академия Финансового университета](https://stepik.org/users/543686602/teach)
    - [ФГБОУ ВО "КГТУ"](https://stepik.org/org/klgturu)
 - [Национальный Открытый Университет "ИНТУИТ"](https://intuit.ru/)
