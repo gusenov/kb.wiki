@@ -721,10 +721,22 @@
 - xenaproject.wordpress.com / [Can AI do maths yet? Thoughts from a mathematician.](https://xenaproject.wordpress.com/2024/12/22/can-ai-do-maths-yet-thoughts-from-a-mathematician/)  *December 22, 2024*
 - MIT Technology Review / [What’s next for AI and math](https://www.technologyreview.com/2025/06/04/1117753/whats-next-for-ai-and-math/)  *The last year has seen rapid progress in the ability of large language models to tackle math at high school level and beyond. Is AI closing in on human mathematicians?* [🔗](https://www.linkedin.com/posts/mit-technology-review_whats-next-for-ai-and-math-activity-7381950168834715648-QcTG/)
 - SecurityLab.ru
+   - [Искусственный интеллект DeepMind превзошел людей в решении математических задач](https://www.securitylab.ru/news/544624.php)
+   - [MATHVISTA: ИИ, который может спасти мир от сложных математических проблем](https://www.securitylab.ru/news/545584.php)
    - [Математика больше не эксклюзивна человеку. И это — начало новой эры](https://www.securitylab.ru/news/560166.php)  *7 июня, 2025*
    - [Тест Гёделя пройден: GPT-5 первым из ИИ создал новую математику вместо решения старых задач](https://www.securitylab.ru/news/564002.php)
 - Хабр
    - [Как DeepSeek создает новые (мета)математические теории](https://habr.com/ru/articles/900426/)  *13 апр 2025*
    - [Google DeepMind представила ИИ, который помогает математикам открывать новые теоремы](https://habr.com/ru/companies/bothub/news/952780/)
    - [GPT-5-Pro необычным способом «закрыла» нерешенную математическую задачу](https://habr.com/ru/news/955704/)
+   - [Математик создал задачу, неподвластную ИИ. GPT-5.4 ее решила](https://habr.com/ru/news/1010196/)  *14 мар 2026*
 - [gpt5 can solve MINOR open math problems, those that would require a day/few days of a good PhD student](https://www.linkedin.com/posts/sebastien-bubeck-6b558a1a5_its-becoming-increasingly-clear-that-gpt5-activity-7376678284044120064-sbDr/)
+- Medium / [If AI doesn’t Think, why can it do Math?](https://fferoz.medium.com/if-ai-doesnt-think-why-can-it-do-math-311493d3cffa)  *Jan 4, 2026*
+   - Хабр
+      - [Если ИИ не мыслит, то как он решает математические задачи?](https://habr.com/ru/companies/bothub/articles/983426/)
+      - [Почему ИИ решает математические задачи, если не умеет думать](https://habr.com/ru/articles/1032948/)
+- [AI has not solved mathematics](https://www.linkedin.com/posts/valerio-capraro-675235a9_ai-has-not-solved-mathematics-let-me-explain-share-7463197514440134657-jfwa/)
+- iXBT
+   - [Шахматный ИИ не смог освоить игру Ним из-за неспособности освоить математическую логику](https://www.ixbt.com/live/sw/specialisty-obnaruzhili-slepye-zony-v-tehnologii-obucheniya-shahmatnyh-ii.html)  *16 марта 2026*
+   - [Искусственный интеллект от OpenAI сокрушил 80-летнюю математическую гипотезу Пауля Эрдёша](https://www.ixbt.com/news/2026/05/21/iskusstvennyj-intellekt-ot-openai-sokrushil-80letnjuju-matematicheskuju-gipotezu-paulja-jerdjosha.html)  *2026-05-21*
+- QuantaMagazine.org / [The AI Revolution in Math Has Arrived](https://www.quantamagazine.org/the-ai-revolution-in-math-has-arrived-20260413/)  *April 13, 2026*
