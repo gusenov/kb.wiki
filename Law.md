@@ -1,3 +1,5 @@
+# misc.
+
 - [vc.ru / Право](https://vc.ru/legal)
 - **[Computable Models of the Law. Languages, Dialogues, Games, Ontologies](https://link.springer.com/book/10.1007/978-3-540-85569-9#about)** by *Pompeu Casanovas, Giovanni Sartor, Núria Casellas, Rossella Rubino* - 344 pages
 - [Generative AI could radically alter the practice of law](https://www.economist.com/business/2023/06/06/generative-ai-could-radically-alter-the-practice-of-law)
@@ -26,4 +28,6 @@
 
 # AI
 
-- Хабр / [Что происходит на рынке LegalTech, и как в него интегрируют искусственный интеллект](https://habr.com/ru/companies/technokratos/articles/936640/)
+- Хабр
+   - [Что происходит на рынке LegalTech, и как в него интегрируют искусственный интеллект](https://habr.com/ru/companies/technokratos/articles/936640/)
+- [хороший LegalTech-продукт нельзя построить в отрыве от реальной практики юристов](https://www.linkedin.com/posts/adil-qali-46263230a_%D0%BC%D0%B5%D1%81%D1%8F%D1%86-%D0%BD%D0%B0%D0%B7%D0%B0%D0%B4-%D0%BC%D1%8B-%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D0%BB%D0%B8-%D0%BE%D1%82%D0%BA%D0%B0%D0%B7-%D0%BE%D1%82-%D1%8E%D1%80%D1%84%D0%B8%D1%80%D0%BC%D1%8B-activity-7462396551823503361-SeII/)
