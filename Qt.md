@@ -1,3 +1,5 @@
+# misc.
+
 - **Getting Started with Qt 5. Introduction to programming Qt 5 for cross-platform application development** by *Benjamin Baka*
 - [Felgo Documentation](https://felgo.com/doc/)
    - [Build Apps](https://felgo.com/doc/apps/)
@@ -11,6 +13,10 @@
       - [Part 3 - Interpreting traces](https://www.kdab.com/full-stack-tracing-part-3/)
    - [Exporting 3D content for Qt 3D with Blender](https://www.kdab.com/exporting-3d-content-qt-3d-blender/)
 - DEVCLASS.com • [Interview: Chief maintainer of Qt project on language independence, KDE, and the pain of Qt 5 to Qt 6](https://devclass.com/2025/05/16/interview-chief-maintainer-of-qt-project-on-language-independence-kde-and-the-pain-of-qt-5-to-qt-6/)
+
+# Books
+
+- Хабр / [Как эволюционировала главная книга по Qt в России и чем удивляет 7-е издание](https://habr.com/ru/companies/bhv_publishing/articles/1035594/)
 
 # Codebase
 

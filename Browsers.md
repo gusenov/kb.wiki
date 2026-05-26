@@ -1,3 +1,5 @@
+# misc.
+
 - [WebKit](https://webkit.org/)  *is the web browser engine used by Safari, Mail, App Store, and many other apps on macOS, iOS, and Linux.*
 - [What happens when you type a URL into a browser?](https://www.linkedin.com/posts/bytebytego_systemdesign-coding-interviewtips-activity-7243109214888284160-2PIO/)
 - [The URL Journey: Navigating the Web](https://www.linkedin.com/posts/rocky-bhatia-a4801010_the-url-journey-navigating-the-web-when-activity-7268949462050332673-_YLm/)
@@ -45,6 +47,7 @@
    - [От клика до железа: хроника одного запроса. Часть 1](https://habr.com/ru/companies/nspk/articles/897598/)  *от интерфейса в браузере до запуска локального exe*
 - [𝗚𝗼𝗼𝗴𝗹𝗲 𝗵𝗮𝘀 𝗶𝗻𝘁𝗲𝗴𝗿𝗮𝘁𝗲𝗱 𝗚𝗲𝗺𝗶𝗻𝗶 𝗡𝗮𝗻𝗼 𝗶𝗻𝘁𝗼 𝘁𝗵𝗲 𝗱𝗲𝘃 𝘃𝗲𝗿𝘀𝗶𝗼𝗻 𝗼𝗳 𝗖𝗵𝗿𝗼𝗺𝗲](https://www.linkedin.com/posts/andreashorn1_google-gemininano-ai-activity-7216705855570780160-7Drs/)
 - forklog.com / [Google внедрила скам-детектор на базе ИИ в Chrome](https://forklog.com/news/ai/google-vnedrila-skam-detektor-na-baze-ii-v-chrome)  *09.05.2025*
+- freeCodeCamp.org / [How to Develop Chrome Extensions using Plasmo [Full Handbook]](https://www.freecodecamp.org/news/how-to-develop-chrome-extensions-using-plasmo-handbook/)  *how to develop extensions with Plasmo using React and TypeScript. You’ll also create content scripts, background services, and production-ready extension architecture.*
 
 # Chromium
 

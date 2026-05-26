@@ -8,3 +8,4 @@
 
 - Хабр
    - [Юнит-экономика: база простыми словами с примерами](https://habr.com/ru/articles/823626/)
+- [Just make it **exist first**. You can make it **good later**.](https://www.linkedin.com/feed/update/urn:li:groupPost:7037632-7464679474068885505/)

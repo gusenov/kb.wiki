@@ -468,6 +468,9 @@
    - YouTube / [@SoftwareDeveloperDiaries](https://www.youtube.com/@SoftwareDeveloperDiaries) / [Why did Tinder build a custom API Gateway?](https://youtu.be/VDHhyseuIBs)
 - Spotify
    - YouTube / [@SoftwareDeveloperDiaries](https://www.youtube.com/@SoftwareDeveloperDiaries) / [How Spotify's playback works under the hood](https://youtu.be/K26bGXVR-mE)
+- Shazam
+   - [How The Heck Does Shazam Work?](https://perthirtysix.com/how-the-heck-does-shazam-work)
+      - [Как работает Shazam?](https://habr.com/ru/companies/ruvds/articles/1035172/)
 
 # Evaluation, metrics, benchmarks
 

@@ -29,6 +29,10 @@
 
 - Хабр / [Софт для брокеров: как создавались первые биржевые программы](https://habr.com/ru/companies/onlinepatent/articles/830622/)
 
+# Today
+
+- [From NIC to P99: Engineering Low-Latency C++ Trading Systems in 2026](https://deepengineering.substack.com/p/from-nic-to-p99-engineering-low-latency)
+
 # Algorithmic Trading
 
 - freeCodeCamp.org

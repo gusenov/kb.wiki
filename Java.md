@@ -56,6 +56,7 @@
    - Хабр / [30 лет Java: от провалившегося гаджета до фундамента разработки ПО](https://habr.com/ru/articles/914970/)
 - [Key Features in the Last 4 LTS Releases](https://www.linkedin.com/posts/bhuvneshyadav02_java-java8-java11-activity-7397978412008628224-cuSj/)
 - [Java features](https://www.linkedin.com/posts/raghvendra-pratap-197620221_java-javadeveloper-fullstackdeveloper-activity-7398586411555307520-y6lQ/)
+- TechInsider / [История Java: язык программирования, который и не думает умирать](https://www.techinsider.ru/technologies/1734825-istoriya-java-yazyk-programmirovaniya-kotoryi-i-ne-dumaet-umirat/)
 
 # What's next
 

@@ -60,6 +60,7 @@
 # AI
 
 - [Have you wondered how artificial intelligence can transform your Android apps?](https://www.linkedin.com/posts/androiddev_androidai-ugcPost-7246565153377263616-Gucf/)
+- TheNewStack.io / [Google now lets you vibe code native Android apps in AI Studio](https://thenewstack.io/google-ai-studio-android-apps/)  *May 19th, 2026*
 
 # ORM
 
@@ -86,3 +87,7 @@
 - [user1342/Awesome-Android-Reverse-Engineering](https://github.com/user1342/Awesome-Android-Reverse-Engineering)  *A curated list of awesome Android Reverse Engineering training, resources, and tools.*
 - Medium
    - [How to reverse engineering an Android App and Its API— Example with an app from the US government](https://medium.com/@francoisdexemple/how-to-reverse-engineering-an-android-app-and-its-api-example-with-an-app-from-the-us-government-5172c3bea2af)
+
+# Monetization
+
+- DigitalBusiness / [Работа в лондонском офисе Google, где новичкам платят от $150 тысяч в год](https://digitalbusiness.kz/2026-05-25/kazahstanka-poluchila-rabotu-v-londonskom-ofise-google-gde-novichkam-platyat-ot-150-tisyach-v-god/)

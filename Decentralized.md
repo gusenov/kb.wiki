@@ -20,3 +20,4 @@
 # Web3
 
 - YouTube / [Fireship](https://www.youtube.com/@Fireship) / [Web3](https://www.youtube.com/playlist?list=PL0vfts4VzfNjurgyRawm_e0RevgP7g1Ao)
+- forklog / [Web3 будет другим](https://forklog.com/exclusive/web3-budet-drugim/)
