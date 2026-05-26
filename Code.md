@@ -311,3 +311,4 @@
 
 - [Why, in C# is it standard convention to define properties with the getter before the setter? Because it is better to give than to receive.](https://stackoverflow.com/a/9991319/12847278)
 - [My Code](https://www.linkedin.com/feed/update/urn:li:activity:7348302361175412736/)
+- [coding in 2027](https://www.linkedin.com/feed/update/urn:li:groupPost:121615-7461227079754485760/)

@@ -740,3 +740,7 @@
    - [Шахматный ИИ не смог освоить игру Ним из-за неспособности освоить математическую логику](https://www.ixbt.com/live/sw/specialisty-obnaruzhili-slepye-zony-v-tehnologii-obucheniya-shahmatnyh-ii.html)  *16 марта 2026*
    - [Искусственный интеллект от OpenAI сокрушил 80-летнюю математическую гипотезу Пауля Эрдёша](https://www.ixbt.com/news/2026/05/21/iskusstvennyj-intellekt-ot-openai-sokrushil-80letnjuju-matematicheskuju-gipotezu-paulja-jerdjosha.html)  *2026-05-21*
 - QuantaMagazine.org / [The AI Revolution in Math Has Arrived](https://www.quantamagazine.org/the-ai-revolution-in-math-has-arrived-20260413/)  *April 13, 2026*
+
+# LOLZ
+
+- [If people do not believe that mathematics is simple, it is only because they do not realize how complicated life is.](https://www.linkedin.com/posts/girish-kumar-ramaiah-85507257_if-people-do-not-believe-that-mathematics-share-7464627808120586241-hMtp/)

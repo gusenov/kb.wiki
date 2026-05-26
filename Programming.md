@@ -138,6 +138,8 @@
 
 - [You don't have to pass parameters if every variable is a global variable](https://twitter.com/nixcraft/status/1538842814905458688)
 - [Be like a Programmer](https://www.linkedin.com/feed/update/urn:li:activity:7378613106807316480/)
+- [me and all my colleagues with years of experience Google the most basic things _daily_](https://www.linkedin.com/feed/update/urn:li:groupPost:2066905-7464653849027330048/)
+- [When your program is a complete mess, but it does its job](https://www.linkedin.com/feed/update/urn:li:groupPost:121615-7464378177298128896/)
 
 # Games
 

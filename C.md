@@ -75,3 +75,7 @@
 # Expert commentary
 
 - ["Well, we can't leave off modern languages without talking about C. The C language, that’s just spelled with the letter C, is actually about 40 years old, but people have tried to replace C with other languages that are like it and have by and large not succeeded because C is a very minimalistic language and very close to the metal, as we say, on a machine, and lets you get down and do very fine grain stuff, very efficiently, but it's a lot of hard work. But once you've done that work, you can run it pretty much everywhere. So almost all the other languages that you see, Java, Perl, whatever, actually if you look down underneath, they're actually implemented in C, or in a closely related language. So that continues to be a very fundamental language, if only because everyone is trying to reinvent it and not succeeding in doing so."](https://www.youtube.com/watch?v=LR8fQiskYII) (Larry Wall)
+
+# LOLZ
+
+- [bad times creates strong men](https://www.linkedin.com/posts/heriklima_c-cplusplus-ai-share-7426329768716922880-VE0D/)

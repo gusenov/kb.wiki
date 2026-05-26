@@ -130,3 +130,7 @@
 
 - Claude
    - [github.com/anthropics/skills/tree/main/skills/webapp-testing](https://github.com/anthropics/skills/tree/main/skills/webapp-testing)
+
+# LOLZ
+
+- [How to identify someone's role in QA](https://www.linkedin.com/feed/update/urn:li:groupPost:23402-7447125609115275264/)
