@@ -740,6 +740,10 @@
 
 - roadmap.sh / [Java vs. C++: A Guide to Choosing the Right Language](https://roadmap.sh/java/vs-cpp)
 
+# Lock-Free
+
+- [Building a Fast Lock-Free Queue in Modern C++ From Scratch](https://jaysmito.dev/blog/blog/04-fast-lockfree-queues/)
+
 # LOLZ
 
 - [C++ is notoriously hard to parse. Most people who try to do this properly end up taking apart a compiler.](https://stackoverflow.com/a/1445024/12847278)
