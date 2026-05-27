@@ -207,6 +207,8 @@
 
 # Книги
 
+- WikipediA
+   - [Category:Mathematics books](https://en.wikipedia.org/wiki/Category:Mathematics_books)
 - [Everything You Always Wanted To Know About Mathematics. A Guided Journey Into the World of Abstract Mathematics and the Writing of Proofs](https://www.math.cmu.edu/~jmackey/151_128/bws_book.pdf) (*Brendan W. Sullivan with Professor John Mackey*)
    - This 700-page book teaches you how to think mathematically. It's more approachable than other math books and provides clear explanations. The book covers proof techniques, set theory, and logic, with practical exercises. [🔗](https://www.linkedin.com/posts/eric-vyacheslav-156273169_this-maths-book-is-trending-on-hacker-news-activity-7237822306553602050-GQLF/)
 - [An Infinite Descent into Pure Mathematics](https://infinitedescent.xyz/dl/infdesc.pdf) by *CLIVE NEWSTEAD*
