@@ -1,5 +1,5 @@
 - [[Formal|Formal]] Sciences
-   - [[Logic|Logic]] ⬤
+   - Logic ⬤ [🔗](https://github.com/gusenov/programming-paradigms/wiki/Logic)
       - [[Philosophical|Philosophy]]
       - Informal
       - [[Symbolic|Symbol]]
