@@ -12,6 +12,8 @@
 - [zaproxy/zaproxy: The ZAP by Checkmarx Core project](https://github.com/zaproxy/zaproxy)  *is the world’s most widely used web app scanner.*
 - roadmap.sh / [API Security Best Practices](https://roadmap.sh/api-security-best-practices)
 - [beneath the surface, much of modern life is built on one fundamental idea: We are constantly trying to outpace guessing.](https://www.linkedin.com/posts/daniel-buchta-4355b1b6_avenue78-share-7461999745469857792--k2n)
+- [The Official ACM](https://substack.com/@theofficialacm) / [Why “dependency management” isn’t enough anymore](https://theofficialacm.substack.com/p/why-dependency-management-isnt-enough)
+   - [ACM, Association for Computing Machinery](https://www.linkedin.com/feed/update/urn:li:share:7465394012657545217/)
 
 # What's next
 
