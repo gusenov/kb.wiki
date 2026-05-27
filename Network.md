@@ -201,3 +201,7 @@
 # HTTPS
 
 - [How HTTPS Works?](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7355986800470827010-cnFk/)
+
+# Versus
+
+- [Latency vs Throughput vs Bandwidth](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-share-7465427878168596480-UVoC/)
