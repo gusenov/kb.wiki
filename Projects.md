@@ -82,7 +82,11 @@
 
 # AI Coding Agent
 
-- [How to Build an AI Coding Agent with Python and Gemini](https://www.freecodecamp.org/news/build-an-ai-coding-agent-with-python-and-gemini/)
+- freeCodeCamp.org / [How to Build an AI Coding Agent with Python and Gemini](https://www.freecodecamp.org/news/build-an-ai-coding-agent-with-python-and-gemini/)
+
+# AI code explainer
+
+- freeCodeCamp.org / [React Project Tutorial – Build an AI Code Explainer](https://www.freecodecamp.org/news/react-project-tutorial-build-an-ai-code-explainer/)  *You'll configure an Express backend, set up a REST API endpoint that talks to an LLM, then hook it all into your React app.*
 
 # LOLZ
 
