@@ -1,3 +1,8 @@
+# misc.
+
+- reddit
+   - [r/pdf](https://www.reddit.com/r/pdf/)
+   - [r/pdfism](https://www.reddit.com/r/pdfism/)
 - freeCodeCamp.org
    - [How to Build an Online Image-to-PDF Converter with HTML, CSS, JS, and NodeJS](https://www.freecodecamp.org/news/build-an-online-image-to-pdf-converter-with-html-css-js-nodejs/)
    - [Python Project – How to Convert Multiple Images into a Single PDF File](https://www.freecodecamp.org/news/convert-multiple-images-into-a-single-pdf-file-with-python/)

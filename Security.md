@@ -14,6 +14,15 @@
 - [beneath the surface, much of modern life is built on one fundamental idea: We are constantly trying to outpace guessing.](https://www.linkedin.com/posts/daniel-buchta-4355b1b6_avenue78-share-7461999745469857792--k2n)
 - [The Official ACM](https://substack.com/@theofficialacm) / [Why “dependency management” isn’t enough anymore](https://theofficialacm.substack.com/p/why-dependency-management-isnt-enough)
    - [ACM, Association for Computing Machinery](https://www.linkedin.com/feed/update/urn:li:share:7465394012657545217/)
+- reddit
+   - [r/cybersecurity](https://www.reddit.com/r/cybersecurity/)
+   - [r/privacy](https://www.reddit.com/r/privacy/)
+   - [r/antivirus](https://www.reddit.com/r/antivirus/)
+   - [r/PasswordManagers](https://www.reddit.com/r/PasswordManagers/)
+   - [r/1Password](https://www.reddit.com/r/1Password/)
+   - [r/Bitwarden](https://www.reddit.com/r/Bitwarden/)
+   - [r/ProtonPass](https://www.reddit.com/r/ProtonPass/)
+   - [r/NordPass](https://www.reddit.com/r/NordPass/)
 
 # What's next
 

@@ -1,3 +1,5 @@
+# misc.
+
 - Glamorous Toolkit
    - [Разработчики тратят время на познание](https://radio-t.com/p/2022/04/02/podcast-800/)
    - [Developers spend most of their time figuring the system out](https://lepiter.io/feenk/developers-spend-most-of-their-time-figuri-9q25taswlbzjc5rsufndeu0py/)
@@ -14,6 +16,7 @@
 - [AFFiNE](https://affine.pro/)  *All In One KnowledgeOS*
    - [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE)  *There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.*
 - [TBXinfo.net](https://www.tbxinfo.net/)  *TBX, or TermBase eXchange, is the international standard for representing and exchanging information about terms, words, and other lexical data.*
+- [r/PKMS](https://www.reddit.com/r/PKMS/)
 
 # Wikipedia
 
@@ -122,11 +125,6 @@
 
 - [Introducing Markdown and Pandoc](https://www.apress.com/gp/book/9781484251485)
 
-# Markdown
-
-- [WriteFreely](https://writefreely.org/)  *An open source platform for building a writing space on the web.*
-   - [GitHub](https://github.com/writefreely/writefreely)  *A clean, Markdown-based publishing platform made for writers. Write together and build a community.*
-
 # LaTeX
 
 - [**LaTeX Beginner's Guide**](https://www.packtpub.com/product/latex-beginner-s-guide/9781847199867) by *Stefan Kottwitz* - 336 pages
@@ -177,9 +175,11 @@
 - 4PDA / [Альтернативы Notion](https://4pda.to/2024/08/27/431969/notion_otklyuchaet_rossiyan_kak_i_kuda_pereezzhat/)
 - Лайфхакер / [15 лучших аналогов Notion](https://lifehacker.ru/notion-alternatives/)
 - Skillbox Media / [Open-source-аналоги Notion с возможностью хранения данных на своём сервере](https://skillbox.ru/media/code/top7-alternativ-notion-s-otkrytym-iskhodnym-kodom/)
+- [r/Notion](https://www.reddit.com/r/Notion/)
 
 # Obsidian
 
+- [r/ObsidianMD](https://www.reddit.com/r/ObsidianMD/)
 - WIRED / [How to Use Obsidian for Writing and Productivity](https://www.wired.com/story/how-to-use-obsidian-writing-productivity-markdown/)
 - Хабр
    - Цикл статей по рассмотрению проблемы управления знаниями в Obsidian

@@ -10,6 +10,7 @@
 - The GitHub Blog / [Software as a public good](https://github.blog/open-source/social-impact/software-as-a-public-good/)
 - VisualCapitalist.com / [Ranked: The World’s Most Popular Apps by Downloads](https://www.visualcapitalist.com/cp/most-popular-apps-by-downloads/)  *November 9, 2023*
 - Stack Overflow / [Are games the most complex / impressive applications?](https://stackoverflow.com/questions/548351/are-games-the-most-complex-impressive-applications)
+- [r/software](https://www.reddit.com/r/software/)
 
 # Books
 

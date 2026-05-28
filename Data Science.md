@@ -56,3 +56,7 @@
 
 - [datascience.stackexchange.com](https://datascience.stackexchange.com/)
    - [Publicly Available Datasets](https://datascience.stackexchange.com/questions/155/publicly-available-datasets)
+
+# Monetization
+
+- [r/DataScienceJobs](https://www.reddit.com/r/DataScienceJobs/)

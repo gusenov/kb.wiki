@@ -38,5 +38,6 @@
 
 - [Suno.com](https://suno.com/)  *is building a future where anyone can make great music.*
    - 4PDA.to / [ИИ-генератор Suno позволяет менять жанр песен](https://4pda.to/2024/09/21/432842/ii_generator_suno_pozvolyaet_menyat_zhanr_pesen/)
+   - [r/SunoAI](https://www.reddit.com/r/SunoAI/)
 - Forbes.ru / [Спорный инструмент: как искусственный интеллект расколол музыкальную индустрию](https://www.forbes.ru/mneniya/521561-spornyj-instrument-kak-iskusstvennyj-intellekt-raskolol-muzykal-nuu-industriu)
 - 4PDA.to / [ИИ-учитель Airwave поможет в освоении навыков игры на пианино](https://4pda.to/2024/10/13/433656/ii_uchitel_airwave_pomozhet_v_osvoenii_navykov_igry_na_pianino/)

@@ -48,6 +48,11 @@
 - Хабр / [Декораторы в Python для начинающих с домашним заданием](https://habr.com/ru/articles/956494/)
 - [Compiling Python to Run Anywhere](https://blog.codingconfessions.com/p/compiling-python-to-run-anywhere)
    - Хабр / [Компилируем Python так, чтобы он работал везде](https://habr.com/ru/articles/971490/)
+- reddit
+   - [r/Python](https://www.reddit.com/r/Python/)
+   - [r/learnpython](https://www.reddit.com/r/learnpython/)
+   - [r/pythontips](https://www.reddit.com/r/pythontips/)
+   - [r/madeinpython](https://www.reddit.com/r/madeinpython/)
 
 # Syntax
 
@@ -151,6 +156,7 @@
 
 # Flask
 
+- [r/flask](https://www.reddit.com/r/flask/)
 - **Python API Development Fundamentals. Develop a full-stack web application with Python and Flask** by *Jack Chan, Ray Chung, Jack Huang*
 - **Flask: Building Python Web Services. Unleash the full potential of the Flask web framework by creating small to large and powerful web applications. A course in three modules** by *Gareth Dwyer, Shalabh Aggarwal, Jack Stouffer*
 - RealPython.com
@@ -164,6 +170,7 @@
 
 # Django
 
+- [r/django](https://www.reddit.com/r/django/)
 - **[Django 4 for the Impatient. Learn the core concepts of Python web development with Django in one weekend](https://www.packtpub.com/product/django-4-for-the-impatient/9781803245836)** by *Greg Lim, Daniel Correa* - 190 pages
 - [**Decoupled Django: Understand and Build Decoupled Django Architectures for JavaScript Front-ends**](https://link.springer.com/book/10.1007/978-1-4842-7144-5#about) by *Valentino Gagliardi* - 236 pages
 - [**Building Versatile Mobile Apps with Python and REST. RESTful Web Services with Django and React**](https://link.springer.com/book/10.1007/978-1-4842-6333-4#about) by *Art Yudin* - 348 pages
@@ -393,3 +400,9 @@
 # Interview Prep
 
 - roadmap.sh / [Top 20 Python Interview Questions and Answers](https://roadmap.sh/questions/python)
+
+# Monetization
+
+- reddit
+   - [r/remotepython](https://www.reddit.com/r/remotepython/)
+   - [r/PythonJobs](https://www.reddit.com/r/PythonJobs/)

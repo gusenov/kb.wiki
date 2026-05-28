@@ -26,6 +26,9 @@
    - [Пар, сталь и бесконечный разум](https://www.linkedin.com/pulse/%25D0%25BF%25D0%25B0%25D1%2580-%25D1%2581%25D1%2582%25D0%25B0%25D0%25BB%25D1%258C-%25D0%25B8-%25D0%25B1%25D0%25B5%25D1%2581%25D0%25BA%25D0%25BE%25D0%25BD%25D0%25B5%25D1%2587%25D0%25BD%25D1%258B%25D0%25B9-%25D1%2580%25D0%25B0%25D0%25B7%25D1%2583%25D0%25BC-arman-suleimenov-tfbhc/)  *(Иван Джао, основатель, Notion)*
       - [LinkedIn](https://www.linkedin.com/posts/armansu_%D0%BE%D1%87%D0%B5%D0%BD%D1%8C-%D0%B2%D0%B4%D0%BE%D1%85%D0%BD%D0%BE%D0%B2%D0%B8%D0%BB%D1%81%D1%8F-%D0%BD%D0%BE%D0%B2%D1%8B%D0%BC-%D1%8D%D1%81%D1%81%D0%B5-%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8F-notion-activity-7409934744769114112-VF6b/)
 - [Everything in tech is a wrapper](https://www.linkedin.com/posts/share-7427988734987419648-IUf4/)
+- reddit
+   - [r/singularity](https://www.reddit.com/r/singularity/)
+   - [r/accelerate](https://www.reddit.com/r/accelerate/)
 
 # Extremums
 

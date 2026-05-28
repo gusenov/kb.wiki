@@ -36,6 +36,7 @@
 - [𝐇𝐨𝐰 𝐭𝐨 𝐒𝐜𝐚𝐥𝐞 𝐚 𝐒𝐢𝐭𝐞 𝐭𝐨 1 𝐌𝐢𝐥𝐥𝐢𝐨𝐧 𝐔𝐬𝐞𝐫𝐬 — 𝐒𝐭𝐞𝐩 𝐛𝐲 𝐒𝐭𝐞𝐩](https://www.linkedin.com/posts/adnan-maqbool-khan-0b4531a1_%F0%9D%90%87%F0%9D%90%A8%F0%9D%90%B0-%F0%9D%90%AD%F0%9D%90%A8-%F0%9D%90%92%F0%9D%90%9C%F0%9D%90%9A%F0%9D%90%A5%F0%9D%90%9E-%F0%9D%90%9A-%F0%9D%90%92%F0%9D%90%A2%F0%9D%90%AD%F0%9D%90%9E-%F0%9D%90%AD%F0%9D%90%A8-activity-7327225984577896448-5AhA/)
 - freeCodeCamp.org / [How to Reverse Engineer a Website – a Guide for Developers](https://www.freecodecamp.org/news/how-to-reverse-engineer-a-website/)
 - BrainBaking.com / [No Time To Learn (Web) Framework X](https://brainbaking.com/post/2025/06/no-time-to-learn-web-framework-x/)
+- [r/webdev](https://www.reddit.com/r/webdev/)
 
 # Static site generators (SSGs)
 

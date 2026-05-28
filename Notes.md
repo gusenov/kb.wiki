@@ -11,3 +11,9 @@
 # GitHub
 
 - [kkoomen/pointless](https://github.com/kkoomen/pointless)  *An endless drawing canvas desktop app made with Tauri (Rust) and React 🎨 ✍️*
+
+# NotebookLM
+
+- [r/notebooklm](https://www.reddit.com/r/notebooklm/)
+- WikipediA
+   - [NotebookLM](https://en.wikipedia.org/wiki/NotebookLM)  *is an online research and note-taking retrieval-augmented generation tool*
