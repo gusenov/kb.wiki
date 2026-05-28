@@ -9,16 +9,41 @@
 - [Harvard University](https://www.harvard.edu/) / [In Focus](https://www.harvard.edu/in-focus/) / [Book Recommendations](https://www.harvard.edu/in-focus/book-recommendations/)
    - LinkedIn / Harvard University / [Get reading this summer with classic must-reads, titles from faculty authors, and favorites from across the Harvard community](https://www.linkedin.com/posts/harvard-university_get-reading-this-summer-with-classic-must-reads-activity-7218469589498671104-Fl-Q/)
 - LinkedIn / [ACM Books](https://www.linkedin.com/company/acm-books/)
-- Arzamas
-   - [Книжная полка](https://arzamas.academy/themes/bookshelf)
-      - [Владимир Познер](https://arzamas.academy/mag/890-pozner)
-      - [Андрей Макаревич](https://arzamas.academy/mag/933-makarevich)
-      - [Данила Козловский](https://arzamas.academy/mag/907-kozlovsky)
+- [@theebookclubx](https://substack.com/@theebookclubx) / [The 12 Books Every Cultured Person Should Have Read by 30](https://theebookclubx.substack.com/p/the-12-books-every-cultured-person)
+- Naked Science / [Инфографика: самые популярные жанры книг в 36 странах мира](https://naked-science.ru/community/1166589)
+- Мел / [Детские книги: 25 рекомендаций от современных писателей](https://mel.fm/zhizn/knigi/4762038-25-luchshikh-detskikh-knig-po-mneniyu-detskikh-pisateley)
+- snob.ru
+   - [самые популярные книги у зумеров, миллениалов и поколения Икс](https://snob.ru/news/issledovanie-zumery-chitaiut-1984-a-millenialy-vybiraiut-intellektualnuiu-prozu/)
+   - [Тихая проза: 5 книг, которые учат созерцательному взгляду на жизнь](https://snob.ru/literature/kaarkur-litrop-kheig-5-knig-kotorye-uchat-sozertsatelnomu-vzgliadu-na-zhizn/)
+- The Guardian / [The 100 best novels of all time](https://www.theguardian.com/books/ng-interactive/2026/may/12/the-100-best-novels-of-all-time)
+   - Forbes / [«Улисс» и «Анна Каренина»: 100 лучших романов всех времен по версии The Guardian](https://www.forbes.ru/forbeslife/561594-uliss-i-anna-karenina-100-lucsih-romanov-vseh-vremen-po-versii-the-guardian)
+- bigthink.com
+   - [7 must-read books for mastering essential life skills](https://bigthink.com/books/7-must-read-books-for-mastering-essential-life-skills/)
+   - [5 books that changed the world for the better](https://bigthink.com/books/5-books-that-changed-the-world-for-the-better/)
+- Forbes
+   - [«Эстетика рождает действие»: что такое перформативное чтение и как мы выбираем книги](https://www.forbes.ru/young/554122-estetika-rozdaet-dejstvie-cto-takoe-performativnoe-ctenie-i-kak-my-vybiraem-knigi)
+   - [«Бог не хочет, чтобы я писал, но я должен»: настоящая жизнь Франца Кафки](https://www.forbes.ru/young/533089-bog-ne-hocet-ctoby-a-pisal-no-a-dolzen-nastoasaa-zizn-franca-kafki)
+- livelib.ru
+   - [Топ-20 книг, которые утешат в грустные дни, снимут стресс и тревожность](https://www.livelib.ru/news/post/171121-top20-knig-kotorye-uteshat-v-grustnye-dni-snimut-stress-i-trevozhnost)
+   - [10 самых старых произведений литературы](https://www.livelib.ru/translations/post/113464-10-samyh-staryh-proizvedenij-literatury)
+- theatlantic.com / [Books That Open the Mind](https://www.theatlantic.com/newsletters/2026/01/books-challenge-expand-mind-new-year/685486/)
+- [Центр гуманитарно-технической информации](https://vk.com/svlib5) / [Самые древние книги в истории](https://vk.com/@biblioteca5-samye-drevnie-knigi-v-istorii)
+- Стаканчик / [Самые старые в мире книги](https://stakanchik.media/article/samye-starye-v-mire-knigi)
+- openculture.com / [The 100 Greatest Novels of All Time, According to 750,000 Readers in the UK (2003)](https://www.openculture.com/2025/10/the-100-greatest-novels-of-all-time-according-to-750000-readers-in-the-uk-2003.html)
+- Лайфхакер / [10 книг, которые помогут создать опору внутри себя](https://lifehacker.ru/podderzhivayushchie-knigi/)
+- timesnownews.com / [8 American Classic Books That Define What Great Literature Feels Like](https://www.timesnownews.com/lifestyle/books/8-american-classic-books-that-define-what-great-literature-feels-like-article-153037835)
+- The New Yorker / [The Hunt for the World’s Oldest Story](https://www.newyorker.com/magazine/2025/10/20/review-the-roots-of-ancient-mythology-books)
+- dw.com / [Немецкие книги, которые должен прочитать каждый](https://www.dw.com/ru/nemeckie-knigi-kotorye-dolzen-procitat-kazdyj/g-45796741)
 
-# Литература
+# 2025
 
-- Фокcфорд.Учебник / [Литература](https://foxford.ru/wiki/literatura)
-- [«Обязательный минимум» классической литературы по версии Габриэля Гарсии Маркеса](https://www.bbc.com/russian/articles/c51ne105dr4o)
+- snob.ru
+   - [Названы самые популярные у зумеров книги 2025 года](https://snob.ru/news/issledovanie-zumery-perestali-chitat-non-fikshn-i-perekliuchilis-na-inostrannuiu-prozu/)
+   - [Пять лучших книг 2025 года: итоги «Сноба»](https://snob.ru/literature/piat-luchshikh-knig-2025-goda-itogi-snoba/)
+- Т—Ж / [10 лучших иностран­ных книг 2025 года на русском языке](https://t-j.ru/list/foreign-books-2025/)
+- godliteratury.ru / [12 книг 2025. Выбор редакции](https://godliteratury.ru/articles/2025/12/31/12-knig-2025-vybor-redakcii)
+- НОЖ / [Все лучшее — в прошлом: литературные итоги 2025 года в трендах книжного рынка](https://knife.media/vse-luchshee-v-proshlom-literaturnye-itogi-2025-go-cherez-trendy-knizhnogo-rynka/)
+- fontanka.ru / [Семь важных книг, которые мы могли пропустить в прошлом году](https://www.fontanka.ru/2026/01/07/76207947/)
 
 # Сервисы для чтения книг
 
@@ -82,6 +107,8 @@
 - [Категория:Произведения по времени](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%9F%D1%80%D0%BE%D0%B8%D0%B7%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F_%D0%BF%D0%BE_%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%B8)
 - [The Big Read](https://en.wikipedia.org/wiki/The_Big_Read)
    - [200 лучших романов по версии Би-би-си](https://ru.wikipedia.org/wiki/200_%D0%BB%D1%83%D1%87%D1%88%D0%B8%D1%85_%D1%80%D0%BE%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2_%D0%BF%D0%BE_%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8_%D0%91%D0%B8-%D0%B1%D0%B8-%D1%81%D0%B8)
+- [Template:NYT number-one books](https://en.wikipedia.org/wiki/Template:NYT_number-one_books)
+- [The New York Times Best Seller list](https://en.wikipedia.org/wiki/The_New_York_Times_Best_Seller_list)
 
 # Подборки
 
@@ -98,3 +125,12 @@
 
 - [Anthropic уничтожила миллионы книг ради обучения ИИ](https://wtftime.ru/articles/154225/anthropic-unichtozhila-milliony-knig-radi-obuchenija-ii/)  *26.06.2025*
 - [В «Яндекс Книги» добавили неиронично полезную функцию — пересказ прочитанного!](https://www.mirf.ru/news/v-yandeks-knigi-dobavili-ochen-poleznuu-funkciu-pereskaz-prochitannogo)  *17 июня 2025*
+
+# Expert commentary, expert pick
+
+- officelife.media / [Билл Гейтс составил топ-5 книг на лето](https://officelife.media/news/63066-bill-geyts-sostavil-top-5-knig-na-nbsp-leto/)  *02.06.2025*
+- Arzamas
+   - [Книжная полка](https://arzamas.academy/themes/bookshelf)
+      - [Владимир Познер](https://arzamas.academy/mag/890-pozner)
+      - [Андрей Макаревич](https://arzamas.academy/mag/933-makarevich)
+      - [Данила Козловский](https://arzamas.academy/mag/907-kozlovsky)

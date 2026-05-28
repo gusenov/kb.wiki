@@ -27,6 +27,7 @@
 
 # Books
 
+- Т—Ж / [Рекомендую 7 книг, после которых хочется записать музыку](https://t-j.ru/like-7-knig-posle-kotorykh-khochetsia-zapisat-muzyku/)
 - [Introduction to Computer Music](https://cmtext.indiana.edu/index.php) by *Jeffrey Hass*
 - **[The Music Producer’s Ultimate Guide to FL Studio 20](https://www.packtpub.com/product/the-music-producers-ultimate-guide-to-fl-studio-20/9781800565326)** by *Joshua Au-Yeung* - 336 pages
 

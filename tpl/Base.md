@@ -34,7 +34,7 @@
 
 # Risks
 
-# Expert commentary, expert pick 
+# Expert commentary, expert pick
 
 # Critique
 
