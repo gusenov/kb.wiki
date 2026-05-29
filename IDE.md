@@ -64,7 +64,6 @@
 - [GitHub Copilot Edits for JetBrains IDEs](https://www.linkedin.com/posts/github_github-copilot-edits-for-jetbrains-ides-is-activity-7328172272249110528-yfv4/)
 
 ## Air  *An Agentic Development Environment*
-## [RustRover](https://www.jetbrains.com/rust/)  *A powerful IDE for Rust*  (Free for non-commercial use)
 
 ## IntelliJ IDEA  *The IDE for pro Java and Kotlin development*
 
