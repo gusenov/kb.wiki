@@ -37,6 +37,8 @@
 - freeCodeCamp.org / [How to Reverse Engineer a Website – a Guide for Developers](https://www.freecodecamp.org/news/how-to-reverse-engineer-a-website/)
 - BrainBaking.com / [No Time To Learn (Web) Framework X](https://brainbaking.com/post/2025/06/no-time-to-learn-web-framework-x/)
 - [r/webdev](https://www.reddit.com/r/webdev/)
+- [Schema.org](https://schema.org/)  *is a collaborative, community activity with a mission to create, maintain, and promote schemas for structured data on the Internet, on web pages, in email messages, and beyond.*
+   - [schemaorg/schemaorg](https://github.com/schemaorg/schemaorg)
 
 # Static site generators (SSGs)
 

@@ -19,6 +19,16 @@
 - [Coding needs peace. Not pressure.](https://www.linkedin.com/posts/geeksforgeeks_agree-activity-7332626405945483267-DD0a/)
 - bartek kryza blog / [Visualizing entire Chromium include graph](https://blog.bkryza.com/posts/visualizing-chromium-include-graph/)
 
+# Design Patterns
+
+## Primitive obsession
+
+- Хабр / [Антипаттерн Primitive obsession: практические способы устранения](https://habr.com/ru/articles/902250/)
+- [Design - Primitive obsession smell](https://andreabergia.com/blog/2022/09/design-primitive-obsession-smell/)
+- softwareengineering.stackexchange.com
+   - [In "avoid primitive obsession", what is the meaning of "make the domain model more explicit"?](https://softwareengineering.stackexchange.com/questions/454425/in-avoid-primitive-obsession-what-is-the-meaning-of-make-the-domain-model-mo)
+   - [When is primitive obsession not a code smell?](https://softwareengineering.stackexchange.com/questions/365017/when-is-primitive-obsession-not-a-code-smell)
+
 # Rise & Fall
 
 - dev.by / [Создатель Node.js: времена, когда код писали люди, всё](https://devby.io/news/sozdatel-nodejs-vremena-kogda-kod-pisali-ludi-vsyo)  *21 января 2026*

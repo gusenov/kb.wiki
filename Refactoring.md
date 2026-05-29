@@ -1,6 +1,9 @@
 - [JetBrains](https://www.jetbrains.com/) / [Guide](https://www.jetbrains.com/guide/) / [Refactoring](https://www.jetbrains.com/guide/tags/refactoring/)
 - freeCodeCamp.org / [How to Refactor Complex Codebases – A Practical Guide for Devs](https://www.freecodecamp.org/news/how-to-refactor-complex-codebases/)  *about isolating issues, breaking down monolithic code, testing*
 - [Refactoring.Guru](https://refactoring.guru/)
+   - [Code Smells](https://refactoring.guru/refactoring/smells)
+      - [Primitive Obsession](https://refactoring.guru/smells/primitive-obsession)
+         - [Одержимость элементарными типами](https://refactoring.guru/ru/smells/primitive-obsession)
 - Skillbox Media / [Что такое рефакторинг кода и зачем он нужен](https://skillbox.ru/media/code/chto_takoe_refaktoring_koda_i_zachem_on_nuzhen/)
 
 # Wiki

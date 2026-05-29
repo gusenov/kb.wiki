@@ -9,6 +9,30 @@
 - [Why every AI engineer should read philosophy](https://www.linkedin.com/posts/becheung_ai-philosophy-softwareengineering-share-7453444279525519360-tsqE/)
 - [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/)
 - [Internet Encyclopedia of Philosophy](https://iep.utm.edu/)  *An encyclopedia of philosophy articles written by professional philosophers.*
+- YouTube
+   - [@Einzelgänger](https://www.youtube.com/@Einzelg%C3%A4nger)  *Video essays exploring philosophy and modern life*
+   - [Unsolicited advice](https://www.youtube.com/@unsolicitedadvice9198)
+
+# ALBERT CAMUS
+
+- [Викицитатник](https://ru.wikiquote.org/wiki/%D0%90%D0%BB%D1%8C%D0%B1%D0%B5%D1%80_%D0%9A%D0%B0%D0%BC%D1%8E)
+- [r/Camus](https://www.reddit.com/r/Camus/)
+- YouTube
+   - [@Einzelgänger](https://www.youtube.com/@Einzelg%C3%A4nger)  *Video essays exploring philosophy and modern life*
+      - [Life is Absurd. How to Live it?](https://www.youtube.com/watch?v=_hJZEq61KeM)
+   - [Unsolicited advice](https://www.youtube.com/@unsolicitedadvice9198)
+      - [how to live in a meaningless world (Absurdism explained)](https://www.youtube.com/watch?v=rjx6o7NZOjE)
+         - [r/Camus](https://www.reddit.com/r/Camus/comments/1fhv14s/albert_camus_how_to_live_in_a_meaningless_world/)
+   - [@Tonigma](https://www.youtube.com/@Tonigma) / [Absurdism: Finding Freedom in a MEANINGLESS World](https://www.youtube.com/watch?v=8Ofxs07fW3c)
+      - [r/Absurdism](https://www.reddit.com/r/Absurdism/comments/1hw25j1/how_to_live_happily_in_the_absurd_albert_camus/)
+- Philosophy 102: [Introduction to Philosophical Inquiry](https://philosophy.lander.edu/intro/) / [Camus, "Man Provides Life's Meaning"]
+- [Camus: The Myth of Sisyphus](https://www2.hawaii.edu/~freeman/courses/phil360/16.%20Myth%20of%20Sisyphus.pdf)
+- themarginalian.org / [Albert Camus on How to Live Whole in a Broken World](https://www.themarginalian.org/2024/06/22/albert-camus-world/)
+- wagingnonviolence.org / [Albert Camus’ ‘The Plague’ and the art of living during times of catastrophe (bonus episode)](https://wagingnonviolence.org/podcast/albert-camus-the-plague-nonviolent-resistance-rescue-wwii-coronavirus/)
+- [Malaysian Philosophy Society](https://www.myphilsoc.com/) / [A Concise Summary of Albert Camus: How to Live in the Face of Meaninglessness and Absurdity](https://www.myphilsoc.com/albert-camus-meaninglessness-and-absurdity/)
+- [The Synchronicity](https://web.archive.org/web/20231101044806/https://thesynchronicity.substack.com/)  *A study of the world's greatest writers and most brilliant thinkers. Powerful ideas to help us engage deeper with life.*
+   - [How to Live In A World That Makes No F*cking Sense](https://web.archive.org/web/20231103155214/https://thesynchronicity.substack.com/p/how-to-live-in-a-world-that-makes)
+      - [r/philosophy](https://www.reddit.com/r/philosophy/comments/x1g2z2/how_to_live_in_a_world_that_makes_no_fcking_sense/)
 
 # Community
 
