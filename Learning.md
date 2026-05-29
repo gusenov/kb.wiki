@@ -120,3 +120,8 @@
 # Papers
 
 - [If you want to learn better, use self-explanation. Asking yourself to explain something you learned (“why does self-explanation work?”) improves over being just told how something works for all subjects. It highlights gaps & makes you integrate concepts.](https://link.springer.com/article/10.1007/s10648-018-9434-x)
+
+# WikipediA
+
+- [Category:Open educational resources](https://en.wikipedia.org/wiki/Category:Open_educational_resources)
+- [Category:Virtual learning environments](https://en.wikipedia.org/wiki/Category:Virtual_learning_environments)

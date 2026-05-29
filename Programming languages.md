@@ -81,6 +81,7 @@
 - **[[Prolog|Prolog]]**
 - **[[D|D]]**
 - **[[Perl|Perl]]**
+   - **[[Raku|Raku]]**
 - **[[Pascal|Pascal]]**
    - **Object Pascal**
       - **[[Delphi|Delphi]]**
@@ -125,14 +126,11 @@
 # misc.
 
 - [Hyperpolyglot](https://hyperpolyglot.org/)
-- [Learn X in Y Minutes: Scenic Programming Language Tours](https://learnxinyminutes.com/)
 - [Rosetta Code](https://rosettacode.org/wiki/Rosetta_Code)
 - wiki.c2.com
    - [Everything Isa](https://wiki.c2.com/?EverythingIsa)
    - [Large And Small Languages](https://wiki.c2.com/?LargeAndSmallLanguages)
 - [Val](https://www.val-lang.dev/) is a research programming language to explore the concepts of mutable value semantics and generic programming for high-level systems programming.
-- [To Learn a New Language, Read Its Standard Library](https://patshaughnessy.net/2021/10/23/to-learn-a-new-language-read-its-standard-library) by *Pat Shaughnessy*
-   - [Hacker News](https://news.ycombinator.com/item?id=28975453)
 - [Designing Libraries Like Languages](https://pavpanchekha.com/blog/library-design.html) by *Pavel Panchekha*
 - [The Hare programming language](https://harelang.org/)  *is a systems programming language designed to be simple, stable, and robust. Hare uses a static type system, manual memory management, and a minimal runtime.*
 - [White House Recommends Memory-Safe Programming Languages and Security-by-Design](https://www.techrepublic.com/article/white-house-report-memory-safe-programming-languages/)
@@ -141,16 +139,8 @@
    - [Hacker News](https://news.ycombinator.com/item?id=5438755)
    - InfoQ / [Study: Clojure, CoffeeScript and Haskell Are the Most Expressive General-purpose Languages](https://www.infoq.com/news/2013/03/Language-Expressiveness/)
 - YouTube / PapersWeLove / [On the Expressive Power of Programming Languages](https://www.youtube.com/watch?v=43XaZEn2aLc) by Shriram Krishnamurthi
-- The GitHub Blog / [How to use AI coding tools to learn a new programming language](https://github.blog/developer-skills/programming-languages-and-frameworks/how-to-use-ai-coding-tools-to-learn-a-new-programming-language/)
 - [Programming Languages That Blew My Mind](https://yoric.github.io/post/programming-languages-that-blew-my-mind/)
    - Хабр / [Языки программирования, взорвавшие мой мозг](https://habr.com/ru/companies/ruvds/articles/856496/)
-- [Задача для освоения новых языков](https://demin.ws/blog/russian/2011/11/19/problem-to-try-new-languages/) ([Александр Дëмин](https://github.com/begoon))
-   - [версия на Питоне](https://demin.ws/blog/russian/2009/09/04/multi-threaded-tcpip-debugger/)  *Мультипотоковый отладчик TCP/IP соединений*
-   - На Erlang’e
-      - [TCP/IP proxy на Erlang'e](https://demin.ws/blog/russian/2011/11/22/tcpip-proxy-in-erlang/)
-      - [Улучшенный TCP/IP proxy на Erlang'e](https://demin.ws/blog/russian/2011/11/26/improved-tcpip-proxy-in-erlang/)
-   - [TCP/IP proxy на Go](https://demin.ws/blog/russian/2012/04/21/tcpip-proxy-in-go/)
-- [The only way to learn a new programming language is by writing programs in it.](https://www.linkedin.com/posts/association-for-computing-machinery_otd-acmturingaward-activity-7371173358077493249-QXOS/) (Dennis M. Ritchie)
 - YouTube / [Whitespace Programming Language Tutorial](https://www.youtube.com/watch?v=ea7HZ96dwqs)
    - Хабр / [Основы Whitespace: невидимого языка программирования](https://habr.com/ru/articles/844450/)
 - [Every programming language needs its killer app to succeed](https://www.grilly.com/posts/programming-languages-reason-to-exist/) by *Nicolas Grilly*
@@ -160,6 +150,27 @@
    - Хабр / [От математики к машине: преобразуем функцию в машинный код](https://habr.com/ru/articles/942064/)
 - YouTube / [Fireship](https://www.youtube.com/@Fireship) / [Coding and Programming Languages](https://www.youtube.com/playlist?list=PL0vfts4VzfNjzjr4leSQ1_WUm_6vlpfxd)
 - YouTube / [@rockthejvm](https://www.youtube.com/@rockthejvm/) / [Language-Agnostic Tips](https://www.youtube.com/playlist?list=PLmtsMNDRU0ByxKWa4h2LMn9oXyeDEJbnC)
+
+# Learning
+
+- [Learn X in Y Minutes: Scenic Programming Language Tours](https://learnxinyminutes.com/)
+- [To Learn a New Language, Read Its Standard Library](https://patshaughnessy.net/2021/10/23/to-learn-a-new-language-read-its-standard-library) by *Pat Shaughnessy*
+   - [Hacker News](https://news.ycombinator.com/item?id=28975453)
+- The GitHub Blog / [How to use AI coding tools to learn a new programming language](https://github.blog/developer-skills/programming-languages-and-frameworks/how-to-use-ai-coding-tools-to-learn-a-new-programming-language/)
+- [Задача для освоения новых языков](https://demin.ws/blog/russian/2011/11/19/problem-to-try-new-languages/) ([Александр Дëмин](https://github.com/begoon))
+   - [версия на Питоне](https://demin.ws/blog/russian/2009/09/04/multi-threaded-tcpip-debugger/)  *Мультипотоковый отладчик TCP/IP соединений*
+   - На Erlang’e
+      - [TCP/IP proxy на Erlang'e](https://demin.ws/blog/russian/2011/11/22/tcpip-proxy-in-erlang/)
+      - [Улучшенный TCP/IP proxy на Erlang'e](https://demin.ws/blog/russian/2011/11/26/improved-tcpip-proxy-in-erlang/)
+   - [TCP/IP proxy на Go](https://demin.ws/blog/russian/2012/04/21/tcpip-proxy-in-go/)
+- [The only way to learn a new programming language is by writing programs in it.](https://www.linkedin.com/posts/association-for-computing-machinery_otd-acmturingaward-activity-7371173358077493249-QXOS/) (Dennis M. Ritchie)
+- [exercism](https://exercism.org/)  *Develop fluency in 82 programming languages with our unique blend of learning, practice and mentoring.*
+   - [WikipediA](https://en.wikipedia.org/wiki/Exercism)
+   - YouTube / [@exercism_org](https://www.youtube.com/@exercism_org/)
+   - [exercism/exercism](https://github.com/exercism/exercism)  *Crowd-sourced code mentorship. Practice having thoughtful conversations about code.*
+   - Hacker News 
+      - [🔗](https://news.ycombinator.com/item?id=15897809)
+      - [🔗](https://news.ycombinator.com/item?id=35582079)
 
 # Wikipedia
 
