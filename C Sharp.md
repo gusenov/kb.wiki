@@ -23,6 +23,7 @@
    - [Part 2 (A Result type implementation)](https://chtenb.dev/?page=rop-cs-2)
    - [Part 3 (Creating Result instances)](https://chtenb.dev/?page=rop-cs-3)
    - [Part 4 (Subtracks and failure recovery)](https://chtenb.dev/?page=rop-cs-4)
+- exercism / [C#](https://exercism.org/tracks/csharp)
 
 # GitHub
 

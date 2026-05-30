@@ -8,6 +8,9 @@
    - [Что потеряли вместе с Pascal: типобезопасность, которую мы недооценили](https://habr.com/ru/articles/958274/)
    - [Почему Pascal лучше для обучения программированию, чем Python](https://habr.com/ru/articles/963014/)
    - [Никлаус Вирт и язык Pascal — легенды 80-х](https://habr.com/ru/companies/ruvds/articles/968706/)
+- exercism
+   - [Free Pascal](https://exercism.org/tracks/free-pascal)
+   - [Delphi Pascal](https://exercism.org/tracks/delphi)
 
 # History
 

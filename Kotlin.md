@@ -26,6 +26,7 @@
 - [amzn/app-platform](https://github.com/amzn/app-platform)  *A lightweight application framework for state and memory management suitable for Kotlin Multiplatform projects.*
 - [Kotlin Multiplatform – Build Cross-Platform Apps](https://www.jetbrains.com/kotlin-multiplatform/)
 - Baeldung / [Railway Oriented Programming in Kotlin](https://www.baeldung.com/kotlin/rop-functional-programming)
+- exercism / [Kotlin](https://exercism.org/tracks/kotlin)
 
 # Build
 

@@ -1,5 +1,6 @@
 # misc.
 
+- exercism / [Visual Basic](https://exercism.org/tracks/vbnet)
 - [vbstreets.narod.ru](https://web.archive.org/web/20031006055644/http://vbstreets.narod.ru/)
    - [VBMaster.fhost.ru](https://web.archive.org/web/20040730031522/http://vbmaster.fhost.ru/)
       - [VBMaster.info](https://web.archive.org/web/20050519014048/http://www.vbmaster.info/)

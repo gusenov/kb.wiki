@@ -16,3 +16,7 @@
 # Design Patterns
 
 # Test-Driven Development (TDD)
+
+# misc.
+
+- exercism / [Objective-C](https://exercism.org/tracks/objective-c)

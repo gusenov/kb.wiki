@@ -47,6 +47,7 @@
 - SecurityLab.ru / [Go изнутри: архитектура языка и тайны его быстродействия](https://www.securitylab.ru/analytics/562378.php)
 - Хабр / [Как сделать идемпотентные API в Go: Idempotency-Key, дедуп в Redis/БД и защита от гонок](https://habr.com/ru/companies/otus/articles/960052/)
 - [Golang for Java Developers](https://blog.stackademic.com/golang-for-java-developers-3ce63e263b8a) by *Omer Arshad*
+- exercism / [Go](https://exercism.org/tracks/go)
 
 # Design Patterns
 

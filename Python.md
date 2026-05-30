@@ -53,6 +53,7 @@
    - [r/learnpython](https://www.reddit.com/r/learnpython/)
    - [r/pythontips](https://www.reddit.com/r/pythontips/)
    - [r/madeinpython](https://www.reddit.com/r/madeinpython/)
+- exercism / [Python](https://exercism.org/tracks/python)
 
 # Syntax
 

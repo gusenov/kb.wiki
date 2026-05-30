@@ -6,6 +6,10 @@
 - [Reader Macros in Common Lisp](https://gist.github.com/chaitanyagupta/9324402)
 - Skillbox Media / [Язык богов: за что хакеры любят Lisp и как с его помощью достичь просветления](https://skillbox.ru/media/code/yazyk-bogov-za-chto-khakery-lyubyat-lisp-i-kak-s-ego-pomoshchyu-dostich-prosvetleniya/)
 - [LISP: the language for machines that think](https://www.linkedin.com/pulse/lisp-language-machines-think-andrea-panizzut-rc9bf/)
+- exercism
+   - [Lisp Flavoured Erlang](https://exercism.org/tracks/lfe)
+   - [Emacs Lisp](https://exercism.org/tracks/emacs-lisp)
+   - [Common Lisp](https://exercism.org/tracks/common-lisp)
 
 # Typing
 

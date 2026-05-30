@@ -16,6 +16,7 @@
 - [Ruby QuickRef](https://zenspider.com/ruby/quickref.html)
    - [Language](https://zenspider.com/ruby/quickref.html#language)
       - [Exceptions, Catch, and Throw](https://zenspider.com/ruby/quickref.html#exceptions-catch-and-throw)
+- exercism / [Ruby](https://exercism.org/tracks/ruby)
 
 # Demo
 

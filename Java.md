@@ -46,6 +46,7 @@
 - YouTube
    - [@rockthejvm](https://www.youtube.com/@rockthejvm/)
       - [Java tips](https://www.youtube.com/playlist?list=PLmtsMNDRU0Bw2dU_Kg_h2SM79afD-pPNh)
+- exercism / [Java](https://exercism.org/tracks/java)
 
 # History, evolution
 

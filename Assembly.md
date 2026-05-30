@@ -19,6 +19,10 @@
 - [Assembly Programming](https://www.linkedin.com/posts/omar-sanchez-823a31278_assembly-programming-is-the-foundation-of-activity-7392301463151996929-UOpu/)
 - Хабр
    - [Об ассемблере EuroAssembler, о котором вы, возможно, не слышали](https://habr.com/ru/articles/986752/)
+- exercism
+   - [x86-64 Assembly](https://exercism.org/tracks/x86-64-assembly)
+   - [MIPS Assembly](https://exercism.org/tracks/mips)
+   - [ARM64 Assembly](https://exercism.org/tracks/arm64-assembly)
 
 # Books
 

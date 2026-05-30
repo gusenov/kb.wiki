@@ -1,4 +1,7 @@
+# misc.
+
 - [GNU Prolog for Java](https://www.gnu.org/software/gnuprologjava/)  *is an implementation of ISO Prolog as a Java library (gnu.prolog).*
+- exercism / [Prolog](https://exercism.org/tracks/prolog)
 
 # Wikipedia
 

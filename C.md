@@ -18,6 +18,7 @@
    - Хабр / [Хакаем корутины в C](https://habr.com/ru/companies/ruvds/articles/928860/)
 - GameFromScratch.com / [Zen C - A Better C Programming Language](https://gamefromscratch.com/zen-c-a-better-c-programming-language/)
 - [z-libs/Zen-C](https://github.com/z-libs/Zen-C)  *Write like a high-level language, run like C.*
+- exercism / [C](https://exercism.org/tracks/c)
 
 # Typing
 

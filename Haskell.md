@@ -11,6 +11,7 @@
    - [Maybe type](https://www.reddit.com/r/haskell/comments/1ekqk1/maybe_type/)
 - Wikibooks / [Haskell/Understanding monads/Maybe](https://en.wikibooks.org/wiki/Haskell/Understanding_monads/Maybe)
 - EDUCBA / [Haskell maybe](https://www.educba.com/haskell-maybe/)
+- exercism / [Haskell](https://exercism.org/tracks/haskell)
 
 # Typing
 

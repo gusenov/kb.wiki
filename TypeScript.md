@@ -20,6 +20,7 @@
    - Хабр / [Синхронизация интерфейсов и их реализаций в TypeScript](https://habr.com/ru/articles/955746/)
 - [TypeScript taught me types.](https://www.linkedin.com/posts/max-wells-learn-rust_rust-bestlanguageever-activity-7400188269994352640-L7Wh)
 - YouTube / [@SoftwareDeveloperDiaries](https://www.youtube.com/@SoftwareDeveloperDiaries) / [Advanced TypeScript](https://www.youtube.com/playlist?list=PL5Lsd0YA4OMFa01_uVQGICSahMiOmm8pQ)
+- exercism / [TypeScript](https://exercism.org/tracks/typescript)
 
 # Typing
 

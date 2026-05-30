@@ -8,6 +8,7 @@
 - [Xdebug](https://xdebug.org/)  *Debugger and Profiler Tool for PHP*
    - [GitHub](https://github.com/xdebug/xdebug)
 - [Railway Oriented Programming: A Functional Approach to Error Handling](https://www.cakedc.com/yevgeny_tomenko/2024/12/23/railway-oriented-programming-a-functional-approach-to-error-handling)
+- exercism / [PHP](https://exercism.org/tracks/php)
 
 # Today
 

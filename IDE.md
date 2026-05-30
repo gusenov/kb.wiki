@@ -114,12 +114,14 @@
 - Catalins.Tech / [Say Goodbye to Your IDE: Meet LazyVim](https://catalins.tech/lazyvim/)
 - HowToGeek.com / [5 Reasons I Use Neovim for Text Editing on Linux](https://www.howtogeek.com/reasons-i-use-neovim-for-text-editing-on-linux/)
 - [why I got rid of all my neovim plugins](https://yobibyte.github.io/vim.html)
+- exercism / [Vim script](https://exercism.org/tracks/vimscript)
 
 # Emacs
 
 - [Emacs Stack Exchange](https://emacs.stackexchange.com/)
 - Real Python / [Emacs: The Best Python Editor?](https://realpython.com/emacs-the-best-python-editor/)
 - [r/emacs](https://www.reddit.com/r/emacs/)
+- exercism / [Emacs Lisp](https://exercism.org/tracks/emacs-lisp)
 
 # Xcode
 

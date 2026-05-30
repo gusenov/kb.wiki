@@ -14,6 +14,7 @@
 - [Elixir Programming Language Forum](https://elixirforum.com/)
    - [Mental bridge from Ruby to Elixir?](https://elixirforum.com/t/mental-bridge-from-ruby-to-elixir/8726)
    - [Hot reloading and static types](https://elixirforum.com/t/hot-reloading-and-static-types/18962)
+- exercism / [Elixir](https://exercism.org/tracks/elixir)
 
 # Versus
 

@@ -9,6 +9,7 @@
 - [JL HUB](https://www.jlhub.com/)
    - [Julia Function Reference](https://www.jlhub.com/julia/manual/en/)
    - [Julia Functions - grouped by functional area](https://www.jlhub.com/julia/manual/en/function-reference)
+- exercism / [Julia](https://exercism.org/tracks/julia)
 
 # Wikipedia
 

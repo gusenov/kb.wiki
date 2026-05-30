@@ -55,6 +55,7 @@
 - timur.audio / [Contracts for C++ explained in 5 minutes](https://timur.audio/contracts_explained_in_5_mins)
 - Andrzej's C++ blog / [Concepts vs type traits](https://akrzemi1.wordpress.com/2025/05/24/concepts-vs-type-traits/)
 - Хабр / [constexpr Game of Life](https://habr.com/ru/articles/860150/)
+- exercism / [C++](https://exercism.org/tracks/cpp)
 
 # Syntax
 

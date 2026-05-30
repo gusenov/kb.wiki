@@ -13,6 +13,7 @@
       - Хабр / [Почему Racket? Почему Lisp?](https://habr.com/ru/articles/851552/)
    - [Why language-oriented programming? Why Racket?](https://beautifulracket.com/appendix/why-lop-why-racket.html)
       - Хабр / [Зачем ЯОП? Зачем Racket?](https://habr.com/ru/articles/445822/)
+- exercism / [Racket](https://exercism.org/tracks/racket)
 
 # Wikipedia
 

@@ -10,3 +10,7 @@
 # WikipediA
 
 - [Raku (programming language)](https://en.wikipedia.org/wiki/Raku_(programming_language))  *is a member of the Perl family of programming languages.*
+
+# misc.
+
+- exercism / [Raku](https://exercism.org/tracks/raku)

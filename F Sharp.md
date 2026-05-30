@@ -4,6 +4,7 @@
 - [F# for fun and profit](https://fsharpforfunandprofit.com/site-contents/)
 - [In praise of --dry-run](https://www.gresearch.com/news/in-praise-of-dry-run/)
    - [Hacker News](https://news.ycombinator.com/item?id=27263136)
+- exercism / [F#](https://exercism.org/tracks/fsharp)
 
 # History, evolution
 

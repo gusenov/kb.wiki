@@ -1,4 +1,7 @@
+# misc.
+
 - [Cookbook for R](http://www.cookbook-r.com/)
+- exercism / [R](https://exercism.org/tracks/r)
 
 # Wikipedia
 

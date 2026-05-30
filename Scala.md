@@ -6,6 +6,7 @@
    - [Is it not common to put an exception on the left-side of an Either?](https://www.reddit.com/r/scala/comments/kk70hb/is_it_not_common_to_put_an_exception_on_the/)
 - Baeldung / [Scala](https://www.baeldung.com/scala/)
 - [General Scala](https://tobyhobson.com/posts/scala/) by *Toby Hobson*
+- exercism / [Scala](https://exercism.org/tracks/scala)
 
 # Cats
 

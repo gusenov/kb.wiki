@@ -1,5 +1,8 @@
+# misc.
+
 - [r/WebAssembly](https://www.reddit.com/r/WebAssembly/)
 - [MichiganTypeScript/typescript-types-only-wasm-runtime](https://github.com/MichiganTypeScript/typescript-types-only-wasm-runtime)  *A WebAssembly runtime implemented in TypeScript types*
+- exercism / [WebAssembly](https://exercism.org/tracks/wasm)
 
 # Books
 
