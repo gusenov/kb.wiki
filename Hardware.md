@@ -34,6 +34,8 @@
       - [ч.2](https://habr.com/ru/articles/910440/)
       - [ч.3. Алгоритм быстрого деления](https://habr.com/ru/articles/922858/)
       - [ч.4. Конвейер](https://habr.com/ru/articles/925402/)
+- stackoverflow.com
+   - [What is MIPS and what is it used for?](https://stackoverflow.com/questions/34708386/what-is-mips-and-what-is-it-used-for)
 
 ## RISC-V
 
