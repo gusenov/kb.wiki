@@ -181,7 +181,6 @@
       - [Futhark](https://exercism.org/tracks/futhark)
       - [Lean](https://exercism.org/tracks/lean)
       - [MoonScript](https://exercism.org/tracks/moonscript)
-      - [Nim](https://exercism.org/tracks/nim)
       - [Odin](https://exercism.org/tracks/odin)
       - [PureScript](https://exercism.org/tracks/purescript)
       - [Pyret](https://exercism.org/tracks/pyret)
