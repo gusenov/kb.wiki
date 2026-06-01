@@ -62,6 +62,8 @@
 - [Научная карта России](https://xn--80aaaa2cpb1ase8b7f.xn--p1ai/)
    - Хабр / [VK и МГУ запустили интерактивную карту научных открытий России](https://habr.com/ru/news/880372/)
 - [Software for scientists](https://gist.github.com/stared/9130888)  *community-edited list of general-purpose software for scientists.*
+- reddit
+   - [r/badscience](https://www.reddit.com/r/badscience/)
 
 # Papers
 

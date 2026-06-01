@@ -40,6 +40,7 @@
    - [r/philosophy](https://www.reddit.com/r/philosophy/)
    - [r/PhilosophyofScience](https://www.reddit.com/r/PhilosophyofScience/)
       - [Deterministic Universes and Scientists](https://www.reddit.com/r/PhilosophyofScience/comments/ttpgwb/deterministic_universes_and_scientists/)
+   - [r/badphilosophy](https://www.reddit.com/r/badphilosophy/)
 
 # Books
 

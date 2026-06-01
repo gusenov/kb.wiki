@@ -24,6 +24,8 @@
    - [Hacker News](https://news.ycombinator.com/item?id=41426714)
 - r/cscareerquestions / [Which type of knowledge do you expect to have at each level?](https://www.reddit.com/r/cscareerquestions/comments/1fo23i3/which_type_of_knowledge_do_you_expect_to_have_at/)
 - YouTube / [Fireship](https://www.youtube.com/@Fireship) / [CS101](https://www.youtube.com/playlist?list=PL0vfts4VzfNjQOM9VClyL5R0LeuTxlAR3)
+- reddit
+   - [r/badcomputerscience](https://www.reddit.com/r/badcomputerscience/)
 
 # Everything Is Computation
 

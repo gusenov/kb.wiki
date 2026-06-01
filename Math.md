@@ -26,6 +26,9 @@
 - [Художественные работы А.Т.ФОМЕНКО](https://chronologia.org/art/)
 - Хабр / [Непостижимая эффективность математики в естественных науках](https://habr.com/ru/articles/903066/)
 - SecurityLab.ru / [Формула, рождённая в хаосе: как аниме-фанат опередил профессиональных математиков](https://www.securitylab.ru/news/556990.php)  *решение проблемы суперпермутаций*
+- reddit
+   - [r/badmathematics](https://www.reddit.com/r/badmathematics/)
+      - [4chan explains the allure of mathematics](https://www.reddit.com/r/badmathematics/comments/359xhi/4chan_explains_the_allure_of_mathematics/)
 
 # for Programmers
 

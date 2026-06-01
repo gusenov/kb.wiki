@@ -1,1 +1,2 @@
 - Фокcфорд.Учебник / [История](https://foxford.ru/wiki/istoriya)
+- [r/badhistory](https://www.reddit.com/r/badhistory/)
