@@ -6,8 +6,6 @@
 
 - Языки моделирования [🔗]()
 - [[Знания|Knowledge]]
-- [[Игры|Games]]
-- [[Разработка компьютерных игр|GameDev]]
 - [[Arts & Culture|Arts and Culture]]
 - [[Техническая документация вендоров|Documentation]]
 - [[Кибербезопасность|Security]]
@@ -114,18 +112,10 @@
 - [[Security|Security]]
 
 
-- [[Business|Business]]
-- [[Entrepreneurship|Entrepreneurship]]
 - [[Startup|Startup]]
-- [[Marketing|Marketing]]
 - [[Фриланс|Фриланс]]
 - [[Career|Career]]
 - [[Management|Management]]
-- [[ФинТех|ФинТех]]
-- [[Trading|Trading]]
-- [[1С|1С]]
-- [[Bitcoin|Bitcoin]]
-- [[Ethereum|Ethereum]]
 
 
 - [[Geography|Geography]]
@@ -157,15 +147,6 @@
 - [[ID|ID]]
 - [[Key|Key]]
 - [[Name|Name]]
-
-
-- [[Anatomy|Anatomy]]
-- [[Food|Food]]
-- [[Health|Health]]
-- [[Gene|Gene]]
-- [[Protein|Protein]]
-- [[Физподготовка|Физподготовка]]
-- [[Brain|Brain]]
 
 
 - [[Abstract|Abstract]]
@@ -224,7 +205,6 @@
 - [[mit-courses.pdf|mit-courses.pdf]]
 - [[Molecular|Molecular]]
 - [[Nano|Nano]]
-- [[Neuroscience|Neuroscience]]
 - [[News|News]]
 - [[ORM|ORM]]
 - [[perechen_elektronnyh_obrazovatelnyh_resursov_ul_1523.pdf|perechen_elektronnyh_obrazovatelnyh_resursov_ul_1523.pdf]]
@@ -262,12 +242,10 @@
 - [[Superconductivity|Superconductivity]]
 - [[Gravity|Gravity]]
 - [[Chip|Chip]]
-- [[Blockchain|Blockchain]]
 - [[Workstation|Workstation]]
 - [[Color|Color]]
 - [[Atom|Atom]]
 - [[Entropy|Entropy]]
-- [[Consciousness|Consciousness]]
 - [[Universe|Universe]]
 - [[Symmetry|Symmetry]]
 - [[Sync|Sync]]
@@ -294,5 +272,4 @@
 - [[Table|Table]]
 - [[Package|Package]]
 - [[Teaching|Teaching]]
-- [[Markdown|Markdown]]
 - [[Air|Air]]
