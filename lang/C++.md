@@ -67,6 +67,7 @@
 - Хабр
    - История C и C++
       - [Часть первая: появление и стандартизация C, C with Classes становится C++](https://habr.com/ru/companies/pvs-studio/articles/860206/)
+- CultRepo and CppCon / [The Story of C++: The World's Most Consequential Programming Language | The Official Story](https://www.youtube.com/watch?v=lI7tMxzSJ7w)
 
 # Rise & Fall
 

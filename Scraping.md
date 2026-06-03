@@ -3,7 +3,9 @@
 - RealPython.com / [Python Web Scraping Tutorials](https://realpython.com/tutorials/web-scraping/)
    - *Web scraping is about downloading structured data from the web, selecting some of that data, and passing along what you selected to another process*
 - 3ДНьюс / [Браузеры почти 1 млн пользователей превратились в скрытых ботов для скрапинга](https://3dnews.ru/1125723/brauzeri-pochti-1-mln-polzovateley-prevratilis-v-skritih-botov-dlya-skrapinga)  *10.07.2025*
-- freeCodeCamp.org / [How to Build a Dynamic Web Scraper App with Playwright and React: A Step-by-Step Guide](https://www.freecodecamp.org/news/build-a-dynamic-web-scraper-app-with-playwright-and-react/)
+- freeCodeCamp.org
+   - [How to Build a Dynamic Web Scraper App with Playwright and React: A Step-by-Step Guide](https://www.freecodecamp.org/news/build-a-dynamic-web-scraper-app-with-playwright-and-react/)
+   - [Build Professional Web Scrapers That Actually Work](https://www.freecodecamp.org/news/build-professional-web-scrapers-that-actually-work/)  *Basic web scrapers often break as soon as they hit CAPTCHAs, IP bans, or 403 errors. In this course, Gavin teaches you how to build production-ready web scrapers that work on modern websites. You'll use Playwright, Cheerio, residential proxies, and a MERN dashboard to scrape and visualize live data.*
 
 # Books
 
