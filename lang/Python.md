@@ -54,6 +54,7 @@
    - [r/pythontips](https://www.reddit.com/r/pythontips/)
    - [r/madeinpython](https://www.reddit.com/r/madeinpython/)
 - exercism / [Python](https://exercism.org/tracks/python)
+- KDnuggets / [5 Must-Know Python Concepts](https://www.kdnuggets.com/5-must-know-python-concepts)
 
 # Syntax
 

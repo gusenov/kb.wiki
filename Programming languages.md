@@ -117,6 +117,10 @@
 - [Evolving Language Ecosystems (ELE)](https://ele-prl-prg.github.io/)
 - ANU School of Computing / [Building a Programming Language Ecosystem](https://comp.anu.edu.au/study/projects/building-a-programming-language-ecosystem/)
 
+# Today
+
+- Хабр / [Заброшенные репозитории на GitHub. Какие языки теряют разработчиков и когда код перестают обновлять](https://habr.com/ru/companies/hostkey/articles/1041060/)  *29 мая 2026*
+
 # What's next
 
 - Medium / [The Future of Programming is Dependent Types — Programming Word of the Day](https://medium.com/background-thread/the-future-of-programming-is-dependent-types-programming-word-of-the-day-fcd5f2634878) by *Marin Benčević*

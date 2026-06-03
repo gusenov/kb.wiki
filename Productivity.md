@@ -15,3 +15,8 @@
 # Collections
 
 - https://vk.com/improve_productivity
+
+# AI
+
+- No One's Happy / [Appearing Productive in The Workplace](https://nooneshappy.com/article/appearing-productive-in-the-workplace/)
+   - Хабр / [Эпоха иллюзорной продуктивности](https://habr.com/ru/companies/ruvds/articles/1035026/)

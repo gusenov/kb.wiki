@@ -4,6 +4,11 @@
    - [[Android|Android]]
    - [[iOS|iOS]]
 
+# History
+
+- [The Virtual OS Museum](https://virtualosmuseum.org/)
+   - [Создан виртуальный музей операционных систем](https://www.opennet.ru/opennews/art.shtml?num=65486)
+
 # misc.
 
 - **Hands-on Booting. Learn the Boot Process of Linux, Windows, and Unix** by *Yogesh Babar*

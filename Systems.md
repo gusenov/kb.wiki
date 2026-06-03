@@ -185,3 +185,7 @@
 
 - Threads
    - [@bzhik.bzhik](https://www.threads.com/@bzhik.bzhik)  *Системный аналитик 👩‍💻*
+
+# Papers
+
+- [40 Essential White Papers That Will Make You Great at System Design & Architecture](https://javarevisited.substack.com/p/40-must-read-white-papers-to-learn)

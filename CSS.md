@@ -1,3 +1,7 @@
+# Today
+
+- Хабр / [Что новенького есть в CSS в 2026 году?](https://habr.com/ru/companies/ruvds/articles/1036938/)
+
 # Curriculum, roadmaps
 
 - [roadmap.sh/css](https://roadmap.sh/css)

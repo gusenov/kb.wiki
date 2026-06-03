@@ -129,3 +129,7 @@
 - [**Computer Architecture Tutorial Using an FPGA: ARM & Verilog Introductions**](https://github.com/robertdunne/FPGA-ARM) by *Robert Dunne* - 404 pages
 - GitHub
    - [BrunoLevy/learn-fpga: Learning FPGA, yosys, nextpnr, and RISC-V](https://github.com/BrunoLevy/learn-fpga)
+
+# AI
+
+- [Датский стартап Atech привлек $800 тыс. на «вайб-кодинг» для разработки «железа»](https://incrussia.ru/news/datskij-startap-atech-privlek-800-tys-na-vajb-koding-dlya-razrabotki-zheleza/)

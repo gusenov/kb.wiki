@@ -12,6 +12,19 @@
    - [r/techinterviews](https://www.reddit.com/r/techinterviews/)
    - [r/codinginterview](https://www.reddit.com/r/codinginterview/)
 
+# Courses
+
+- [JumbaQ.kz](https://www.jumbaq.kz/)  *Обучение от [инженера с 7-летним опытом в Amazon (США)](https://www.linkedin.com/feed/update/urn:li:activity:7467885375261331457/) - для программистов, готовых выйти на глобальный рынок*
+   - Data Structures and Algorithms
+      - Foundation - DSA1  *Фундаментальный курс по всем необходимым структурам данных и их ключевым техникам и паттернам.*
+         - научитесь решать LeetCode easy и базовые medium задачи по ключевым структурам данных
+      - Application - DSA2  *Углублённый курс для тех, кто освоил базовые структуры данных и готов решать задачи уровня medium и hard.*
+         - научитесь решать LeetCode medium и hard задачи и уверенно проходить алгоритмические интервью в Big Tech.
+   - System Design Mastery I (SDM 1)  *Фундаментальный курс о системном проектировании, архитектурные принципы масштабируемых и надёжных систем*
+      - Освоите основы, чтобы проектировать надёжные системы и подготовиться к system design интервью.
+   - Behavioral Mastery I (BM 1)  *Курс по подготовке к поведенческим собеседованиям в ведущих IT-компаниях.*
+      - Вы сможете структурировать опыт и уверенно отвечать на поведенческие вопросы.
+
 # Books
 
 - **[Coding Interviews. Questions, Analysis & Solutions](https://link.springer.com/book/10.1007/978-1-4302-4762-3#about)** by *Harry He* - 304 pages
