@@ -131,7 +131,11 @@
 - [Learning to draw](https://gist.github.com/jaimeiniesta/f4d4f6ab14952d14dcf6)
 - Т⁠—⁠Ж / [«Искусство можно сотворить из чего угодно»: 6 упраж­не­ний для тех, кто хочет начать рисовать](https://t-j.ru/how-to-start-drawing/)
 
-# Monetization
+# 💰
 
 - Финам.Ру / [11 самых дорогих коллекций искусства в мире](https://www.finam.ru/publications/item/11-samykh-dorogikh-kollektsiy-iskusstva-v-mire-20250413-1505/)  *13.04.2025*
 - Т⁠—⁠Ж / [Студия керамики «Лукоморье»: расходы на открытие бизнеса, выручка и доход в 2025 году](https://t-j.ru/lukomorie/)
+
+# Quotes
+
+- Я беру камень и отсекаю всё лишнее. (В ответ на вопрос: «Как вы делаете свои скульптуры?») (Микеланджело Буонарроти) [🔗](https://ru.wikiquote.org/wiki/%D0%9C%D0%B8%D0%BA%D0%B5%D0%BB%D0%B0%D0%BD%D0%B4%D0%B6%D0%B5%D0%BB%D0%BE_%D0%91%D1%83%D0%BE%D0%BD%D0%B0%D1%80%D1%80%D0%BE%D1%82%D0%B8)

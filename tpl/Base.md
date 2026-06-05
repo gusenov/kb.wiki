@@ -46,7 +46,7 @@
 
 # Games
 
-# Monetization
+# 💰
 
 # Quotes
 

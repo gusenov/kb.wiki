@@ -43,3 +43,7 @@
    - [r/SunoAI](https://www.reddit.com/r/SunoAI/)
 - Forbes.ru / [Спорный инструмент: как искусственный интеллект расколол музыкальную индустрию](https://www.forbes.ru/mneniya/521561-spornyj-instrument-kak-iskusstvennyj-intellekt-raskolol-muzykal-nuu-industriu)
 - 4PDA.to / [ИИ-учитель Airwave поможет в освоении навыков игры на пианино](https://4pda.to/2024/10/13/433656/ii_uchitel_airwave_pomozhet_v_osvoenii_navykov_igry_na_pianino/)
+
+# 💰
+
+- [Почему ИИ-музыка вытесняет стоки и приносит реальные деньги](https://www.sostav.ru/blogs/289204/88576)  *29 Мая 2026*
