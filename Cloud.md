@@ -94,6 +94,18 @@
    - [Cloud design patterns, architectures, and implementations](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/)
       - [Transactional outbox pattern](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html)
 
+## Interview Prep
+
+- [You only need 8 AWS services to pass interviews:](https://www.threads.com/@yourclouddude/post/DYKLoCTDaoN)
+   - EC2 – compute
+   - S3 – storage
+   - IAM – security
+   - RDS – relational DB
+   - VPC – networking
+   - CloudWatch – monitoring
+   - CloudFront – CDN
+   - Elastic Beanstalk – app hosting
+
 # Google
 
 - [Google Cloud documentation](https://cloud.google.com/docs)
