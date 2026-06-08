@@ -107,6 +107,7 @@
    - [Data Structures and Object Oriented Design](http://bits.usc.edu/cs104/)
 - [CS 361, Advanced Data Structures and Algorithms](https://www.cs.odu.edu/~zeil/cs361/latest/Directory/outline/) by *Dr. Steven J. Zeil*
 - [Data Structures, Algorithms, and Generic Programming](https://www.cs.fsu.edu/~lacher/lectures/Output/index.html)
+- nFactorial School / [n! Algos](https://courses.nfactorial.school/algorithms)  *Курс по алгоритмам и структурам данных. Подготовка к техническим собеседованиям, LeetCode и mock-интервью.*
 
 # Коллекции
 

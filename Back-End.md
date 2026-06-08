@@ -29,3 +29,7 @@
 # Project ideas
 
 - roadmap.sh / [Backend Projects](https://roadmap.sh/backend/projects)
+
+# Courses
+
+- nFactorial School / [n! Backend](https://courses.nfactorial.school/backend)  *Серверная разработка на Python: Django, PostgreSQL, Docker, CI/CD. От основ до production-ready приложений.*

@@ -13,3 +13,9 @@
 # Curriculum, roadmaps
 
 - [roadmap.sh/ios](https://roadmap.sh/ios)
+
+# Courses
+
+- nFactorial School
+   - [n! iOS](https://courses.nfactorial.school/ios)  *Swift и SwiftUI — от идеи до публикации в App Store. Создайте 5 приложений для портфолио.*
+   - [n! Solo: iOS](https://courses.nfactorial.school/soloios)  *Опубликуйте своё первое iOS-приложение в App Store за 1 месяц с помощью AI (vibecoding): Cursor, Claude Code, Xcode и SwiftUI.*

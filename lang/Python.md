@@ -353,6 +353,7 @@
 - Senior Junior / [Python](https://senjun.ru/courses/python/)
 - [Free Python Course by Cisco: No Prior Experience Necessary!](https://www.netacad.com/courses/python-essentials-1)
 - [CS50's Introduction to Programming with Python (CS50P) 2022](https://www.youtube.com/playlist?list=PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V)
+- nFactorial School / [n! Start Python](https://courses.nfactorial.school/python)  *Освойте Python с нуля: от базового синтаксиса до алгоритмов и структур данных. Практические проекты каждую неделю.*
 
 # Design Patterns
 
