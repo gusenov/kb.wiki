@@ -2,6 +2,8 @@
 
 - YouTube / Fireship / [Microsoft Excel just got Python](https://www.youtube.com/watch?v=8ofsE7xiGho)
 - [Microsoft интегрировала поддержку языка программирования Python в Excel](https://3dnews.ru/1091868/microsoft-integrirovala-populyarniy-yazik-programmirovaniya-python-v-excel)
+- Хабр
+   - [Когда Excel превращается из помощника во вредителя](https://habr.com/ru/articles/917602/)
 
 # Books
 
@@ -24,3 +26,7 @@
 
 - Claude
    - [skill for xlsx](https://github.com/anthropics/skills/tree/main/skills/xlsx)
+
+# LOLZ
+
+- [Никто даже не оценил как я сегодня сражался с экселевской таблицей...](https://www.threads.com/@shiruitu/post/DBy191EMv9O)

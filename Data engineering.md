@@ -12,3 +12,8 @@
 # AI
 
 - [AI is 1000% not killing data engineering](https://www.linkedin.com/posts/eczachly_ai-is-1000-not-killing-data-engineering-activity-7342249325520920577-H_Z-/)
+
+# 💰
+
+- Хабр
+   - [Кто такие инженеры по данным и почему они зарабатывают больше других аналитиков](https://habr.com/ru/companies/habr_career/articles/1033170/)
