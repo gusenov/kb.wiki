@@ -24,7 +24,6 @@
 - [[Контейнеризация|Containerization]]
 - [[Веб-разработка|Web]]
 - [[Интернет вещей|IoT]]
-- [[Алгоритмы и структуры данных|Algorithms]]
 - [[Qt|Qt]]
 - [[IDE|IDE]]
 - [[.NET|.NET]]
@@ -57,10 +56,6 @@
 - [[IoT|IoT]]
 
 
-- [[GameDev|GameDev]]
-- [[Games|Games]]
-
-
 - [[Web|Web]]
 
 
@@ -77,27 +72,16 @@
 - [[Build|Build]]
 
 
-- AI [🔗]()
-
-
 - [[Network|Network]]
 
 
 - [[Multimedia|Multimedia]]
 - [[Audio|Audio]]
-- [[Video|Video]]
 - [[Music|Music]]
-- [[Animation|Animation]]
-- [[Graphics|Graphics]]
 - [[TV|TV]]
 
 
-- [[XR|XR]]
-- [[Metaverse|Metaverse]]
-
-
 - [[3D printing|3D printing]]
-- [[CAD|CAD]]
 
 
 - [[UX-UI|UX-UI]]
@@ -128,10 +112,6 @@
 - [[Projects|Projects]]
 
 
-- [[Energy|Energy]]
-- [[Battery|Battery]]
-
-
 - [[HPC|HPC]]
 - [[Parallel|Parallel]]
 
@@ -140,7 +120,6 @@
 - [[Scraping|Scraping]]
 
 
-- [[Flutter|Flutter]]
 - [[Qt|Qt]]
 
 
@@ -151,7 +130,6 @@
 
 - [[Abstract|Abstract]]
 - [[Agro|Agro]]
-- [[Algorithms|Algorithms]]
 - [[Async|Async]]
 - [[Author|Author]]
 - [[BDD|BDD]]
@@ -195,7 +173,6 @@
 - [[IT|IT]]
 - [[Knowledge|Knowledge]]
 - [[LCDP|LCDP]]
-- [[Light|Light]]
 - [[Sound|Sound]]
 - [[Literature|Literature]]
 - [[Mappings|Mappings]]
@@ -203,8 +180,6 @@
 - [[Military|Military]]
 - [[Mini|Mini]]
 - [[mit-courses.pdf|mit-courses.pdf]]
-- [[Molecular|Molecular]]
-- [[Nano|Nano]]
 - [[News|News]]
 - [[ORM|ORM]]
 - [[perechen_elektronnyh_obrazovatelnyh_resursov_ul_1523.pdf|perechen_elektronnyh_obrazovatelnyh_resursov_ul_1523.pdf]]
@@ -223,7 +198,6 @@
 - [[String|String]]
 - [[Superpower|Superpower]]
 - [[Tech|Tech]]
-- [[Time|Time]]
 - [[Tool|Tool]]
 - [[Transaction|Transaction]]
 - [[Transformation|Transformation]]
@@ -234,32 +208,19 @@
 - [[Worldbuilding|Worldbuilding]]
 - [[Yandex|Yandex]]
 - [[План лекций.docx|План лекций.docx]]
-- [[Complexity|Complexity]]
-- [[Automation|Automation]]
 - [[Terminal|Terminal]]
 - [[Shell|Shell]]
 - [[Emergent|Emergent]]
-- [[Superconductivity|Superconductivity]]
-- [[Gravity|Gravity]]
 - [[Chip|Chip]]
 - [[Workstation|Workstation]]
-- [[Color|Color]]
-- [[Atom|Atom]]
-- [[Entropy|Entropy]]
-- [[Universe|Universe]]
-- [[Symmetry|Symmetry]]
-- [[Sync|Sync]]
-- [[Ads|Ads]]
 - [[HR|HR]]
 - [[Verification|Verification]]
-- [[Proof|Proof]]
 - [[Notes|Notes]]
 - [[Grammar|Grammar]]
 - [[Docs|Docs]]
 - [[Enterprise|Enterprise]]
 - [[regex|regex]]
 - [[Thinking|Thinking]]
-- [[Camera|Camera]]
 - [[PDF|PDF]]
 - [[Success|Success]]
 - [[Indie|Indie]]
@@ -267,7 +228,6 @@
 - [[BI|BI]]
 - [[HTML|HTML]]
 - [[Node.js|Node.js]]
-- [[Photo|Photo]]
 - [[Office|Office]]
 - [[Table|Table]]
 - [[Package|Package]]
