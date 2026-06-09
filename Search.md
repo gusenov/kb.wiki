@@ -21,6 +21,15 @@
          - [current](https://www.elastic.co/guide/en/elasticsearch/reference/current/index.html)
             - [What is Elasticsearch?](https://www.elastic.co/guide/en/elasticsearch/reference/current/elasticsearch-intro.html)
                - [Data in: documents and indices](https://www.elastic.co/guide/en/elasticsearch/reference/current/documents-indices.html)
+- Wiki
+   - [Elasticsearch](https://en.wikipedia.org/wiki/Elasticsearch)
+      - It is based on [Apache Lucene](https://en.wikipedia.org/wiki/Apache_Lucene) and provides a distributed, [multitenant](https://en.wikipedia.org/wiki/Multitenancy)-capable [full-text search](https://en.wikipedia.org/wiki/Full-text_search) engine with an HTTP web interface and schema-free JSON documents.
+      - [тиражируемая программная поисковая система](https://ru.wikipedia.org/wiki/Elasticsearch)
+- YouTube
+   - [@OfficialElasticCommunity](https://www.youtube.com/@OfficialElasticCommunity)
+      - [What is Elasticsearch?](https://www.youtube.com/watch?v=IdLWRYn3C1k)
+   - [freeCodeCamp.org](https://www.youtube.com/@freecodecamp)
+      - [Elasticsearch Course for Beginners](https://www.youtube.com/watch?v=a4HBKEda_F8)
 
 # Lucene
 
