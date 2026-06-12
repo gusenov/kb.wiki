@@ -159,6 +159,8 @@
 - YouTube
    - [MIT OpenCourseWare](https://www.youtube.com/@mitocw)
       - [MIT 16.842 Fundamentals of Systems Engineering, Fall 2015](https://www.youtube.com/playlist?list=PLUl4u3cNGP60jIMmB53zl6awCKMnABhYx)
+- dev.by
+   - [Без права на ошибку: 5 курсов по System Design и архитектуре для Senior-специалистов (только хардкор)](https://devby.io/news/5-hardkornyh-kursov-po-system-design-adviser-2026-06-08)
 
 # Books
 

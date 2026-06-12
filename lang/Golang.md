@@ -44,7 +44,9 @@
 - [Understand Go pointers in less than 800 words or your money back](https://dave.cheney.net/2017/04/26/understand-go-pointers-in-less-than-800-words-or-your-money-back) by *Dave Cheney*
    - Хабр / [Поймите указатели в Go меньше чем за 800 слов или вернём деньги](https://habr.com/ru/articles/956040/)
 - Хабр / [Fullstack v2: учимся писать UI на Go](https://habr.com/ru/companies/oleg-bunin/articles/865292/)
-- SecurityLab.ru / [Go изнутри: архитектура языка и тайны его быстродействия](https://www.securitylab.ru/analytics/562378.php)
+- SecurityLab.ru
+   - [Go изнутри: архитектура языка и тайны его быстродействия](https://www.securitylab.ru/analytics/562378.php)
+   - [Golang и системное программирование: почему Go стал главным языком для инфраструктуры и сервисов](https://www.securitylab.ru/blog/personal/Bitshield/360338.php)
 - Хабр / [Как сделать идемпотентные API в Go: Idempotency-Key, дедуп в Redis/БД и защита от гонок](https://habr.com/ru/companies/otus/articles/960052/)
 - [Golang for Java Developers](https://blog.stackademic.com/golang-for-java-developers-3ce63e263b8a) by *Omer Arshad*
 - exercism / [Go](https://exercism.org/tracks/go)
@@ -114,6 +116,7 @@
 - [uber-go/mock](https://github.com/uber-go/mock)  *GoMock is a mocking framework for the Go programming language.*
 - Хабр
    - [Monkey patching? В Go? Серьёзно? Или как писать тесты и не сойти сума](https://habr.com/ru/articles/971190/)
+   - [Почему в Go больно писать автотесты (и дело не в синтаксисе)](https://habr.com/ru/articles/977406/)
 
 ## Testify
 
@@ -299,3 +302,8 @@
 
 - [Репозиторий книги "Основы Go: Community edition"](https://github.com/MADTeacher/go_basics/tree/%D1%81ommunity_edition)
    - Хабр / [Книга «Основы Go: Community edition» 2-е издание](https://habr.com/ru/articles/935664/)
+
+# Interview Prep
+
+- Хабр
+   - [10 вопросов на Go собеседовании, которые валят большинство джунов](https://habr.com/ru/articles/1045104/)

@@ -3,6 +3,7 @@
 - snob.ru / [Четыре сюжета из Вавилонской библиотеки: как Борхес завершил мировую литературу](https://snob.ru/literature/chetyre-siuzheta-iz-vavilonskoi-biblioteki-kak-borkhes-ischerpal-i-zavershil-mirovuiu-literaturu/)
 - Фокcфорд.Учебник / [Литература](https://foxford.ru/wiki/literatura)
 - [«Обязательный минимум» классической литературы по версии Габриэля Гарсии Маркеса](https://www.bbc.com/russian/articles/c51ne105dr4o)
+- Arzamas / [Как попасть в хрестоматию](https://arzamas.academy/materials/133)
 
 # Nobel
 
@@ -19,3 +20,13 @@
    - [Номинанты и лауреаты Нобелевской премии по литературе из России и СССР](https://tass.ru/infographics/9301)  *08 декабря 2023*
 - bbc.com / [Нобелевская премия по литературе: история и статистика](https://www.bbc.com/russian/international/2015/10/151008_nobel_literature_history_stats)  *7 октября 2015*
 - mts.ru / [Книги нобелевских лауреатов по литературе: список самых популярных](https://media.mts.ru/society/205543-knigi-laureatov-nobelevskoi-premii)  *27 апреля 2024*
+
+# [Key|core|major|essential] concepts, terminology, nomenclature
+
+- ЭКСМО / [Словарь современного читателя](https://eksmo.ru/slovar/)
+   - [Хрестоматия](https://eksmo.ru/slovar/khrestomatiya/)
+
+# Wiki
+
+- [Chrestomathy](https://en.wikipedia.org/wiki/Chrestomathy)
+   - [Хрестоматия](https://ru.wikipedia.org/wiki/%D0%A5%D1%80%D0%B5%D1%81%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%8F)

@@ -1,3 +1,31 @@
+- **Slackware Linux**
+- The **Debian** Linux distribution
+   - **Ubuntu**
+      - *a Linux distribution from [Canonical](https://www.canonical.com/) [🔗](https://mirrors.edge.kernel.org/)*
+      - **Deepin**
+         - *a distribution aiming to provide an elegant desktop [🔗](https://mirrors.edge.kernel.org/)*
+      - **Linux Mint**
+- **openSUSE** Project
+- **Red Hat**
+   - **Fedora**
+      - *Red Hat's "community project" Linux distribution [🔗](https://mirrors.edge.kernel.org/)*
+   - **CentOS**
+      - *an Enterprise-class Linux Distribution "derived from sources freely provided to the public by [Red Hat](https://www.redhat.com/)" [🔗](https://mirrors.edge.kernel.org/)*
+   - **Oracle Linux**
+      - *a repackaged distribution based on RHEL (ISOs only) [🔗](https://mirrors.edge.kernel.org/)*
+- **Mageia** Project
+- **Arch Linux**
+   - *a simple, lightweight Linux distribution [🔗](https://mirrors.edge.kernel.org/)*
+- **Gentoo** Linux
+- **Alpine Linux**
+   - *a small distribution frequently used for container images [🔗](https://mirrors.edge.kernel.org/)*
+- **Tails**
+   - *a live distribution aiming to preserve your privacy and anonimity [🔗](https://mirrors.edge.kernel.org/)*
+- **Qubes OS Project**
+   - *an OS designed to provide strong workstation security via compartmentalization [🔗](https://mirrors.edge.kernel.org/)*
+- The [Linux Foundation](https://www.linuxfoundation.org/) **Yocto Project**
+   - *a deeply embeddable Linux distribution [🔗](https://mirrors.edge.kernel.org/)*
+
 # Curriculum, roadmaps
 
 - [roadmap.sh/linux](https://roadmap.sh/linux)
@@ -7,6 +35,26 @@
 - [The Linux Kernel Archives](https://kernel.org/)
    - [The Linux Kernel documentation](https://www.kernel.org/doc/html/latest/index.html)
    - [people.kernel.org](https://people.kernel.org/read)  *is a collection of individual blogs authored by Linux kernel developers.*
+   - [mirrors.kernel.org](https://mirrors.edge.kernel.org/)
+      - [Alpine Linux](https://www.alpinelinux.org/), a small distribution frequently used for container images
+      - [Arch Linux](https://www.archlinux.org/), a simple, lightweight Linux distribution	
+      - [CentOS](https://www.centos.org/), an Enterprise-class Linux Distribution "derived from sources freely provided to the public by [Red Hat](https://www.redhat.com/)"
+      - [The Comprehensive Perl Archive Network (CPAN)](https://www.cpan.org/)
+      - The [Debian](https://www.debian.org/) Linux distribution
+      - [Deepin](https://www.deepin.org/), a distribution aiming to provide an elegant desktop
+      - [Fedora](https://fedoraproject.org/), Red Hat's "community project" Linux distribution
+      - [Gentoo](https://www.gentoo.org/) Linux
+      - [The Free Software Foundation (The GNU Project)](https://www.gnu.org/)
+      - [Linux Mint](https://www.linuxmint.com/)	
+      - [Mageia](https://www.mageia.org/) Project	
+      - [openSUSE](https://www.opensuse.org/) Project	
+      - [Oracle Linux](https://www.oracle.com/linux), a repackaged distribution based on RHEL (ISOs only)	
+      - [Qubes OS Project](https://www.qubes-os.org/), an OS designed to provide strong workstation security via compartmentalization	
+      - [sourceware.org](https://www.sourceware.org/), an archive of various free software, mostly development tools	
+      - [Slackware Linux](https://www.slackware.com/)	
+      - [Tails](https://tails.boum.org/), a live distribution aiming to preserve your privacy and anonimity	
+      - [Ubuntu](https://www.ubuntu.com/), a Linux distribution from [Canonical](https://www.canonical.com/)	
+      - The [Linux Foundation](https://www.linuxfoundation.org/) [Yocto Project](https://www.yoctoproject.org/), a deeply embeddable Linux distribution	
 - [LKML.ORG](https://lkml.org/)  *(unofficial) Linux Kernel Mailing List archive*
 - [Ubuntu Manpage](https://manpages.ubuntu.com/manpages/)
 - [YutaroHayakawa/ipftrace2](https://github.com/YutaroHayakawa/ipftrace2)  *A packet oriented Linux kernel function call tracer*
@@ -19,6 +67,7 @@
 - SecurityLab.ru / [Ядро Linux впервые запущено прямо в браузере — без установки и виртуальных машин](https://www.securitylab.ru/news/565662.php)
 - Хабр
    - [Ядро Linux: Реально ли это просто программа?](https://habr.com/ru/articles/984706/)
+
 
 # Sandbox
 

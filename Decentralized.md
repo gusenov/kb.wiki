@@ -20,4 +20,6 @@
 # Web3
 
 - YouTube / [Fireship](https://www.youtube.com/@Fireship) / [Web3](https://www.youtube.com/playlist?list=PL0vfts4VzfNjurgyRawm_e0RevgP7g1Ao)
-- forklog / [Web3 будет другим](https://forklog.com/exclusive/web3-budet-drugim/)
+- forklog
+   - [Web3 будет другим](https://forklog.com/exclusive/web3-budet-drugim/)
+   - [Почему Web3 не умеет читать](https://forklog.com/exclusive/pochemu-web3-ne-umeet-chitat)  *11.06.2026*

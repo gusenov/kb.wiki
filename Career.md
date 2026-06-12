@@ -11,14 +11,15 @@
    - [«Буквально научился на своих неудачах»: как я 8 месяцев искал работу в ИТ за границей](https://journal.tinkoff.ru/ml-engineer-in-georgia/)
    - [«Ковать железо, пока горячо»: как я совмещаю работу аналитика и преподавателя по программированию](https://journal.tinkoff.ru/rabota-analitik-i-prepodavatel/)
 - Хабр
+   - [Как мы создавали и внедряли свою матрицу компетенций](https://habr.com/ru/companies/reksoft/articles/770946/)
+      - [Google Sheets](https://docs.google.com/spreadsheets/d/1pNpi49LxiPlIp_dmtcM3doD5hhH9MIf9yX5GiaNwlQM/edit#gid=1335088504)
    - [От перфокарт до облаков: Как оставаться востребованным в IT в любом возрасте](https://habr.com/ru/articles/835882/)
    - [Если ваша карьера или бизнес не растут, значит вы так и не прошли ключевое испытание. О чем речь?](https://habr.com/ru/articles/882930/)
+   - [Перестаньте искать лучшую компанию. Ищите подходящее давление](https://habr.com/ru/articles/1021986/)
 - Пикабу / [Гайд как вкатиться в айти](https://pikabu.ru/story/gayd_kak_vkatitsya_v_ayti_11941922)
 - [Аналитика сферы IT](https://web.archive.org/web/20230128042140/https://itpravda.com/)
 - [О нашем айти](https://web.archive.org/web/20240223155601/https://ebanoe.it/)
 - [Google Careers](https://www.google.com/about/careers/applications/)  *Find your next job at Google.*
-- Хабр / [Как мы создавали и внедряли свою матрицу компетенций](https://habr.com/ru/companies/reksoft/articles/770946/)
-   - [Google Sheets](https://docs.google.com/spreadsheets/d/1pNpi49LxiPlIp_dmtcM3doD5hhH9MIf9yX5GiaNwlQM/edit#gid=1335088504)
 - YouTube / [@SoftwareDeveloperDiaries](https://www.youtube.com/@SoftwareDeveloperDiaries) / [Engineering Career](https://www.youtube.com/playlist?list=PL5Lsd0YA4OMHZETzXE1FYGJ8FbE8MFi3V)
 - [r/remotework](https://www.reddit.com/r/remotework/)
 - [Tech layoffs by engineering discipline (2023-2026)](https://www.linkedin.com/feed/update/urn:li:groupPost:961087-7466074619666460672/)

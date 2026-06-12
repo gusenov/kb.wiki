@@ -76,3 +76,8 @@
 # Interview Prep
 
 - roadmap.sh / [Top 80 JavaScript Coding Interview Questions and Answers](https://roadmap.sh/questions/javascript-coding)
+
+# From scratch, reinventing a wheel
+
+- Medium / [Writing a JavaScript Engine from Scratch](https://medium.com/@dogukanakkaya/writing-a-javascript-engine-from-scratch-9207665870dc)
+   - Хабр / [Пишем движок для JavaScript с нуля](https://habr.com/ru/companies/piter/articles/1044852/)

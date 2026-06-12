@@ -9,3 +9,5 @@
 # misc.
 
 - exercism / [Dart](https://exercism.org/tracks/dart)
+- SecurityLab.ru
+   - [JavaScript больше не нужен? Появился способ собирать быстрые сайты на привычном Dart](https://www.securitylab.ru/news/571712.php)

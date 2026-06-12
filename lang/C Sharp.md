@@ -11,11 +11,13 @@
 - freeCodeCamp.org
    - [Advanced C# Programming Course](https://www.youtube.com/watch?v=YT8s-90oDC0)
 - [Дорожная карта: от Middle C# developer до Senior C#](https://tproger.ru/articles/dorozhnaya-karta-iz-c-middle-razrabotchika-v-senior-c-erid-ljn8kvpnf/)
-- Хабр / [Как на C# написать программу в одно выражение?](https://habr.com/ru/articles/840254/)
-- Хабр / [C#, Кодогенерация и DDD Часть 1 — Настраиваем проект и запускаем простой кодогенератор](https://habr.com/ru/articles/906778/)  *как можно легко и быстро делать на C# любые однотипные действия просто навешивая атрибуты на доменные сущности*
+- Хабр
+   - [Как на C# написать программу в одно выражение?](https://habr.com/ru/articles/840254/)
+   - [C#, Кодогенерация и DDD Часть 1 — Настраиваем проект и запускаем простой кодогенератор](https://habr.com/ru/articles/906778/)  *как можно легко и быстро делать на C# любые однотипные действия просто навешивая атрибуты на доменные сущности*
+   - [Expression: всё что нужно для старта](https://habr.com/ru/articles/932110/)
+   - [3 архитектурные ошибки, из-за которых проект становится неуправляемым](https://habr.com/ru/articles/1012004/)
 - [Pattern Matching in C#: A Simple Guide with Real-World Examples](https://www.arungudelli.com/csharp-tips/pattern-matching-in-csharp/) by *Arunkumar Gudelli*
    - Хабр / [Сопоставление с образцом на C#: объяснение и примеры](https://habr.com/ru/articles/907264/)
-- Хабр / [Expression: всё что нужно для старта](https://habr.com/ru/articles/932110/)
 - YouTube / [@DotNetDevsAustria](https://www.youtube.com/@DotNetDevsAustria) / [Going Functional with Railway Oriented Programming in C#](https://www.youtube.com/watch?v=_XMUvHBBHbc) by *Paul Rohorzka & David Walser*
 - Railroad Oriented Programming in C#
    - [Part 1 (Introduction)](https://chtenb.dev/?page=rop-cs-1)

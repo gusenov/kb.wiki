@@ -19,6 +19,9 @@
 - GameFromScratch.com / [Zen C - A Better C Programming Language](https://gamefromscratch.com/zen-c-a-better-c-programming-language/)
 - [z-libs/Zen-C](https://github.com/z-libs/Zen-C)  *Write like a high-level language, run like C.*
 - exercism / [C](https://exercism.org/tracks/c)
+- OpenNET
+   - [Компилятор для языка Си, написанный на Shell](https://www.opennet.ru/opennews/art.shtml?num=65133)
+   - [Объявлены победители 29 конкурса по написанию запутанного кода на языке Си](https://www.opennet.ru/opennews/art.shtml?num=65641)
 
 # Typing
 

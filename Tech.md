@@ -21,7 +21,9 @@
 - onliner.by / [Какие фантастические технологии возможны на самом деле](https://tech.onliner.by/2025/07/16/materiya-nevozmozhnogo)  *16 июля 2025*
 - [Choose Boring Technology](https://boringtechnology.club/)
 - freeCodeCamp.org / [From Idea to Launch – The Ultimate Tool Stack for Indie Hackers](https://www.freecodecamp.org/news/ultimate-tool-stack-for-indie-hackers/)
-- Хабр / [Почему главный венчурный фонд планеты находится в Пентагоне?](https://habr.com/ru/articles/983522/)
+- Хабр
+   - [Почему главный венчурный фонд планеты находится в Пентагоне?](https://habr.com/ru/articles/983522/)
+   - [Топ-5 технологий, которые были на хайпе, но так и не взлетели](https://habr.com/ru/companies/croc/articles/1021300/)
 - ["Steam, Steel, and Infinite Minds"](https://x.com/ivanhzhao/status/2003192654545539400) by *Ivan Zhao*
    - [Пар, сталь и бесконечный разум](https://www.linkedin.com/pulse/%25D0%25BF%25D0%25B0%25D1%2580-%25D1%2581%25D1%2582%25D0%25B0%25D0%25BB%25D1%258C-%25D0%25B8-%25D0%25B1%25D0%25B5%25D1%2581%25D0%25BA%25D0%25BE%25D0%25BD%25D0%25B5%25D1%2587%25D0%25BD%25D1%258B%25D0%25B9-%25D1%2580%25D0%25B0%25D0%25B7%25D1%2583%25D0%25BC-arman-suleimenov-tfbhc/)  *(Иван Джао, основатель, Notion)*
       - [LinkedIn](https://www.linkedin.com/posts/armansu_%D0%BE%D1%87%D0%B5%D0%BD%D1%8C-%D0%B2%D0%B4%D0%BE%D1%85%D0%BD%D0%BE%D0%B2%D0%B8%D0%BB%D1%81%D1%8F-%D0%BD%D0%BE%D0%B2%D1%8B%D0%BC-%D1%8D%D1%81%D1%81%D0%B5-%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8F-notion-activity-7409934744769114112-VF6b/)

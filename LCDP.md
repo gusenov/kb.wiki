@@ -43,3 +43,4 @@
 
 - [No code is dead. Long live vibe coding.](https://kenneth.io/post/no-code-is-dead-long-live-vibe-coding) by *Kenneth Auchenberg*
 - The New Stack / [No Code Is Dead](https://thenewstack.io/no-code-is-dead/)  *Jul 12th, 2025*
+- cnews.ru / [Low-code больше не в моде. Российский бизнес разочаровался в этой инновационной технологии](https://www.cnews.ru/news/top/2026-04-17_low-code_bolshe_ne_v_moderossijskij)  *17 Апреля 2026*
