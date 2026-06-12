@@ -1,7 +1,20 @@
 - **Slackware Linux**
+   - Zenwalk
 - The **Debian** Linux distribution
    - **Ubuntu**
       - *a Linux distribution from [Canonical](https://www.canonical.com/) [🔗](https://mirrors.edge.kernel.org/)*
+      - Ubuntu Desktop
+         - [Ubuntu flavors](https://ubuntu.com/desktop/flavors)
+            - Edubuntu
+            - Kubuntu
+            - Lubuntu
+            - Ubuntu Budgie
+            - Ubuntu Cinnamon
+            - Ubuntu Kylin
+            - Ubuntu MATE
+            - Ubuntu Studio
+            - Ubuntu Unity
+            - Xubuntu
       - **Deepin**
          - *a distribution aiming to provide an elegant desktop [🔗](https://mirrors.edge.kernel.org/)*
       - **Linux Mint**
@@ -13,9 +26,12 @@
       - *an Enterprise-class Linux Distribution "derived from sources freely provided to the public by [Red Hat](https://www.redhat.com/)" [🔗](https://mirrors.edge.kernel.org/)*
    - **Oracle Linux**
       - *a repackaged distribution based on RHEL (ISOs only) [🔗](https://mirrors.edge.kernel.org/)*
-- **Mageia** Project
+- Mandrake Linux
+   - Mandriva Linux
+      - **Mageia** Project
 - **Arch Linux**
    - *a simple, lightweight Linux distribution [🔗](https://mirrors.edge.kernel.org/)*
+   - Manjaro
 - **Gentoo** Linux
 - **Alpine Linux**
    - *a small distribution frequently used for container images [🔗](https://mirrors.edge.kernel.org/)*
@@ -150,6 +166,10 @@
 
 - The Register / [Version 256 of systemd boasts '42% less Unix philosophy'](https://www.theregister.com/2024/06/13/version_256_systemd/)
 - SecurityLab.ru / [Эра перемен в Linux: Systemd 256 ломает каноны и удивляет новыми командами](https://www.securitylab.ru/news/549216.php)
+
+# Slackware Linux
+
+- r/linuxquestions / [What's the deal with Slackware?](https://www.reddit.com/r/linuxquestions/s/MZhiNMUHGq)
 
 # [Arch Linux](https://archlinux.org/)
 
