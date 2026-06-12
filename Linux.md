@@ -24,6 +24,8 @@
       - *Red Hat's "community project" Linux distribution [🔗](https://mirrors.edge.kernel.org/)*
    - **CentOS**
       - *an Enterprise-class Linux Distribution "derived from sources freely provided to the public by [Red Hat](https://www.redhat.com/)" [🔗](https://mirrors.edge.kernel.org/)*
+         - AlmaLinux
+         - Rocky Linux
    - **Oracle Linux**
       - *a repackaged distribution based on RHEL (ISOs only) [🔗](https://mirrors.edge.kernel.org/)*
 - Mandrake Linux
