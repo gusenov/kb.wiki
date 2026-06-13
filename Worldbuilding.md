@@ -1,3 +1,7 @@
+# misc.
+
+- “I would like to make a case for how one tool can help us continue to build new worlds and find our place in it — curiosity.” ([Yara Shahidi](https://www.linkedin.com/posts/ted-conferences_i-would-like-to-make-a-case-for-how-one-activity-7470991705215807488-G3OL))
+
 # Q & A
 
 - [Worldbuilding Stack Exchange](https://worldbuilding.stackexchange.com/)
