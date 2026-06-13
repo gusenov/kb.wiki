@@ -10,6 +10,7 @@
 - [r/musictheory](https://www.reddit.com/r/musictheory/)
    - [What's a good book on harmony for complete idiots?](https://www.reddit.com/r/musictheory/comments/l06g27/whats_a_good_book_on_harmony_for_complete_idiots/)
 - RollingStone.com / [The 100 Best Album Covers of All Time](https://www.rollingstone.com/music/music-lists/best-album-covers-1235035232/)
+- SecurityLab.ru / [Теория групп, алгебра и идеальный слух. Как математики объяснили, почему одни мелодии цепляют, а другие — нет](https://www.securitylab.ru/news/569556.php)
 
 # Apps
 
