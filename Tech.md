@@ -454,6 +454,7 @@
       - [1](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7230238170825576450-jtXg/)
       - [2](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7182403367602655233-nT3G/)
    - [Netflix Tech Stack - (CI/CD Pipeline)](https://www.linkedin.com/posts/bytebytego_systemdesign-coding-interviewtips-activity-7356922156812754944-UsOi/)
+   - [The Evolution of Scaling at Netflix](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7357073982744920064-_h4g/)
 - NYT
    - TechCrunch / [How the NYT is building a modern tech stack to drive every part of its media biz](https://techcrunch.com/2023/02/08/how-the-nyt-is-building-a-modern-tech-stack-to-drive-every-part-of-its-media-biz/)
 - Instagram
@@ -476,6 +477,8 @@
 - Shazam
    - [How The Heck Does Shazam Work?](https://perthirtysix.com/how-the-heck-does-shazam-work)
       - [Как работает Shazam?](https://habr.com/ru/companies/ruvds/articles/1035172/)
+- Cloudflare
+   - [How Cloudflare supports 55 million requests per second](https://www.linkedin.com/posts/nk-systemdesign-one_how-cloudflare-supports-55-million-requests-activity-7356653201850306561-9eoV/)
 
 # Evaluation, metrics, benchmarks
 

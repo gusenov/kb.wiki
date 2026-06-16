@@ -145,6 +145,8 @@
    - [Basics](https://www.youtube.com/playlist?list=PL5q3E8eRUieVFeK1oLahJ8KONkAxDpqk2)
    - [System Design Walkthroughs](https://www.youtube.com/playlist?list=PL5q3E8eRUieWtYLmRU3z94-vGRcwKr9tM)
    - [Low-Level Design Breakdowns](https://www.youtube.com/playlist?list=PL5q3E8eRUieUQCl6CAF4AlOZnmICKmAec)
+- [Design a Distributed Rate Limiter](https://www.hellointerview.com/learn/system-design/problem-breakdowns/distributed-rate-limiter)
+   - Хабр / [System Design: проектируем Rate Limiter, ограничитель запросов](https://habr.com/ru/articles/1044528/)
 
 # Courses
 
