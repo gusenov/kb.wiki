@@ -198,6 +198,7 @@
    - [No Boilerplate](https://www.youtube.com/@NoBoilerplate)
       - [Hack Your Brain](https://www.youtube.com/playlist?list=PLZaoyhMXgBzrbeVNhVz9_z8TvqyaOP963)
       - [Obsidian Series](https://www.youtube.com/playlist?list=PLZaoyhMXgBzp9blLuIrwr5eRgBdnPy3BM)
+- журнал «Код» / [Obsidian: как пользоваться и подключить Claude и ChatGPT](https://thecode.media/obsidian-claude-chatgpt-gajd/)
 
 # OneNote
 

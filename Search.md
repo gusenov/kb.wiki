@@ -46,6 +46,10 @@
 
 - Forbes.ru / [Без лишних слов: «Яндекс» внедрил векторный поиск для повышения точности рекомендаций](https://www.forbes.ru/tekhnologii/541874-bez-lisnih-slov-andeks-vnedril-vektornyj-poisk-dla-povysenia-tocnosti-rekomendacij)  *15 июля 2025*
 
+# Google
+
+- Хабр / [Google отключил оператор inurl](https://habr.com/ru/news/1047386/)
+
 # Versus
 
 - YouTube / [Kagi VS Google](https://www.youtube.com/watch?v=7ZLOBHAtjxk)

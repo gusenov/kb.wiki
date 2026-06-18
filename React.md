@@ -62,7 +62,9 @@
 
 # Courses
 
-- Хабр / [Топ-5 курсов для повышения квалификации по React](https://habr.com/ru/articles/1037462/)
+- Хабр
+   - [Топ-5 курсов для повышения квалификации по React](https://habr.com/ru/articles/1037462/)
+   - [React-курсы для погружения в современный фронтенд: 5 коротких программ](https://habr.com/ru/articles/1042764/)
 
 # Wikipedia
 

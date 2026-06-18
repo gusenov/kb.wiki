@@ -18,6 +18,8 @@
 
 - r/Firebase / [Hey guys what exactly is firebase?](https://www.reddit.com/r/Firebase/comments/1fj2tho/hey_guys_what_exactly_is_firebase/)
 - YouTube / [Fireship](https://www.youtube.com/@Fireship) / [Firebase](https://www.youtube.com/playlist?list=PL0vfts4VzfNj28Xp5kmNAdIqABNGhTzKF)
+- Хабр
+   - [Firebase, Supabase и BaaS: как мы к такому пришли и что там внутри](https://habr.com/ru/companies/amvera/articles/1047242/)
 
 ## Supabase
 

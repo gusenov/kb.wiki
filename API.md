@@ -48,6 +48,7 @@
 - **[High-Performance Web Apps with FastAPI. The Asynchronous Web Framework Based on Modern Python](https://link.springer.com/book/10.1007/978-1-4842-9178-8)** by *Malhar Lathkar* - 309 pages
 - Хабр
    - [Структура FastAPI приложения](https://habr.com/ru/articles/871018/)
+   - [Топ-10 вопросов на собеседовании по FastAPI](https://habr.com/ru/articles/1044300/)
 
 # Strapi
 
