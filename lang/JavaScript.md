@@ -24,6 +24,10 @@
    - [[AskJS] Help me understand Railway Oriented Programming. If each function depends on previous functions to validate its params, how can we write reuseable functions that aren't limited to specific chains/combinations of previous functions?](https://www.reddit.com/r/javascript/comments/1arfug8/askjs_help_me_understand_railway_oriented/)
 - YouTube / [Fireship](https://www.youtube.com/@Fireship) / [That Weird JavaScript Course](https://www.youtube.com/playlist?list=PL0vfts4VzfNixzfaQWwDUg3W5TRbE7CyI)
 - exercism / [JavaScript](https://exercism.org/tracks/javascript)
+- [SolidJS](https://www.solidjs.com/)  *Reactive JavaScript Library*
+   - [Fine-grained reactivity](https://docs.solidjs.com/advanced-concepts/fine-grained-reactivity)
+- [React](https://react.dev/)  *The library for web and native user interfaces*
+- [Svelte](https://svelte.dev/)  *is a UI framework that uses a compiler to let you write breathtakingly concise components that do minimal work in the browser, using languages you already know — HTML, CSS and JavaScript.*
 
 # Test
 

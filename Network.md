@@ -102,6 +102,7 @@
       - [Starlink (SpaceX)](https://en.wikipedia.org/wiki/Starlink)
       - [Kuiper Systems (Amazon)](https://en.wikipedia.org/wiki/Kuiper_Systems)
 - [Near-field communication](https://en.wikipedia.org/wiki/Near-field_communication)
+- [Category:Network protocols](https://en.wikipedia.org/wiki/Category:Network_protocols)
 - [Category:Protocols by OSI layer](https://en.wikipedia.org/wiki/Category:Protocols_by_OSI_layer)
 - [Category:Application layer protocols](https://en.wikipedia.org/wiki/Category:Application_layer_protocols)
 - [Rate limiting](https://en.wikipedia.org/wiki/Rate_limiting)

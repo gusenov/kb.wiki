@@ -8,6 +8,12 @@
 - [[React|React]]
 - [[CMS|CMS]]
 
+# [Key|core|major|essential] concepts, terminology, nomenclature
+
+- [MDN Web Docs](https://developer.mozilla.org/en-US/)
+   - [Glossary of web terms](https://developer.mozilla.org/en-US/docs/Glossary)
+      - [Server-side rendering (SSR)](https://developer.mozilla.org/en-US/docs/Glossary/SSR)
+
 # History
 
 - SecurityLab.ru / [35 лет ошибке 404: как баг стал иконой интернета](https://www.securitylab.ru/news/558042.php)
@@ -17,6 +23,10 @@
 
 - [Caddy](https://caddyserver.com/)  *The Ultimate Server with Automatic HTTPS*
    - [caddyserver/caddy](https://github.com/caddyserver/caddy)  *Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS*
+
+# Server-Side Rendering
+
+- Яндекс / [Что такое Server-Side Rendering](https://education.yandex.ru/journal/server-side-rendering)
 
 # misc.
 
@@ -76,6 +86,10 @@
    - [Микроформат](https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BA%D1%80%D0%BE%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82)  *это наделение тегов HTML или XHTML альтернативным смыслом или превращение тегов с помощью параметров тегов в поля базы данных и метатэги.*
 - [Microdata (HTML)](https://en.wikipedia.org/wiki/Microdata_(HTML))  *is a WHATWG HTML specification used to nest metadata within existing content on web pages.*
    - [Микроданные](https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BA%D1%80%D0%BE%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5)  *способ семантически размечать сведения о событиях, организациях, людях, товарах на веб-страницах, используя стандартные элементы языка HTML.*
+- [Server-side scripting](https://en.wikipedia.org/wiki/Server-side_scripting)
+   - [Server-side rendering](https://en.wikipedia.org/wiki/Server-side_scripting#Server-side_rendering)
+- [Hydration (web development)](https://en.wikipedia.org/wiki/Hydration_(web_development))
+   - [Гидратация (веб-разработка)](https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%B4%D1%80%D0%B0%D1%82%D0%B0%D1%86%D0%B8%D1%8F_(%D0%B2%D0%B5%D0%B1-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0))
 
 # Responsive Web Design (RWD)
 
