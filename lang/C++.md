@@ -219,6 +219,7 @@
 - [**Mastering C++ Multithreading. Write robust, concurrent, and parallel applications**](https://www.packtpub.com/product/mastering-c-multithreading/9781787121706) by *Maya Posch* - 244 pages
 - **[Modern Parallel Programming with C++ and Assembly Language. X86 SIMD Development Using AVX, AVX2, and AVX-512](https://link.springer.com/book/10.1007/978-1-4842-7918-2)** by *Daniel Kusswurm* - 633
 - **[Data Parallel C++. Mastering DPC++ for Programming of Heterogeneous Systems using C++ and SYCL](https://link.springer.com/book/10.1007/978-1-4842-5574-2)** by *James Reinders, Ben Ashbaugh, James Brodman, Michael Kinsner, John Pennycook, Xinmin Tian* - 548 pages
+- [C++11 Concurrency](https://www.youtube.com/playlist?list=PL1835A90FC78FF8BE) by [Bartosz Milewski](https://www.youtube.com/user/DrBartosz)
 
 # Templates
 

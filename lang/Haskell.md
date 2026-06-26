@@ -2,6 +2,7 @@
 
 - [HaskellWiki](https://wiki.haskell.org/index.php?title=Haskell)
    - [Maybe](https://wiki.haskell.org/Maybe)
+   - [Hask](https://wiki.haskell.org/Hask)
 - [Haskell Playground](https://play.haskell.org/)
 - [Hackage](https://hackage.haskell.org/)  *The Haskell Package Repository*
    - [base](https://hackage.haskell.org/package/base)  *Core data structures and operations*
@@ -12,6 +13,7 @@
 - Wikibooks / [Haskell/Understanding monads/Maybe](https://en.wikibooks.org/wiki/Haskell/Understanding_monads/Maybe)
 - EDUCBA / [Haskell maybe](https://www.educba.com/haskell-maybe/)
 - exercism / [Haskell](https://exercism.org/tracks/haskell)
+- [Hask is not a category](https://math.andrej.com/2016/08/06/hask-is-not-a-category/)
 
 # Typing
 
@@ -35,6 +37,9 @@
 
 # Books
 
+- [Learn You a Haskell for Great Good!](https://web.archive.org/web/20250916074216/http://learnyouahaskell.com/)
+   - [Online](https://web.archive.org/web/20250916065616/https://learnyouahaskell.com/chapters)
+- [Haskell Programming from First Principles](https://haskellbook.com/)
 - [What I Wish I Knew When Learning Haskell](https://github.com/sdiehl/wiwinwlh)
 - [**Haskell Quick Syntax Reference. A Pocket Guide to the Language, APIs, and Library**](https://link.springer.com/book/10.1007/978-1-4842-4507-1#about) by *Stefania Loredana Nita, Marius Mihailescu* - 207 pages
 - **[Retrocomputing with Clash. Haskell for FPGA Hardware Design](https://unsafeperform.io/retroclash/)** by *GERGŐ ÉRDI*
@@ -59,3 +64,7 @@
 - [CSCI 3137: Haskell Programming](https://web.cs.dal.ca/~nzeh/Teaching/3137/haskell/) by [Norbert Zeh](https://web.cs.dal.ca/~nzeh/)
 - Future Learn / [Functional Programming in Haskell: Supercharge Your Coding](https://www.futurelearn.com/courses/functional-programming-haskell)
    - [Example: the Maybe monad](https://www.futurelearn.com/info/courses/functional-programming-haskell/0/steps/27247)
+
+# Concurrency
+
+- [Parallel and Concurrent Haskell](https://www.youtube.com/playlist?list=PLbgaMIhjbmEm_51-HWv9BQUXcmHYtl4sw) by [Bartosz Milewski](https://www.youtube.com/user/DrBartosz)
