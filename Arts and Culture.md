@@ -1,3 +1,5 @@
+# misc.
+
 - [Arzamas.academy](https://arzamas.academy/)  *проект, посвященный истории культуры*
 - [**Aksioma** - Institute for Contemporary Art Ljubljana](https://aksioma.org/)
 - [**Drugo more** (The Other Sea) is a non profit organisation that produces, promotes, researches and disseminates culture](http://drugo-more.hr/en/)
@@ -49,6 +51,8 @@
 - [Sotheby's выставит на продажу первую в истории аукциона картину, созданную человекоподобным роботом](https://gordonua.com/bulvar/news/sothebys-vystavit-na-prodazhu-pervuju-v-istorii-auktsiona-kartinu-sozdannuju-chelovekopodobnym-robotom-1722802.html)  *25 октября 2024*
 - Skillbox Media / [Художник Сет Стайнман объединил интернет с древними технологиями](https://skillbox.ru/media/design/hudozhnik-set-staynman-obedinil-internet-s-drevnimi-tehnologiyami/)
 - [9 Artistic Lessons](https://www.linkedin.com/posts/muzahidmaruf_9-hard-lessons-every-creative-professional-activity-7378352864123039744-t5Am) by *Muzahid Maruf*
+- YouTube
+   - [@TheoriesofEverything](https://www.youtube.com/@TheoriesofEverything) / [Art & Humanities](https://www.youtube.com/playlist?list=PLZ7ikzmc6zlOYGyJ9YKkWJBRYcinqKCGZ)
 
 # Character
 

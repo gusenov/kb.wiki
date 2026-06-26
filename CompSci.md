@@ -17,13 +17,14 @@
 - [Stanford CS Theory](https://theory.stanford.edu/main/index.shtml)
 - YouTube
    - [CS50](https://www.youtube.com/cs50)  *Harvard University's introduction to the intellectual enterprises of computer science and the art of programming.*
+   - [Fireship](https://www.youtube.com/@Fireship) / [CS101](https://www.youtube.com/playlist?list=PL0vfts4VzfNjQOM9VClyL5R0LeuTxlAR3)
+   - [@TheoriesofEverything](https://www.youtube.com/@TheoriesofEverything) / [Physics & Computation](https://www.youtube.com/playlist?list=PLZ7ikzmc6zlMhlVNkx2c8_6CKqiimjgvy)
 - Фокcфорд.Учебник / [Информатика](https://foxford.ru/wiki/informatika)
 - [ossu/computer-science](https://github.com/ossu/computer-science)  *Path to a free self-taught education in Computer Science!*
 - Medium / [On the Nature of Computation](https://medium.com/@dyordan2/on-the-nature-of-computation-71f58b3780f7) by *Dobri Yordanov*
 - Nautilus / [In the Beginning, There Was Computation](https://nautil.us/in-the-beginning-there-was-computation-787023/)
    - [Hacker News](https://news.ycombinator.com/item?id=41426714)
 - r/cscareerquestions / [Which type of knowledge do you expect to have at each level?](https://www.reddit.com/r/cscareerquestions/comments/1fo23i3/which_type_of_knowledge_do_you_expect_to_have_at/)
-- YouTube / [Fireship](https://www.youtube.com/@Fireship) / [CS101](https://www.youtube.com/playlist?list=PL0vfts4VzfNjQOM9VClyL5R0LeuTxlAR3)
 - reddit
    - [r/badcomputerscience](https://www.reddit.com/r/badcomputerscience/)
 

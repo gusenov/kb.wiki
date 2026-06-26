@@ -12,7 +12,10 @@
 - YouTube
    - [@Einzelgänger](https://www.youtube.com/@Einzelg%C3%A4nger)  *Video essays exploring philosophy and modern life*
    - [Unsolicited advice](https://www.youtube.com/@unsolicitedadvice9198)
-- YouTube / [ПостНаука](https://www.youtube.com/@postnauka) / [Лекции по философии](https://www.youtube.com/playlist?list=PLh6dVTO7f4FbAPQcLeF95HQ3_Dh3qEZpL)
+   - [ПостНаука](https://www.youtube.com/@postnauka) / [Лекции по философии](https://www.youtube.com/playlist?list=PLh6dVTO7f4FbAPQcLeF95HQ3_Dh3qEZpL)
+   - [@TheoriesofEverything](https://www.youtube.com/@TheoriesofEverything)
+      - [Consciousness & Philosophy](https://www.youtube.com/playlist?list=PLZ7ikzmc6zlPvGUHcQ7JsIcm2Ob8eL2Pc)
+      - [Theolocutions](https://www.youtube.com/playlist?list=PLZ7ikzmc6zlNSpBz91cVAGf0RUUw-uXip)
 
 # ALBERT CAMUS
 

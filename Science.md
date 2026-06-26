@@ -68,6 +68,13 @@
 - [Software for scientists](https://gist.github.com/stared/9130888)  *community-edited list of general-purpose software for scientists.*
 - reddit
    - [r/badscience](https://www.reddit.com/r/badscience/)
+- YouTube
+   - [@TheoriesofEverything](https://www.youtube.com/@TheoriesofEverything)
+      - [Where to Begin](https://www.youtube.com/playlist?list=PLZ7ikzmc6zlMS2MP3hzVot4Z77AWFnHzQ)
+      - [Best of TOE](https://www.youtube.com/playlist?list=PLZ7ikzmc6zlPwgocuNlXPjiVGP91uHsiC)
+      - [Underrated Episodes](https://www.youtube.com/playlist?list=PLZ7ikzmc6zlON8nHq9kiUxhgM5_Dzpkzt)
+      - [Rethinking the Foundations](https://www.youtube.com/playlist?list=PLZ7ikzmc6zlOYgTu7P4nfjYkv3mkikyBa)
+      - [#PaCE1 Entries](https://www.youtube.com/playlist?list=PLZ7ikzmc6zlPsL7sXPuebG1hPooNlR55Q)
 
 # Papers
 
