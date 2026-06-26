@@ -44,6 +44,10 @@
 
 - [ПостНаука](https://postnauka.ru/)
    - [YouTube](https://www.youtube.com/user/postnauka)
+      - [Мыслить как ученый c Иваром Максутовым](https://www.youtube.com/playlist?list=PLh6dVTO7f4FbMep18vRy-o92qPFLWKuRV)
+      - [ScienceHub](https://www.youtube.com/playlist?list=PLh6dVTO7f4FYR6Fmx5yO5LqLGJvYomIbf)
+      - [ПостНаука.Animate](https://www.youtube.com/playlist?list=PLh6dVTO7f4FZq8MhkddaksH8pyF81sbR0)
+      - [Перспективы - c Иваром Максутовым](https://www.youtube.com/playlist?list=PLh6dVTO7f4FavtBvuE0BwtIGNcRHg41nm)
 - [New Scientist](https://www.newscientist.com/)
 - [DTF / Научпоп](https://dtf.ru/science)
 - [Газета.Ru / Новости науки и техники](https://www.gazeta.ru/science/)

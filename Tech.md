@@ -31,6 +31,9 @@
 - reddit
    - [r/singularity](https://www.reddit.com/r/singularity/)
    - [r/accelerate](https://www.reddit.com/r/accelerate/)
+- YouTube / [ПостНаука](https://www.youtube.com/@postnauka)
+   - [Страх и Трепет: диалоги о технологическом прогрессе](https://www.youtube.com/playlist?list=PLh6dVTO7f4FYoONMQPNzqwxuXVQixvcr4)
+   - [Видео о технологиях](https://www.youtube.com/playlist?list=PLh6dVTO7f4FaGOT_kAXyLVNZpbB_SKN5C)
 
 # Extremums
 
@@ -63,6 +66,7 @@
 - Хабр / [Насколько хорошо люди прогнозируют будущее технологий? Посмотрим на историю «Цикла Хайпа»](https://habr.com/ru/companies/psb/articles/903990/)  *24 апр 2025*
 - forklog.com / [ChatGPT описал будущее человечества на неизвестном языке](https://forklog.com/news/ai/chatgpt-opisal-budushhee-chelovechestva-na-neizvestnom-yazyke)  *25.04.2025*
    - *«Человечество перешагнет порог, где инстинкты предков переплетутся с технологиями квантового уровня, порождая прерывистые скачки, а не плавный прогресс. Мы будем жить в пересекающихся реальностях, жонглируя множеством версий самих себя, чей правовой и моральный статус ежесекундно пересматривается ИИ. Физические тела и сконструированная материя превратятся в разумные ткани, а национальные государства померкнут, превратившись в альянсы, управляемые данными. Выживание благоприятствует тем, кто может на лету изменить конфигурацию всего — привычек, экономики, даже эмоций. Решающий вопрос заключается в том, будет ли наша способность к заботе расти достаточно быстро, чтобы соответствовать нашему расширяющемуся охвату».*
+- YouTube / [ПостНаука](https://www.youtube.com/@postnauka) / [Краткая история будущего](https://www.youtube.com/playlist?list=PLh6dVTO7f4FZTDAr57J_pixESoao14DHD)
 
 # Wikipedia
 

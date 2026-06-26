@@ -12,6 +12,7 @@
 - YouTube
    - [@Einzelgänger](https://www.youtube.com/@Einzelg%C3%A4nger)  *Video essays exploring philosophy and modern life*
    - [Unsolicited advice](https://www.youtube.com/@unsolicitedadvice9198)
+- YouTube / [ПостНаука](https://www.youtube.com/@postnauka) / [Лекции по философии](https://www.youtube.com/playlist?list=PLh6dVTO7f4FbAPQcLeF95HQ3_Dh3qEZpL)
 
 # ALBERT CAMUS
 

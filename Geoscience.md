@@ -1,5 +1,8 @@
+# misc.
+
 - Хабр
    - [Предпосылки формирования месторождений. Общая геология](https://habr.com/ru/articles/901996/)
+- YouTube / [ПостНаука](https://www.youtube.com/@postnauka) / [Науки о Земле](https://www.youtube.com/playlist?list=PLh6dVTO7f4Fai0fVDOZQEw46uBbIkxmSv)
 
 # Wikipedia
 

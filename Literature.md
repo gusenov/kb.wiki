@@ -4,6 +4,7 @@
 - Фокcфорд.Учебник / [Литература](https://foxford.ru/wiki/literatura)
 - [«Обязательный минимум» классической литературы по версии Габриэля Гарсии Маркеса](https://www.bbc.com/russian/articles/c51ne105dr4o)
 - Arzamas / [Как попасть в хрестоматию](https://arzamas.academy/materials/133)
+- YouTube / [ПостНаука](https://www.youtube.com/@postnauka) / [Лекции по филологии](https://www.youtube.com/playlist?list=PL5EA854A20C214FFF)
 
 # Nobel
 
