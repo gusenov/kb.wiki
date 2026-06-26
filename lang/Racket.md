@@ -22,3 +22,7 @@
 # Books
 
 - **[Racket Programming the Fun Way. From Strings to Turing Machines](https://nostarch.com/racket-programming-fun-way)** by *James W. Stelly* - 360 pages
+
+# Language
+
+- [IUCompilerCourse/Essentials-of-Compilation](https://github.com/IUCompilerCourse/Essentials-of-Compilation)  *A book about compiling Racket and Python to x86-64 assembly*

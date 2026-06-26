@@ -303,6 +303,10 @@
 - [Репозиторий книги "Основы Go: Community edition"](https://github.com/MADTeacher/go_basics/tree/%D1%81ommunity_edition)
    - Хабр / [Книга «Основы Go: Community edition» 2-е издание](https://habr.com/ru/articles/935664/)
 
+# Language
+
+- [Writing An Interpreter In Go](https://interpreterbook.com/)
+
 # Interview Prep
 
 - Хабр

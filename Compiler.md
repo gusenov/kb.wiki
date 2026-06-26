@@ -28,17 +28,29 @@
 - [Programming Language Design and Implementation Stack Exchange](https://langdev.stackexchange.com/)
    - [parsing - Why do compilers typically convert code into abstract syntax/parse trees before the final product?](https://langdev.stackexchange.com/questions/3662/why-do-compilers-typically-convert-code-into-abstract-syntax-parse-trees-before)
 - [gingerBill/titania](https://github.com/gingerBill/titania)  *This is designed to be a language to teach compiler development with.*
-- [CraftingInterpreters.com](https://craftinginterpreters.com/)
+- [CraftingInterpreters.com](https://craftinginterpreters.com/) by *Robert Nystrom*
 - [ghaiklor/awesome-internals](https://github.com/ghaiklor/awesome-internals)
    - [awesome-internals](https://ghaiklor.github.io/awesome-internals/#interpreterscompilers)
+- BBC
+   - [Compilers, interpreters and assemblers](https://www.bbc.co.uk/bitesize/guides/zmthsrd/revision/2)
+   - [How interpreters and compilers differ in how they translate](https://www.bbc.co.uk/bitesize/guides/zkcck2p/revision/3)
 
 # Books
 
+- **Compilers: Principles, Techniques, and Tools** by *Alfred V. Aho, Monica S. Lam, Ravi Sethi, and Jeffrey D. Ullman*
+   - [Wiki](https://en.wikipedia.org/wiki/Compilers:_Principles,_Techniques,_and_Tools)
+      - [Вики](https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%D0%B8%D0%BB%D1%8F%D1%82%D0%BE%D1%80%D1%8B:_%D0%BF%D1%80%D0%B8%D0%BD%D1%86%D0%B8%D0%BF%D1%8B,_%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B8_%D0%B8_%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B)
+   - [Compilers: Principles, Techniques, and Tools (commonly known as the Dragon Book)](https://suif.stanford.edu/dragonbook/)
 - [**Implementing a Custom Language** by *Vassili Kaplan*](https://www.syncfusion.com/succinctly-free-ebooks/implementing-a-custom-language/)
 - [**flex & bison** by *John Levine*](https://www.oreilly.com/library/view/flex-bison/9780596805418/)
 - [**Language Implementation Patterns: Create Your Own Domain-Specific and General Programming Languages** by *Terence Parr*](https://pragprog.com/titles/tpdsl/language-implementation-patterns/)
 - [**The Definitive ANTLR 4 Reference**](https://pragprog.com/titles/tpantlr2/the-definitive-antlr-4-reference/) by *Terence Parr* - 328 pages
 - [**Build Your Own Programming Language. A programmer's guide to designing compilers, interpreters, and DSLs for solving modern computing problems**](https://www.packtpub.com/product/build-your-own-programming-language/9781800204805) by *Clinton L. Jeffery* - 494 pages
+- Modern Compiler Implementation in
+   - [ML](https://www.cs.princeton.edu/~appel/modern/ml/)
+   - [Java](https://www.cs.princeton.edu/~appel/modern/java/)
+   - [C](https://www.cs.princeton.edu/~appel/modern/c/)
+- [IUCompilerCourse/Essentials-of-Compilation](https://github.com/IUCompilerCourse/Essentials-of-Compilation)  *A book about compiling Racket and Python to x86-64 assembly*
 
 # LLVM
 
@@ -72,6 +84,8 @@
 
 # Courses
 
+- Carnegie Mellon University
+   - [15-411 Compiler Design](https://www.cs.cmu.edu/afs/cs/academic/class/15411-f21/www/)
 - [Udacity / Intro to Computer Science](https://classroom.udacity.com/courses/cs101)
   - [Lesson 1. How Get Started](https://classroom.udacity.com/courses/cs101/lessons/48299949/concepts/last-viewed)
     - [10. Grammar](https://classroom.udacity.com/courses/cs101/lessons/48299949/concepts/487192400923)

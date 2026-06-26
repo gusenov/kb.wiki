@@ -155,6 +155,7 @@
 - YouTube / [Fireship](https://www.youtube.com/@Fireship) / [Coding and Programming Languages](https://www.youtube.com/playlist?list=PL0vfts4VzfNjzjr4leSQ1_WUm_6vlpfxd)
 - YouTube / [@rockthejvm](https://www.youtube.com/@rockthejvm/) / [Language-Agnostic Tips](https://www.youtube.com/playlist?list=PLmtsMNDRU0ByxKWa4h2LMn9oXyeDEJbnC)
 - YouTube / [@exercism_org](https://www.youtube.com/@exercism_org) / [Interviews with Language Creators](https://www.youtube.com/playlist?list=PLpsileTZltjX_JDfCcPpUmnYadiwmEAqY)
+- [Programming Language Design](https://proglangdesign.net/)
 
 # Learning
 

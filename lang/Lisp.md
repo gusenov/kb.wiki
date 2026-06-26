@@ -11,6 +11,12 @@
    - [Emacs Lisp](https://exercism.org/tracks/emacs-lisp)
    - [Common Lisp](https://exercism.org/tracks/common-lisp)
 
+# Language
+
+- [murarth/ketos](https://github.com/murarth/ketos)  *Lisp dialect scripting and extension language for Rust programs*
+- [(How to Write a (Lisp) Interpreter (in Python))](http://norvig.com/lispy.html) by *Peter Norvig*
+- [Risp (in (Rust) (Lisp))](https://stopa.io/post/222)
+
 # Typing
 
 - ЖЖ / [В этой стране даже типы и те зависимые](https://swizard.livejournal.com/145253.html)

@@ -4,6 +4,8 @@
    - [GitHub](https://github.com/kaitai-io/kaitai_struct)
 - Хабр / [Прокси для парсинга: от теории к практике — архитектуры, алгоритмы, подводные камни](https://habr.com/ru/articles/930002/)
 - [Learning Parser Combinators With Rust](https://bodil.lol/parser-combinators/), by Bodil Stokke - this article teaches the fundamentals of parser combinators to people who are already Rust programmers. It assumes no other knowledge, and will explain everything that isn’t directly related to Rust, as well as a few of the more unexpected aspects of using Rust for this purpose. It will not teach you Rust if you don’t already know it, and, if so, it probably also won’t teach you parser combinators very well.
+- [Which Parsing Approach?](https://tratt.net/laurie/blog/2020/which_parsing_approach.html)
+- [Simple but Powerful Pratt Parsing](https://matklad.github.io/2020/04/13/simple-but-powerful-pratt-parsing.html)
 
 # Collections
 
