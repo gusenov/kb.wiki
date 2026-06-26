@@ -1,5 +1,9 @@
+# misc.
+
 - **HARDCORE PROGRAMMING FOR MECHANICAL ENGINEERS. Build Engineering Applications from Scratch** by *Ángel Sola Orbaiceta*
 - Хабр / [Совершенный* электродвигатель: протонный наноблок. Разработан: 3,5 млрд. лет назад](https://habr.com/ru/companies/beget/articles/914556/)
+- [A unified mathematical language for physics and engineering in the 21st century](https://royalsocietypublishing.org/rsta/article-abstract/358/1765/21/52669/A-unified-mathematical-language-for-physics-and?redirectedFrom=fulltext)
+   - [Единый математический язык для физики и инженерного искусства в 21 веке](https://habr.com/ru/articles/542030/)
 
 # Requirements engineering (RE)
 
