@@ -215,6 +215,8 @@
 
 # Error Handling
 
+- [The Go Blog](https://go.dev/blog/) / [Working with Errors in Go 1.13](https://go.dev/blog/go1.13-errors)
+   - Хабр / [Работа с ошибками в Go 1.13](https://habr.com/ru/companies/vk/articles/473658/)
 - Хабр
    - [Ошибки в Go: Обработка, Обертки и Лучшие Практики](https://habr.com/ru/articles/904712/)
    - [Регламент для работы с ошибками в Go](https://habr.com/ru/companies/oleg-bunin/articles/913096/)

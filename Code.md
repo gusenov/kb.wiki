@@ -111,6 +111,7 @@
 - [Program comprehension](https://en.wikipedia.org/wiki/Program_comprehension)  *is a domain of computer science concerned with the ways software engineers maintain existing source code.*
 - [Ctags](https://en.wikipedia.org/wiki/Ctags)  *is a programming tool that generates an index (or tag) file of names found in source and header files of various programming languages to aid code comprehension.*
 - [cscope](https://en.wikipedia.org/wiki/Cscope)  *is a programming tool which works in console mode, text-based interface, that allows computer programmers or software developers to search source code of the programming language C, with some support for C++ and Java.*
+- [Boilerplate code](https://en.wikipedia.org/wiki/Boilerplate_code)
 
 # Code analysis
 

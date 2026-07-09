@@ -11,6 +11,7 @@
 - [Template:Internet search](https://en.wikipedia.org/wiki/Template:Internet_search)
 - [Category:Search algorithms](https://en.wikipedia.org/wiki/Category:Search_algorithms)
 - [Kagi (search engine)](https://en.wikipedia.org/wiki/Kagi_(search_engine))
+- [Search engine results page](https://en.wikipedia.org/wiki/Search_engine_results_page)
 
 # Elasticsearch
 
@@ -48,7 +49,10 @@
 
 # Google
 
+- [The Anatomy of a Search-Results Page](https://www.nngroup.com/articles/anatomy-search-results-page/)  *November 17, 2019*
 - Хабр / [Google отключил оператор inurl](https://habr.com/ru/news/1047386/)
+- TechCrunch
+   - [Google Search as you know it is over](https://techcrunch.com/2026/05/19/google-search-as-you-know-it-is-over/)  *2026/05/19*
 
 # Versus
 
