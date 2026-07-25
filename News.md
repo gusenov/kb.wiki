@@ -13,6 +13,7 @@
 - [MediaMetrics: свежие котировки новостей](https://mediametrics.ru)
 - [YouTube / BBC News](https://www.youtube.com/user/bbcnews)
 - [Euronews Next | Ideas shaping tomorrow](https://www.euronews.com/next)
+- [koala73/worldmonitor](https://github.com/koala73/worldmonitor)  *Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface*
 
 # Apps
 
