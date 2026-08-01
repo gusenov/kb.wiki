@@ -9,6 +9,11 @@
 - 3ДНьюс / [В Европе за 140 часов возвели самое большое здание, напечатанное на 3D-принтере — это дата-центр с необычным дизайном](https://3dnews.ru/1101419/publikatsiya-1101419)
 - Overclockers.ru / [США с использованием 3D-печати развертывают беспилотники за 24 часа](https://overclockers.ru/blog/Vizir47/show/155863/SShA-s-ispol-zovaniem-3D-pechati-razvertyvajut-bespilotniki-za-24-chasa)
 
+# Courses
+
+- freeCodeCamp.org
+   - [Master 3D Printing & Additive Manufacturing](https://www.freecodecamp.org/news/master-3d-printing-additive-manufacturing/)
+
 # Problems, open problems
 
 - [У послойной 3D-печати есть один существенный недостаток: заготовка должна, с одной стороны, прочно держаться на платформе принтера, и в то же время легко отделяться по завершении процесса.](https://www.pravda.ru/news/science/2095284-fused-deposition-modeling/)
