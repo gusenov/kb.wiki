@@ -11,6 +11,7 @@
 - reddit
    - [r/techinterviews](https://www.reddit.com/r/techinterviews/)
    - [r/codinginterview](https://www.reddit.com/r/codinginterview/)
+- [At one technical interview nobody asked me a single technical question.](https://www.linkedin.com/posts/leonidsopov_at-one-technical-interview-nobody-asked-me-share-7487238311628091393-BpAv/)
 
 # Courses
 
