@@ -92,6 +92,7 @@
 
 - [How I Finally Turned AI Into My Personal Operating System for Work](https://aimaker.substack.com/p/how-i-finally-turned-ai-into-managing-actual-personal-operating-system-workflow-mcp-model-context-protocol-guide-claude) by *WYNDO*
    - Хабр / [Claude как операционная система для работы](https://habr.com/ru/articles/928622/)
+- Forbes / [Агент на все руки: «Яндекс» готовит новую «операционную ИИ-систему» для бизнеса](https://www.forbes.ru/tekhnologii/565732-agent-na-vse-ruki-andeks-gotovit-novuu-operacionnuu-ii-sistemu-dla-biznesa)
 
 # LOLZ
 

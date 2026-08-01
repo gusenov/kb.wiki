@@ -13,6 +13,8 @@
 - [Юзабилити лаборатория](https://usabilitylab.ru/)
    - [Справочник UX-методов](https://usabilitylab.ru/uxmethods/)
       - [Персона (Persona)](https://usabilitylab.ru/uxmethods/persona/)
+- Skillbox Media
+   - [Как пользователи на самом деле воспринимают интерфейсы: что показывает психофизиология](https://skillbox.ru/media/design/kak-polzovateli-na-samom-dele-vosprinimayut-interfeysy-chto-pokazyvaet-psihofiziologiya/)
 
 # Books
 

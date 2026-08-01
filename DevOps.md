@@ -101,6 +101,7 @@
    - [devsecops](https://roadmap.sh/devsecops)
    - [mlops](https://roadmap.sh/mlops)
    - [devrel](https://roadmap.sh/devrel)
+- Код / [DevOps с нуля в 2026 году: что учить и в каком порядке](https://thecode.media/devops-s-nulya-2026/)
 
 # Versus
 

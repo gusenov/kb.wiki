@@ -44,6 +44,12 @@
 - The [Linux Foundation](https://www.linuxfoundation.org/) **Yocto Project**
    - *a deeply embeddable Linux distribution [🔗](https://mirrors.edge.kernel.org/)*
 
+# History
+
+- [The Linux.org Story](https://www.linux.org/threads/the-linux-org-story.68810/)
+   - Хабр / [История Linux.org](https://habr.com/ru/articles/1059614/)
+- Хабр / [Хронология развития Linux](https://habr.com/ru/articles/1060162/)
+
 # Curriculum, roadmaps
 
 - [roadmap.sh/linux](https://roadmap.sh/linux)
@@ -85,7 +91,7 @@
 - SecurityLab.ru / [Ядро Linux впервые запущено прямо в браузере — без установки и виртуальных машин](https://www.securitylab.ru/news/565662.php)
 - Хабр
    - [Ядро Linux: Реально ли это просто программа?](https://habr.com/ru/articles/984706/)
-
+- [What hasn't moved in 28 years is the bottom. Processes, file descriptors, signals, routing tables. Every incident I've actually closed, I closed down there, in strace and ss and dmesg and /proc. Everything above that layer reports what should be happening. Only the bottom tells you what is.](https://www.linkedin.com/posts/mikhail-miasnikou_linux-devops-sre-share-7488716785890865152-nsKU/)
 
 # Sandbox
 

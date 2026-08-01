@@ -18,6 +18,7 @@
    - [Как ускорить написание повторяющегося кода в 10 раз](https://habr.com/ru/articles/908050/)
    - [Подводные камни серверного рендеринга на React](https://habr.com/ru/articles/915568/)
    - [React Native + RxDB: как сделать Local-First приложение, которое не сдохнет без связи](https://habr.com/ru/articles/935798/)
+   - [Паттерны React: Кодекс омерты для вашего компонента](https://habr.com/ru/articles/1055308/)
 - freeCodeCamp.org
    - [JavaScript Refresher for React Beginners – Key JS Concepts to Know](https://www.freecodecamp.org/news/javascript-refresher-for-react-beginners/)  *template literals, arrow functions, destructuring, map, filter, reduce*
    - [Mobile App Development with React Native](https://www.freecodecamp.org/news/mobile-app-development-with-react-native/)  *navigation, data storage, dynamic routing*

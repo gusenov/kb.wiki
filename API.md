@@ -24,6 +24,27 @@
 - [Make Your API Idempotent, Avoid Ruining Clients Lives](https://apisyouwonthate.com/blog/idemptoency-keys/)
 - [Web APIs](https://www.youtube.com/playlist?list=PLYpjLpq5ZDGu8RXq5HoLqTll3YLBr3PNY) by [Milan Jovanović](https://www.youtube.com/@MilanJovanovicTech)
 
+# Courses
+
+- [An introduction to APIs](https://web.archive.org/web/20240118223226/https://zapier.com/resources/guides/apis) by *Bryan Landers and Danny Schreiber*
+   - Systems.Education / [Введение в API](https://systems.education/api-intro)
+   - Introduction
+      - Хабр / [Глава 1. Введение в API-интерфейсы для самых маленьких](https://habr.com/ru/articles/890158/)
+   - Protocols
+      - Хабр / [Глава 2: API-протоколы. Мини-курс API-интерфейсы для самых маленьких](https://habr.com/ru/articles/891062/)
+   - Data formats
+      - Хабр / [Глава 3: Типы и форматы API](https://habr.com/ru/articles/891358/)
+   - Authentication, part 1
+      - Хабр / [Глава 4: API-аутентификация, часть 1 (базовая и ключевая)](https://habr.com/ru/articles/891398/)
+   - Authentication, part 2
+      - Хабр / [Глава 5: API-аутентификация, часть 2 (OAuth)](https://habr.com/ru/articles/891402/)
+   - API design
+      - Хабр / [Глава 6: Проектирование API](https://habr.com/ru/articles/891684/)
+   - Real-time communication
+      - Хабр / [Глава 7: Взаимодействие с API в режиме реального времени. API-интерфейсы для самых маленьких](https://habr.com/ru/articles/891742/)
+   - Implementation
+      - Хабр / [Глава 8: Реализация API. API-интерфейсы для самых маленьких](https://habr.com/ru/articles/891816/)
+
 # Naming conventions
 
 - [Google Cloud](https://cloud.google.com/)

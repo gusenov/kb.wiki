@@ -59,6 +59,7 @@
    - [r/madeinpython](https://www.reddit.com/r/madeinpython/)
 - exercism / [Python](https://exercism.org/tracks/python)
 - KDnuggets / [5 Must-Know Python Concepts](https://www.kdnuggets.com/5-must-know-python-concepts)
+- InfoWorld.com / [Pick your Python accelerator](https://www.infoworld.com/article/4195237/pick-your-python-accelerator.html)
 
 # Syntax
 
@@ -288,6 +289,8 @@
 - Хекслет / [Python: Django ORM](https://ru.hexlet.io/courses/python-django-orm)
    - [Эффективное использование ORM](https://ru.hexlet.io/courses/python-django-orm/lessons/efficiency/theory_unit)
 - Хабр / [Django ORM: как QuerySet ленится, цепляется и генерирует SQL](https://habr.com/ru/companies/otus/articles/988886/)
+- Яндекс Практикум
+   - [SQLAlchemy: что это за библиотека и зачем она нужна](https://practicum.yandex.ru/blog/sqlalchemy-chto-eto-i-zachem-nuzhno/)
 
 # Critique
 

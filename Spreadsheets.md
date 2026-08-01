@@ -1,5 +1,9 @@
 - [[Excel|Excel]]
 
+# History
+
+- Хабр / [Как двое программистов в 80-е получили первый патент на электронные таблицы и внедрили язык LANPAR](https://habr.com/ru/companies/onlinepatent/articles/1060360/)
+
 # misc.
 
 - [vc.ru / Стартап Glide создаёт мобильные приложения из Google-таблиц — без кода и навыков программирования](https://vc.ru/services/151954-startap-glide-sozdaet-mobilnye-prilozheniya-iz-google-tablic-bez-koda-i-navykov-programmirovaniya)

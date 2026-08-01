@@ -1,3 +1,7 @@
+# History
+
+- Хабр / [SQL: история создания и патенты](https://habr.com/ru/companies/onlinepatent/articles/1057272/)
+
 # misc.
 
 - [PRQL](https://prql-lang.org/)  *a simple, powerful, pipelined SQL replacement*

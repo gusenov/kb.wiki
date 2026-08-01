@@ -33,8 +33,6 @@
    - [How to Write Benchmark Tests for Your Golang Functions](https://www.freecodecamp.org/news/how-to-write-benchmark-tests-for-your-golang-functions/)  *If you want to test the performance of your Go code, you can write some benchmark tests. These analyze the speed and memory usage of various functions and code blocks.*
    - [How to Fuzz Test Golang HTTP Services](https://www.freecodecamp.org/news/how-to-fuzz-test-golang-http-services/)  *As a dev, you won't be able to imagine all possible inputs a program might get. You can test for edge cases but there'll always be things you didn't expect. This is where fuzz testing can help – and here, Alex shows you how to fuzz Go HTTP services.*
 - [google/wire](https://github.com/google/wire)  *Compile-time Dependency Injection for Go*
-- Хабр / [Валидация данных в Go с go-playground/validator: полное руководство](https://habr.com/ru/companies/first/articles/927460/)
-- Хабр / [Каналы(channels) в Go](https://habr.com/ru/articles/926292/)
 - Хабр / Приложение на Go шаг за шагом.
    - [Часть первая: скелет, НТТР-сервер и конфигурация](https://habr.com/ru/companies/yandex_praktikum/articles/854482/)
    - [Часть 2: отправка ответов в формате JSON](https://habr.com/ru/companies/yandex_praktikum/articles/885946/)
@@ -43,11 +41,15 @@
    - [Радио-Т Подкаст 936](https://radio-t.com/p/2024/11/23/podcast-936/) / Hyrum Law
 - [Understand Go pointers in less than 800 words or your money back](https://dave.cheney.net/2017/04/26/understand-go-pointers-in-less-than-800-words-or-your-money-back) by *Dave Cheney*
    - Хабр / [Поймите указатели в Go меньше чем за 800 слов или вернём деньги](https://habr.com/ru/articles/956040/)
-- Хабр / [Fullstack v2: учимся писать UI на Go](https://habr.com/ru/companies/oleg-bunin/articles/865292/)
 - SecurityLab.ru
    - [Go изнутри: архитектура языка и тайны его быстродействия](https://www.securitylab.ru/analytics/562378.php)
    - [Golang и системное программирование: почему Go стал главным языком для инфраструктуры и сервисов](https://www.securitylab.ru/blog/personal/Bitshield/360338.php)
-- Хабр / [Как сделать идемпотентные API в Go: Idempotency-Key, дедуп в Redis/БД и защита от гонок](https://habr.com/ru/companies/otus/articles/960052/)
+- Хабр
+   - [Fullstack v2: учимся писать UI на Go](https://habr.com/ru/companies/oleg-bunin/articles/865292/)
+   - [Валидация данных в Go с go-playground/validator: полное руководство](https://habr.com/ru/companies/first/articles/927460/)
+   - [Как сделать идемпотентные API в Go: Idempotency-Key, дедуп в Redis/БД и защита от гонок](https://habr.com/ru/companies/otus/articles/960052/)
+   - [Каналы(channels) в Go](https://habr.com/ru/articles/926292/)
+   - [Go без мифов: переход с C++, highload, рынок, зарплаты и путь разработчика — интервью с Владимиром Балуном](https://habr.com/ru/articles/1059838/)
 - [Golang for Java Developers](https://blog.stackademic.com/golang-for-java-developers-3ce63e263b8a) by *Omer Arshad*
 - exercism / [Go](https://exercism.org/tracks/go)
 
@@ -279,6 +281,7 @@
 
 - [roadmap.sh/golang](https://roadmap.sh/golang)
 - [Go-Roadmap 2025 0 -> Middle](https://www.figma.com/board/wggq517IfGNDpw63hLvSGa/Go-Roadmap-2025-0--%3E-Middle)
+- JavaRush / [Как выучить Go с нуля: честный роадмап до бэкенда](https://javarush.com/groups/posts/68751-kak-vihuchitjh-go-s-nulja-chestnihy-roadmap-do-behkenda)
 
 # Logging
 

@@ -11,6 +11,7 @@
 - VisualCapitalist.com / [Ranked: The World’s Most Popular Apps by Downloads](https://www.visualcapitalist.com/cp/most-popular-apps-by-downloads/)  *November 9, 2023*
 - Stack Overflow / [Are games the most complex / impressive applications?](https://stackoverflow.com/questions/548351/are-games-the-most-complex-impressive-applications)
 - [r/software](https://www.reddit.com/r/software/)
+- WIRED / [Software Is Reorganizing the World](https://www.wired.com/2013/11/software-is-reorganizing-the-world-and-cloud-formations-could-lead-to-physical-nations/) by *Balaji Srinivasan*
 
 # Books
 

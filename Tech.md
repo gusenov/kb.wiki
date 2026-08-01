@@ -495,6 +495,7 @@
 - Forbes.ru / [Движение в сторону апокалипсиса: что не так с современными технологиями](https://www.forbes.ru/tekhnologii/529960-dvizenie-v-storonu-apokalipsisa-cto-ne-tak-s-sovremennymi-tehnologiami)  *03 февраля 2025*
 - Новая газета / [Знаете, что такое киберпанк? Так вот он — начинается. Почему IT-бизнес забыл, что такое общечеловеческие ценности](https://novayagazeta.ru/articles/2025/04/10/znaete-chto-takoe-kiberpank-tak-vot-on-nachinaetsia)  *10 апреля 2025*
 - [Технологии «Черного зеркала» в жизни](https://tech.onliner.by/2025/04/27/pyat-pugayushhix-texnologij-iz-chernogo-zerkala-kotorye-sushhestvuyut-v-realnoj-zhizni)  *2025/04/27*
+- TED Conferences / [Tech companies are saying the future will be great — but people aren’t buying it](https://www.linkedin.com/posts/tech-companies-are-saying-the-future-will-ugcPost-7487209281289662464-hyfy/)
 
 # LOLZ
 

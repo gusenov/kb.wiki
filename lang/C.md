@@ -1,3 +1,7 @@
+# History
+
+- Компьютерра / [Почему язык программирования C так называется и куда делись А и В](https://www.computerra.ru/353434/pochemu-yazyk-programmirovaniya-c-tak-nazyvaetsya-i-kuda-delis-a-i-v/)
+
 # misc.
 
 - [How Do I Declare A Function Pointer in C?](https://fuckingfunctionpointers.com/)
@@ -22,6 +26,8 @@
 - OpenNET
    - [Компилятор для языка Си, написанный на Shell](https://www.opennet.ru/opennews/art.shtml?num=65133)
    - [Объявлены победители 29 конкурса по написанию запутанного кода на языке Си](https://www.opennet.ru/opennews/art.shtml?num=65641)
+- [Visual overview of a custom malloc() implementation](https://silent-tower.net/projects/visual-overview-malloc)
+   - Хабр / [Иллюстрированный разбор одной пользовательской реализации malloc()](https://habr.com/ru/articles/1060238/)
 
 # Typing
 

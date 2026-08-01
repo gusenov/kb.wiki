@@ -1,6 +1,9 @@
 # misc.
 
-- Hackaday / [Ask Hackaday: Should We Teach BASIC?](https://hackaday.com/2024/07/21/ask-hackaday-should-we-teach-basic/)
+- Hackaday
+   - [Ask Hackaday: Should We Teach BASIC?](https://hackaday.com/2024/07/21/ask-hackaday-should-we-teach-basic/)
+   - [QT6 Brings BASIC To The Web Browser, Or Your Computer](https://hackaday.com/2026/07/19/qt6-brings-basic-to-the-web-browser-or-your-computer/)
+   - [BASICally, Its Retro Machine Language](https://hackaday.com/2026/07/23/basically-its-retro-machine-language/)
 - [JohnBlood/awesome-basic](https://github.com/JohnBlood/awesome-basic)  *A curated list of awesome BASIC dialects, IDEs, and tutorials*
 - r/learnprogramming / [Modern BASIC IDE?](https://www.reddit.com/r/learnprogramming/comments/xs0l6a/modern_basic_ide/)
 - Хабр / [Что было бы, если BASIC развивался вместо C и Python](https://habr.com/ru/companies/ruvds/articles/971476/)

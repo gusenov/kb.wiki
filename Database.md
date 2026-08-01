@@ -148,7 +148,9 @@
       - [Part 1 - Introduction and Setting up the REPL](https://cstack.github.io/db_tutorial/parts/part1.html)
          - [Хабр / Создаем свой аналог sqlite c нуля. Часть #1](https://habr.com/ru/articles/807607/)
 - SkillFactory.ru / [SQLite - что это: обзор на реляционную базу данных с примерами](https://blog.skillfactory.ru/glossary/sqlite/)
-- Хабр / [SQLite мигрировала с GNU Autotools на Autosetup](https://habr.com/ru/news/853898/)
+- Хабр
+   - [SQLite мигрировала с GNU Autotools на Autosetup](https://habr.com/ru/news/853898/)
+   - [Как рой ИИ-агентов Cursor создал SQLite с нуля за $1339](https://habr.com/ru/articles/1061128/)
 - exercism / [SQLite](https://exercism.org/tracks/sqlite)
 
 # [RocksDB](https://rocksdb.org/)  *A persistent key-value store*

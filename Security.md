@@ -23,6 +23,8 @@
    - [r/Bitwarden](https://www.reddit.com/r/Bitwarden/)
    - [r/ProtonPass](https://www.reddit.com/r/ProtonPass/)
    - [r/NordPass](https://www.reddit.com/r/NordPass/)
+- TED Conferences/ [How algorithms manipulate you (and how to fight back)](https://www.linkedin.com/posts/every-time-you-click-accept-cookies-you-ugcPost-7486172766602264576-kM8t/)
+- [Бутерин с помощью вайб-кодинга создал модель анонимного форума на Aztec](https://finance.mail.ru/article/buterin-s-pomoschyu-vajb-kodinga-sozdal-model-anonimnogo-foruma-na-aztec-69218657/)
 
 # What's next
 
