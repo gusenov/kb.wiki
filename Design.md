@@ -21,6 +21,7 @@
    - [6. Navigating Production: Manufacturing Mastery](https://formworksdesign.com/2024/04/22/06-navigating-production-manufacturing-mastery/)
    - [7. Celebrating Success: Launching Your Product](https://formworksdesign.com/2024/04/29/07-celebrating-success-launching-your-product/)
 - [Designing with Feedback Loops: How Iteration Drives Excellence](https://www.linkedin.com/pulse/designing-feedback-loops-how-iteration-drives-excellence-islam-ixxtc/)
+- [Stanford Webinar - Design Thinking: What is it and why should I care?](https://www.youtube.com/watch?v=GeUXQ_L-35M)
 
 # Wikipedia
 
