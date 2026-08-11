@@ -196,3 +196,5 @@
 # ClickHouse
 
 - [В ClickHouse одна плоская таблица лучше, чем несколько соединенных таблиц](https://habr.com/ru/articles/884932/)
+- [$15 млрд после «Яндекса»: как Алексей Миловидов построил ClickHouse](https://www.youtube.com/watch?v=FSGhaMmqWTA)
+- [Почему создатель ClickHouse не стал CEO компании](https://www.youtube.com/watch?v=-OUlg-ATwYQ)

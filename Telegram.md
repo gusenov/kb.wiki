@@ -59,3 +59,7 @@
 
 - [Building a Telegram Clone with Next.js and TailwindCSS - Part One](https://tropicolx.hashnode.dev/building-a-telegram-clone-with-nextjs-and-tailwindcss-part-one) by *Oluwabusayo Jacobs*
    - Хабр / [Создаём свой Telegram-клон с помощью Next.js и TailwindCSS — Часть 1](https://habr.com/ru/companies/otus/articles/915946/)
+
+# GitHub
+
+- [magnickolas/remindee-bot](https://github.com/magnickolas/remindee-bot)  *Reminder bot for Telegram without bullshit*

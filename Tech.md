@@ -53,6 +53,10 @@
    - *2020: Редактирование генома и технология CRISPR-Cas9*
 - onliner.by / [Устаревшие технологии, которые используются до сих пор](https://tech.onliner.by/2025/06/29/ustarevshie-texnologii-kotorye-ispolzuyutsya)  *29 июня 2025*
 - Хабр / [Технологии, которые перевернули жизнь. Их изобретатели и патенты](https://habr.com/ru/companies/onlinepatent/articles/837826/)  *22 авг 2024*
+- Isaac Asimov
+   - [Isaac Asimov's Vision Of The Future](https://www.youtube.com/watch?v=cIB1b_8hqB0)
+      - [Isaac Asimov predicted the future 🚀](https://www.youtube.com/shorts/ss258DaM5e8)
+   - [Айзек Азимов предсказал появление Youtube](https://www.youtube.com/shorts/PDMTz69ZKVg)
 
 # Tech race
 

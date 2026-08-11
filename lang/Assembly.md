@@ -24,6 +24,7 @@
    - [MIPS Assembly](https://exercism.org/tracks/mips)
    - [ARM64 Assembly](https://exercism.org/tracks/arm64-assembly)
 - [Bare-metal programming: Write your first Assembly program](https://labs.iximiuz.com/tutorials/bare-metal-programming-first-assembly-f7d5ea31)
+- [The Challenge: Can we build Notepad in 3K in assembly language?](https://www.youtube.com/watch?v=OG91c7xsNMc)
 
 # Books
 
