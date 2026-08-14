@@ -156,7 +156,10 @@
 # People
 
 - Хабр / [Алонзо Чёрч: забытый архитектор современного программирования](https://habr.com/ru/companies/first/articles/864508/)
-- Хабр / [Величайшие программисты XXI века. Марк Руссинович и его 65 системных утилит](https://habr.com/ru/companies/ruvds/articles/710268/)
+- Хабр
+   - Величайшие программисты XXI века
+      - [Джон-Движок Кармак](https://habr.com/ru/companies/ruvds/articles/701556/)
+      - [Марк Руссинович и его 65 системных утилит](https://habr.com/ru/companies/ruvds/articles/710268/)
 
 # Quantum
 
