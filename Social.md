@@ -32,6 +32,7 @@
       - *[Grab](https://www.grab.com/), a leading super app across Southeast Asia, offers food delivery, ride-hailing, on-demand package delivery and financial services and investing.*
    - [Twitter CEO Musk says user signups at all-time high, touts features of "everything app"](https://www.reuters.com/technology/twitter-ceo-musk-says-user-signups-all-time-high-touts-features-everything-app-2022-11-27/)
       - *Musk's "Twitter 2.0 The Everything App" will have features like encrypted direct messages (DMs), longform tweets and payments, according to the tweet.*
+- [xai-org/x-algorithm](https://github.com/xai-org/x-algorithm)  *Algorithm powering the For You feed on X*
 
 # TikTok
 
