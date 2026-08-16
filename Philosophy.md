@@ -12,10 +12,34 @@
 - YouTube
    - [@Einzelgänger](https://www.youtube.com/@Einzelg%C3%A4nger)  *Video essays exploring philosophy and modern life*
    - [Unsolicited advice](https://www.youtube.com/@unsolicitedadvice9198)
-   - [ПостНаука](https://www.youtube.com/@postnauka) / [Лекции по философии](https://www.youtube.com/playlist?list=PLh6dVTO7f4FbAPQcLeF95HQ3_Dh3qEZpL)
+   - [ПостНаука](https://www.youtube.com/@postnauka)
+      - [Лекции по философии](https://www.youtube.com/playlist?list=PLh6dVTO7f4FbAPQcLeF95HQ3_Dh3qEZpL)
+      - [Язык как философская проблема](https://www.youtube.com/watch?v=_fFu3Q7AL5Q)
+      - [Различие как концепт современной философии](https://www.youtube.com/watch?v=9gf68dwFY9k)
    - [@TheoriesofEverything](https://www.youtube.com/@TheoriesofEverything)
       - [Consciousness & Philosophy](https://www.youtube.com/playlist?list=PLZ7ikzmc6zlPvGUHcQ7JsIcm2Ob8eL2Pc)
       - [Theolocutions](https://www.youtube.com/playlist?list=PLZ7ikzmc6zlNSpBz91cVAGf0RUUw-uXip)
+
+# Структурализм
+
+- YouTube
+   - ПостНаука
+      - [Структурализм](youtube.com/watch?v=6KG6nMYdhmI)
+      - [Постструктурализм](https://www.youtube.com/watch?v=Gorcy-pxOOw)
+   - Arzamas
+      - [Самый симпатичный структуралист | Лекция из курса «Ролан Барт — звезда мысли XX века»](https://www.youtube.com/watch?v=anIxQxSAEaw)
+- reddit
+   - r/explainlikeimfive
+      - [ELI5: What is Structuralism?](https://www.reddit.com/r/explainlikeimfive/comments/ouzwgh/eli5_what_is_structuralism/)
+         - De Saussure argued that, rather than language exclusively being a product of consciousness (a view most famously held by Noam Chomsky), consciousness is itself fundamentally shaped by language.
+         - This might sound similar to Karl Marx's idea that consciousness is fundamentally determined by the structure of socioeconomic class relations, rather than vice-versa.
+         - Structuralists believed that the consciousness of everyone in society is determined, down to its very roots, by some shared structure of interrelated signs and symbols.
+- DTF / [Структурализм — что это такое в философии и как он переходит в цифровое мышление](https://dtf.ru/id2687299/3940368-strukturalizm-v-filosofii-i-vliyanie-na-tsifrovoe-mishlenie)
+- Журнал Интроверта / [Что такое структурализм](https://artforintrovert.ru/magazine/tpost/e4tr9kvyp1-chto-takoe-strukturalizm)
+- Books
+   - "Отсутствующая структура" (Умберто Эко)
+      - [chto-chitat.livejournal.com](https://chto-chitat.livejournal.com/7896316.html)
+      - VK / история искусств / [otsutstvuiushaia struktura umberto eko.pdf](https://m.vk.ru/wall-193274620_110)
 
 # ALBERT CAMUS
 
