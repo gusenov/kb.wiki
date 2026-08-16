@@ -48,6 +48,11 @@
 
 # Books
 
+- Laws of Form (G. Spencer-Brown)
+   - [Wiki](https://en.wikipedia.org/wiki/Laws_of_Form)  *The book straddles the boundary between mathematics and philosophy.*
+   - reddit
+      - r/philosophy / [The philosophical content of G. Spencer-Brown's Laws of Form](https://www.reddit.com/r/philosophy/comments/102o9w/the_philosophical_content_of_g_spencerbrowns_laws/)
+   - [Фрагменты из книги "Законы формы"](https://cyberleninka.ru/article/n/fragmenty-iz-knigi-zakony-formy/viewer)
 - [Интеллектуальные уловки. Критика современной философии постмодерна](https://scepsis.net/library/id_1052.html) (Жан Брикмон, Ален Сокал)
    - [11. Некоторые злоупотребления теоремой Геделя и теорией множеств](https://scepsis.net/library/id_1167.html)
 
