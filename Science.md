@@ -75,6 +75,7 @@
       - [Underrated Episodes](https://www.youtube.com/playlist?list=PLZ7ikzmc6zlON8nHq9kiUxhgM5_Dzpkzt)
       - [Rethinking the Foundations](https://www.youtube.com/playlist?list=PLZ7ikzmc6zlOYgTu7P4nfjYkv3mkikyBa)
       - [#PaCE1 Entries](https://www.youtube.com/playlist?list=PLZ7ikzmc6zlPsL7sXPuebG1hPooNlR55Q)
+- [Способ мышления. Алексей Семихатов.](https://www.youtube.com/shorts/jW1gVDT5jsg)
 
 # Papers
 

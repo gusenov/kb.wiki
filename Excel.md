@@ -4,6 +4,8 @@
 - [Microsoft интегрировала поддержку языка программирования Python в Excel](https://3dnews.ru/1091868/microsoft-integrirovala-populyarniy-yazik-programmirovaniya-python-v-excel)
 - Хабр
    - [Когда Excel превращается из помощника во вредителя](https://habr.com/ru/articles/917602/)
+- Microsoft
+   - [Turn the snap to grid and snap to object options on or off in Excel](https://support.microsoft.com/en-us/excel/turn-the-snap-to-grid-and-snap-to-object-options-on-or-off-in-excel)
 
 # Books
 

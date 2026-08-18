@@ -99,6 +99,7 @@
    - *Business applications. [🔗](https://huijzer.xyz/posts/67)*
 - **[[ALGOL|ALGOL]]**
 - **[[Haxe|Haxe]]**
+- **[[Scratch|Scratch]]
 
 # Typing
 

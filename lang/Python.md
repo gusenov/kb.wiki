@@ -60,6 +60,9 @@
 - exercism / [Python](https://exercism.org/tracks/python)
 - KDnuggets / [5 Must-Know Python Concepts](https://www.kdnuggets.com/5-must-know-python-concepts)
 - InfoWorld.com / [Pick your Python accelerator](https://www.infoworld.com/article/4195237/pick-your-python-accelerator.html)
+- YouTube
+   - [Jayanam](https://www.youtube.com/@JayAnAm)
+      - [Python Programming Tutorials](https://www.youtube.com/playlist?list=PLboXykqtm8dy_DNg1NZiS08Dnyj35PWXw)
 
 # Syntax
 

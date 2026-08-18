@@ -18,7 +18,9 @@
    - [3 архитектурные ошибки, из-за которых проект становится неуправляемым](https://habr.com/ru/articles/1012004/)
 - [Pattern Matching in C#: A Simple Guide with Real-World Examples](https://www.arungudelli.com/csharp-tips/pattern-matching-in-csharp/) by *Arunkumar Gudelli*
    - Хабр / [Сопоставление с образцом на C#: объяснение и примеры](https://habr.com/ru/articles/907264/)
-- YouTube / [@DotNetDevsAustria](https://www.youtube.com/@DotNetDevsAustria) / [Going Functional with Railway Oriented Programming in C#](https://www.youtube.com/watch?v=_XMUvHBBHbc) by *Paul Rohorzka & David Walser*
+- YouTube
+   - [@DotNetDevsAustria](https://www.youtube.com/@DotNetDevsAustria) / [Going Functional with Railway Oriented Programming in C#](https://www.youtube.com/watch?v=_XMUvHBBHbc) by *Paul Rohorzka & David Walser*
+   - [Jayanam](https://www.youtube.com/@JayAnAm) / [C# Tutorials](https://www.youtube.com/playlist?list=PLboXykqtm8dxXqYKWbLVDMfbphd8XYoUg)
 - Railroad Oriented Programming in C#
    - [Part 1 (Introduction)](https://chtenb.dev/?page=rop-cs-1)
       - [r/csharp](https://www.reddit.com/r/csharp/comments/q3wupx/railroad_oriented_programming_in_c/)

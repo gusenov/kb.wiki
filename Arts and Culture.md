@@ -134,6 +134,9 @@
 
 - [Learning to draw](https://gist.github.com/jaimeiniesta/f4d4f6ab14952d14dcf6)
 - Т⁠—⁠Ж / [«Искусство можно сотворить из чего угодно»: 6 упраж­не­ний для тех, кто хочет начать рисовать](https://t-j.ru/how-to-start-drawing/)
+- YouTube
+   - [Jayanam](https://www.youtube.com/@JayAnAm)
+      - [Digital drawing and painting Tutorials](https://www.youtube.com/playlist?list=PLboXykqtm8dxPFpmy2cmrpdQ3A11pmLaR)
 
 # 💰
 

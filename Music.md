@@ -36,6 +36,10 @@
 # FL Studio
 
 - freeCodeCamp.org / [How to create music tracks in various styles using FL Studio](https://www.freecodecamp.org/news/learn-music-production-for-beginners/)  *You'll learn about chords, melody, and bass, the arts of mixing and mastering, & more.*
+- YouTube
+   - [Jayanam](https://www.youtube.com/@JayAnAm)
+      - [FL Studio, Sylenth1, Nexus Tutorials](https://www.youtube.com/playlist?list=PLboXykqtm8dyc2NuZMkzOLDzyXfzXRhUq)
+      - [FL Studio Tutorials](https://www.youtube.com/playlist?list=PLboXykqtm8dzLz8SRBo4T6tWrAcNt98lq)
 
 # AI
 

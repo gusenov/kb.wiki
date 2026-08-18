@@ -5,6 +5,7 @@
       - [Tip Sheets](https://www.butte.edu/cas/tipsheets/index.php)
          - [Critical Thinking Skills](https://www.butte.edu/departments/cas/tipsheets/thinking/)
 - Reminder / [Мыслить как животное](https://reminder.media/post/myslit-kak-zhivotnoe)  *Остановите бесконечный поток мыслей и посмотрите на мир глазами собственного кота*
+- [Способ мышления. Алексей Семихатов.](https://www.youtube.com/shorts/jW1gVDT5jsg)
 
 # AI
 

@@ -56,7 +56,9 @@
 - Andrzej's C++ blog / [Concepts vs type traits](https://akrzemi1.wordpress.com/2025/05/24/concepts-vs-type-traits/)
 - Хабр / [constexpr Game of Life](https://habr.com/ru/articles/860150/)
 - exercism / [C++](https://exercism.org/tracks/cpp)
-- YouTube / [@CppNow](https://www.youtube.com/@CppNow) / [C++ as a Microscope Into Hardware](https://www.youtube.com/watch?v=KFe6LCcDjL8) by *Linus Boehm - C++Now 2025*
+- YouTube
+   - [@CppNow](https://www.youtube.com/@CppNow) / [C++ as a Microscope Into Hardware](https://www.youtube.com/watch?v=KFe6LCcDjL8) by *Linus Boehm - C++Now 2025*
+   - [Jayanam](https://www.youtube.com/@JayAnAm) / [C++ Programming Tutorials](https://www.youtube.com/playlist?list=PLboXykqtm8dzkwN5R9wU4rgvDIafXSz75)
 
 # Syntax
 
