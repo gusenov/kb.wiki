@@ -10,9 +10,6 @@
 - [Номенклатура](https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D0%BC%D0%B5%D0%BD%D0%BA%D0%BB%D0%B0%D1%82%D1%83%D1%80%D0%B0)
 - [Naming convention](https://en.wikipedia.org/wiki/Naming_convention)  *is a convention (generally agreed scheme) for naming things.*
 - [Category:Naming conventions](https://en.wikipedia.org/wiki/Category:Naming_conventions)
-- [Metasyntactic variable](https://en.wikipedia.org/wiki/Metasyntactic_variable)
-   - [Метапеременная](https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%82%D0%B0%D0%BF%D0%B5%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F)
-- [Foobar](https://en.wikipedia.org/wiki/Foobar)
 
 # Quotes
 

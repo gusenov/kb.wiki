@@ -1,3 +1,5 @@
+# misc.
+
 - [Barry Lawrence Ruderman Antique Maps Inc.](https://www.raremaps.com/)
 - [Ancient Earth globe](https://dinosaurpictures.org/ancient-earth#240)
 - [[[WM:TECHBLOG]]](https://techblog.wikimedia.org/) / [Modernizing our tech stack for serving maps at Wikipedia](https://techblog.wikimedia.org/2022/05/06/modernizing-our-tech-stack-for-serving-maps-at-wikipedia/)
@@ -10,6 +12,7 @@
 - [DataCarpentry.org](https://datacarpentry.org/) / Lessons / [Geospatial](https://datacarpentry.org/lessons/#geospatial)
 - 4PDA / [Энтузиаст показал, как выглядит Google Maps на Nokia 3210](https://4pda.to/2025/07/09/444278/entuziast_pokazal_kak_vyglyadit_google_maps_na_nokia_3210/)
 - Хабр / [Leaflet, роутинг и тонна JavaScript: создаем свой планировщик маршрутов с нуля](https://habr.com/ru/articles/946604/)
+- Shazoo / [В открытом доступе появилась библиотека prettymaps, превращающая любой район в постер](https://shazoo.ru/2026/08/19/189086/v-otkrytom-dostupe-poiavilas-biblioteka-prettymaps-prevrashhaiushhaia-liuboi-raion-v-poster)
 
 # Wikipedia
 

@@ -158,6 +158,10 @@
 - YouTube / [@exercism_org](https://www.youtube.com/@exercism_org) / [Interviews with Language Creators](https://www.youtube.com/playlist?list=PLpsileTZltjX_JDfCcPpUmnYadiwmEAqY)
 - [Programming Language Design](https://proglangdesign.net/)
 
+# From scratch, reinventing a wheel
+
+- YouTube / [PVS-Studio](https://www.youtube.com/@PVSStudio_channel) / [Let's make a programming language](https://www.youtube.com/playlist?list=PLGVoaOmC1PBw)
+
 # Learning
 
 - [Learn X in Y Minutes: Scenic Programming Language Tours](https://learnxinyminutes.com/)

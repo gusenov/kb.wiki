@@ -1,3 +1,5 @@
+# misc.
+
 - [Denis Bakhvalov | Performance explained easy](https://easyperf.net/)
    - [Book: "Performance Analysis and Tuning on Modern CPUs"](https://book.easyperf.net/perf_book)
 - [The Mature Optimization Handbook (Carlos Bueno, Facebook’s Performance team)](https://carlos.bueno.org/optimization/)
@@ -11,6 +13,10 @@
 - Хабр / [Конвейеризация: универсальный способ повышения пропускной способности](https://habr.com/ru/articles/863198/)
 - [Python, C, Assembly - 2'500x Faster Cosine Similarity 📐](https://ashvardanian.com/posts/python-c-assembly-comparison/) by *Ash Vardanian*
 - [How CPU cache lines impact your program performance?](https://www.linkedin.com/posts/vivekx08_performanceengineering-cplusplus-lowlevelprogramming-activity-7383923695460868096-6UYu/)
+- [egraphs-good](https://github.com/egraphs-good)  *Using e-graphs to build cool stuff*
+   - computerra.ru / [Библиотека egg с открытым исходным кодом оптимизирует программы и упрощает их разработку](https://www.computerra.ru/355442/biblioteka-egg-s-otkrytym-ishodnym-kodom-optimiziruet-programmy-i-uproshhaet-ih-razrabotku/)
+      - оптимизаторы или синтезаторы — решают схожую фундаментальную задачу. Им необходимо преобразовывать сложные и объемные исходные программы в упрощенные эквиваленты.
+      - В основе egg лежат структуры данных, известные как графы равенства (e-графы). Они позволяют системе сопоставлять различные варианты построения программы, которые ведут к одному и тому же результату. Когда инструментарий находит критическую массу возможных конфигураций (процесс, называемый «насыщением равенством»), система определяет наиболее эффективный вариант.
 
 # Wikipedia
 

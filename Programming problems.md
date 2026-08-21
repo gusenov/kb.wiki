@@ -44,3 +44,7 @@
       - [Проект Эйлер](https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82_%D0%AD%D0%B9%D0%BB%D0%B5%D1%80)
 - [jaredkrinke/100-languages](https://github.com/jaredkrinke/100-languages)  *Solving the first 100 Project Euler problems using 100 different programming languages!*
    - Хабр / [Опубликовано решение первых 100 задач Проекта Эйлера с использованием 100 разных языков программирования](https://habr.com/ru/news/874284/)
+
+# AI
+
+- euronews. / [От кода к мышлению: ИИ меняет навыки молодых программистов](https://ru.euronews.com/next/2026/08/18/from-code-to-reasoning-ai-reshapes-the-skills-of-young-programmers)
