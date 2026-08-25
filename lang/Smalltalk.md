@@ -11,3 +11,4 @@
    - [If `if` is an object in Smalltalk, how is it defined?](https://www.quora.com/If-if-is-an-object-in-Smalltalk-how-is-it-defined)
 - [Smalltalk Concepts](https://courses.cs.washington.edu/courses/cse505/99au/oo/smalltalk-concepts.html)
 - exercism / [Pharo](https://exercism.org/tracks/pharo-smalltalk)
+- [A 1973 semantic description of Smalltalk written in itself](https://dn721609.ca.archive.org/0/items/smsemantics.-dc-jun-73/SMSEMANTICS.DC_Jun73.pdf)
