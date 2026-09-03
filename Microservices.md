@@ -69,3 +69,7 @@
    - Хабр / [Бенджамин Вуттон «Микросервисы — не бесплатный сыр!»](https://habr.com/ru/articles/947158/)
 - *[When I interview a developer who puts “Microservices” on their résumé - and the company they worked for wasn’t Google, Netflix, or Amazon - I’m already bracing myself for a lot of bullsh*t.](https://www.linkedin.com/posts/iamalexei_when-i-interview-a-developer-who-puts-microservices-activity-7376921294564651008-sG6o/)*
 - Хабр / [Микросервисы — это зло](https://habr.com/ru/articles/955148/)
+
+# LOLZ
+
+- [Life with 700 microservices](https://www.linkedin.com/posts/share-7500097361533362176-30zc/)
