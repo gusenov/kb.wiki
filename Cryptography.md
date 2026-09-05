@@ -10,6 +10,8 @@
 # Wikipedia
 
 - [Template:Cryptographic software](https://en.wikipedia.org/wiki/Template:Cryptographic_software)
+- [RSA Factoring Challenge](https://en.wikipedia.org/wiki/RSA_Factoring_Challenge)
+- [RSA numbers](https://en.wikipedia.org/wiki/RSA_numbers)
 
 # Quantum
 
