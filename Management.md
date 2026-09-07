@@ -1,3 +1,5 @@
+# misc.
+
 - [**Real-World Kanban. Do Less, Accomplish More with Lean Thinking**](https://pragprog.com/titles/mskanban/real-world-kanban/) by *Mattias Skarin* - 138 pages
 - [**Fixing Your Scrum. Practical Solutions to Common Scrum Problems**](https://pragprog.com/titles/rrscrum/fixing-your-scrum/) by *Ryan Ripley, Todd Miller* - 240 pages
 - [Atlassian / Agile Coach](https://www.atlassian.com/ru/agile)
@@ -7,6 +9,11 @@
 - [Build Systems, Not Heroes](https://vitonsky.net/blog/2024/10/11/system-approach/)
    - [Радио-Т Подкаст 931](https://radio-t.com/p/2024/10/19/podcast-931/) / О замене кожаных мешком правильными процессами
 - XDA / [6 best open-source options for project management](https://www.xda-developers.com/best-open-source-programs-for-project-management/)
+- [When the wrong people get promoted, the right people start leaving.](https://www.linkedin.com/feed/update/urn:li:groupPost:1976445-7502305053324804096/)
+   - They notice who gets rewarded.
+   - They notice who gets protected.
+   - They notice who gets heard.
+   - They notice what behavior suddenly becomes acceptable.
 
 # Wikipedia
 
