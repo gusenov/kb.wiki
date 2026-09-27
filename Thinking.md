@@ -1,3 +1,7 @@
+# Wiki
+
+- [Bottom-up and top-down approaches](https://en.wikipedia.org/wiki/Bottom-up_and_top-down_approaches)
+
 # misc.
 
 - [Butte College](https://www.butte.edu/)
