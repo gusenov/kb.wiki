@@ -14,6 +14,8 @@
 - GISMETEO.ru / [Вороны разбираются в геометрии: ученые раскрыли способности птиц к абстрактному мышлению](https://www.gismeteo.ru/news/animals/vorony-razbirajutsya-v-geometrii-uchenye-raskryli-sposobnosti-ptic-k-abstraktnomu-myshleniju/)
 - [Everything in tech is a wrapper](https://www.linkedin.com/posts/share-7427988734987419648-IUf4/)
 - ЖЖ / [Про обобщение и абстрагирование](https://xommep.livejournal.com/561628.html)
+- reddit
+   - r/brdev / [Abstraction in programming - How do you guys do it?](https://www.reddit.com/r/brdev/comments/1lk82m6/abstra%C3%A7%C3%A3o_em_programa%C3%A7%C3%A3o_como_voc%C3%AAs_fazem/?tl=en)
 
 # Wikipedia
 
