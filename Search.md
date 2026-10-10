@@ -1,6 +1,7 @@
 - [SEO is Dead, Long Live LLMO](https://jina.ai/news/seo-is-dead-long-live-llmo/)
 - TheVerge.com / [Kagi is a better search engine than Google — but it costs $10 a month](https://www.theverge.com/web/631636/kagi-review-best-search-engine)
 - The Washington Post / [I quit Google search to use alternatives. It was surprisingly easy.](https://www.washingtonpost.com/technology/2025/05/09/quit-google-search/)  *2025/05/09*
+- [Somebody made a web crawler that actually crawls 🕷️🤖](https://www.linkedin.com/posts/somebody-made-a-web-crawler-that-actually-ugcPost-7514585590357532672-CDMT/)
 
 # Books
 

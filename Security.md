@@ -85,6 +85,7 @@
 - [Reverse Engineering Guide for Beginners: Methodology and tools](https://archive.0x00sec.org/t/re-guide-for-beginners-methodology-and-tools/2242)
    - [Hacker News](https://news.ycombinator.com/item?id=18776618)
 - [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill)  *Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 | 支持 Claude Code / Kiro / Cursor / Cline 等代码 AI 客户端*
+- [morluto/rea](https://github.com/morluto/rea)  *Reverse engineer anything with agents, from app behavior down to native binaries.*
 
 # Community
 

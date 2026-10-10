@@ -39,6 +39,7 @@
 - The Economist / [Superstar coders are raking it in. Others, not so much](https://www.economist.com/business/2025/07/01/superstar-coders-are-raking-it-in-others-not-so-much)  *Jul 1st 2025*
    - ["[T]he future of programming will belong less to those who write it, and more to those who build the systems that do."](https://www.linkedin.com/posts/association-for-computing-machinery_the-future-of-programming-will-belong-activity-7357108467637096448-22aQ/)
 - [After 20 Years in Software, the Code Wasn’t the Hard Part](https://medium.com/@oarshad1980/after-20-years-in-software-the-code-wasnt-the-hard-part-1c76c5a3de5f) by *Omer Arshad* (Jan 24, 2026)
+- [New analogy for programmer productivity--remote control weight lifting.](https://www.linkedin.com/posts/kentbeck_new-analogy-for-programmer-productivity-share-7514310939676979200-YK-S/) by Kent Beck
 
 ## Gemini
 

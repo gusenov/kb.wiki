@@ -10,3 +10,7 @@
 # Википедия
 
 - [Семантическое ядро](https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%BC%D0%B0%D0%BD%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5_%D1%8F%D0%B4%D1%80%D0%BE)
+
+# GEO
+
+- «Код» — журнал «Яндекс Практикума» / [Как попасть в ответы нейросетей: что такое GEO и чем оно отличается от SEO](https://thecode.media/kak-popast-v-otvety-nejrosetej-geo/)

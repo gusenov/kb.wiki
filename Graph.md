@@ -15,6 +15,9 @@
 - WIRED / [A New Algorithm Makes It Faster to Find the Shortest Paths](https://www.wired.com/story/new-method-is-the-fastest-way-to-find-the-best-routes/)
 - freeCodeCamp.org
    - [Graph Algorithms in Python: BFS, DFS, and Beyond](https://www.freecodecamp.org/news/graph-algorithms-in-python-bfs-dfs-and-beyond/)
+- [Using Graphs to Represent Information: Lattices and Semi-Lattices](http://www.goodmath.org/blog/2007/09/18/using-graphs-to-represent-information-lattices-and-semi-lattices/)
+- [Semilattice](https://jzhao.xyz/thoughts/semilattice)
+- [Drawing 2d modular lattices](https://11011110.github.io/blog/2016/09/07/drawing-2d-modular.html)
 
 # Wikipedia
 

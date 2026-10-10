@@ -90,3 +90,5 @@
 # AI
 
 - [A Complete Rethink of Software](https://airesponsibly.substack.com/p/a-complete-rethink-of-software)  *How AI-First, AI-Native Systems Are Forcing a Ground-Up Reimagining of Architecture, Evaluation, and Engineering Practice*
+- [If someone can watch your software work, they can probably rebuild it now.](https://www.linkedin.com/posts/zuhayrshaikh2001_if-someone-can-watch-your-software-work-ugcPost-7514444292917030912-zq6l/)
+   - You have to get a lot more serious about what nobody can see from the outside, like the data your product builds up and how well you know your customer.

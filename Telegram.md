@@ -63,3 +63,7 @@
 # GitHub
 
 - [magnickolas/remindee-bot](https://github.com/magnickolas/remindee-bot)  *Reminder bot for Telegram without bullshit*
+
+# Security
+
+- CNews / [Telegram для ПК позволяет желающим тайком воровать файлы](https://www.cnews.ru/news/top/2026-10-09_telegram_dlya_personalnyh_kompyuterov)
