@@ -35,6 +35,11 @@
    - [Страх и Трепет: диалоги о технологическом прогрессе](https://www.youtube.com/playlist?list=PLh6dVTO7f4FYoONMQPNzqwxuXVQixvcr4)
    - [Видео о технологиях](https://www.youtube.com/playlist?list=PLh6dVTO7f4FaGOT_kAXyLVNZpbB_SKN5C)
 
+# AI
+
+- [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy)  *A Claude Code skill that turns a technical idea into a detailed, interactive isometric figure of a real machine. It makes SVG with optional WebGL shaders and 3D, for docs, articles and landing pages.*
+   - [Someone just built a Claude Code skill that turns a simple text description into an interactive machine you can actually explore.](https://www.linkedin.com/posts/curiouslearner_this-is-so-sick-someone-just-built-share-7515032806167818240-028w/)
+
 # Extremums
 
 - AOL.com / [10 Most Technologically Advanced Countries in the World](https://www.aol.com/10-most-technologically-advanced-countries-150707073.html)  *June 6, 2025*
