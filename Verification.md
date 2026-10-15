@@ -24,3 +24,8 @@
    - [The Calculus of Computation. Decision Procedures with Applications to Verification](https://www.dcc.fc.up.pt/~nam/resources/VP22/Bradley-and-Manna---2007---Calculus-of-computation-decision-procedures-with-.pdf) by *Aaron R. Bradley · Zohar Manna*
 - [K. Subramani, Ph. D.](https://community.wvu.edu/~krsubramani/)
    - [The Calculus of Computation. Decision Procedures with Applications to Verification](https://community.wvu.edu/~krsubramani/courses/backupcourses/dm2Spr2013/coursetext/CalcofComp.pdf) by *Aaron R. Bradley · Zohar Manna*
+
+# Papers
+
+- [Social Processes and Proofs of Theorems and Programs](https://www.cs.cmu.edu/~pattis/misc/socialproofs.pdf) by *Richard A. De Millo, Richard J. Lipton and Alan J. Perlis*
+   - [Bjarne Stroustrup](https://www.linkedin.com/posts/bjarnestroustrup_the-recent-discussions-of-the-nature-of-ai-share-7514824696144547841-c7CU/)
