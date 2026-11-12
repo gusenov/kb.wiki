@@ -128,6 +128,7 @@
    - ЖЖ / [IEEE 1074-1997. Как много в этом слове.](https://lafy.livejournal.com/28910.html)
 - TheNewStack.io / [How AI Is Reshaping the Software Development Life Cycle](https://thenewstack.io/how-ai-is-reshaping-the-software-development-life-cycle/)
 - [mattermost/mattermost](https://github.com/mattermost/mattermost)  *Mattermost is an open source platform for secure collaboration across the entire software development lifecycle..*
+- [We're redefining the SDLC for the agentic era.](https://www.linkedin.com/posts/satyanadella_were-redefining-the-sdlc-for-the-agentic-ugcPost-7521256751313375232-ObpB/) (Satya Nadella)
 
 ## Waterfall
 
