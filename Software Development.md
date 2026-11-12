@@ -2,6 +2,11 @@
 
 - MongoDB / [The Future of AI Software Development is Agentic](https://www.mongodb.com/company/blog/product-release-announcements/future-of-ai-software-development-is-agentic)  *September 17, 2025*
 
+# Courses
+
+- [CS146S: The Modern Software Developer](https://themodernsoftware.dev/)
+   - [Mihail Eric](https://www.linkedin.com/in/mihaileric/) rebuilt CS146S around how software actually gets written in 2026: coding agents, skills, MCP and agent-ready codebases. Every class is public. [🔗](https://www.linkedin.com/posts/ramanwalia_stanford-just-threw-out-85-of-its-software-share-7520520725716439041-yQya/)
+
 # misc.
 
 - [**The ReadME Project** is part of GitHub's ongoing effort to amplify the voices of the developer community.](https://github.com/readme)
