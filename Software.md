@@ -1,3 +1,7 @@
+# History
+
+- [Software the whole world runs on today, made by Europeans](https://www.linkedin.com/posts/casperkeilstrupjacobsen_software-the-whole-world-runs-on-today-made-share-7529450014704574466-o2pL/)
+
 # misc.
 
 - **Seriously Good Software. Code that Works, Survives, and Wins** by *MARCO FAELLA*
